@@ -398,9 +398,9 @@
       "name": "Wyll",
       "accent": "var(--character-wyll)",
       "build": "Occultist Monster Hunter 9 / Arcane Archer Fighter 11",
-      "variantLabel": "Witch Hunter",
-      "subtitle": "Witch Hunter",
-      "role": "Reserve specialist: Witch Hunter.",
+      "variantLabel": "Witch Hunter Archer",
+      "subtitle": "Witch Hunter Archer",
+      "role": "Reserve specialist: Witch Hunter Archer.",
       "summary": "Experimental level-20 option; cross-class and equipment interactions are predictions unless noted.",
       "stats": {
         "start": [
@@ -787,9 +787,16 @@
         "19": "Continue Monster Hunter progression; review available class choices."
       },
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
-      "shortName": "Witch Hunter",
+      "shortName": "Witch Hunter Archer",
       "pitch": "Disrupt spellcasters at range with Occultist tools.",
-      "slug": "witch-hunter"
+      "slug": "witch-hunter",
+      "tags": [
+        "Mage hunter",
+        "Arcane Shot"
+      ],
+      "aliases": [
+        "Witch Hunter"
+      ]
     },
     {
       "id": "wyll-pride",
@@ -1174,7 +1181,11 @@
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Undying Beast",
       "pitch": "Fight while Bloodied with a three-hit Flurry.",
-      "slug": "undying-beast"
+      "slug": "undying-beast",
+      "tags": [
+        "Frontline",
+        "Bloodied"
+      ]
     },
     {
       "id": "wyll-mystic",
@@ -1581,7 +1592,11 @@
         "feature": "War Magic",
         "tip": "War Magic starts at Monk 6. From Cleric 1 at character level 7, try Bright Blade with a monk weapon and follow with a melee hit. Keep the bonus action for Flurry."
       },
-      "slug": "spellfist"
+      "slug": "spellfist",
+      "tags": [
+        "Melee striker",
+        "War Magic"
+      ]
     },
     {
       "id": "wyll-sun",
@@ -1983,7 +1998,11 @@
       },
       "shortName": "Radiant Gunslinger",
       "pitch": "Use radiant ranged attacks and Light Cleric magic.",
-      "slug": "radiant-gunslinger"
+      "slug": "radiant-gunslinger",
+      "tags": [
+        "Ranged striker",
+        "Radiant damage"
+      ]
     },
     {
       "id": "wyll-blade",
@@ -2370,7 +2389,11 @@
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Blade of Frontiers",
       "pitch": "Bring Expert Strike and Sneak Attack to a finesse weapon.",
-      "slug": "blade-of-frontiers"
+      "slug": "blade-of-frontiers",
+      "tags": [
+        "Skirmisher",
+        "Sneak Attack"
+      ]
     },
     {
       "id": "wyll-double",
@@ -2761,7 +2784,11 @@
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Arcane Marksman",
       "pitch": "Test Battle Ready and Expert Strike on a bow.",
-      "slug": "arcane-marksman"
+      "slug": "arcane-marksman",
+      "tags": [
+        "Ranged striker",
+        "Expert Strike"
+      ]
     },
     {
       "id": "wyll-slayer",
@@ -3153,7 +3180,11 @@
         "feature": "War Magic",
         "tip": "Open Bladesong and make a weapon attack. Use Cerebral Blade for a caster or Corrosive Blade to help the party focus down a tough target. Save your reaction for defense or Arcane Interference."
       },
-      "slug": "arcane-monster-slayer"
+      "slug": "arcane-monster-slayer",
+      "tags": [
+        "Mage hunter",
+        "War Magic"
+      ]
     },
     {
       "id": "wyll-infernal",
@@ -3550,7 +3581,11 @@
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Infernal Monster Slayer",
       "pitch": "Combine a pact weapon, Expert Strike and Sacred Weapon.",
-      "slug": "infernal-monster-slayer"
+      "slug": "infernal-monster-slayer",
+      "tags": [
+        "Melee striker",
+        "Sacred Weapon"
+      ]
     }
   ],
   "compare": {
@@ -3563,7 +3598,7 @@
       },
       {
         "target": "wyll-witch",
-        "title": "Witch Hunter — Occultist Monster Hunter 9 / Arcane Archer Fighter 11",
+        "title": "Witch Hunter Archer — Occultist Monster Hunter 9 / Arcane Archer Fighter 11",
         "text": "INT adds to DEX attack and damage; 3 attacks via Fighter 11."
       },
       {
@@ -3605,5 +3640,9 @@
   },
   "shortName": "Mutant Marksman",
   "pitch": "Combine elemental shots with Arcane Archer.",
-  "slug": "mutant-marksman"
+  "slug": "mutant-marksman",
+  "tags": [
+    "Ranged striker",
+    "Elemental shots"
+  ]
 }

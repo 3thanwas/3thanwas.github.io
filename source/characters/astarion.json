@@ -999,7 +999,11 @@
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
-      "slug": "critical-duelist"
+      "slug": "critical-duelist",
+      "tags": [
+        "Melee striker",
+        "Critical hits"
+      ]
     },
     {
       "id": "astarion-mh-785",
@@ -1533,7 +1537,11 @@
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
-      "slug": "arcane-assassin"
+      "slug": "arcane-assassin",
+      "tags": [
+        "Skirmisher",
+        "Expert Strike"
+      ]
     },
     {
       "id": "astarion-mh-965",
@@ -2064,7 +2072,11 @@
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
-      "slug": "dreadblade"
+      "slug": "dreadblade",
+      "tags": [
+        "Melee control",
+        "Bloodthirst"
+      ]
     },
     {
       "id": "astarion-mh-389",
@@ -2598,7 +2610,11 @@
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
-      "slug": "spellbreaker"
+      "slug": "spellbreaker",
+      "tags": [
+        "Mage hunter",
+        "War Magic"
+      ]
     }
   ],
   "compare": {
@@ -2639,5 +2655,9 @@
     "feature": "War Magic",
     "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
   },
-  "slug": "arcane-duelist"
+  "slug": "arcane-duelist",
+  "tags": [
+    "Melee control",
+    "War Magic"
+  ]
 }

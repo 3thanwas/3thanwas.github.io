@@ -1,3 +1,4 @@
+import { badges, tagsFor, countFor, heading, tacticGroups } from '../assets/catalog.js';
 import { ic, esc as e, sections } from '../assets/art.js';
 import { createRules } from '../assets/rules.js';
 import { progression } from '../assets/combat.js';
@@ -15,10 +16,10 @@ const pairs = (list) =>
       e(item.text) +
       '</p></article>',
   );
-const hero = (label, title, subtitle) =>
-  '<div class="hero"><img alt="" class="scenery" src="/assets/mountains.svg"><div class="heroContent"><div class="label">' +
-  e(label) +
-  '</div><h1>' +
+const hero = (label, title, subtitle, setup) =>
+  '<div class="hero"><img alt="" aria-hidden="true" class="scenery" src="/assets/mountains.svg"><div class="heroContent">' +
+  heading(label, setup) +
+  '<h1>' +
   e(title) +
   '</h1><p class="classes">' +
   e(subtitle) +
@@ -32,17 +33,27 @@ const block = (id, title, content) =>
   content +
   '</div></section>';
 const rootLink =
-  '<a class="readLogo" href="/#roster">' +
+  '<a class="readLogo" href="/">' +
   ic('die') +
   '<span><small>Baldur’s Gate 3</small>Tao’s party</span></a>';
 const buildLink = (b) =>
   '<a class="readLink" href="' +
   b.path +
-  '"><span><strong>' +
+  '" aria-label="' +
+  e(b.name + ' · ' + b.base.name) +
+  '" aria-describedby="split-' +
+  b.id +
+  '"><span class="grow"><span class="buildNameLine"><strong>' +
   e(b.name) +
-  '</strong><small>' +
+  '</strong>' +
+  badges(b) +
+  '</span><small id="split-' +
+  b.id +
+  '">' +
   e(b.build) +
-  '</small></span>' +
+  '</small>' +
+  tagsFor(b) +
+  '</span>' +
   ic('next') +
   '</a>';
 function frame(content, accent = 'var(--mint)') {
@@ -55,26 +66,62 @@ function frame(content, accent = 'var(--mint)') {
     ic('party') +
     ' All builds</a></div></header><main id="view" data-section="levels" tabindex="-1" class="readWidth">' +
     content +
-    '<footer class="footnote"><span>BG3 · V19 · Reading view</span><a href="#view">Back to top</a></footer></main></div>'
+    '<footer class="footnote"><span>BG3 · V20 · Static guide</span><a href="#view">Back to top</a></footer></main></div>'
   );
 }
 export function overview(chars, data) {
   const count = chars.flatMap((c) => c.builds).length;
-  const shortcuts =
-    '<div class="readShortcuts">' +
+  const jumps = (list, title) =>
+    '<div><div class="label groupTitle">' +
+    title +
+    '</div><div class="readShortcuts">' +
     tags(
-      chars,
+      list,
       (c) =>
         '<a href="#' +
         c.id +
         '" style="--tint:' +
         c.accent +
-        '">' +
+        '"><span class="shortcutIcon">' +
         ic(c.id) +
-        e(c.id === 'gnome' ? 'Gnome' : c.name) +
-        '</a>',
+        countFor(c) +
+        '</span><span>' +
+        e(c.name) +
+        '</span></a>',
     ) +
+    '</div></div>';
+  const shortcuts =
+    '<div class="jumpGroups">' +
+    jumps(chars.slice(0, 6), 'Active party') +
+    jumps(chars.slice(6), 'Reserve') +
     '</div>';
+  const groups = tacticGroups(data);
+  const tactics =
+    '<section id="tactics"><h2>Party tactics</h2><nav aria-label="Tactic topics" class="readTopics">' +
+    tags(groups, (g) => '<a href="#tactics-' + g.id + '">' + e(g.title) + '</a>') +
+    '</nav>' +
+    tags(
+      groups,
+      (g) =>
+        '<section class="topicGroup" id="tactics-' +
+        g.id +
+        '"><h3>' +
+        e(g.title) +
+        '</h3><div class="paper">' +
+        tags(
+          g.items,
+          (t) =>
+            '<article class="readingRow" id="tactic-' +
+            t.index +
+            '"><h4>' +
+            e(t.title) +
+            '</h4><p>' +
+            e(t.text) +
+            '</p></article>',
+        ) +
+        '</div></section>',
+    ) +
+    '</section>';
   const tiles = (list) =>
     '<div class="readGrid">' +
     tags(
@@ -87,6 +134,7 @@ export function overview(chars, data) {
         '"><h3 class="row">' +
         emblem(c) +
         e(c.name) +
+        countFor(c) +
         '</h3>' +
         tags(c.builds, buildLink) +
         '</section>',
@@ -94,9 +142,10 @@ export function overview(chars, data) {
     '</div>';
   return frame(
     hero(
-      'Baldur’s Gate 3 · Field guide',
+      'BG3 · Field guide',
       'Party overview',
       '6 active · 2 in reserve · ' + count + ' builds',
+      data.setup,
     ) +
       '<nav id="roster" aria-label="All builds">' +
       shortcuts +
@@ -105,7 +154,7 @@ export function overview(chars, data) {
       '<h2>In reserve</h2>' +
       tiles(chars.slice(6)) +
       '</nav>' +
-      block('tactics', 'Party tactics', pairs(data.overview.tactics)),
+      tactics,
   );
 }
 export function buildReader(c, b, data) {
@@ -184,7 +233,12 @@ export function buildReader(c, b, data) {
       '</article>',
   );
   const intro =
-    '<article class="readIntro paper"><p>' +
+    '<article class="readIntro paper"><div class="buildNameLine">' +
+    badges(b) +
+    tagsFor(b) +
+    '</div>' +
+    (b.base.baseline ? '<p>' + e(b.pitch) + '</p>' : '') +
+    '<p>' +
     e(r.summary || r.role) +
     '</p>' +
     stats('Starting scores', r.stats.start) +
@@ -206,7 +260,7 @@ export function buildReader(c, b, data) {
       '</p></article>'
     : '';
   return frame(
-    hero(c.name, b.name, b.build) +
+    hero(c.name, b.name, b.build, data.setup) +
       nav +
       intro +
       block('levels', 'Level plan', levels) +
@@ -229,5 +283,30 @@ export function buildReader(c, b, data) {
       ) +
       (others.length ? block('alternatives', 'Other builds for ' + c.name, tags(others, buildLink)) : ''),
     c.accent,
+  );
+}
+
+export function missingPage(chars) {
+  return frame(
+    '<div class="hero"><img class="scenery" src="/assets/mountains.svg" alt="" aria-hidden="true"><div class="heroContent"><div class="label">BG3 · Error 404</div><h1>Page not found</h1><p class="classes">This link may be out of date. Choose a character below or return to the party overview.</p></div></div>' +
+      '<a class="btn recoveryLink" href="/#roster">' +
+      ic('party') +
+      ' Party overview</a><h2>Default builds</h2><nav class="readGrid" aria-label="Default builds">' +
+      tags(
+        chars,
+        (c) =>
+          '<a class="readLink paper" href="' +
+          c.builds[0].path +
+          '">' +
+          emblem(c) +
+          '<span class="grow"><strong>' +
+          e(c.name) +
+          '</strong><small>' +
+          e(c.builds[0].name) +
+          '</small></span>' +
+          ic('next') +
+          '</a>',
+      ) +
+      '</nav>',
   );
 }

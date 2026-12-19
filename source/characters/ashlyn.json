@@ -753,7 +753,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Kensei & Wildheart",
       "pitch": "Keep the lightning melee routine and invest in Wildheart control.",
-      "slug": "kensei-wildheart"
+      "slug": "kensei-wildheart",
+      "tags": [
+        "Melee control",
+        "Lightning"
+      ]
     }
   ],
   "meta": {
@@ -902,5 +906,9 @@
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Kensei & Spores",
   "pitch": "Prepare Symbiotic Entity before closing with daggers and Flurry.",
-  "slug": "kensei-spores"
+  "slug": "kensei-spores",
+  "tags": [
+    "Melee striker",
+    "Symbiotic Entity"
+  ]
 }

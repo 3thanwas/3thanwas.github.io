@@ -1,7 +1,9 @@
+import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js';
+import { indexGuide, queryGuide } from './search.js';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
 import { createRules, array } from './rules.js';
-import { party } from './model.js';
+import { party } from './model.js?v=20';
 import { progression } from './combat.js';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
@@ -30,6 +32,7 @@ export function mount(data) {
               ic(c.id) +
               '</span><span class="grow"><strong>' +
               esc(c.name) +
+              countFor(c) +
               '</strong><small>' +
               esc(chosen(c).name) +
               '</small></span>' +
@@ -646,8 +649,10 @@ export function mount(data) {
             ic(c.id) +
             '</span><span class="grow"><strong>' +
             esc(c.name) +
+            countFor(c) +
             '</strong><span class="memberBuild">' +
             esc(b.name) +
+            (b.base.baseline ? ' · Lv. 12 baseline' : '') +
             '</span></span><span class="pick">' +
             (f
               ? '<span class="gold" role="img" aria-label="Feat available">' + ic('feats') + '</span>'
@@ -670,7 +675,9 @@ export function mount(data) {
     return (
       '<div class="hero homeHero">' +
       engraving +
-      '<div class="heroContent"><div class="label">Baldur’s Gate 3 · Field guide</div><h1>Party overview</h1><div class="classes">6 active · 2 in reserve · ' +
+      '<div class="heroContent">' +
+      heading('BG3 · Field guide', data.setup) +
+      '<h1>Party overview</h1><div class="classes">6 active · 2 in reserve · ' +
       members.length +
       ' builds</div></div></div>' +
       '<div class="row between agenda"><h2>' +
@@ -703,18 +710,22 @@ export function mount(data) {
     return (
       '<div class="hero">' +
       engraving +
-      '<div class="heroContent"><div class="label">' +
-      esc(c.name) +
-      '</div><h1>' +
+      '<div class="heroContent">' +
+      heading(c.name, data.setup) +
+      '<h1>' +
       esc(b.name) +
-      '</h1><div class="classes"><strong class="planTag">Level ' +
-      b.levels.length +
-      ' plan</strong> ' +
+      '</h1><div class="classes"><strong class="planTag">' +
+      (b.base.baseline || 'Level ' + b.levels.length + ' plan') +
+      '</strong> ' +
       b.build
         .split(' / ')
         .map((x) => '<span class="splitName">' + esc(x).replace(/ (\d+)$/, '&nbsp;$1') + '</span>')
         .join('<span class="midsep"> · </span><wbr>') +
-      '</div><div class="row wrap actions">' +
+      '</div>' +
+      (b.base.baseline && state.tab === 'levels' && N() <= 12
+        ? '<p class="baselineNote">For levels 13–20, choose Sea for damage or Stars for healing.</p>'
+        : '') +
+      '<div class="row wrap actions">' +
       (c.builds.length > 1
         ? btn('builds', 'All ' + c.builds.length + ' builds', 'builds') +
           btn('compare', 'Compare', 'compare')
@@ -1170,22 +1181,46 @@ export function mount(data) {
     );
   }
   function tactics() {
+    const groups = tacticGroups(data);
+    const refs = [
+      ['milestones', 'Milestones', data.overview.milestones],
+      ['careful', 'Careful Spell', data.careful],
+      ['fighter', 'Fighter roles', data.fighter],
+    ];
+    const nav = groups.map((g) => [g.id, g.title]).concat(refs.map(([id, name]) => [id, name]));
+    const title = (id, name) =>
+      '<h3 class="topicTitle" id="topic-' + id + '" tabindex="-1">' + esc(name) + '</h3>';
     return (
-      '<p class="sub">These party interactions follow the recommended builds. Check your selected setup for changes.</p><div class="paper">' +
-      entries(data.overview.tactics, true, 'tactic') +
-      '</div>' +
-      [
-        ['Milestones', data.overview.milestones],
-        ['Careful Spell', data.careful],
-        ['Fighter roles', data.fighter],
-      ]
+      '<div class="topicTools"><select class="drop" id="topicJump" aria-label="Jump to a topic"><option value="">Jump to topic</option>' +
+      nav.map(([id, name]) => '<option value="' + id + '">' + esc(name) + '</option>').join('') +
+      '</select><button class="btn" data-act="allTactics">Expand all</button></div>' +
+      '<p class="sub topicIntro">These tactics use the default builds. Check your selected builds for changes.</p>' +
+      groups
         .map(
-          ([t, v], i) =>
-            '<h3 class="tabs-gap sectionHead">' +
-            t +
-            '</h3><div class="paper">' +
-            entries(v, false, 'topic' + i) +
+          (g) =>
+            title(g.id, g.title) +
+            '<div class="paper">' +
+            g.items
+              .map(
+                (item) =>
+                  '<details id="tactic-' +
+                  item.index +
+                  '"><summary>' +
+                  esc(item.title) +
+                  ic('down') +
+                  '</summary><div class="detailBody">' +
+                  esc(item.text) +
+                  '</div></details>',
+              )
+              .join('') +
             '</div>',
+        )
+        .join('') +
+      '<p class="label refTitle">Reference</p>' +
+      refs
+        .map(
+          ([id, name, items], i) =>
+            title(id, name) + '<div class="paper">' + entries(items, false, 'topic' + i) + '</div>',
         )
         .join('') +
       '<p class="sub smallprint">' +
@@ -1193,7 +1228,19 @@ export function mount(data) {
       '</p>'
     );
   }
-
+  function syncTopicToggle() {
+    const toggle = pop.querySelector('[data-act="allTactics"]');
+    if (toggle)
+      toggle.textContent = pop.querySelector('details:not([open])') ? 'Expand all' : 'Collapse all';
+  }
+  function showTopic(el) {
+    if (!el) return;
+    const tools = pop.querySelector('.topicTools');
+    const top =
+      pop.getBoundingClientRect().top + pop.querySelector('.dialogHead').offsetHeight + tools.offsetHeight;
+    pop.scrollTop += el.getBoundingClientRect().top - top - 10;
+    (el.querySelector('summary') || el).focus({ preventScroll: true });
+  }
   function bladeTip(b) {
     const info = b.base.blade;
     if (!info) return '';
@@ -1456,11 +1503,15 @@ export function mount(data) {
             esc(x.name) +
             '</strong>' +
             ic(x === b ? 'check' : 'next') +
-            '</span><small class="sub">' +
+            '</span>' +
+            badges(x, x === chosen(c), x === preview?.b) +
+            '<small class="sub">' +
             esc(x.build) +
             '</small><span class="pitch">' +
             esc(x.pitch) +
-            '</span></button>',
+            '</span>' +
+            tagsFor(x) +
+            '</button>',
         )
         .join('') +
       '</div>'
@@ -1626,149 +1677,31 @@ export function mount(data) {
       '</div>'
     );
   }
-  function norm(s) {
-    return String(s || '')
-      .normalize('NFD')
-      .toLowerCase()
-      .replace(/[\u0300-\u036f’']/g, '')
-      .replace(/[^a-z0-9+]+/g, ' ')
-      .trim();
-  }
-  function searchIndex() {
-    const rows = [];
-    function add(c, b, cat, title, text, tab, action = '', level = 0) {
-      const detail = b ? c.name + ' · ' + b.name : 'Party tactics';
-      rows.push({
-        c,
-        b,
-        cat,
-        title,
-        text,
-        tab,
-        action,
-        level,
-        detail,
-        needle: norm([detail, cat, title, text, level ? 'level ' + level + ' lv ' + level : ''].join(' ')),
-        head: norm(title),
-      });
-    }
-    for (const c of chars)
-      for (const b of c.builds) {
-        const r = b.base;
-        if (r.stormLoadout && r.hunterMetrics)
-          add(
-            c,
-            b,
-            'Tool',
-            'Storm gear · Crit calculator',
-            'Crit calculator, critical hit chance, odds, Force Resonance',
-            'levels',
-            'storm',
-          );
-        add(c, b, 'Build', b.name, b.build + ' ' + b.pitch, 'levels');
-        if (b.base.blade)
-          add(c, b, 'Combat', 'Homebrew Blade Cantrips', b.base.blade.tip, 'spells', 'blades');
-        for (const [cat, list, tab, prefix] of [
-          ['Gear', r.gear, 'gear', 'gear'],
-          ['Spell or ability', r.spells, 'spells', 'spell'],
-          ['Combat', r.rotation, 'combat', 'step'],
-          ['Notes', r.alternatives, 'notes', 'option'],
-        ]) {
-          array(list).forEach((it, i) =>
-            add(c, b, cat, it.title || it.name, it.text, tab, prefix + '-' + i),
-          );
-        }
-        add(
-          c,
-          b,
-          'Notes',
-          r.subtitle,
-          [r.role, r.summary, ...array(r.notes), ...array(r.why)].join(' '),
-          'notes',
-        );
-        for (const l of P(b).r.levels) add(c, b, 'Level ' + l.level, l.take, l.gain, 'levels', '', l.level);
-        for (const f of P(b).r.feats)
-          add(c, b, 'Feat · Lv. ' + f.level, f.choice, f.result, 'feats', 'feat-' + f.level, f.level);
-      }
-    data.overview.tactics.forEach((t, i) =>
-      add(null, null, 'Party', t.title, t.text, 'tactics', 'tactic-' + i),
-    );
-    return rows;
-  }
   let hitLimit = 25,
     openGroups = new Set();
   function searchView() {
     return (
-      '<div class="findBox"><label class="sr" for="query">Search builds, levels, gear, feats, tools and spells</label><input type="search" enterkeyhint="search" placeholder="Level 7, crit calculator, a spell…" id="query" autocomplete="off" autofocus><div class="filterLine row between"><select id="searchScope" aria-label="Search within" class="drop"><option value="all">All builds</option><option value="active">Active party</option><option value="selected">Selected builds</option>' +
+      '<div class="findBox"><label class="sr" for="query">Search builds, levels, gear, feats, tools and spells</label><input type="search" enterkeyhint="search" placeholder="Build, role, tactic, gear or level…" id="query" autocomplete="off" autofocus><div class="filterLine row between"><select id="searchScope" aria-label="Search within" class="drop"><option value="all">All builds</option><option value="active">Active party</option><option value="selected">Selected builds</option>' +
       selectOpts(chars, '') +
       '</select><span class="sub" id="resultCount" role="status"></span></div></div><div id="hits"></div>'
     );
   }
   function searchFor(value, keep = false) {
-    const q = norm(value),
-      tokens = q.split(' ').filter(Boolean),
-      list = $('hits'),
+    const list = $('hits'),
       scope = $('searchScope').value;
     if (!keep) {
       hitLimit = 25;
       openGroups.clear();
       list.scrollTop = 0;
     }
-    if (!searchRows) searchRows = searchIndex();
-    const match = q.match(/^(?:level |lv |lvl )?(\d{1,2})$/),
-      lv = match ? +match[1] : 0;
-    const levelOnly = !!match && lv >= 1 && lv <= 20;
-    const isParty = (r) => r.c && chosen(r.c) === r.b;
-    const allowed = (r) =>
-      scope === 'all' ||
-      (scope === 'selected' && isParty(r)) ||
-      (scope === 'active' && isParty(r) && chars.indexOf(r.c) < 6) ||
-      r.c?.id === scope;
-    const ranked = searchRows.filter(
-      (r) =>
-        allowed(r) &&
-        (levelOnly
-          ? r.tab === 'levels' && r.level === lv
-          : q
-            ? tokens.every((t) => r.needle.includes(t))
-            : r.cat === 'Build' && (scope !== 'all' || isParty(r))),
-    );
-    function rank(r) {
-      const byName = r.c && norm(r.c.name) === q;
-      return (
-        (r.head === q ? 275 : r.head.startsWith(q) ? 130 : r.head.includes(q) ? 88 : 0) +
-        (isParty(r) ? 30 : 0) +
-        (r.b === B() && !state.home ? 13 : 0) +
-        (r.cat === 'Build' ? (byName ? 200 : 10) : 0) +
-        (r.level === N() ? 3 : 0) +
-        (r.action === 'storm' && q.includes('calc') ? 240 : 0)
-      );
-    }
-    if (q) ranked.sort((a, b) => rank(b) - rank(a));
-    const grouped = new Map();
-    for (const r of ranked) {
-      let key = '';
-      if (
-        r.c &&
-        r.cat !== 'Build' &&
-        (levelOnly || r.tab === 'spells' || r.tab === 'gear' || r.cat === 'Combat' || r.tab === 'feats')
-      )
-        key = r.c.id + '|' + r.cat + '|' + (levelOnly ? 'level' : r.head);
-      if (!key) key = 'single-' + grouped.size;
-      if (!grouped.has(key)) grouped.set(key, []);
-      grouped.get(key).push(r);
-    }
-    const groups = [...grouped.values()];
-    if (levelOnly && ['all', 'selected', 'active'].includes(scope))
-      groups.unshift([
-        {
-          party: true,
-          cat: 'Party level',
-          title: 'Preview party level ' + lv,
-          detail: 'See the selected builds together',
-          level: lv,
-        },
-      ]);
+    if (!searchRows) searchRows = indexGuide(chars, P, data);
+    const { q, groups, category, matchCount } = queryGuide(searchRows, value, {
+      scope,
+      chosen,
+      chars,
+      active: state.home ? null : B(),
+      level: N(),
+    });
     results = [];
     const labels = groups.length;
     $('resultCount').textContent =
@@ -1779,12 +1712,14 @@ export function mount(data) {
           : labels +
             ' result' +
             (labels === 1 ? '' : 's') +
-            (ranked.length > labels ? ' · ' + ranked.length + ' matches' : '');
+            (matchCount > labels ? ' · ' + matchCount + ' matches' : '');
     const draw = (r, nested = false) => {
-      const i = results.push(r) - 1;
+      const i = results.push(r) - 1,
+        isBuild = r.cat === 'Build',
+        isSelected = r.c && chosen(r.c) === r.b;
       const value = String(r.text || '').replace(/\s+/g, ' ');
       let excerpt = '';
-      if (q && value && !r.head?.includes(q) && r.cat !== 'Build') {
+      if (q && value && !r.head?.includes(q) && !isBuild) {
         const pos = value.toLowerCase().indexOf(q),
           begin = Math.max(0, pos - 27);
         excerpt =
@@ -1794,66 +1729,122 @@ export function mount(data) {
           ) +
           '</span>';
       }
-      const detail = r.cat === 'Build' ? r.c.name + ' · ' + r.b.build : r.detail;
+      const label = isBuild
+        ? esc(r.c.name) + badges(r.b, isSelected, preview?.b === r.b)
+        : esc(r.cat) + (isSelected ? ' · Selected' : '');
       return (
         '<button class="hit' +
         (nested ? ' nested' : '') +
         '" data-act="result:' +
         i +
-        '"><span class="label">' +
-        esc(r.cat) +
-        (isParty(r) ? ' · Selected' : '') +
+        '"><span class="label hitLabel">' +
+        label +
         '</span><span class="hitName">' +
         esc(r.title) +
         '</span><span class="sub">' +
-        esc(detail) +
+        esc(isBuild ? r.b.build : r.detail) +
         '</span>' +
-        excerpt +
+        (isBuild ? tagsFor(r.b) : excerpt) +
         '</button>'
       );
     };
-    list.innerHTML = labels
-      ? groups
-          .slice(0, hitLimit)
-          .map((g, i) => {
-            let s = draw(g[0]);
-            if (g.length === 1) return s;
-            const open = openGroups.has(i);
-            return (
-              '<div class="groupHit">' +
-              s +
-              '<button class="groupLink row" aria-expanded="' +
-              open +
-              '" data-act="group:' +
-              i +
-              '">' +
-              ic('down') +
-              (open ? 'Hide other builds' : 'Show ' + (g.length - 1) + ' more · ' + esc(g[0].c.name)) +
-              '</button>' +
-              (open
-                ? g
-                    .slice(1)
-                    .map((r) => draw(r, true))
-                    .join('')
-                : '') +
-              '</div>'
-            );
+    const related = (r) => {
+      const links = [
+        ['levels', 'Levels'],
+        ['feats', 'Feats'],
+        ['gear', 'Gear'],
+        ['combat', 'Combat'],
+        ['spells', 'Spells'],
+        ['notes', 'Notes'],
+      ];
+      if (r.b.base.stormLoadout && r.b.base.hunterMetrics)
+        links.push(['levels', 'Crit calculator', 'storm']);
+      return (
+        '<div class="relatedLinks">' +
+        links
+          .map(([tab, label, action = '']) => {
+            const i = results.push({ ...r, tab, action }) - 1;
+            return '<button data-act="result:' + i + '">' + label + '</button>';
           })
-          .join('') + (labels > hitLimit ? btn('more:' + hitLimit, 'Show more results', 'down') : '')
+          .join('') +
+        '</div>'
+      );
+    };
+    let last = '',
+      html = '';
+    for (const [i, g] of groups.slice(0, hitLimit).entries()) {
+      const r = g[0],
+        cat = category(r);
+      if (last !== cat) {
+        html += '<h3 class="hitGroupTitle">' + esc(cat) + '</h3>';
+        last = cat;
+      }
+      let row = draw(r);
+      const childLinks = r.cat === 'Build' && q;
+      if (g.length > 1 || childLinks) {
+        const open = openGroups.has(i);
+        const label = childLinks
+          ? open
+            ? 'Hide sections'
+            : 'Browse sections'
+          : open
+            ? 'Hide other builds'
+            : 'Show ' + (g.length - 1) + ' more · ' + esc(r.c.name);
+        row +=
+          '<button class="groupLink row" aria-expanded="' +
+          open +
+          '" aria-controls="matches-' +
+          i +
+          '" data-act="group:' +
+          i +
+          '">' +
+          ic('down') +
+          label +
+          (childLinks ? '<span class="sr"> for ' + esc(r.b.name) + '</span>' : '') +
+          '</button>' +
+          '<div id="matches-' +
+          i +
+          '" ' +
+          (open ? '' : 'hidden') +
+          '>' +
+          (open
+            ? childLinks
+              ? related(r)
+              : g
+                  .slice(1)
+                  .map((x) => draw(x, true))
+                  .join('')
+            : '') +
+          '</div>';
+      }
+      html += '<div class="groupHit" data-group-index="' + i + '">' + row + '</div>';
+    }
+    list.innerHTML = labels
+      ? html + (labels > hitLimit ? btn('more:' + hitLimit, 'Show more results', 'down') : '')
       : '<p class="sub blank">No matches here. Try a shorter name or choose All builds.</p>';
   }
   function changeHits(k, v) {
-    const top = $('hits').scrollTop;
+    const list = $('hits'),
+      top = list.scrollTop;
     if (k === 'more') hitLimit += 25;
     else if (openGroups.has(v)) openGroups.delete(v);
     else openGroups.add(v);
     searchFor($('query').value, true);
-    $('hits').scrollTop = top;
+    list.scrollTop = top;
     const t =
       k === 'more'
-        ? $('hits').children[v]?.querySelector('button') || $('hits').children[v]
-        : pop.querySelector('[data-act="group:' + v + '"]');
+        ? list.querySelector('[data-group-index="' + v + '"] .hit')
+        : list.querySelector('[data-act="group:' + v + '"]');
     t?.focus({ preventScroll: k !== 'more' });
+    if (openGroups.has(v) && t) {
+      const end = $('matches-' + v).getBoundingClientRect().bottom,
+        edge = list.getBoundingClientRect().bottom;
+      if (end > edge)
+        list.scrollTop += Math.min(
+          end - edge,
+          Math.max(0, t.getBoundingClientRect().top - list.getBoundingClientRect().top - 12),
+        );
+    }
   }
   function goResult(r) {
     if (!r) return;
@@ -1894,6 +1885,11 @@ export function mount(data) {
     for (let item = el; item; item = item.parentElement) if (item.tagName === 'DETAILS') item.open = true;
     const focusEl = el.querySelector('summary,button,select') || el;
     if (focusEl === el && el.tabIndex < 0) el.tabIndex = -1;
+    if (pop.open && pop.dataset.type === 'tactics' && pop.contains(el)) {
+      showTopic(el);
+      el.classList.add('chosenFeat');
+      return;
+    }
     el.scrollIntoView({ block: 'center' });
     focusEl.focus({ preventScroll: true });
     el.classList.add('chosenFeat');
@@ -1969,6 +1965,8 @@ export function mount(data) {
     if (!wasOpen) pop.showModal();
     pop.scrollTop = 0;
     if (type === 'search') searchFor('');
+    if (type === 'tactics')
+      pop.style.setProperty('--dialog-header', pop.querySelector('.dialogHead').offsetHeight + 'px');
     if (focus)
       (pop.querySelector(focus) || pop.querySelector('[data-act="close"]')).focus({ preventScroll: true });
     else if (wasOpen) pop.querySelector('[data-act="close"]').focus({ preventScroll: true });
@@ -2023,7 +2021,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V19 · ' +
+      '<footer class="footnote"><span>BG3 · V20 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),
@@ -2166,6 +2164,12 @@ export function mount(data) {
       navigate(true, '[data-act=expand]', false);
       return;
     }
+    if (k === 'allTactics') {
+      const open = !!pop.querySelector('details:not([open])');
+      for (const d of pop.querySelectorAll('details')) d.open = open;
+      syncTopicToggle();
+      return;
+    }
     if (k === 'result') {
       goResult(results[+v]);
       return;
@@ -2270,7 +2274,19 @@ export function mount(data) {
   document.addEventListener('input', (e) => {
     if (e.target.id === 'query') searchFor(e.target.value);
   });
+  pop.addEventListener(
+    'toggle',
+    (e) => {
+      if (e.target.tagName === 'DETAILS' && pop.dataset.type === 'tactics') syncTopicToggle();
+    },
+    true,
+  );
   document.addEventListener('change', (e) => {
+    if (e.target.id === 'topicJump' && e.target.value) {
+      showTopic($('topic-' + e.target.value));
+      e.target.value = '';
+      return;
+    }
     const mode = e.target.dataset.choose,
       v = e.target.value;
     if (e.target.id === 'searchScope') searchFor($('query').value);

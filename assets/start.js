@@ -7,7 +7,7 @@ async function start() {
       if (!response.ok) throw new Error('Guide data unavailable (' + response.status + ')');
       return response.json();
     }),
-    import('./app.js'),
+    import(document.querySelector('link[rel="modulepreload"]').href),
   ]);
   if (!data.characters?.length || !data.featCatalog) throw new Error('Incomplete guide data');
   const reader = document.getElementById('reader');

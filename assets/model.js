@@ -6,6 +6,8 @@ export function party(data) {
     accent: c.accent,
     builds: [c, ...array(c.variants)].map((base, i) => ({
       id: base.id,
+      isDefault: i === 0,
+      tags: base.tags,
       path: '/builds/' + c.id + '/' + base.slug + '/',
       base,
       name: base.shortName || base.variantLabel || base.build,

@@ -897,7 +897,11 @@
         "feature": "Spellshot",
         "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
       },
-      "slug": "storm-sharpshooter"
+      "slug": "storm-sharpshooter",
+      "tags": [
+        "Ranged striker",
+        "Spellshot"
+      ]
     },
     {
       "id": "gnome-mh-hr",
@@ -1429,7 +1433,11 @@
       "uiBuildIndex": 1,
       "shortName": "Critical Gambler",
       "pitch": "Physical firearm damage with Liar’s Dice and Overkill.",
-      "slug": "critical-gambler"
+      "slug": "critical-gambler",
+      "tags": [
+        "Ranged striker",
+        "Critical hits"
+      ]
     },
     {
       "id": "gnome-mh-wh",
@@ -1962,17 +1970,21 @@
       "uiBuildIndex": 2,
       "shortName": "Critical Lawman",
       "pitch": "Protect an ally with a reaction and use critical hits for control.",
-      "slug": "critical-lawman"
+      "slug": "critical-lawman",
+      "tags": [
+        "Ranged control",
+        "Reaction shots"
+      ]
     },
     {
       "id": "gnome-mh-wh-occ",
       "name": "Artificer gnome",
       "accent": "var(--character-gnome)",
       "build": "Battle Smith Artificer 3 / Occultist Monster Hunter 7 / White Hat Gunslinger 10",
-      "variantLabel": "Witch Hunter · 3 Battle Smith / 7 Occultist / 10 White Hat",
-      "subtitle": "Witch hunter lawman · anti-mage reactions",
+      "variantLabel": "Witch Hunter Lawman · 3 Battle Smith / 7 Occultist / 10 White Hat",
+      "subtitle": "Witch Hunter Lawman · anti-mage reactions",
       "role": "Ranged damage and reaction pressure.",
-      "summary": "Witch hunter lawman · anti-mage reactions. 3 feats; 17+ expected critical threshold before gear. Favored physical-firearm direction.",
+      "summary": "Witch Hunter Lawman · anti-mage reactions. 3 feats; 17+ expected critical threshold before gear. Favored physical-firearm direction.",
       "stats": {
         "start": [
           8,
@@ -2494,9 +2506,16 @@
       "mhGuild": "Occultist",
       "stormLoadout": true,
       "uiBuildIndex": 3,
-      "shortName": "Witch Hunter",
+      "shortName": "Witch Hunter Lawman",
       "pitch": "Trade Overkill for Mage Hunter and spell defense.",
-      "slug": "witch-hunter"
+      "slug": "witch-hunter",
+      "tags": [
+        "Mage hunter",
+        "Reaction shots"
+      ],
+      "aliases": [
+        "Witch Hunter"
+      ]
     },
     {
       "id": "gnome-mh-engineer",
@@ -3050,7 +3069,11 @@
         "feature": "Spellshot",
         "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
       },
-      "slug": "arcane-engineer"
+      "slug": "arcane-engineer",
+      "tags": [
+        "Ranged support",
+        "Spellshot"
+      ]
     },
     {
       "id": "gnome-mh-spellsave",
@@ -3600,7 +3623,11 @@
         "feature": "Spellshot",
         "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
       },
-      "slug": "defensive-spellshot"
+      "slug": "defensive-spellshot",
+      "tags": [
+        "Ranged striker",
+        "Spell saves"
+      ]
     },
     {
       "id": "gnome-abjurer",
@@ -4043,7 +4070,11 @@
       "uiBuildIndex": 19,
       "shortName": "Artillerist Ward Mage",
       "pitch": "Protect allies with wards and a cannon. No Gunslinger levels.",
-      "slug": "artillerist-ward-mage"
+      "slug": "artillerist-ward-mage",
+      "tags": [
+        "Support",
+        "Arcane Ward"
+      ]
     }
   ],
   "featPlans": [
@@ -4196,7 +4227,7 @@
       },
       {
         "target": "gnome-mh-wh-occ",
-        "title": "Witch Hunter",
+        "title": "Witch Hunter Lawman",
         "text": "Mage Hunter, anti-caster reactions and fear/restraint; trades Overkill for spell defense.",
         "split": "3 Battle Smith / 7 Occultist / 10 White Hat"
       },
@@ -4224,5 +4255,9 @@
   "uiBuildIndex": 0,
   "shortName": "Original Battle Smith",
   "pitch": "Steel Defender, Arcane Jolt and High Roller firearms.",
-  "slug": "original-battle-smith"
+  "slug": "original-battle-smith",
+  "tags": [
+    "Ranged support",
+    "Steel Defender"
+  ]
 }

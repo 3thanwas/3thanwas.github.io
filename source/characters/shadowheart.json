@@ -651,7 +651,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Circle of the Sea",
       "pitch": "Continue past Cleric 12 with a burst damage focus.",
-      "slug": "circle-of-the-sea"
+      "slug": "circle-of-the-sea",
+      "tags": [
+        "Burst caster",
+        "Wet & lightning"
+      ]
     },
     {
       "id": "shadowheart-stars",
@@ -1082,7 +1086,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Circle of Stars",
       "pitch": "Continue past Cleric 12 with a healing focus.",
-      "slug": "circle-of-stars"
+      "slug": "circle-of-stars",
+      "tags": [
+        "Healer",
+        "Starry Form"
+      ]
     }
   ],
   "featPlans": [
@@ -1197,6 +1205,11 @@
   "featLevelExtras": {},
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Tempest Cleric",
-  "pitch": "Follow the current Cleric plan through level 12.",
-  "slug": "tempest-cleric"
+  "pitch": "Stop at Cleric 12 or continue to level 20 with Circle of the Sea for damage or Circle of Stars for healing.",
+  "slug": "tempest-cleric",
+  "tags": [
+    "Caster",
+    "Wet & lightning"
+  ],
+  "baseline": "Level 12 baseline"
 }

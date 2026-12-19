@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import { esc as e, ic, engraving } from '../assets/art.js';
 import { party } from '../assets/model.js';
 import { guideThemes } from '../assets/themes.js';
-import { overview, buildReader } from './reader.mjs';
+import { overview, buildReader, missingPage } from './reader.mjs';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const origin = 'https://3thanwas.github.io';
@@ -63,6 +63,23 @@ const css = ['defaults.css', 'guide.css', 'reader.css']
   .join('\n');
 const shell = read('tools/shell.html');
 const js = version('start.js');
+// Absolute asset paths also work for missing URLs at any directory depth.
+write(
+  '404.html',
+  [
+    '<!doctype html>',
+    '<html lang="en"><head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<meta name="robots" content="noindex">',
+    '<title>Page not found · Tao’s party</title>',
+    '<link rel="icon" href="/assets/die.svg">',
+    css,
+    '</head><body>',
+    missingPage(chars),
+    '</body></html>',
+  ].join('\n'),
+);
 const pages = [];
 function add(path, title, description, content, c, b) {
   const url = origin + path,
@@ -116,7 +133,7 @@ function add(path, title, description, content, c, b) {
     '<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>',
     '<link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>',
     '<link rel="preload" href="/assets/guide.json?v=' + hash(bundle) + '" as="fetch" crossorigin>',
-    '<link rel="modulepreload" href="/assets/app.js">',
+    '<link rel="modulepreload" href="' + version('app.js') + '">',
     css,
     '<script type="module" src="' + js + '"></script>',
     '</head>',

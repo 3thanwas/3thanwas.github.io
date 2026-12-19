@@ -1121,7 +1121,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Banneret & Glamour",
       "pitch": "Use charm or fear to set up Karlach and Astarion.",
-      "slug": "banneret-glamour"
+      "slug": "banneret-glamour",
+      "tags": [
+        "Support",
+        "Charm & fear"
+      ]
     },
     {
       "id": "laezel-conquest",
@@ -1909,7 +1913,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Banneret & Conquest",
       "pitch": "Stand near allies to bolster their saving throws.",
-      "slug": "banneret-conquest"
+      "slug": "banneret-conquest",
+      "tags": [
+        "Frontline",
+        "Saving throws"
+      ]
     },
     {
       "id": "laezel-clockwork",
@@ -2704,7 +2712,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Banneret & Clockwork",
       "pitch": "Split Sorcery Points between wards and Metamagic.",
-      "slug": "banneret-clockwork"
+      "slug": "banneret-clockwork",
+      "tags": [
+        "Support",
+        "Wards"
+      ]
     },
     {
       "id": "laezel-ek",
@@ -3157,7 +3169,11 @@
         "feature": "War Magic",
         "tip": "Use a greatsword hit, then Cerebral Blade against a caster. At Fighter 11, make two ordinary attacks and use one cantrip. Keep Mind Sliver as the finisher when setting up an ally’s save."
       },
-      "slug": "eldritch-knight"
+      "slug": "eldritch-knight",
+      "tags": [
+        "Melee control",
+        "War Magic"
+      ]
     },
     {
       "id": "laezel-astral-giant",
@@ -3670,7 +3686,11 @@
       },
       "shortName": "Astral Giant",
       "pitch": "Trade early extra swings for giant form, runes and Fey teleports.",
-      "slug": "astral-giant"
+      "slug": "astral-giant",
+      "tags": [
+        "Frontline",
+        "Giant’s Might"
+      ]
     }
   ],
   "pickerHelp": "Psi Warrior is the current subclass. For Banneret, start with Glamour if Karlach takes Paladin, Conquest for a close formation or Clockwork for protection at range.",
@@ -3851,5 +3871,9 @@
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Psi Warrior",
   "pitch": "Protect an ally with psionics and later add Wizard wards.",
-  "slug": "psi-warrior"
+  "slug": "psi-warrior",
+  "tags": [
+    "Frontline",
+    "Mental Fatigue"
+  ]
 }

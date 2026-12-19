@@ -24,7 +24,7 @@
         "id": "gnome",
         "name": "Artificer gnome",
         "build": "Eight distinct build options",
-        "role": "Original Battle Smith, Storm Sharpshooter, Critical Gambler, Critical Lawman, Witch Hunter, Arcane Engineer, Defensive Spellshot and Artillerist Ward Mage. Feats are selected within each build."
+        "role": "Original Battle Smith, Storm Sharpshooter, Critical Gambler, Critical Lawman, Witch Hunter Lawman, Arcane Engineer, Defensive Spellshot and Artillerist Ward Mage. Feats are selected within each build."
       },
       {
         "id": "ashlyn",
@@ -69,80 +69,113 @@
     "reserveNote": "Wyll now has reserve build options. Halsin can rotate in for quests; Minthara was saved and can join once recruited.",
     "tactics": [
       {
-        "title": "Who can weave in a blade cantrip?",
-        "text": "Look for War Magic on a build, then check its cantrip list. Astarion reaches it at character level 7, as do Eldritch Knight Lae’zel and Gale. Wyll’s Arcane Monster Slayer and Spellfist reach it at 6. Spellshot gnomes should plan around ranged Wizard cantrips. Regular Extra Attack alone gives no such exchange."
+        "title": "Check which attacks allow a blade cantrip",
+        "text": "Look for War Magic on a build, then check its cantrip list. Astarion reaches it at character level 7, as do Eldritch Knight Lae’zel and Gale. Wyll’s Arcane Monster Slayer and Spellfist reach it at 6. Spellshot gnomes should plan around ranged Wizard cantrips. Regular Extra Attack alone gives no such exchange.",
+        "alias": "Who can weave in a blade cantrip?",
+        "group": "testing"
       },
       {
-        "title": "Homebrew Blade Cantrips · test one turn",
-        "text": "Use a fresh turn without Haste, Action Surge, a kill or a free bonus attack. Make one ordinary main-hand attack. Check whether the homebrew cantrip lights up with no extra action cost, then cast it. Confirm the hit, ability modifier and remaining attacks in the log. Turn off automatic dual wielding for this test. The current BEYOND code checks for an action cantrip. Console versions and mod order can change which spells qualify."
+        "title": "Test Homebrew Blade Cantrips in one turn",
+        "text": "Use a fresh turn without Haste, Action Surge, a kill or a free bonus attack. Make one ordinary main-hand attack. Check whether the homebrew cantrip lights up with no extra action cost, then cast it. Confirm the hit, ability modifier and remaining attacks in the log. Turn off automatic dual wielding for this test. The current BEYOND code checks for an action cantrip. Console versions and mod order can change which spells qualify.",
+        "alias": "Homebrew Blade Cantrips · test one turn",
+        "group": "testing"
       },
       {
-        "title": "Blade Cantrip Adept · when is a feat worth it?",
-        "text": "The feat offers two blade cantrips and a separate bonus-action melee follow-up after casting. The author lists full weapon damage for that follow-up from level 6. First check whether you can learn the blade and substitute it through your class. Budget the bonus action against Bladesong, Inspiration, Flurry, a smite or mobility. Check the attack ability in the log before changing your stats."
+        "title": "Decide when to take Blade Cantrip Adept",
+        "text": "The feat offers two blade cantrips and a separate bonus-action melee follow-up after casting. The author lists full weapon damage for that follow-up from level 6. First check whether you can learn the blade and substitute it through your class. Budget the bonus action against Bladesong, Inspiration, Flurry, a smite or mobility. Check the attack ability in the log before changing your stats.",
+        "alias": "Blade Cantrip Adept · when is a feat worth it?",
+        "group": "planning"
       },
       {
-        "title": "Wet targets · Tidal Blade or Static Blade?",
-        "text": "On a Wet enemy, test Tidal Blade for cold damage and a chance to knock it prone. The mod’s newer versions use a bludgeoning weapon hit with cold riders. For clustered enemies try Static Blade. Newer versions discharge near the marked target at the start of its turn. Check the installed tooltip for the trigger. Neither is your plan for applying Wet. Keep allies clear of the party’s lightning follow-up."
+        "title": "Choose Tidal Blade or Static Blade on Wet targets",
+        "text": "On a Wet enemy, test Tidal Blade for cold damage and a chance to knock it prone. The mod’s newer versions use a bludgeoning weapon hit with cold riders. For clustered enemies try Static Blade. Newer versions discharge near the marked target at the start of its turn. Check the installed tooltip for the trigger. Neither is your plan for applying Wet. Keep allies clear of the party’s lightning follow-up.",
+        "alias": "Wet targets · Tidal Blade or Static Blade?",
+        "group": "synergy"
       },
       {
-        "title": "Who has the flail?",
-        "text": "Shadowheart starts with Holy Fervor. Transfer the same flail and bind it when Gale takes over. Use a leveled heal in combat on an injured attacker to grant +2d4 on attack rolls for the rest of the fight."
+        "title": "Pass Holy Fervor to Gale",
+        "text": "Shadowheart starts with Holy Fervor. Transfer the same flail and bind it when Gale takes over. Use a leveled heal in combat on an injured attacker to grant +2d4 on attack rolls for the rest of the fight.",
+        "alias": "Who has the flail?",
+        "group": "equipment"
       },
       {
-        "title": "Which spells need Careful?",
-        "text": "Use it when Hypnotic Pattern would disable allies. Successful saves can still mean half damage. Keep Wet allies clear of lightning, and take care around surfaces."
+        "title": "Protect allies with Careful Spell",
+        "text": "Use it when Hypnotic Pattern would disable allies. Successful saves can still mean half damage. Keep Wet allies clear of lightning, and take care around surfaces.",
+        "alias": "Which spells need Careful?",
+        "group": "synergy"
       },
       {
         "title": "Give Astarion an opening",
-        "text": "Have Lae’zel hit a priority enemy with her psychic greatsword. The Braindrain Gloves apply Mental Fatigue, weakening Wisdom saves against Hold Person, Terrify and the sword’s Dominate Person."
+        "text": "Have Lae’zel hit a priority enemy with her psychic greatsword. The Braindrain Gloves apply Mental Fatigue, weakening Wisdom saves against Hold Person, Terrify and the sword’s Dominate Person.",
+        "group": "combat"
       },
       {
-        "title": "Who applies Charmed?",
-        "text": "With Eldritch Smite, Karlach can spend her bonus action on Place Seal. With Divine Smite, let Glamour Lae’zel try to charm first. If Astarion lands Hold Person, use the close-range critical and save Honey-Sweet Blade."
+        "title": "Set up Charmed for Karlach",
+        "text": "With Eldritch Smite, Karlach can spend her bonus action on Place Seal. With Divine Smite, let Glamour Lae’zel try to charm first. If Astarion lands Hold Person, use the close-range critical and save Honey-Sweet Blade.",
+        "alias": "Who applies Charmed?",
+        "group": "synergy"
       },
       {
-        "title": "One short rest, several payoffs",
-        "text": "Song of Rest from a Bard can recover Karlach’s seals, her critical conversion and her pact slots. Save those slots for smites unless a utility spell can prevent a worse outcome."
+        "title": "Time the party’s short rests",
+        "text": "Song of Rest from a Bard can recover Karlach’s seals, her critical conversion and her pact slots. Save those slots for smites unless a utility spell can prevent a worse outcome.",
+        "alias": "One short rest, several payoffs",
+        "group": "equipment"
       },
       {
         "title": "Choose between a spell and a strike",
-        "text": "A dangerous humanoid is a good reason to open with Hold Person. If allies already have the fight under control, activate Bladesong and attack. From level 7, Astarion can replace his second attack with Booming Blade."
+        "text": "A dangerous humanoid is a good reason to open with Hold Person. If allies already have the fight under control, activate Bladesong and attack. From level 7, Astarion can replace his second attack with Booming Blade.",
+        "group": "combat"
       },
       {
         "title": "Leave a target for Bloodthirst",
-        "text": "When a companion wounds an enemy within 9 m of Astarion, check the landing spot. Spend the reaction on a teleport attack if the enemy is bloodied and the position is worth it."
+        "text": "When a companion wounds an enemy within 9 m of Astarion, check the landing spot. Spend the reaction on a teleport attack if the enemy is bloodied and the position is worth it.",
+        "group": "combat"
       },
       {
         "title": "Apply Wet just before a burst",
-        "text": "BEYOND’s Create Water applies one turn of Wet. Have a teammate set it up before Shadowheart’s lightning, or use her action to set up Astarion. A water surface can outlast Wet."
+        "text": "BEYOND’s Create Water applies one turn of Wet. Have a teammate set it up before Shadowheart’s lightning, or use her action to set up Astarion. A water surface can outlast Wet.",
+        "group": "synergy"
       },
       {
         "title": "Prepare Ashlyn’s opening",
-        "text": "Shaman’s Garb adds Lightning damage during Rage. If Ashlyn takes Spores, Symbiotic Entity adds Necrotic damage while its temporary HP last. Primal Rite can use the other Wild Shape charge to leave room for Flurry."
+        "text": "Shaman’s Garb adds Lightning damage during Rage. If Ashlyn takes Spores, Symbiotic Entity adds Necrotic damage while its temporary HP last. Primal Rite can use the other Wild Shape charge to leave room for Flurry.",
+        "group": "combat"
       },
       {
-        "title": "Watch the gnome’s combat log",
-        "text": "Finger Guns triggers Graviton Pulse and can slow the caster without Force resistance. The Artillerist cannon did not trigger it in this run. Test physical attacks and Arcane Jolt separately."
+        "title": "Check Finger Guns and Graviton Pulse in the log",
+        "text": "Finger Guns triggers Graviton Pulse and can slow the caster without Force resistance. The Artillerist cannon did not trigger it in this run. Test physical attacks and Arcane Jolt separately.",
+        "alias": "Watch the gnome’s combat log",
+        "group": "testing"
       },
       {
-        "title": "Who can cover Graviton Pulse?",
-        "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
+        "title": "Protect the gnome from Graviton Pulse",
+        "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared.",
+        "alias": "Who can cover Graviton Pulse?",
+        "group": "equipment"
       },
       {
-        "title": "White Hat or High Roller?",
-        "text": "High Roller amplifies physical weapon packets and recovers Risk; White Hat trades gambling for protection, fear on criticals and restraint. Studied Response and Lay Down the Law compete for the same normal reaction. Fear supports Astarion’s Strike Fear."
+        "title": "Choose White Hat or High Roller",
+        "text": "High Roller amplifies physical weapon packets and recovers Risk; White Hat trades gambling for protection, fear on criticals and restraint. Studied Response and Lay Down the Law compete for the same normal reaction. Fear supports Astarion’s Strike Fear.",
+        "alias": "White Hat or High Roller?",
+        "group": "planning"
       },
       {
-        "title": "Gnome storm engine",
-        "text": "Spellsparkler + likely Amethyst Wizard’s Pendant + Scholars Slippers. Try uncharged pendant Force damage for Force Resonance, then a conventional cantrip and firearm via Spellshot. Wet supports cold/lightning; Graviton Pulse is a different boot loadout."
+        "title": "Set up the gnome’s lightning gear",
+        "text": "Spellsparkler + likely Amethyst Wizard’s Pendant + Scholars Slippers. Try uncharged pendant Force damage for Force Resonance, then a conventional cantrip and firearm via Spellshot. Wet supports cold/lightning; Graviton Pulse is a different boot loadout.",
+        "alias": "Gnome storm engine",
+        "group": "equipment"
       },
       {
-        "title": "Astarion · Expert Strike alternatives",
-        "text": "Original Scion 9/Bladesinger 11 remains default. 6/8/6 Devourer adds crit range, 7/8/5 Devourer keeps Evasion and Reliable Talent, 9/6/5 Occultist retains Strike Fear, and 3/8/9 Occultist adds INT to all saves. All retain War Magic and Bloodthirst. Wet conversion and double-INT stacking need combat-log verification."
+        "title": "Compare Astarion’s Expert Strike options",
+        "text": "Original Scion 9/Bladesinger 11 remains default. 6/8/6 Devourer adds crit range, 7/8/5 Devourer keeps Evasion and Reliable Talent, 9/6/5 Occultist retains Strike Fear, and 3/8/9 Occultist adds INT to all saves. All retain War Magic and Bloodthirst. Wet conversion and double-INT stacking need combat-log verification.",
+        "alias": "Astarion · Expert Strike alternatives",
+        "group": "planning"
       },
       {
-        "title": "Lae’zel’s astral giant alternative",
-        "text": "Rune Knight 11 / Archfey 9 combines the psychic greatsword, three attacks, Giant’s Might, Stone Rune and Dreadful Step. Use Mental Fatigue before WIS-save controls; test the exact older-version features."
+        "title": "Consider Astral Giant for Lae’zel",
+        "text": "Rune Knight 11 / Archfey 9 combines the psychic greatsword, three attacks, Giant’s Might, Stone Rune and Dreadful Step. Use Mental Fatigue before WIS-save controls; test the exact older-version features.",
+        "alias": "Lae’zel’s astral giant alternative",
+        "group": "planning"
       }
     ],
     "milestones": [
@@ -950,7 +983,7 @@
       "note": "Author description and revision history through 1.2.2. Verify the installed console release."
     }
   ],
-  "revision": "v19",
+  "revision": "v20",
   "careful": [
     {
       "title": "One point buys a successful save",
@@ -2057,5 +2090,17 @@
     "shadowheart",
     "gale",
     "wyll"
-  ]
+  ],
+  "setup": {
+    "summary": "BEYOND · Lv. 20",
+    "title": "Mod setup",
+    "text": "This six-member party uses D&D 5.5e All-in-One BEYOND, Unlock Level Curve, Ancient Mega Pack (AMP) and Homebrew Blade Cantrips. Levels 13–20 depend on mod compatibility. Check cantrip substitutions and feats against your installed version."
+  },
+  "tacticGroups": {
+    "combat": "Combat & turn order",
+    "synergy": "Spells & status effects",
+    "equipment": "Equipment & resources",
+    "planning": "Build decisions",
+    "testing": "Mod interactions & testing"
+  }
 }

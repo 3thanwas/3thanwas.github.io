@@ -19,13 +19,16 @@ Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root s
 | Files | Purpose |
 | --- | --- |
 | `source/characters/*.json` | One source file per character, including variants, level plans, equipment and feat choices |
-| `source/guide.json` | Roster order, feat catalog, party tactics and shared guide data |
+| `source/guide.json` | Roster order, mod setup, feat catalog, tactics and topic groups |
 | `assets/rules.js`, `model.js`, `combat.js` | Shared calculations, build paths and level milestones |
 | `assets/themes.js`, `guide.css`, `reader.css`, `art.js` | Palette registry, interactive and static styles, character symbols and landscape |
+| `assets/catalog.js`, `assets/search.js` | Shared labels and topic groups, search index, matching and ranking |
 | `assets/start.js`, `app.js`, `routes.js` | Startup and recovery, interactive views, URL handling and browser history |
 | `tools/reader.mjs`, `shell.html`, `build.mjs` | Reading view, interactive shell, metadata, links and page generation |
 
-Edit the source files and run the build before committing. The generated output includes `index.html`, `builds/**/index.html`, `assets/guide.json`, `assets/defaults.css`, the SVGs, sitemap and robots file. The static pages use the default feat path and list alternatives. The interactive app uses each visitor’s saved choices. Keep character and build IDs, path IDs, slugs and storage keys stable so existing bookmarks and picks survive edits.
+Edit the source files and run the build before committing. The generated output includes `index.html`, `404.html`, `builds/**/index.html`, `assets/guide.json`, `assets/defaults.css`, the SVGs, sitemap and robots file. The static pages use the default feat path and list alternatives. The interactive app uses each visitor’s saved choices. Keep character and build IDs, path IDs, slugs and storage keys stable so existing bookmarks and picks survive edits.
+
+Each build has two tags for its role and signature feature. Add old names to `aliases` when renaming builds. Use `group` on tactics to assign them to a topic without changing their search targets. The first build for each character is the published default. Visitors can select another build or preview one temporarily.
 
 Each build has a canonical URL, such as [Critical Gambler](https://3thanwas.github.io/builds/gnome/critical-gambler/). Copy link adds the current level, plan, optional custom picks and section. Older hash links still open through the planner. Cards describe the build, independent of the recipient’s saved state.
 

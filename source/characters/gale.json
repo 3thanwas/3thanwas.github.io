@@ -451,5 +451,9 @@
     "feature": "War Magic",
     "tip": "Use a bound flail attack and Cerebral Blade against an enemy caster. Leave the bonus action available for Inspiration or Healing Word."
   },
-  "slug": "valor-celestial"
+  "slug": "valor-celestial",
+  "tags": [
+    "Support",
+    "War Magic"
+  ]
 }

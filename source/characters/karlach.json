@@ -1504,7 +1504,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Extra Feat",
       "pitch": "Take a fifth feat at level 20 in exchange for smaller pact slots.",
-      "slug": "extra-feat"
+      "slug": "extra-feat",
+      "tags": [
+        "Melee striker",
+        "Charm & smite"
+      ]
     },
     {
       "id": "karlach-both",
@@ -2318,7 +2322,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Twin Smites",
       "pitch": "Choose between pact smites and Divine Smite.",
-      "slug": "twin-smites"
+      "slug": "twin-smites",
+      "tags": [
+        "Melee striker",
+        "Twin smites"
+      ]
     },
     {
       "id": "karlach-oath",
@@ -3127,7 +3135,11 @@
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Devotion Aura",
       "pitch": "Gain Divine Smite at level 7 and a saving throw aura at 18.",
-      "slug": "devotion-aura"
+      "slug": "devotion-aura",
+      "tags": [
+        "Frontline",
+        "Aura of Protection"
+      ]
     }
   ],
   "featDefault": "rush",
@@ -3268,5 +3280,9 @@
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Pact Smite",
   "pitch": "Two fifth-level pact slots for large smites.",
-  "slug": "pact-smite"
+  "slug": "pact-smite",
+  "tags": [
+    "Melee striker",
+    "Charm & smite"
+  ]
 }
