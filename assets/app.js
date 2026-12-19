@@ -6,15 +6,15 @@ import {
   taskFor,
   restoreTasks,
   slots,
-} from './lineup.js?v=22';
+} from './lineup.js?v=23';
 import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=22';
 import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js';
 import { indexGuide, queryGuide } from './search.js?v=22';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array, critThresholds } from './rules.js?v=22';
+import { createRules, array, critThresholds } from './rules.js?v=23';
 import { party } from './model.js?v=20';
-import { progression } from './combat.js?v=22';
+import { progression } from './combat.js?v=23';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {
@@ -2254,7 +2254,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V22 · ' +
+      '<footer class="footnote"><span>BG3 · V23 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),

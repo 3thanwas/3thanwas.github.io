@@ -18,7 +18,7 @@ Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root s
 
 Open **Next unlock** on a build to preview milestones without changing your party level. The static guide links each milestone to its full level entry.
 
-Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The V22 checklist ignores earlier marks from `revisedFrom` onward when a route changed. Keep this boundary when making text corrections.
+Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The checklist uses `routeRevision` (defaults to v22) from `revisedFrom` onward. Only change this version and boundary when the actual class order changes. The first feat preset is the suggested leveling path. Existing preset IDs stay valid for saved picks and links.
 
 ## Party tools
 

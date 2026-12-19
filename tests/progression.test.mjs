@@ -138,14 +138,14 @@ test('the gnome takes Hunter 6 immediately after Expert Strike and both crit dis
   }
 });
 test('late game metrics wait for their specific class ranks and reflect the chosen preset', () => {
-  assert.equal(facts('laezel', 9)['Ward capacity'], 'Level 10');
-  assert.equal(facts('laezel', 10)['Ward capacity'], 9);
-  assert.equal(facts('laezel', 13).Attacks, 2);
-  assert.equal(facts('laezel', 14).Attacks, 3);
-  assert.equal(facts('laezel-conquest', 13)['Save aura'], '+4 · 3 m');
-  assert.equal(facts('laezel-conquest', 13, 1)['Save aura'], '+5 · 3 m');
-  assert.equal(facts('laezel-clockwork', 7)['Sorcery points'], 2);
-  assert.equal(facts('laezel-clockwork', 10)['Sorcery points'], 3);
+  assert.equal(facts('laezel', 14)['Ward capacity'], 'Level 15');
+  assert.equal(facts('laezel', 15)['Ward capacity'], 10);
+  assert.equal(facts('laezel-ek', 15)['Ward capacity'], 9);
+  assert.equal(facts('laezel-conquest', 17)['Save aura'], 'Level 18');
+  assert.equal(facts('laezel-conquest', 18)['Save aura'], '+5 · 3 m');
+  assert.equal(facts('laezel-clockwork', 13)['Sorcery points'], '—');
+  assert.equal(facts('laezel-clockwork', 14)['Sorcery points'], 2);
+  assert.equal(facts('laezel-clockwork', 15)['Sorcery points'], 3);
   assert.equal(facts('karlach-oath', 11)['Save aura'], '+4 · 3 m');
   assert.equal(facts('karlach-oath', 14)['Save aura'], '+5 · 3 m');
   assert.equal(facts('shadowheart-sea', 10)['Channel Divinity'], 2);
@@ -163,4 +163,69 @@ test('old checkmarks apply only before a changed class sequence', () => {
       assert.equal(taskFor(b, p, level).value === legacy, !(level >= b.base.revisedFrom), b.id);
     }
   }
+});
+
+test('all six Lae’zel paths stay Fighter through the subclass upgrade and third attack', () => {
+  const paths = builds.filter((b) => b.id.startsWith('laezel'));
+  assert.equal(paths.length, 6);
+  for (const b of paths) {
+    const { id, base } = b;
+    const giant = id === 'laezel-astral-giant';
+    const n = giant ? 11 : 12;
+    assert.deepEqual(
+      base.levels.slice(0, n).map((l) => l.take),
+      Array.from({ length: n }, (_, i) => 'Fighter ' + (i + 1)),
+    );
+    assert.ok(base.levels.slice(n).every((r) => r.counts.Fighter === n));
+    assert.deepEqual(
+      base.feats.map((f) => f.level),
+      giant ? [4, 6, 8, 15, 19] : [4, 6, 8, 12, 16, 20],
+    );
+    assert.equal(step(id, 'Three attacks'), 11);
+    assert.equal(step(id, base.levels[9].milestone), 10);
+    assert.equal(base.levels[10].milestone, 'Third attack');
+    for (const [i, p] of b.plans.entries()) {
+      for (const [level, count] of [
+        [4, 1],
+        [5, 2],
+        [10, 2],
+        [11, 3],
+        [20, 3],
+      ])
+        assert.equal(facts(id, level, i)[giant ? 'Attacks / action' : 'Attacks'], count, p.id);
+    }
+    assert.equal(base.routeRevision, 'v23');
+    const from = base.revisedFrom;
+    assert.ok(taskFor(b, b.plans[0], from).value.startsWith('v23~'));
+    assert.ok(!taskFor(b, b.plans[0], from - 1).value.startsWith('v23~'));
+  }
+  assert.equal(step('laezel-ek', 'Eldritch Strike'), 10);
+  assert.equal(at('laezel', 'Wizard 1'), 13);
+  assert.equal(at('laezel-ek', 'Wizard 6'), 18);
+  assert.equal(at('laezel-glamour', 'Bard 3'), 15);
+  assert.equal(at('laezel-conquest', 'Paladin 2'), 14);
+  assert.equal(at('laezel-clockwork', 'Sorcerer 6'), 18);
+});
+test('Banneret can reach all five allies at level 10 when Charisma is prioritized', () => {
+  for (const id of ['laezel-glamour', 'laezel-conquest', 'laezel-clockwork']) {
+    assert.equal(step(id, 'Rallying Surge'), 10);
+    assert.equal(facts(id, 9)['Rallying Surge'], 'Level 10');
+    assert.equal(facts(id, 10)['Rallying Surge'], '4 allies · 9 m');
+    assert.equal(facts(id, 10, 1)['Rallying Surge'], '5 allies · 9 m');
+    assert.equal(facts(id, 12)['Ally cap'], 5);
+    assert.match(plan(id, 1).levels[9].gain, /5 eligible allies/);
+  }
+});
+test('Astral Giant has a Strength opening and retains earlier Charisma presets', () => {
+  const id = 'laezel-astral-giant';
+  assert.equal(plan(id).defaultFeatPath, true);
+  assert.equal(facts(id, 4)['Greatsword ability'], 'STR +4');
+  assert.equal(step(id, 'Bind the greatsword'), 12);
+  assert.equal(facts(id, 12)['Bound weapon ability'], 'CHA +4');
+  assert.equal(step(id, 'Dreadful Step'), 17);
+  assert.equal(facts(id, 20)['Pact slots'], '2 × 5');
+  assert.deepEqual(plan(id).stats.end, [18, 10, 16, 8, 8, 20]);
+  assert.equal(find(id).plans[1].id, 'default');
+  assert.deepEqual(plan(id, 1).stats.end, [14, 12, 18, 8, 10, 20]);
+  assert.match(plan(id, 1).levels[0].gain, /STR 13/);
 });

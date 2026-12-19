@@ -12,7 +12,7 @@
     "User is playing an earlier console-compatible BEYOND release without Sorrow Knight. Rune Knight and Archfey predate it, but exact installed release is unknown; verify later changes to runes, invocations, and teleport mechanics. No dependency on newest UA in the replacement."
   ],
   "overview": {
-    "summary": "Who sets up Karlach’s first hit? She can charm a target herself, or Lae’zel can open the fight for her. Compare their builds below. Shadowheart carries Holy Fervor until Gale steps in as healer.",
+    "summary": "Who sets up Karlach’s first hit? She can charm a target herself, or Lae’zel can help with Beguiling Magic from level 15 on the Glamour path. Shadowheart carries Holy Fervor until Gale steps in as healer.",
     "roles": [
       {
         "id": "astarion",
@@ -36,7 +36,7 @@
         "id": "laezel",
         "name": "Lae’zel",
         "build": "Psi Warrior · Banneret · Eldritch Knight · Rune Knight",
-        "role": "Protect allies, lead the team, weave spells or become an astral giant with Rune Knight / Archfey."
+        "role": "Take Fighter through three attacks at 11 on every path. Then layer in wards, party support or Fey mobility."
       },
       {
         "name": "Karlach",
@@ -111,7 +111,7 @@
       },
       {
         "title": "Set up Charmed for Karlach",
-        "text": "With Eldritch Smite, Karlach can spend her bonus action on Place Seal. With Divine Smite, let Glamour Lae’zel try to charm first. If Astarion lands Hold Person, use the close-range critical and save Honey-Sweet Blade.",
+        "text": "With Eldritch Smite, Karlach can spend her bonus action on Place Seal. From level 15, Glamour Lae’zel can try to charm the target first, leaving Karlach’s bonus action free for Divine Smite. If Astarion lands Hold Person, use the close-range critical and save Honey-Sweet Blade.",
         "alias": "Who applies Charmed?",
         "group": "synergy"
       },
@@ -173,7 +173,7 @@
       },
       {
         "title": "Consider Astral Giant for Lae’zel",
-        "text": "Rune Knight 11 / Archfey 9 combines the psychic greatsword, three attacks, Giant’s Might, Stone Rune and Dreadful Step. Use Mental Fatigue before WIS-save controls; test the exact older-version features.",
+        "text": "Take Rune Knight to 11 for three attacks, then bind the psychic greatsword at 12. Apply Mental Fatigue before Stone Rune or, from level 17, Dreadful Step. Test the teleport burst in your installed version.",
         "alias": "Lae’zel’s astral giant alternative",
         "group": "planning"
       }
@@ -217,27 +217,27 @@
       },
       {
         "level": 10,
-        "text": "Pact Karlach gains Eldritch Smite. The two Fighter / Wizard paths gain Arcane Ward. Sea Shadowheart learns Lightning Bolt."
+        "text": "Lae’zel gains Guarded Mind, Rallying Surge, Eldritch Strike or Great Stature, depending on subclass. Pact Karlach gains Eldritch Smite. Sea Shadowheart learns Lightning Bolt."
       },
       {
         "level": 11,
-        "text": "The Spores path gains Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
+        "text": "Every Lae’zel build now attacks three times per Attack action. The Spores path gains Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
       },
       {
         "level": 12,
-        "text": "Ashlyn can prepare Symbiotic Entity on the Spores route. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Gunslinger 6 and Artificer 3 gain mutations."
+        "text": "Lae’zel takes her fourth Fighter feat, except on Astral Giant where she binds the sword with Warlock 1. Spores Ashlyn gains Symbiotic Entity. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Artificer 3 gain mutations."
       },
       {
         "level": 13,
-        "text": "The main Battle Smith gains Arcane Jolt. Arcane Duelist reaches 20 INT with the default feats. Gale can choose Warding Bond through Magical Secrets."
+        "text": "The main Battle Smith gains Arcane Jolt. Arcane Duelist reaches 20 INT with the default feats. Gale can choose Warding Bond through Magical Secrets. Lae’zel’s 12/8 paths start their second class."
       },
       {
         "level": 14,
-        "text": "The gnome’s Critical Gambler and Storm Sharpshooter gain Expert Strike. Wildheart 8’s route gains three-hit Flurry. Psi Warrior and Eldritch Knight gain their third attack."
+        "text": "Critical Gambler and Storm Sharpshooter gain Expert Strike. Wildheart 8’s route gains three-hit Flurry. Clockwork Lae’zel gains native Metamagic."
       },
       {
         "level": 15,
-        "text": "Critical Gambler and Storm Sharpshooter reach Hunter 6 for an expected 18+ ranged crit. Wildheart 8’s route gets the d10 die. Arcane Duelist gains Evasion."
+        "text": "Critical Gambler and Storm Sharpshooter reach Hunter 6 for an expected 18+ ranged crit. Wildheart 8’s route gets the d10 die. Arcane Duelist gains Evasion. The Fighter / Wizard routes gain Arcane Ward and Glamour gains Beguiling Magic."
       },
       {
         "level": 16,
@@ -245,11 +245,11 @@
       },
       {
         "level": 17,
-        "text": "Arcane Duelist reaches Terrify and 5d6 Sneak Attack. The two Fighter / Wizard builds can project their wards. Stars Shadowheart learns Heal."
+        "text": "Arcane Duelist reaches Terrify and 5d6 Sneak Attack. Astral Giant gains Dreadful Step. Stars Shadowheart learns Heal."
       },
       {
         "level": 18,
-        "text": "Critical Gambler and Storm Sharpshooter reach Gunslinger 9 for an expected 17+ ranged crit. Spores Ashlyn gains three-hit Flurry, while Wildheart 8 gains Wolverine."
+        "text": "Critical Gambler and Storm Sharpshooter reach Gunslinger 9 for an expected 17+ ranged crit. Spores Ashlyn gains three-hit Flurry, while Wildheart 8 gains Wolverine. Lae’zel gets Projected Ward, Mantle of Majesty, Aura of Protection or Bastion of Law on the 12/8 paths."
       },
       {
         "level": 19,
@@ -995,7 +995,7 @@
       "note": "Author description and revision history through 1.2.2. Verify the installed console release."
     }
   ],
-  "revision": "v22",
+  "revision": "v23",
   "careful": [
     {
       "title": "One point buys a successful save",
@@ -1011,33 +1011,33 @@
     },
     {
       "title": "Who needs Careful Spell?",
-      "text": "Glamour Lae’zel takes the feat at 17. Clockwork gets Careful through Sorcerer at 7. Karlach leaves control to her teammates and keeps slots for smites and utility."
+      "text": "On the default presets, Eldritch Knight takes Careful at 8, Clockwork at 14, Astral Giant at 15 and both Psi Warrior and Glamour at 16. Karlach leaves control to her teammates and keeps slots for smites and utility."
     }
   ],
   "fighter": [
     {
       "title": "Psi Warrior · protection",
-      "text": "Use Intelligence for psionics and Wizard spells. Ideal when Lae’zel needs to interrupt damage to a companion. The final ward holds 21 points."
+      "text": "Guarded Mind protects Lae’zel at 10. Take the third attack and fourth feat before adding Shield at 13, Arcane Ward at 15 and Projected Ward at 18."
     },
     {
       "title": "Banneret + Glamour · set up a critical",
-      "text": "Use Beguiling Magic to try to charm Karlach’s target or frighten Astarion’s. Song of Rest gives the party another short rest."
+      "text": "Rallying Surge at 10 can reach four allies on the default path or five with Command first. Add Song of Rest at 14 and Beguiling Magic at 15 for Karlach."
     },
     {
       "title": "Banneret + Conquest · hold the front",
-      "text": "Frighten nearby enemies. At level 13, Paladin 6 adds +4 to saves for allies within 3 m. The bonus reaches +5 at level 15 with the default feats."
+      "text": "Share Action Surge at 10, swing three times at 11, then add smites at 14. Aura of Protection gives +5 to saves within 3 m at 18 with the default feats."
     },
     {
       "title": "Banneret + Clockwork · prevent damage",
-      "text": "Use Charisma, take Careful Spell at Sorcerer 2 and put Bastion of Law on a teammate before a dangerous fight."
+      "text": "Add Shield at 13 and Careful at 14. Restore Balance at 15 and Bastion of Law at 18 add more ways to protect your allies."
     },
     {
       "title": "Eldritch Knight · control",
-      "text": "Combine a psychic hit and Eldritch Strike for Lae’zel’s next spell. Use Mind Sliver to set up another caster. The final ward holds 21 points."
+      "text": "War Magic at 7 and Eldritch Strike at 10 let you combine a weapon hit with your own save spell. At 11 use two weapon attacks and one cantrip. Add Wizard at 13."
     },
     {
       "title": "Rune Knight + Archfey · astral giant",
-      "text": "Pact-bound greatsword, giant form, rune control and bonus-action psychic teleports; established subclasses rather than recent UA."
+      "text": "Grow Large at 3 and improve Giant’s Might at 10. Switch after the third attack at 11. Bind at 12, teleport from 14 and add Dreadful Step at 17."
     }
   ],
   "karlachFeats": [

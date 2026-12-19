@@ -271,6 +271,17 @@ def run(browser):
             assert '18+' in p.locator('#levelFacts').text_content()
             assert '18+' in p.locator('#storm').text_content()
     print('Milestone previews, crit display and saved party level passed')
+    for slug in ('banneret-glamour', 'banneret-clockwork', 'banneret-conquest'):
+        for preset,cap in [('default',4),('command',5)]:
+            open_app(p,f'builds/laezel/{slug}/?level=10&plan={preset}#levels')
+            assert p.locator('.take').inner_text()=='Fighter 10'
+            assert f'{cap} eligible allies' in p.locator('#gain').text_content()
+            assert 'Third attack' in p.locator('#roadmap summary').text_content()
+    open_app(p,'builds/laezel/astral-giant/?level=4&plan=fighter-first#levels')
+    assert 'STR 18' in p.locator('#gain').text_content()
+    open_app(p,'builds/laezel/astral-giant/?level=4&plan=default#levels')
+    assert 'Metamagic Adept' in p.locator('#gain').text_content()
+    print('Fighter-first milestones, Banneret ally counts and legacy Astral Giant path passed')
     open_app(p,'#gnome/gnome-mh-hr/feats/7/default')
     assert '/builds/gnome/critical-gambler/' in p.url
     p.locator('#pick-0').select_option(index=1)

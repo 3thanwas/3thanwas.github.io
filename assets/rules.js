@@ -48,7 +48,8 @@ export function createRules(featCatalog) {
     const start = plan.start || base.stats.start;
     b.stats.start = [...start];
     b.stats.end = scoreAt(start, base.feats, choices, 99);
-    const defaultPath = plan.id === 'default' && choices.every((k, i) => k === base.featBaseline[i]);
+    const defaultPath =
+      plan.id === base.featPlans[0].id && choices.every((k, i) => k === base.featBaseline[i]);
     b.selectedFeatPath = plan.label;
     b.defaultFeatPath = defaultPath;
     const groups = choices.map((k) => featCatalog[k].group);
@@ -168,7 +169,17 @@ export function createRules(featCatalog) {
       if (base.id.startsWith('shadowheart'))
         facts.push(['Wisdom', scores[4]], ['Channel Divinity', c >= 6 ? 3 : c >= 2 ? 2 : '—']);
       if (base.build.includes('Banneret')) {
-        facts.push(['Charisma', scores[5]], ['Ally cap', f >= 3 ? Math.max(1, cha) : unlock('Fighter 3')]);
+        const limit = Math.min(5, Math.max(1, cha));
+        facts.push(
+          ['Charisma', scores[5]],
+          ['Ally cap', f >= 3 ? limit : unlock('Fighter 3')],
+          ['Rallying Surge', f >= 10 ? limit + ' allies · 9 m' : unlock('Fighter 10')],
+        );
+        if (item.take === 'Fighter 10')
+          item.gain =
+            'Rallying Surge shares Action Surge with up to ' +
+            limit +
+            ' eligible allies within 9 m at your current Charisma. Gather the group before spending it.';
       }
       if (base.id.startsWith('laezel') && base.id !== 'laezel-astral-giant')
         facts.push(['Attacks', f >= 11 ? 3 : f >= 5 ? 2 : 1]);
@@ -235,13 +246,21 @@ export function createRules(featCatalog) {
         if (base.gsSubclass === 'Spellslinger') facts.push(['Spellshot', g >= 6 ? 'Available' : 'GS 6']);
       }
       if (base.id === 'laezel-astral-giant' && item.counts) {
+        if (item.take === 'Fighter 1' && start[0] < 16)
+          item.gain =
+            'This preset starts at STR ' +
+            start[0] +
+            '. Consider Fighter first for the first eleven levels and rebuild with this preset once you can bind the sword at 12. Start with Defence, Graze and heavy armor.';
         const f = item.counts.Fighter || 0,
           w = item.counts.Warlock || 0,
           con = mod(scores[2]),
           pb = 2 + Math.floor((level - 1) / 4);
         facts = [
           ['Attacks / action', f >= 11 ? 3 : f >= 5 ? 2 : 1],
-          ['Bound weapon ability', w >= 1 ? 'CHA +' + cha : 'STR +' + mod(scores[0])],
+          [
+            w >= 1 ? 'Bound weapon ability' : 'Greatsword ability',
+            w >= 1 ? 'CHA +' + cha : 'STR +' + mod(scores[0]),
+          ],
           ['Pact spell DC', w >= 1 ? 8 + pb + cha : '—'],
           ['Rune DC (current rules)', f >= 3 ? 8 + pb + con : '—'],
           ['Pact slots', w >= 1 ? (w >= 2 ? '2 × ' : '1 × ') + Math.min(5, Math.ceil(w / 2)) : '—'],

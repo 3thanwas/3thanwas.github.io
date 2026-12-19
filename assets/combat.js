@@ -285,6 +285,17 @@ export function progression(b) {
     step('Fighter 5', 'Extra Attack', 'Make two attacks on an Attack action.', 'swings');
     step('Fighter 11', 'Three attacks', 'Use three attacks on the Attack action.', 'swings');
     if (id === 'laezel') {
+      step(
+        'Fighter 10',
+        'Guarded Mind',
+        'You resist psychic damage and are immune to being charmed or frightened. Stay in reach to protect allies facing those threats.',
+        'defense',
+      );
+      guard(
+        'Wizard 1',
+        'Shield or Protective Field',
+        'Use Shield if it can turn aside several hits. Reserve Protective Field when an ally is in danger.',
+      );
       open(
         'Fighter 3',
         'Choose a psionic hit',
@@ -312,7 +323,12 @@ export function progression(b) {
         'Pass on Team Tactics',
         'Use Group Recovery before nearby recipients take important turns. If everyone is covered, attack instead.',
       );
-      step('Fighter 10', 'Rallying Surge', 'Line up nearby allies before spending Action Surge.', 'burst');
+      step(
+        'Fighter 10',
+        'Rallying Surge',
+        'Move within 9 m of the allies who can use an extra action. Use Group Recovery first when available so Team Tactics helps their attacks.',
+        'burst',
+      );
       step(
         'Bard 1',
         'Inspire an ally',
@@ -388,12 +404,18 @@ export function progression(b) {
       open(
         'Warlock 1',
         'Bind the greatsword',
-        'Bind the psychic greatsword before combat for Charisma weapon attacks.',
+        'Bind the psychic greatsword for Charisma attacks before combat. Use Giant’s Might when the extra damage or size will matter.',
       );
       open(
         'Fighter 3',
         'Activate Giant’s Might',
-        'Bind the greatsword beforehand. Use Giant’s Might when the extra pressure or size will matter.',
+        'Use the psychic greatsword with Strength. Activate Giant’s Might when the extra damage or size will matter.',
+      );
+      step(
+        'Fighter 10',
+        'Great Stature',
+        'Giant’s Might now adds a d8 once per turn. Save a rune for a dangerous enemy.',
+        'runes',
       );
       step(
         'Warlock 3',
@@ -404,7 +426,7 @@ export function progression(b) {
       step(
         'Warlock 6',
         'Dreadful Step',
-        'Strike before teleporting into the group you want to frighten. Budget the bonus action against Giant’s Might.',
+        'Use the greatsword to apply Mental Fatigue, then teleport away from the group to trigger the psychic burst at your departure point. Check the area on your version.',
         'move',
       );
     }
