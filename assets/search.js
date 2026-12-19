@@ -69,7 +69,17 @@ export function indexGuide(chars, plan, data) {
           add(c, b, cat, it.title || it.name, it.text, tab, prefix + '-' + i),
         );
       add(c, b, 'Notes', r.subtitle, [r.role, r.summary, ...r.notes, ...r.why].join(' '), 'notes');
-      for (const l of p.levels) add(c, b, 'Level ' + l.level, l.take, l.gain, 'levels', '', l.level);
+      for (const l of p.levels)
+        add(
+          c,
+          b,
+          'Level ' + l.level,
+          l.take,
+          [l.milestone, l.gain].filter(Boolean).join(' · '),
+          'levels',
+          '',
+          l.level,
+        );
       for (const f of p.feats)
         add(c, b, 'Feat · Lv. ' + f.level, f.choice, f.result, 'feats', 'feat-' + f.level, f.level);
     }

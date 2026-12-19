@@ -5,7 +5,7 @@
   "build": "Scion of the Three Rogue 9 / Bladesinger Wizard 11",
   "role": "Control a priority target, keep concentration and fight up close with Stellar Dance.",
   "accent": "var(--character-astarion)",
-  "summary": "Open with Bladesong. If Lae’zel has weakened a dangerous humanoid, try Hold Person. If another ally already has the target under control, go straight into melee and keep your reaction ready for Bloodthirst.",
+  "summary": "Start with three Rogue levels for the Scion teleport. Add Shield at 4 and Bladesong at 6. At 9, hit with Stellar Dance and weave a blade cantrip into the same action. Keep your reaction for Bloodthirst when a nearby target is close to falling.",
   "stats": {
     "start": [
       8,
@@ -35,165 +35,212 @@
       "take": "Rogue 1",
       "split": "Rogue 1",
       "gain": "Start with Stealth and Sleight of Hand Expertise. Take Investigation proficiency and Nick mastery. Sneak Attack starts at 1d6.",
-      "rogue": 1,
-      "wizard": 0
+      "counts": {
+        "Rogue": 1
+      }
     },
     {
       "level": 2,
-      "take": "Wizard 1",
-      "split": "Rogue 1 / Wizard 1",
-      "gain": "Learn Booming Blade, Mage Armour and Shield. Wear clothing and cast Mage Armour after resting.",
-      "rogue": 1,
-      "wizard": 1
+      "take": "Rogue 2",
+      "split": "Rogue 2",
+      "gain": "Cunning Action gives you a bonus-action Hide, Dash or Disengage. Hide before shooting or leave melee after landing Sneak Attack.",
+      "counts": {
+        "Rogue": 2
+      }
     },
     {
       "level": 3,
-      "take": "Wizard 2",
-      "split": "Rogue 1 / Wizard 2",
-      "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
-      "rogue": 1,
-      "wizard": 2
+      "take": "Rogue 3",
+      "split": "Rogue 3",
+      "gain": "Choose Scion of the Three and a Dread Allegiance. Set Bloodthirst to Ask for a reaction teleport and melee attack when a nearby enemy is left bloodied. Sneak Attack reaches 2d6.",
+      "counts": {
+        "Rogue": 3
+      },
+      "milestone": "Bloodthirst"
     },
     {
       "level": 4,
-      "take": "Wizard 3",
-      "split": "Rogue 1 / Wizard 3",
-      "gain": "Choose Bladesinger. Activate Bladesong with a bonus action. Learn Hold Person and Misty Step.",
-      "rogue": 1,
-      "wizard": 3
+      "take": "Wizard 1",
+      "split": "Rogue 3 / Wizard 1",
+      "gain": "Add Shield, Mage Armour and Booming Blade. Use clothing with Mage Armour. A normal finesse hit with Sneak Attack is your fallback while you test the blade cantrip.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 1
+      },
+      "milestone": "Booming Blade"
     },
     {
       "level": 5,
-      "take": "Wizard 4",
-      "split": "Rogue 1 / Wizard 4",
-      "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell.",
-      "rogue": 1,
-      "wizard": 4
+      "take": "Wizard 2",
+      "split": "Rogue 3 / Wizard 2",
+      "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 2
+      }
     },
     {
       "level": 6,
-      "take": "Wizard 5",
-      "split": "Rogue 1 / Wizard 5",
-      "gain": "Learn Haste and Counterspell. Keep a third-level slot in reserve when enemy casters are dangerous.",
-      "rogue": 1,
-      "wizard": 5
+      "take": "Wizard 3",
+      "split": "Rogue 3 / Wizard 3",
+      "gain": "Choose Bladesinger. Start Bladesong with your bonus action, then make one attack. Use Hold Person instead against a dangerous humanoid. Learn Misty Step for emergencies.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 3
+      },
+      "milestone": "Bladesong"
     },
     {
       "level": 7,
-      "take": "Wizard 6",
-      "split": "Rogue 1 / Wizard 6",
-      "gain": "Extra Attack and War Magic let one attack become a cantrip. Try a normal attack followed by Booming Blade. Learn Hypnotic Pattern. Check Combat for the Homebrew Blade Cantrips options.",
-      "rogue": 1,
-      "wizard": 6
+      "take": "Wizard 4",
+      "split": "Rogue 3 / Wizard 4",
+      "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 4
+      }
     },
     {
       "level": 8,
-      "take": "Rogue 2",
-      "split": "Rogue 2 / Wizard 6",
-      "gain": "Use Cunning Action to Dash, Disengage or Hide. After Bladesong is up, your bonus action can cover movement.",
-      "rogue": 2,
-      "wizard": 6
+      "take": "Wizard 5",
+      "split": "Rogue 3 / Wizard 5",
+      "gain": "Learn Haste and Counterspell. Keep a third-level slot for an enemy caster. A cantrip still costs your whole action this level.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 5
+      },
+      "milestone": "Haste"
     },
     {
       "level": 9,
-      "take": "Rogue 3",
+      "take": "Wizard 6",
       "split": "Rogue 3 / Wizard 6",
-      "gain": "Choose Scion of the Three. Gain Bloodthirst, Steady Aim and 2d6 Sneak Attack. Bane offers psychic resistance and Minor Illusion through Dread Allegiance.",
-      "rogue": 3,
-      "wizard": 6
+      "gain": "War Magic and Extra Attack arrive together. Attack with Stellar Dance, then substitute an eligible blade cantrip for the second strike. Learn Hypnotic Pattern. Use two regular hits if the mod offers no substitution.",
+      "counts": {
+        "Rogue": 3,
+        "Wizard": 6
+      },
+      "milestone": "War Magic"
     },
     {
       "level": 10,
       "take": "Rogue 4",
       "split": "Rogue 4 / Wizard 6",
       "gain": "War Caster · +1 INT. INT 19. Gain advantage on saves to maintain concentration. The INT modifier stays at +4 for now.",
-      "rogue": 4,
-      "wizard": 6
+      "counts": {
+        "Rogue": 4,
+        "Wizard": 6
+      }
     },
     {
       "level": 11,
-      "take": "Wizard 7",
-      "split": "Rogue 4 / Wizard 7",
-      "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
-      "rogue": 4,
-      "wizard": 7
+      "take": "Rogue 5",
+      "split": "Rogue 5 / Wizard 6",
+      "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
+      "counts": {
+        "Rogue": 5,
+        "Wizard": 6
+      },
+      "milestone": "Uncanny Dodge"
     },
     {
       "level": 12,
-      "take": "Wizard 8",
-      "split": "Rogue 4 / Wizard 8",
-      "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible attacks with advantage. Bladesong adds +5 to AC and concentration saves.",
-      "rogue": 4,
-      "wizard": 8
+      "take": "Wizard 7",
+      "split": "Rogue 5 / Wizard 7",
+      "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
+      "counts": {
+        "Rogue": 5,
+        "Wizard": 7
+      },
+      "milestone": "Greater Invisibility"
     },
     {
       "level": 13,
-      "take": "Rogue 5",
+      "take": "Wizard 8",
       "split": "Rogue 5 / Wizard 8",
-      "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
-      "rogue": 5,
-      "wizard": 8
+      "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible attacks with advantage. Bladesong adds +5 to AC and concentration saves.",
+      "counts": {
+        "Rogue": 5,
+        "Wizard": 8
+      }
     },
     {
       "level": 14,
       "take": "Rogue 6",
       "split": "Rogue 6 / Wizard 8",
-      "gain": "Choose two more skills for Expertise. Perception and Deception are good picks if proficient.",
-      "rogue": 6,
-      "wizard": 8
+      "gain": "Take two more Expertise choices. Perception and Deception are strong options if proficient.",
+      "counts": {
+        "Rogue": 6,
+        "Wizard": 8
+      }
     },
     {
       "level": 15,
       "take": "Rogue 7",
       "split": "Rogue 7 / Wizard 8",
       "gain": "Gain Evasion, Reliable Talent and 4d6 Sneak Attack. Reliable Talent raises the minimum roll on proficient Stealth checks.",
-      "rogue": 7,
-      "wizard": 8
+      "counts": {
+        "Rogue": 7,
+        "Wizard": 8
+      },
+      "milestone": "Evasion"
     },
     {
       "level": 16,
       "take": "Rogue 8",
       "split": "Rogue 8 / Wizard 8",
       "gain": "Ability Improvement · +2 DEX. DEX 18. Improve AC, initiative, Dexterity saves and Terrify’s DC.",
-      "rogue": 8,
-      "wizard": 8
+      "counts": {
+        "Rogue": 8,
+        "Wizard": 8
+      }
     },
     {
       "level": 17,
-      "take": "Wizard 9",
-      "split": "Rogue 8 / Wizard 9",
-      "gain": "Learn Hold Monster and Cone of Cold. Pick the first for a dangerous eligible target or the second for a group.",
-      "rogue": 8,
-      "wizard": 9
+      "take": "Rogue 9",
+      "split": "Rogue 9 / Wizard 8",
+      "gain": "Sneak Attack reaches 5d6. Use Terrify to inflict fear, then exploit Strike Fear against a frightened target.",
+      "counts": {
+        "Rogue": 9,
+        "Wizard": 8
+      },
+      "milestone": "Terrify"
     },
     {
       "level": 18,
-      "take": "Wizard 10",
-      "split": "Rogue 8 / Wizard 10",
-      "gain": "Song of Defence lets you spend a spell slot during Bladesong to reduce damage. Compare the cost with Uncanny Dodge.",
-      "rogue": 8,
-      "wizard": 10
+      "take": "Wizard 9",
+      "split": "Rogue 9 / Wizard 9",
+      "gain": "Learn Hold Monster and Cone of Cold. Pick the first for a dangerous eligible target or the second for a group.",
+      "counts": {
+        "Rogue": 9,
+        "Wizard": 9
+      }
     },
     {
       "level": 19,
-      "take": "Wizard 11",
-      "split": "Rogue 8 / Wizard 11",
-      "gain": "Gain one sixth-level slot. Learn Globe of Invulnerability and Chain Lightning. You can prepare both and decide which to cast in combat.",
-      "rogue": 8,
-      "wizard": 11
+      "take": "Wizard 10",
+      "split": "Rogue 9 / Wizard 10",
+      "gain": "Song of Defence lets you spend a spell slot during Bladesong to reduce damage. Compare the cost with Uncanny Dodge.",
+      "counts": {
+        "Rogue": 9,
+        "Wizard": 10
+      }
     },
     {
       "level": 20,
-      "take": "Rogue 9",
+      "take": "Wizard 11",
       "split": "Rogue 9 / Wizard 11",
-      "gain": "Finish Scion of the Three. Sneak Attack reaches 5d6. Terrify can frighten a target, and Strike Fear grants advantage against frightened enemies.",
-      "rogue": 9,
-      "wizard": 11
+      "gain": "Gain one sixth-level slot. Learn Globe of Invulnerability and Chain Lightning. You can prepare both and decide which to cast in combat.",
+      "counts": {
+        "Rogue": 9,
+        "Wizard": 11
+      },
+      "milestone": "Sixth-level spells"
     }
   ],
   "feats": [
     {
-      "level": 5,
+      "level": 7,
       "choice": "Metamagic Adept · +1 INT",
       "result": "INT 18. Choose Careful Spell and Extended Spell."
     },
@@ -203,7 +250,7 @@
       "result": "INT 19. Gain advantage on saves to maintain concentration. The INT modifier stays at +4 for now."
     },
     {
-      "level": 12,
+      "level": 13,
       "choice": "Elven Accuracy · +1 INT",
       "result": "INT 20. Reroll one die on eligible attacks with advantage. Bladesong adds +5 to AC and concentration saves."
     },
@@ -264,11 +311,11 @@
     },
     {
       "title": "Control the crowd",
-      "text": "From level 7, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
+      "text": "From level 9, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
     },
     {
       "title": "Take the ordinary attack first",
-      "text": "From character level 7, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
+      "text": "From character level 9, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
     },
     {
       "title": "Choose Drawn String when you want the mark",
@@ -284,7 +331,7 @@
     }
   ],
   "notes": [
-    "This keeps Scion 9, War Caster, Elven Accuracy and 20 INT / 18 DEX. The cost is Nimbleness and its 1 AC. INT 20 arrives at character level 12.",
+    "This keeps Scion 9, War Caster, Elven Accuracy and 20 INT / 18 DEX. The cost is Nimbleness and its 1 AC. INT 20 arrives at character level 13.",
     "Bladesong uses the better attack ability here. With INT 20 and DEX 18, the sword uses INT during the song and DEX outside it.",
     "Terrify uses a Dexterity-based DC. Wizard spells use Intelligence. Strike Fear also works when an ally supplies Frightened.",
     "The legendary mark’s Dominate Person uses a Wisdom save against spell DC + 1. Check the concentration icon on your current spell the first time you try the item action.",
@@ -292,8 +339,8 @@
   ],
   "alternatives": [
     {
-      "title": "Want fear three levels earlier?",
-      "text": "Take Rogue 9 at level 17 and Wizard 9–11 at levels 18–20. You gain Terrify immediately and delay sixth-level spells to level 20. The four feats and end scores stay the same."
+      "title": "Would you use Hold Monster more than Terrify?",
+      "text": "After Rogue 8 / Wizard 8, take Wizard 9 through 11 at levels 17–19 and finish Rogue 9 at 20. You get Hold Monster two levels sooner and sixth-level spells one level sooner. Terrify and the fifth Sneak Attack die wait until 20."
     },
     {
       "title": "Would a fifth feat be worth it?",
@@ -323,7 +370,7 @@
     "homebrew-blades"
   ],
   "meta": {
-    "level": 5,
+    "level": 7,
     "second": "Extended",
     "usage": "Use Careful with Hypnotic Pattern when the front line is inside the pattern. Use Extended instead when allies are clear and a longer eligible effect is worth a point."
   },
@@ -350,7 +397,7 @@
     {
       "id": "early-int",
       "label": "Early INT · agile duelist",
-      "summary": "Reach INT 20 at level 10; gain Elven Accuracy and a defensive or offensive DEX half-feat later. Trade War Caster for faster stats and a martial feature.",
+      "summary": "Reach INT 20 at level 10. Pick up Elven Accuracy at 13 and a DEX half-feat at 16. You give up War Caster’s concentration advantage.",
       "choices": [
         "MM-INT",
         "ASI-INT2",
@@ -369,7 +416,7 @@
     {
       "id": "concentration",
       "label": "Concentration first",
-      "summary": "War Caster from the first feat; Careful arrives at level 10 rather than 5. Retains original end scores.",
+      "summary": "Take War Caster at 7 to protect concentration. Careful arrives at 10, so keep the first Hypnotic Patterns clear of allies. Final ability scores stay the same.",
       "choices": [
         "WC-INT",
         "MM-INT",
@@ -388,7 +435,7 @@
     {
       "id": "blade",
       "label": "Weapon pressure",
-      "summary": "Elven Accuracy and higher Dexterity early, Careful at 10, INT 20 at 12, Savage Attacker at 16. More offense; no War Caster.",
+      "summary": "Take Elven Accuracy at 7, Careful at 10, INT 20 at 13 and Savage Attacker at 16. Use advantage to make the most of the early Dexterity boost.",
       "choices": [
         "EA-DEX",
         "MM-INT",
@@ -505,195 +552,233 @@
           "take": "Rogue 1",
           "split": "Rogue 1",
           "gain": "Start with Stealth and Sleight of Hand Expertise. Take Investigation proficiency and Nick mastery. Sneak Attack starts at 1d6.",
-          "rogue": 1,
-          "wizard": 0,
-          "hunter": 0
+          "counts": {
+            "Rogue": 1
+          }
         },
         {
           "level": 2,
-          "take": "Wizard 1",
-          "split": "Rogue 1 / Wizard 1",
-          "gain": "Learn Booming Blade, Mage Armour and Shield. Wear clothing and cast Mage Armour after resting.",
-          "rogue": 1,
-          "wizard": 1,
-          "hunter": 0
+          "take": "Rogue 2",
+          "split": "Rogue 2",
+          "gain": "Cunning Action gives you a bonus-action Hide, Dash or Disengage. Hide before shooting or leave melee after landing Sneak Attack.",
+          "counts": {
+            "Rogue": 2
+          }
         },
         {
           "level": 3,
-          "take": "Wizard 2",
-          "split": "Rogue 1 / Wizard 2",
-          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
-          "rogue": 1,
-          "wizard": 2,
-          "hunter": 0
+          "take": "Rogue 3",
+          "split": "Rogue 3",
+          "gain": "Choose Scion of the Three and a Dread Allegiance. Set Bloodthirst to Ask for a reaction teleport and melee attack when a nearby enemy is left bloodied. Sneak Attack reaches 2d6.",
+          "counts": {
+            "Rogue": 3
+          },
+          "milestone": "Bloodthirst"
         },
         {
           "level": 4,
-          "take": "Wizard 3",
-          "split": "Rogue 1 / Wizard 3",
-          "gain": "Choose Bladesinger. Activate Bladesong with a bonus action. Learn Hold Person and Misty Step.",
-          "rogue": 1,
-          "wizard": 3,
-          "hunter": 0
+          "take": "Wizard 1",
+          "split": "Rogue 3 / Wizard 1",
+          "gain": "Add Shield, Mage Armour and Booming Blade. Use clothing with Mage Armour. A normal finesse hit with Sneak Attack is your fallback while you test the blade cantrip.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 1
+          },
+          "milestone": "Booming Blade"
         },
         {
           "level": 5,
-          "take": "Wizard 4",
-          "split": "Rogue 1 / Wizard 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
-          "rogue": 1,
-          "wizard": 4,
-          "hunter": 0
+          "take": "Wizard 2",
+          "split": "Rogue 3 / Wizard 2",
+          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 2
+          }
         },
         {
           "level": 6,
-          "take": "Wizard 5",
-          "split": "Rogue 1 / Wizard 5",
-          "gain": "Learn Haste and Counterspell. Keep a third-level slot in reserve when enemy casters are dangerous.",
-          "rogue": 1,
-          "wizard": 5,
-          "hunter": 0
+          "take": "Wizard 3",
+          "split": "Rogue 3 / Wizard 3",
+          "gain": "Choose Bladesinger. Start Bladesong with your bonus action, then make one attack. Use Hold Person instead against a dangerous humanoid. Learn Misty Step for emergencies.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 3
+          },
+          "milestone": "Bladesong"
         },
         {
           "level": 7,
-          "take": "Wizard 6",
-          "split": "Rogue 1 / Wizard 6",
-          "gain": "Extra Attack and War Magic let one attack become a cantrip. Try a normal attack followed by Booming Blade. Learn Hypnotic Pattern. Check Combat for the Homebrew Blade Cantrips options.",
-          "rogue": 1,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 4",
+          "split": "Rogue 3 / Wizard 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 4
+          }
         },
         {
           "level": 8,
-          "take": "Rogue 2",
-          "split": "Rogue 2 / Wizard 6",
-          "gain": "Use Cunning Action to Dash, Disengage or Hide. After Bladesong is up, your bonus action can cover movement.",
-          "rogue": 2,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 5",
+          "split": "Rogue 3 / Wizard 5",
+          "gain": "Learn Haste and Counterspell. Keep a third-level slot for an enemy caster. A cantrip still costs your whole action this level.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 5
+          }
         },
         {
           "level": 9,
-          "take": "Rogue 3",
+          "take": "Wizard 6",
           "split": "Rogue 3 / Wizard 6",
-          "gain": "Choose Scion of the Three. Gain Bloodthirst, Steady Aim and 2d6 Sneak Attack. Bane offers psychic resistance and Minor Illusion through Dread Allegiance.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 0
+          "gain": "War Magic and Extra Attack arrive together. Attack with Stellar Dance, then substitute an eligible blade cantrip for the second strike. Learn Hypnotic Pattern. Use two regular hits if the mod offers no substitution.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 10,
-          "take": "Rogue 4",
-          "split": "Rogue 4 / Wizard 6",
-          "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Monster Hunter 1",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 1",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 1
+          }
         },
         {
           "level": 11,
-          "take": "Monster Hunter 1",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 1",
-          "gain": "Gain two weapon masteries; choose Vex for Stellar Dance and a useful alternative (e.g. Slow for a bow). Nick already comes from Rogue 1.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 1
+          "take": "Monster Hunter 2",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 2",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 2
+          }
         },
         {
           "level": 12,
-          "take": "Monster Hunter 2",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 2",
-          "gain": "Fighting Style: Duelling for empty offhand, or Two-Weapon Fighting if committing to a dagger. Studied Response costs one reaction; melee branch checks ~2 m, ranged ~18 m.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 2
+          "take": "Monster Hunter 3",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 3",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 3
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 13,
-          "take": "Monster Hunter 3",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 3",
-          "gain": "Choose Devourer. Infused can convert equipped weapons to Cold or Lightning; Flight, Regeneration and Resistance are other useful mutations. Use before combat when feasible.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 3
+          "take": "Monster Hunter 4",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 4",
+          "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 4
+          }
         },
         {
           "level": 14,
-          "take": "Monster Hunter 4",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 4",
-          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 4
+          "take": "Monster Hunter 5",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 5",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
-          "take": "Monster Hunter 5",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 5",
-          "gain": "Expert Strike adds INT to weapon accuracy and damage on top of Bladework. Gain another mastery. With INT 20, expect +5 extra per qualifying attack.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 5
+          "take": "Monster Hunter 6",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 6
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 16,
-          "take": "Monster Hunter 6",
+          "take": "Rogue 4",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting reduces critical threshold by 1 (19+ before gear); Elven Accuracy rewards advantage.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 6
+          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 6
+          }
         },
         {
           "level": 17,
           "take": "Wizard 7",
           "split": "Rogue 4 / Wizard 7 / Monster Hunter 6",
           "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
-          "rogue": 4,
-          "wizard": 7,
-          "hunter": 6
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 7,
+            "Monster Hunter": 6
+          },
+          "milestone": "Greater Invisibility"
         },
         {
           "level": 18,
           "take": "Wizard 8",
           "split": "Rogue 4 / Wizard 8 / Monster Hunter 6",
           "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
-          "rogue": 4,
-          "wizard": 8,
-          "hunter": 6
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 8,
+            "Monster Hunter": 6
+          }
         },
         {
           "level": 19,
           "take": "Rogue 5",
           "split": "Rogue 5 / Wizard 8 / Monster Hunter 6",
           "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
-          "rogue": 5,
-          "wizard": 8,
-          "hunter": 6
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 8,
+            "Monster Hunter": 6
+          },
+          "milestone": "Uncanny Dodge"
         },
         {
           "level": 20,
           "take": "Rogue 6",
           "split": "Rogue 6 / Wizard 8 / Monster Hunter 6",
-          "gain": "Choose two more skills for Expertise. Perception and Deception are good picks if proficient.",
-          "rogue": 6,
-          "wizard": 8,
-          "hunter": 6
+          "gain": "Take two more Expertise choices. Perception and Deception are strong options if proficient.",
+          "counts": {
+            "Rogue": 6,
+            "Wizard": 8,
+            "Monster Hunter": 6
+          },
+          "milestone": "Expertise"
         }
       ],
       "feats": [
         {
-          "level": 5,
+          "level": 7,
           "choice": "Metamagic Adept · +1 INT",
           "result": "INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest."
         },
         {
-          "level": 10,
+          "level": 13,
           "choice": "War Caster · +1 INT",
           "result": "INT 19. Advantage on concentration saves and an optional spell opportunity reaction."
         },
         {
-          "level": 14,
+          "level": 16,
           "choice": "Elven Accuracy · +1 INT",
           "result": "INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden."
         },
@@ -762,11 +847,11 @@
         },
         {
           "title": "Control the crowd",
-          "text": "From level 7, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
+          "text": "From level 9, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
         },
         {
           "title": "Take the ordinary attack first",
-          "text": "From character level 7, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
+          "text": "From character level 9, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
         },
         {
           "title": "Choose Drawn String when you want the mark",
@@ -831,7 +916,7 @@
         "homebrew-blades"
       ],
       "meta": {
-        "level": 5,
+        "level": 7,
         "second": "Extended",
         "usage": "Careful Hypnotic Pattern when allies overlap it. Extended for eligible effects when useful; two sorcery points per long rest. Careful is not immunity to damage."
       },
@@ -858,7 +943,7 @@
         {
           "id": "early-int",
           "label": "Early INT · agile duelist",
-          "summary": "Reach INT 20 at level 10; gain Elven Accuracy and a defensive or offensive DEX half-feat later. Trade War Caster for faster stats and a martial feature.",
+          "summary": "Reach INT 20 at level 13. Pick up Elven Accuracy at 16 and a DEX half-feat at 18. You give up War Caster’s concentration advantage.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -877,7 +962,7 @@
         {
           "id": "concentration",
           "label": "Concentration first",
-          "summary": "War Caster from the first feat; Careful arrives at level 10 rather than 5. Retains original end scores.",
+          "summary": "Take War Caster at 7 to protect concentration. Careful arrives at 13, so keep the first Hypnotic Patterns clear of allies. Final ability scores stay the same.",
           "choices": [
             "WC-INT",
             "MM-INT",
@@ -896,7 +981,7 @@
         {
           "id": "blade",
           "label": "Weapon pressure",
-          "summary": "Elven Accuracy and higher Dexterity early, Careful at 10, INT 20 at 12, Savage Attacker at 16. More offense; no War Caster.",
+          "summary": "Take Elven Accuracy at 7, Careful at 13, INT 20 at 16 and Savage Attacker at 18. Use advantage to make the most of the early Dexterity boost.",
           "choices": [
             "EA-DEX",
             "MM-INT",
@@ -915,7 +1000,7 @@
         {
           "id": "expert-rush",
           "label": "Expert Strike rush · martial pressure",
-          "summary": "Prioritize INT 20 before Expert Strike, then Elven Accuracy and Savage Attacker. No War Caster; keep Careful Spell for crowd control.",
+          "summary": "Get INT 20 at 13 before Expert Strike. Follow up with Elven Accuracy at 16 and Savage Attacker at 18. Keep Careful and give up War Caster.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -995,7 +1080,7 @@
       "shortName": "Critical Duelist",
       "pitch": "Weapon criticals and elemental conversion. Gives up Evasion.",
       "blade": {
-        "at": 7,
+        "at": 9,
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
@@ -1003,7 +1088,9 @@
       "tags": [
         "Melee striker",
         "Critical hits"
-      ]
+      ],
+      "revisedFrom": 2,
+      "routeNote": "Pair Bloodthirst with Bladesong first. After War Magic, go straight through Devourer for mutations, Expert Strike and the crit reduction. Rogue 4 waits until 16, so rely on Shield for protection."
     },
     {
       "id": "astarion-mh-785",
@@ -1044,185 +1131,220 @@
           "take": "Rogue 1",
           "split": "Rogue 1",
           "gain": "Start with Stealth and Sleight of Hand Expertise. Take Investigation proficiency and Nick mastery. Sneak Attack starts at 1d6.",
-          "rogue": 1,
-          "wizard": 0,
-          "hunter": 0
+          "counts": {
+            "Rogue": 1
+          }
         },
         {
           "level": 2,
-          "take": "Wizard 1",
-          "split": "Rogue 1 / Wizard 1",
-          "gain": "Learn Booming Blade, Mage Armour and Shield. Wear clothing and cast Mage Armour after resting.",
-          "rogue": 1,
-          "wizard": 1,
-          "hunter": 0
+          "take": "Rogue 2",
+          "split": "Rogue 2",
+          "gain": "Cunning Action gives you a bonus-action Hide, Dash or Disengage. Hide before shooting or leave melee after landing Sneak Attack.",
+          "counts": {
+            "Rogue": 2
+          }
         },
         {
           "level": 3,
-          "take": "Wizard 2",
-          "split": "Rogue 1 / Wizard 2",
-          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
-          "rogue": 1,
-          "wizard": 2,
-          "hunter": 0
+          "take": "Rogue 3",
+          "split": "Rogue 3",
+          "gain": "Choose Scion of the Three and a Dread Allegiance. Set Bloodthirst to Ask for a reaction teleport and melee attack when a nearby enemy is left bloodied. Sneak Attack reaches 2d6.",
+          "counts": {
+            "Rogue": 3
+          },
+          "milestone": "Bloodthirst"
         },
         {
           "level": 4,
-          "take": "Wizard 3",
-          "split": "Rogue 1 / Wizard 3",
-          "gain": "Choose Bladesinger. Activate Bladesong with a bonus action. Learn Hold Person and Misty Step.",
-          "rogue": 1,
-          "wizard": 3,
-          "hunter": 0
+          "take": "Wizard 1",
+          "split": "Rogue 3 / Wizard 1",
+          "gain": "Add Shield, Mage Armour and Booming Blade. Use clothing with Mage Armour. A normal finesse hit with Sneak Attack is your fallback while you test the blade cantrip.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 1
+          },
+          "milestone": "Booming Blade"
         },
         {
           "level": 5,
-          "take": "Wizard 4",
-          "split": "Rogue 1 / Wizard 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
-          "rogue": 1,
-          "wizard": 4,
-          "hunter": 0
+          "take": "Wizard 2",
+          "split": "Rogue 3 / Wizard 2",
+          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 2
+          }
         },
         {
           "level": 6,
-          "take": "Wizard 5",
-          "split": "Rogue 1 / Wizard 5",
-          "gain": "Learn Haste and Counterspell. Keep a third-level slot in reserve when enemy casters are dangerous.",
-          "rogue": 1,
-          "wizard": 5,
-          "hunter": 0
+          "take": "Wizard 3",
+          "split": "Rogue 3 / Wizard 3",
+          "gain": "Choose Bladesinger. Start Bladesong with your bonus action, then make one attack. Use Hold Person instead against a dangerous humanoid. Learn Misty Step for emergencies.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 3
+          },
+          "milestone": "Bladesong"
         },
         {
           "level": 7,
-          "take": "Wizard 6",
-          "split": "Rogue 1 / Wizard 6",
-          "gain": "Extra Attack and War Magic let one attack become a cantrip. Try a normal attack followed by Booming Blade. Learn Hypnotic Pattern. Check Combat for the Homebrew Blade Cantrips options.",
-          "rogue": 1,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 4",
+          "split": "Rogue 3 / Wizard 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 4
+          }
         },
         {
           "level": 8,
-          "take": "Rogue 2",
-          "split": "Rogue 2 / Wizard 6",
-          "gain": "Use Cunning Action to Dash, Disengage or Hide. After Bladesong is up, your bonus action can cover movement.",
-          "rogue": 2,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 5",
+          "split": "Rogue 3 / Wizard 5",
+          "gain": "Learn Haste and Counterspell. Keep a third-level slot for an enemy caster. A cantrip still costs your whole action this level.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 5
+          }
         },
         {
           "level": 9,
-          "take": "Rogue 3",
+          "take": "Wizard 6",
           "split": "Rogue 3 / Wizard 6",
-          "gain": "Choose Scion of the Three. Gain Bloodthirst, Steady Aim and 2d6 Sneak Attack. Bane offers psychic resistance and Minor Illusion through Dread Allegiance.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 0
+          "gain": "War Magic and Extra Attack arrive together. Attack with Stellar Dance, then substitute an eligible blade cantrip for the second strike. Learn Hypnotic Pattern. Use two regular hits if the mod offers no substitution.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 10,
           "take": "Rogue 4",
           "split": "Rogue 4 / Wizard 6",
           "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 0
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6
+          }
         },
         {
           "level": 11,
-          "take": "Monster Hunter 1",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 1",
-          "gain": "Gain two weapon masteries; choose Vex for Stellar Dance and a useful alternative (e.g. Slow for a bow). Nick already comes from Rogue 1.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 1
+          "take": "Rogue 5",
+          "split": "Rogue 5 / Wizard 6",
+          "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6
+          },
+          "milestone": "Uncanny Dodge"
         },
         {
           "level": 12,
-          "take": "Monster Hunter 2",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 2",
-          "gain": "Fighting Style: Duelling for empty offhand, or Two-Weapon Fighting if committing to a dagger. Studied Response costs one reaction; melee branch checks ~2 m, ranged ~18 m.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 2
+          "take": "Monster Hunter 1",
+          "split": "Rogue 5 / Wizard 6 / Monster Hunter 1",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 1
+          }
         },
         {
           "level": 13,
-          "take": "Monster Hunter 3",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 3",
-          "gain": "Choose Devourer. Infused can convert equipped weapons to Cold or Lightning; Flight, Regeneration and Resistance are other useful mutations. Use before combat when feasible.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 3
+          "take": "Monster Hunter 2",
+          "split": "Rogue 5 / Wizard 6 / Monster Hunter 2",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 2
+          }
         },
         {
           "level": 14,
-          "take": "Monster Hunter 4",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 4",
-          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 4
+          "take": "Monster Hunter 3",
+          "split": "Rogue 5 / Wizard 6 / Monster Hunter 3",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 3
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 15,
-          "take": "Monster Hunter 5",
-          "split": "Rogue 4 / Wizard 6 / Monster Hunter 5",
-          "gain": "Expert Strike adds INT to weapon accuracy and damage on top of Bladework. Gain another mastery. With INT 20, expect +5 extra per qualifying attack.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 5
+          "take": "Monster Hunter 4",
+          "split": "Rogue 5 / Wizard 6 / Monster Hunter 4",
+          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 4
+          }
         },
         {
           "level": 16,
-          "take": "Wizard 7",
-          "split": "Rogue 4 / Wizard 7 / Monster Hunter 5",
-          "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
-          "rogue": 4,
-          "wizard": 7,
-          "hunter": 5
+          "take": "Monster Hunter 5",
+          "split": "Rogue 5 / Wizard 6 / Monster Hunter 5",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 17,
-          "take": "Wizard 8",
-          "split": "Rogue 4 / Wizard 8 / Monster Hunter 5",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
-          "rogue": 4,
-          "wizard": 8,
-          "hunter": 5
+          "take": "Rogue 6",
+          "split": "Rogue 6 / Wizard 6 / Monster Hunter 5",
+          "gain": "Take two more Expertise choices. Perception and Deception are strong options if proficient.",
+          "counts": {
+            "Rogue": 6,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          }
         },
         {
           "level": 18,
-          "take": "Rogue 5",
-          "split": "Rogue 5 / Wizard 8 / Monster Hunter 5",
-          "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
-          "rogue": 5,
-          "wizard": 8,
-          "hunter": 5
+          "take": "Rogue 7",
+          "split": "Rogue 7 / Wizard 6 / Monster Hunter 5",
+          "gain": "Gain Evasion, Reliable Talent and 4d6 Sneak Attack. Reliable Talent raises the minimum roll on proficient Stealth checks.",
+          "counts": {
+            "Rogue": 7,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Evasion"
         },
         {
           "level": 19,
-          "take": "Rogue 6",
-          "split": "Rogue 6 / Wizard 8 / Monster Hunter 5",
-          "gain": "Choose two more skills for Expertise. Perception and Deception are good picks if proficient.",
-          "rogue": 6,
-          "wizard": 8,
-          "hunter": 5
+          "take": "Wizard 7",
+          "split": "Rogue 7 / Wizard 7 / Monster Hunter 5",
+          "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
+          "counts": {
+            "Rogue": 7,
+            "Wizard": 7,
+            "Monster Hunter": 5
+          },
+          "milestone": "Greater Invisibility"
         },
         {
           "level": 20,
-          "take": "Rogue 7",
+          "take": "Wizard 8",
           "split": "Rogue 7 / Wizard 8 / Monster Hunter 5",
-          "gain": "Gain Evasion, Reliable Talent and 4d6 Sneak Attack. Reliable Talent raises the minimum roll on proficient Stealth checks.",
-          "rogue": 7,
-          "wizard": 8,
-          "hunter": 5
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Rogue": 7,
+            "Wizard": 8,
+            "Monster Hunter": 5
+          }
         }
       ],
       "feats": [
         {
-          "level": 5,
+          "level": 7,
           "choice": "Metamagic Adept · +1 INT",
           "result": "INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest."
         },
@@ -1232,12 +1354,12 @@
           "result": "INT 19. Advantage on concentration saves and an optional spell opportunity reaction."
         },
         {
-          "level": 14,
+          "level": 15,
           "choice": "Elven Accuracy · +1 INT",
           "result": "INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden."
         },
         {
-          "level": 17,
+          "level": 20,
           "choice": "Ability Improvement · +2 DEX",
           "result": "DEX 18. Direct ability investment; no additional feat passive."
         }
@@ -1301,11 +1423,11 @@
         },
         {
           "title": "Control the crowd",
-          "text": "From level 7, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
+          "text": "From level 9, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
         },
         {
           "title": "Take the ordinary attack first",
-          "text": "From character level 7, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
+          "text": "From character level 9, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
         },
         {
           "title": "Choose Drawn String when you want the mark",
@@ -1369,7 +1491,7 @@
         "homebrew-blades"
       ],
       "meta": {
-        "level": 5,
+        "level": 7,
         "second": "Extended",
         "usage": "Careful Hypnotic Pattern when allies overlap it. Extended for eligible effects when useful; two sorcery points per long rest. Careful is not immunity to damage."
       },
@@ -1396,7 +1518,7 @@
         {
           "id": "early-int",
           "label": "Early INT · agile duelist",
-          "summary": "Reach INT 20 at level 10; gain Elven Accuracy and a defensive or offensive DEX half-feat later. Trade War Caster for faster stats and a martial feature.",
+          "summary": "Reach INT 20 at level 10. Pick up Elven Accuracy at 15 and a DEX half-feat at 20. You give up War Caster’s concentration advantage.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -1415,7 +1537,7 @@
         {
           "id": "concentration",
           "label": "Concentration first",
-          "summary": "War Caster from the first feat; Careful arrives at level 10 rather than 5. Retains original end scores.",
+          "summary": "Take War Caster at 7 to protect concentration. Careful arrives at 10, so keep the first Hypnotic Patterns clear of allies. Final ability scores stay the same.",
           "choices": [
             "WC-INT",
             "MM-INT",
@@ -1434,7 +1556,7 @@
         {
           "id": "blade",
           "label": "Weapon pressure",
-          "summary": "Elven Accuracy and higher Dexterity early, Careful at 10, INT 20 at 12, Savage Attacker at 16. More offense; no War Caster.",
+          "summary": "Take Elven Accuracy at 7, Careful at 10, INT 20 at 15 and Savage Attacker at 20. Use advantage to make the most of the early Dexterity boost.",
           "choices": [
             "EA-DEX",
             "MM-INT",
@@ -1453,7 +1575,7 @@
         {
           "id": "expert-rush",
           "label": "Expert Strike rush · martial pressure",
-          "summary": "Prioritize INT 20 before Expert Strike, then Elven Accuracy and Savage Attacker. No War Caster; keep Careful Spell for crowd control.",
+          "summary": "Get INT 20 at 10 before Expert Strike. Follow up with Elven Accuracy at 15 and Savage Attacker at 20. Keep Careful and give up War Caster.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -1533,7 +1655,7 @@
       "shortName": "Arcane Assassin",
       "pitch": "Keeps Evasion and fourth-level Wizard spells with Expert Strike.",
       "blade": {
-        "at": 7,
+        "at": 9,
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
@@ -1541,7 +1663,9 @@
       "tags": [
         "Skirmisher",
         "Expert Strike"
-      ]
+      ],
+      "revisedFrom": 2,
+      "routeNote": "Take Uncanny Dodge and a third Sneak Attack die as soon as the cantrip combo works. That costs two levels on the way to Expert Strike, but makes front-line turns safer while you build toward Evasion."
     },
     {
       "id": "astarion-mh-965",
@@ -1582,185 +1706,222 @@
           "take": "Rogue 1",
           "split": "Rogue 1",
           "gain": "Start with Stealth and Sleight of Hand Expertise. Take Investigation proficiency and Nick mastery. Sneak Attack starts at 1d6.",
-          "rogue": 1,
-          "wizard": 0,
-          "hunter": 0
+          "counts": {
+            "Rogue": 1
+          }
         },
         {
           "level": 2,
-          "take": "Wizard 1",
-          "split": "Rogue 1 / Wizard 1",
-          "gain": "Learn Booming Blade, Mage Armour and Shield. Wear clothing and cast Mage Armour after resting.",
-          "rogue": 1,
-          "wizard": 1,
-          "hunter": 0
+          "take": "Rogue 2",
+          "split": "Rogue 2",
+          "gain": "Cunning Action gives you a bonus-action Hide, Dash or Disengage. Hide before shooting or leave melee after landing Sneak Attack.",
+          "counts": {
+            "Rogue": 2
+          }
         },
         {
           "level": 3,
-          "take": "Wizard 2",
-          "split": "Rogue 1 / Wizard 2",
-          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
-          "rogue": 1,
-          "wizard": 2,
-          "hunter": 0
+          "take": "Rogue 3",
+          "split": "Rogue 3",
+          "gain": "Choose Scion of the Three and a Dread Allegiance. Set Bloodthirst to Ask for a reaction teleport and melee attack when a nearby enemy is left bloodied. Sneak Attack reaches 2d6.",
+          "counts": {
+            "Rogue": 3
+          },
+          "milestone": "Bloodthirst"
         },
         {
           "level": 4,
-          "take": "Wizard 3",
-          "split": "Rogue 1 / Wizard 3",
-          "gain": "Choose Bladesinger. Activate Bladesong with a bonus action. Learn Hold Person and Misty Step.",
-          "rogue": 1,
-          "wizard": 3,
-          "hunter": 0
+          "take": "Wizard 1",
+          "split": "Rogue 3 / Wizard 1",
+          "gain": "Add Shield, Mage Armour and Booming Blade. Use clothing with Mage Armour. A normal finesse hit with Sneak Attack is your fallback while you test the blade cantrip.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 1
+          },
+          "milestone": "Booming Blade"
         },
         {
           "level": 5,
-          "take": "Wizard 4",
-          "split": "Rogue 1 / Wizard 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
-          "rogue": 1,
-          "wizard": 4,
-          "hunter": 0
+          "take": "Wizard 2",
+          "split": "Rogue 3 / Wizard 2",
+          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 2
+          }
         },
         {
           "level": 6,
-          "take": "Wizard 5",
-          "split": "Rogue 1 / Wizard 5",
-          "gain": "Learn Haste and Counterspell. Keep a third-level slot in reserve when enemy casters are dangerous.",
-          "rogue": 1,
-          "wizard": 5,
-          "hunter": 0
+          "take": "Wizard 3",
+          "split": "Rogue 3 / Wizard 3",
+          "gain": "Choose Bladesinger. Start Bladesong with your bonus action, then make one attack. Use Hold Person instead against a dangerous humanoid. Learn Misty Step for emergencies.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 3
+          },
+          "milestone": "Bladesong"
         },
         {
           "level": 7,
-          "take": "Wizard 6",
-          "split": "Rogue 1 / Wizard 6",
-          "gain": "Extra Attack and War Magic let one attack become a cantrip. Try a normal attack followed by Booming Blade. Learn Hypnotic Pattern. Check Combat for the Homebrew Blade Cantrips options.",
-          "rogue": 1,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 4",
+          "split": "Rogue 3 / Wizard 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 4
+          }
         },
         {
           "level": 8,
-          "take": "Rogue 2",
-          "split": "Rogue 2 / Wizard 6",
-          "gain": "Use Cunning Action to Dash, Disengage or Hide. After Bladesong is up, your bonus action can cover movement.",
-          "rogue": 2,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 5",
+          "split": "Rogue 3 / Wizard 5",
+          "gain": "Learn Haste and Counterspell. Keep a third-level slot for an enemy caster. A cantrip still costs your whole action this level.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 5
+          }
         },
         {
           "level": 9,
-          "take": "Rogue 3",
+          "take": "Wizard 6",
           "split": "Rogue 3 / Wizard 6",
-          "gain": "Choose Scion of the Three. Gain Bloodthirst, Steady Aim and 2d6 Sneak Attack. Bane offers psychic resistance and Minor Illusion through Dread Allegiance.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 0
+          "gain": "War Magic and Extra Attack arrive together. Attack with Stellar Dance, then substitute an eligible blade cantrip for the second strike. Learn Hypnotic Pattern. Use two regular hits if the mod offers no substitution.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 10,
           "take": "Rogue 4",
           "split": "Rogue 4 / Wizard 6",
           "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 0
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6
+          },
+          "milestone": "Second feat"
         },
         {
           "level": 11,
           "take": "Monster Hunter 1",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 1",
-          "gain": "Gain two weapon masteries; choose Vex for Stellar Dance and a useful alternative (e.g. Slow for a bow). Nick already comes from Rogue 1.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 1
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 1
+          }
         },
         {
           "level": 12,
           "take": "Monster Hunter 2",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 2",
-          "gain": "Fighting Style: Duelling for empty offhand, or Two-Weapon Fighting if committing to a dagger. Studied Response costs one reaction; melee branch checks ~2 m, ranged ~18 m.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 2
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 2
+          }
         },
         {
           "level": 13,
           "take": "Monster Hunter 3",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 3",
           "gain": "Choose Occultist. Learn eligible INT Wizard spells/cantrips; Arcane Interference adds a reaction shot or melee attack when a qualifying enemy casts.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 3
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 3
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 14,
           "take": "Monster Hunter 4",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 4",
           "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 4
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 4
+          }
         },
         {
           "level": 15,
           "take": "Monster Hunter 5",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 5",
-          "gain": "Expert Strike adds INT to weapon accuracy and damage on top of Bladework. Gain another mastery. With INT 20, expect +5 extra per qualifying attack.",
-          "rogue": 4,
-          "wizard": 6,
-          "hunter": 5
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
+          "counts": {
+            "Rogue": 4,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 16,
           "take": "Rogue 5",
           "split": "Rogue 5 / Wizard 6 / Monster Hunter 5",
           "gain": "Sneak Attack reaches 3d6. Set Uncanny Dodge to Ask. Choose a Cunning Strike such as Trip or Withdraw when useful.",
-          "rogue": 5,
-          "wizard": 6,
-          "hunter": 5
+          "counts": {
+            "Rogue": 5,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Uncanny Dodge"
         },
         {
           "level": 17,
           "take": "Rogue 6",
           "split": "Rogue 6 / Wizard 6 / Monster Hunter 5",
-          "gain": "Choose two more skills for Expertise. Perception and Deception are good picks if proficient.",
-          "rogue": 6,
-          "wizard": 6,
-          "hunter": 5
+          "gain": "Take two more Expertise choices. Perception and Deception are strong options if proficient.",
+          "counts": {
+            "Rogue": 6,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          }
         },
         {
           "level": 18,
           "take": "Rogue 7",
           "split": "Rogue 7 / Wizard 6 / Monster Hunter 5",
           "gain": "Gain Evasion, Reliable Talent and 4d6 Sneak Attack. Reliable Talent raises the minimum roll on proficient Stealth checks.",
-          "rogue": 7,
-          "wizard": 6,
-          "hunter": 5
+          "counts": {
+            "Rogue": 7,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Evasion"
         },
         {
           "level": 19,
           "take": "Rogue 8",
           "split": "Rogue 8 / Wizard 6 / Monster Hunter 5",
           "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
-          "rogue": 8,
-          "wizard": 6,
-          "hunter": 5
+          "counts": {
+            "Rogue": 8,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          }
         },
         {
           "level": 20,
           "take": "Rogue 9",
           "split": "Rogue 9 / Wizard 6 / Monster Hunter 5",
-          "gain": "Finish Scion of the Three. Sneak Attack reaches 5d6. Terrify can frighten a target, and Strike Fear grants advantage against frightened enemies.",
-          "rogue": 9,
-          "wizard": 6,
-          "hunter": 5
+          "gain": "Sneak Attack reaches 5d6. Use Terrify to inflict fear, then exploit Strike Fear against a frightened target.",
+          "counts": {
+            "Rogue": 9,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Terrify"
         }
       ],
       "feats": [
         {
-          "level": 5,
+          "level": 7,
           "choice": "Metamagic Adept · +1 INT",
           "result": "INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest."
         },
@@ -1835,11 +1996,11 @@
         },
         {
           "title": "Control the crowd",
-          "text": "From level 7, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
+          "text": "From level 9, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
         },
         {
           "title": "Take the ordinary attack first",
-          "text": "From character level 7, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
+          "text": "From character level 9, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
         },
         {
           "title": "Choose Drawn String when you want the mark",
@@ -1904,7 +2065,7 @@
         "homebrew-blades"
       ],
       "meta": {
-        "level": 5,
+        "level": 7,
         "second": "Extended",
         "usage": "Careful Hypnotic Pattern when allies overlap it. Extended for eligible effects when useful; two sorcery points per long rest. Careful is not immunity to damage."
       },
@@ -1931,7 +2092,7 @@
         {
           "id": "early-int",
           "label": "Early INT · agile duelist",
-          "summary": "Reach INT 20 at level 10; gain Elven Accuracy and a defensive or offensive DEX half-feat later. Trade War Caster for faster stats and a martial feature.",
+          "summary": "Reach INT 20 at level 10. Pick up Elven Accuracy at 14 and a DEX half-feat at 19. You give up War Caster’s concentration advantage.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -1950,7 +2111,7 @@
         {
           "id": "concentration",
           "label": "Concentration first",
-          "summary": "War Caster from the first feat; Careful arrives at level 10 rather than 5. Retains original end scores.",
+          "summary": "Take War Caster at 7 to protect concentration. Careful arrives at 10, so keep the first Hypnotic Patterns clear of allies. Final ability scores stay the same.",
           "choices": [
             "WC-INT",
             "MM-INT",
@@ -1969,7 +2130,7 @@
         {
           "id": "blade",
           "label": "Weapon pressure",
-          "summary": "Elven Accuracy and higher Dexterity early, Careful at 10, INT 20 at 12, Savage Attacker at 16. More offense; no War Caster.",
+          "summary": "Take Elven Accuracy at 7, Careful at 10, INT 20 at 14 and Savage Attacker at 19. Use advantage to make the most of the early Dexterity boost.",
           "choices": [
             "EA-DEX",
             "MM-INT",
@@ -1988,7 +2149,7 @@
         {
           "id": "expert-rush",
           "label": "Expert Strike rush · martial pressure",
-          "summary": "Prioritize INT 20 before Expert Strike, then Elven Accuracy and Savage Attacker. No War Caster; keep Careful Spell for crowd control.",
+          "summary": "Get INT 20 at 10 before Expert Strike. Follow up with Elven Accuracy at 14 and Savage Attacker at 19. Keep Careful and give up War Caster.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -2068,7 +2229,7 @@
       "shortName": "Dreadblade",
       "pitch": "Keeps Scion 9 and adds Occultist utility.",
       "blade": {
-        "at": 7,
+        "at": 9,
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
@@ -2076,7 +2237,9 @@
       "tags": [
         "Melee control",
         "Bloodthirst"
-      ]
+      ],
+      "revisedFrom": 2,
+      "routeNote": "Secure the second feat right after War Magic. Occultist then gives you a way to interrupt enemy casters and adds INT to weapon hits. Spend the final stretch building Sneak Attack, with fear as the finisher."
     },
     {
       "id": "astarion-mh-389",
@@ -2117,185 +2280,223 @@
           "take": "Rogue 1",
           "split": "Rogue 1",
           "gain": "Start with Stealth and Sleight of Hand Expertise. Take Investigation proficiency and Nick mastery. Sneak Attack starts at 1d6.",
-          "rogue": 1,
-          "wizard": 0,
-          "hunter": 0
+          "counts": {
+            "Rogue": 1
+          }
         },
         {
           "level": 2,
-          "take": "Wizard 1",
-          "split": "Rogue 1 / Wizard 1",
-          "gain": "Learn Booming Blade, Mage Armour and Shield. Wear clothing and cast Mage Armour after resting.",
-          "rogue": 1,
-          "wizard": 1,
-          "hunter": 0
+          "take": "Rogue 2",
+          "split": "Rogue 2",
+          "gain": "Cunning Action gives you a bonus-action Hide, Dash or Disengage. Hide before shooting or leave melee after landing Sneak Attack.",
+          "counts": {
+            "Rogue": 2
+          }
         },
         {
           "level": 3,
-          "take": "Wizard 2",
-          "split": "Rogue 1 / Wizard 2",
-          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
-          "rogue": 1,
-          "wizard": 2,
-          "hunter": 0
+          "take": "Rogue 3",
+          "split": "Rogue 3",
+          "gain": "Choose Scion of the Three and a Dread Allegiance. Set Bloodthirst to Ask for a reaction teleport and melee attack when a nearby enemy is left bloodied. Sneak Attack reaches 2d6.",
+          "counts": {
+            "Rogue": 3
+          },
+          "milestone": "Bloodthirst"
         },
         {
           "level": 4,
-          "take": "Wizard 3",
-          "split": "Rogue 1 / Wizard 3",
-          "gain": "Choose Bladesinger. Activate Bladesong with a bonus action. Learn Hold Person and Misty Step.",
-          "rogue": 1,
-          "wizard": 3,
-          "hunter": 0
+          "take": "Wizard 1",
+          "split": "Rogue 3 / Wizard 1",
+          "gain": "Add Shield, Mage Armour and Booming Blade. Use clothing with Mage Armour. A normal finesse hit with Sneak Attack is your fallback while you test the blade cantrip.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 1
+          },
+          "milestone": "Booming Blade"
         },
         {
           "level": 5,
-          "take": "Wizard 4",
-          "split": "Rogue 1 / Wizard 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
-          "rogue": 1,
-          "wizard": 4,
-          "hunter": 0
+          "take": "Wizard 2",
+          "split": "Rogue 3 / Wizard 2",
+          "gain": "Use Scholar for Investigation Expertise. Take a utility ritual such as Find Familiar.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 2
+          }
         },
         {
           "level": 6,
-          "take": "Wizard 5",
-          "split": "Rogue 1 / Wizard 5",
-          "gain": "Learn Haste and Counterspell. Keep a third-level slot in reserve when enemy casters are dangerous.",
-          "rogue": 1,
-          "wizard": 5,
-          "hunter": 0
+          "take": "Wizard 3",
+          "split": "Rogue 3 / Wizard 3",
+          "gain": "Choose Bladesinger. Start Bladesong with your bonus action, then make one attack. Use Hold Person instead against a dangerous humanoid. Learn Misty Step for emergencies.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 3
+          },
+          "milestone": "Bladesong"
         },
         {
           "level": 7,
-          "take": "Wizard 6",
-          "split": "Rogue 1 / Wizard 6",
-          "gain": "Extra Attack and War Magic let one attack become a cantrip. Try a normal attack followed by Booming Blade. Learn Hypnotic Pattern. Check Combat for the Homebrew Blade Cantrips options.",
-          "rogue": 1,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 4",
+          "split": "Rogue 3 / Wizard 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 4
+          }
         },
         {
           "level": 8,
-          "take": "Rogue 2",
-          "split": "Rogue 2 / Wizard 6",
-          "gain": "Use Cunning Action to Dash, Disengage or Hide. After Bladesong is up, your bonus action can cover movement.",
-          "rogue": 2,
-          "wizard": 6,
-          "hunter": 0
+          "take": "Wizard 5",
+          "split": "Rogue 3 / Wizard 5",
+          "gain": "Learn Haste and Counterspell. Keep a third-level slot for an enemy caster. A cantrip still costs your whole action this level.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 5
+          }
         },
         {
           "level": 9,
-          "take": "Rogue 3",
+          "take": "Wizard 6",
           "split": "Rogue 3 / Wizard 6",
-          "gain": "Choose Scion of the Three. Gain Bloodthirst, Steady Aim and 2d6 Sneak Attack. Bane offers psychic resistance and Minor Illusion through Dread Allegiance.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 0
+          "gain": "War Magic and Extra Attack arrive together. Attack with Stellar Dance, then substitute an eligible blade cantrip for the second strike. Learn Hypnotic Pattern. Use two regular hits if the mod offers no substitution.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 10,
           "take": "Monster Hunter 1",
           "split": "Rogue 3 / Wizard 6 / Monster Hunter 1",
-          "gain": "Gain two weapon masteries; choose Vex for Stellar Dance and a useful alternative (e.g. Slow for a bow). Nick already comes from Rogue 1.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 1
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 1
+          }
         },
         {
           "level": 11,
           "take": "Monster Hunter 2",
           "split": "Rogue 3 / Wizard 6 / Monster Hunter 2",
-          "gain": "Fighting Style: Duelling for empty offhand, or Two-Weapon Fighting if committing to a dagger. Studied Response costs one reaction; melee branch checks ~2 m, ranged ~18 m.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 2
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 2
+          }
         },
         {
           "level": 12,
           "take": "Monster Hunter 3",
           "split": "Rogue 3 / Wizard 6 / Monster Hunter 3",
           "gain": "Choose Occultist. Learn eligible INT Wizard spells/cantrips; Arcane Interference adds a reaction shot or melee attack when a qualifying enemy casts.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 3
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 3
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Rogue 3 / Wizard 6 / Monster Hunter 4",
           "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 4
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 4
+          }
         },
         {
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Rogue 3 / Wizard 6 / Monster Hunter 5",
-          "gain": "Expert Strike adds INT to weapon accuracy and damage on top of Bladework. Gain another mastery. With INT 20, expect +5 extra per qualifying attack.",
-          "rogue": 3,
-          "wizard": 6,
-          "hunter": 5
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
-          "take": "Wizard 7",
-          "split": "Rogue 3 / Wizard 7 / Monster Hunter 5",
-          "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
-          "rogue": 3,
-          "wizard": 7,
-          "hunter": 5
+          "take": "Monster Hunter 6",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 6
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 16,
-          "take": "Wizard 8",
-          "split": "Rogue 3 / Wizard 8 / Monster Hunter 5",
-          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
-          "rogue": 3,
-          "wizard": 8,
-          "hunter": 5
+          "take": "Monster Hunter 7",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 7",
+          "gain": "Mage Hunter: advantage on spell saves; the code uses BreakConcentration on damaging a concentrating target. Verify actual disruption against protected targets.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 7
+          },
+          "milestone": "Mage Hunter"
         },
         {
           "level": 17,
-          "take": "Monster Hunter 6",
-          "split": "Rogue 3 / Wizard 8 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting reduces critical threshold by 1 (19+ before gear); Elven Accuracy rewards advantage.",
-          "rogue": 3,
-          "wizard": 8,
-          "hunter": 6
+          "take": "Monster Hunter 8",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 8",
+          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden. Keep the selected Occultist spell plan; Knowledgeable Defense arrives at Hunter 9.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 8
+          }
         },
         {
           "level": 18,
-          "take": "Monster Hunter 7",
-          "split": "Rogue 3 / Wizard 8 / Monster Hunter 7",
-          "gain": "Mage Hunter: advantage on spell saves; the code uses BreakConcentration on damaging a concentrating target. Verify actual disruption against protected targets.",
-          "rogue": 3,
-          "wizard": 8,
-          "hunter": 7
+          "take": "Monster Hunter 9",
+          "split": "Rogue 3 / Wizard 6 / Monster Hunter 9",
+          "gain": "Knowledgeable Defense adds INT to saving throws; at INT 20 expect +5 to all saves and +10 combined INT contribution to CON saves while singing.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 6,
+            "Monster Hunter": 9
+          },
+          "milestone": "Knowledgeable Defense"
         },
         {
           "level": 19,
-          "take": "Monster Hunter 8",
-          "split": "Rogue 3 / Wizard 8 / Monster Hunter 8",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Keep the selected Occultist spell plan; Knowledgeable Defense arrives at Hunter 9.",
-          "rogue": 3,
-          "wizard": 8,
-          "hunter": 8
+          "take": "Wizard 7",
+          "split": "Rogue 3 / Wizard 7 / Monster Hunter 9",
+          "gain": "Learn Greater Invisibility for advantage and Dimension Door to reposition a companion.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 7,
+            "Monster Hunter": 9
+          },
+          "milestone": "Greater Invisibility"
         },
         {
           "level": 20,
-          "take": "Monster Hunter 9",
+          "take": "Wizard 8",
           "split": "Rogue 3 / Wizard 8 / Monster Hunter 9",
-          "gain": "Knowledgeable Defense adds INT to saving throws; at INT 20 expect +5 to all saves and +10 combined INT contribution to CON saves while singing.",
-          "rogue": 3,
-          "wizard": 8,
-          "hunter": 9
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Rogue": 3,
+            "Wizard": 8,
+            "Monster Hunter": 9
+          }
         }
       ],
       "feats": [
         {
-          "level": 5,
+          "level": 7,
           "choice": "Metamagic Adept · +1 INT",
           "result": "INT 18. Choose Careful Spell and Extended Spell; two sorcery points per long rest."
         },
@@ -2305,12 +2506,12 @@
           "result": "INT 19. Advantage on concentration saves and an optional spell opportunity reaction."
         },
         {
-          "level": 16,
+          "level": 17,
           "choice": "Elven Accuracy · +1 INT",
           "result": "INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden."
         },
         {
-          "level": 19,
+          "level": 20,
           "choice": "Ability Improvement · +2 DEX",
           "result": "DEX 18. Direct ability investment; no additional feat passive."
         }
@@ -2370,11 +2571,11 @@
         },
         {
           "title": "Control the crowd",
-          "text": "From level 7, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
+          "text": "From level 9, switch on Careful before Hypnotic Pattern if it overlaps the party. Attack an unaffected enemy first. Hitting a hypnotized enemy can wake it."
         },
         {
           "title": "Take the ordinary attack first",
-          "text": "From character level 7, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
+          "text": "From character level 9, start with Main Hand Attack. A compatible Nick dagger can make its free strike with the ordinary attack. Keep automatic dual wielding off. Use one eligible blade cantrip for the other attack."
         },
         {
           "title": "Choose Drawn String when you want the mark",
@@ -2440,7 +2641,7 @@
         "homebrew-blades"
       ],
       "meta": {
-        "level": 5,
+        "level": 7,
         "second": "Extended",
         "usage": "Careful Hypnotic Pattern when allies overlap it. Extended for eligible effects when useful; two sorcery points per long rest. Careful is not immunity to damage."
       },
@@ -2467,7 +2668,7 @@
         {
           "id": "early-int",
           "label": "Early INT · agile duelist",
-          "summary": "Reach INT 20 at level 10; gain Elven Accuracy and a defensive or offensive DEX half-feat later. Trade War Caster for faster stats and a martial feature.",
+          "summary": "Reach INT 20 at level 13. Pick up Elven Accuracy at 17 and a DEX half-feat at 20. You give up War Caster’s concentration advantage.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -2486,7 +2687,7 @@
         {
           "id": "concentration",
           "label": "Concentration first",
-          "summary": "War Caster from the first feat; Careful arrives at level 10 rather than 5. Retains original end scores.",
+          "summary": "Take War Caster at 7 to protect concentration. Careful arrives at 13, so keep the first Hypnotic Patterns clear of allies. Final ability scores stay the same.",
           "choices": [
             "WC-INT",
             "MM-INT",
@@ -2505,7 +2706,7 @@
         {
           "id": "blade",
           "label": "Weapon pressure",
-          "summary": "Elven Accuracy and higher Dexterity early, Careful at 10, INT 20 at 12, Savage Attacker at 16. More offense; no War Caster.",
+          "summary": "Take Elven Accuracy at 7, Careful at 13, INT 20 at 17 and Savage Attacker at 20. Use advantage to make the most of the early Dexterity boost.",
           "choices": [
             "EA-DEX",
             "MM-INT",
@@ -2524,7 +2725,7 @@
         {
           "id": "expert-rush",
           "label": "Expert Strike rush · martial pressure",
-          "summary": "Prioritize INT 20 before Expert Strike, then Elven Accuracy and Savage Attacker. No War Caster; keep Careful Spell for crowd control.",
+          "summary": "Get INT 20 at 13 before Expert Strike. Follow up with Elven Accuracy at 17 and Savage Attacker at 20. Keep Careful and give up War Caster.",
           "choices": [
             "MM-INT",
             "ASI-INT2",
@@ -2599,14 +2800,14 @@
         "ASI-DEX2"
       ],
       "featLevelExtras": {
-        "19": "Keep the selected Occultist spell plan; Knowledgeable Defense arrives at Hunter 9."
+        "17": "Keep the selected Occultist spell plan; Knowledgeable Defense arrives at Hunter 9."
       },
       "featContext": "The selected feat path controls stats and level facts. Static tactical notes refer to the default path; use the actual feat table when customizing.",
       "variantLabel": "Honorable mention · Spellbreaker · 3 / 8 / 9",
       "shortName": "Spellbreaker",
       "pitch": "Trades higher Rogue features for Mage Hunter and stronger saves.",
       "blade": {
-        "at": 7,
+        "at": 9,
         "feature": "War Magic",
         "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
       },
@@ -2614,7 +2815,9 @@
       "tags": [
         "Mage hunter",
         "War Magic"
-      ]
+      ],
+      "revisedFrom": 2,
+      "routeNote": "Stop Rogue at the Scion subclass. After War Magic, take Hunter through its saving-throw bonus before chasing fourth-level Wizard spells. Compare Shield and Arcane Interference before spending your reaction."
     }
   ],
   "compare": {
@@ -2647,11 +2850,11 @@
       }
     ]
   },
-  "pickerHelp": "Order: Rogue / Wizard / Monster Hunter. Original retained as default. Choose a feat path per variant.",
+  "pickerHelp": "All five routes start Rogue 3 / Wizard 6. The three-number splits list Rogue, Wizard and Monster Hunter ranks in that order.",
   "shortName": "Arcane Duelist",
   "pitch": "Sixth-level Wizard spells, Strike Fear and 5d6 Sneak Attack.",
   "blade": {
-    "at": 7,
+    "at": 9,
     "feature": "War Magic",
     "tip": "Attack with Stellar Dance first. Follow with Cerebral Blade against a caster or Tidal Blade against a Wet target. Keep Booming Blade for an enemy likely to move."
   },
@@ -2659,5 +2862,7 @@
   "tags": [
     "Melee control",
     "War Magic"
-  ]
+  ],
+  "revisedFrom": 2,
+  "routeNote": "Focus on Sneak Attack, then use Bloodthirst to teleport in for a reaction strike. Once War Magic is ready, take Uncanny Dodge before fourth-level spells. Finish Scion for Terrify at 17, leaving sixth-level spells for 20."
 }

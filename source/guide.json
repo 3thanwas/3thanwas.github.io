@@ -1,7 +1,7 @@
 {
   "title": "Tao’s new party",
   "subtitle": "Party progression, build comparisons and combat plans",
-  "updated": "18 December 2026",
+  "updated": "19 December 2026",
   "assumptions": [
     "Psi Warrior is Lae’zel’s current subclass. Karlach keeps Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
     "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
@@ -49,7 +49,7 @@
         "id": "shadowheart",
         "name": "Shadowheart",
         "build": "Tempest Cleric · primary healer",
-        "role": "Holy Fervor, Careful Spell and lightning damage. Compare Sea and Stars after Cleric 12."
+        "role": "Keep Tempest for early Heal or choose Sea or Stars after Cleric 5."
       }
     ],
     "reserves": [
@@ -70,7 +70,7 @@
     "tactics": [
       {
         "title": "Check which attacks allow a blade cantrip",
-        "text": "Look for War Magic on a build, then check its cantrip list. Astarion reaches it at character level 7, as do Eldritch Knight Lae’zel and Gale. Wyll’s Arcane Monster Slayer and Spellfist reach it at 6. Spellshot gnomes should plan around ranged Wizard cantrips. Regular Extra Attack alone gives no such exchange.",
+        "text": "Wyll’s Arcane Monster Slayer and Spellfist reach War Magic at 6, Eldritch Knight Lae’zel and Gale at 7, and Astarion at 9. Check the build’s cantrip list. Spellshot gnomes use ranged Wizard cantrips. Extra Attack alone gives no cantrip substitution.",
         "alias": "Who can weave in a blade cantrip?",
         "group": "testing"
       },
@@ -123,7 +123,7 @@
       },
       {
         "title": "Choose between a spell and a strike",
-        "text": "A dangerous humanoid is a good reason to open with Hold Person. If allies already have the fight under control, activate Bladesong and attack. From level 7, Astarion can replace his second attack with Booming Blade.",
+        "text": "A dangerous humanoid is a good reason to open with Hold Person. If allies already have the fight under control, activate Bladesong and attack. From level 9, Astarion can replace his second attack with Booming Blade.",
         "group": "combat"
       },
       {
@@ -138,7 +138,7 @@
       },
       {
         "title": "Prepare Ashlyn’s opening",
-        "text": "Shaman’s Garb adds Lightning damage during Rage. If Ashlyn takes Spores, Symbiotic Entity adds Necrotic damage while its temporary HP last. Primal Rite can use the other Wild Shape charge to leave room for Flurry.",
+        "text": "Start with Kensei daggers. At 4 activate Rage for the garb, saving Flurry for the next round. On the Spores path, Primal Rite can free that bonus action at 11. From 12, spend the other Wild Shape charge on Symbiotic Entity before combat.",
         "group": "combat"
       },
       {
@@ -149,7 +149,7 @@
       },
       {
         "title": "Protect the gnome from Graviton Pulse",
-        "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared.",
+        "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared.",
         "alias": "Who can cover Graviton Pulse?",
         "group": "equipment"
       },
@@ -180,72 +180,84 @@
     ],
     "milestones": [
       {
+        "level": 1,
+        "text": "Start Astarion as a Rogue and Ashlyn as a Monk. Use an ally beside the target to set up Sneak Attack. Spend Ashlyn’s bonus action on a Martial Arts strike."
+      },
+      {
+        "level": 2,
+        "text": "Astarion can Hide or Disengage as a bonus action. Ashlyn gains Flurry. Lae’zel gains Action Surge."
+      },
+      {
         "level": 3,
-        "text": "Shadowheart chooses Tempest and can bond the gnome. Lae’zel chooses her Fighter subclass. Karlach gains Charm Enemy and Honey-Sweet Blade."
+        "text": "Astarion chooses Scion and Ashlyn chooses Kensei. Battle Smith unlocks Battle Ready. Shadowheart chooses Tempest and can bond the gnome. Karlach gains Honey-Sweet Blade."
       },
       {
         "level": 4,
-        "text": "Shadowheart takes Metamagic Adept. Astarion learns Bladesong and Hold Person. Ashlyn reaches Kensei on the Druid route. Karlach reaches 18 CHA."
+        "text": "Astarion starts Wizard with Shield and Booming Blade. Ashlyn can Rage in the garb. Shadowheart takes Careful Spell."
       },
       {
         "level": 5,
-        "text": "Astarion and reserve Gale take Metamagic Adept. Shadowheart gains Call Lightning. The Battle Smith and Lae’zel gain Extra Attack. Karlach gains Extra Attack and 2d6 burns."
+        "text": "The main Battle Smith, Fighter and Hellspeaker paths attack twice. Tempest learns Call Lightning. Decide whether to add a Druid circle next."
       },
       {
         "level": 6,
-        "text": "Astarion and Gale reach third-level spells. Shadowheart adds Thunderbolt Strike. Ashlyn gains Extra Attack and Stunning Strike."
+        "text": "Astarion gains Bladesong. Ashlyn gets Extra Attack and Stunning Strike. Straight Tempest can now push targets with Lightning or Thunder."
       },
       {
         "level": 7,
-        "text": "Astarion learns Hypnotic Pattern and War Magic. Lae’zel gains psionic movement, Team Tactics or War Magic."
+        "text": "Astarion takes Careful. Psi Warrior gains Telekinetic Thrust. Gale and Eldritch Knight can substitute a cantrip. Devotion Karlach gains Divine Smite."
       },
       {
         "level": 8,
-        "text": "The gnome reaches High Roller. Shadowheart reaches 20 WIS. Eldritch Knight gains Careful Spell."
+        "text": "Ashlyn gains Heart Rages. Astarion learns Haste and Counterspell. The Hunter gnomes with three Artificer levels can fire twice. Sea and Stars unlock their circles."
       },
       {
         "level": 9,
-        "text": "Astarion unlocks Bloodthirst. Shadowheart gains Destructive Wave and Ashlyn can gain Symbiotic Entity."
+        "text": "Astarion can attack and cast a blade cantrip in the same action. Ashlyn reaches Monk 5 / Barbarian 4. Choose between adding Spores now and pushing Monk to 12."
       },
       {
         "level": 10,
-        "text": "Astarion takes War Caster. Lae’zel gains Guarded Mind, Rallying Surge or Eldritch Strike. Karlach’s Warlock builds unlock a 4d8 Eldritch Smite."
+        "text": "Pact Karlach gains Eldritch Smite. The two Fighter / Wizard paths gain Arcane Ward. Sea Shadowheart learns Lightning Bolt."
       },
       {
         "level": 11,
-        "text": "Astarion gains Greater Invisibility, Shadowheart gains Heal, Lae’zel gains her third attack and Ashlyn reaches Wildheart on the Spores route."
+        "text": "The Spores path gains Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
       },
       {
         "level": 12,
-        "text": "Elven Accuracy gives Astarion 20 INT. Banneret can target five eligible allies. Shadowheart finishes the shared Cleric progression."
+        "text": "Ashlyn can prepare Symbiotic Entity on the Spores route. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Gunslinger 6 and Artificer 3 gain mutations."
       },
       {
         "level": 13,
-        "text": "Lae’zel begins her second class. Ashlyn’s Spores route adds Careful Spell. Shadowheart can remain Cleric or branch into Druid."
+        "text": "The main Battle Smith gains Arcane Jolt. Arcane Duelist reaches 20 INT with the default feats. Gale can choose Warding Bond through Magical Secrets."
+      },
+      {
+        "level": 14,
+        "text": "The gnome’s Critical Gambler and Storm Sharpshooter gain Expert Strike. Wildheart 8’s route gains three-hit Flurry. Psi Warrior and Eldritch Knight gain their third attack."
       },
       {
         "level": 15,
-        "text": "Lae’zel gains Beguiling Magic, Conquering Presence, Restore Balance or Arcane Ward. The gnome gains Arcane Jolt. Shadowheart can choose Sea or Stars."
+        "text": "Critical Gambler and Storm Sharpshooter reach Hunter 6 for an expected 18+ ranged crit. Wildheart 8’s route gets the d10 die. Arcane Duelist gains Evasion."
       },
       {
         "level": 16,
-        "text": "Astarion reaches 18 DEX. Glamour Lae’zel takes Careful Spell. On the 11/9 route Karlach adds 1d8 Cold to weapon hits and weakens Wisdom and Charisma saves."
+        "text": "Pact Karlach adds Cold on hit. Sea Shadowheart learns Heal. Ashlyn’s 12/8 path finishes Monk before returning to Barbarian."
       },
       {
         "level": 17,
-        "text": "Astarion gains fifth-level spells. Sea gives Shadowheart Lightning Bolt. Lae’zel’s Bard, Sorcerer and Wizard routes reach third-level spells."
+        "text": "Arcane Duelist reaches Terrify and 5d6 Sneak Attack. The two Fighter / Wizard builds can project their wards. Stars Shadowheart learns Heal."
       },
       {
         "level": 18,
-        "text": "Lae’zel’s routes offer Mantle of Majesty, Aura of Protection, Bastion of Law or Projected Ward. Stars adds Cosmic Omen. Astarion gains Song of Defence."
+        "text": "Critical Gambler and Storm Sharpshooter reach Gunslinger 9 for an expected 17+ ranged crit. Spores Ashlyn gains three-hit Flurry, while Wildheart 8 gains Wolverine."
       },
       {
         "level": 19,
-        "text": "Astarion reaches Wizard 11 and sixth-level spells. Ashlyn reaches a d10 Martial Arts die on the Spores route."
+        "text": "Spores Ashlyn reaches the d10 Martial Arts die. The main Battle Smith reaches Gunslinger 10. Pact Karlach reaches her Warlock 8 feat."
       },
       {
         "level": 20,
-        "text": "Astarion reaches 5d6 Sneak Attack and Strike Fear. Karlach’s 11/9 route reaches two fifth-level pact slots and Lifedrinker. All Banneret plans have 20 STR and 20 CHA."
+        "text": "Arcane Duelist learns sixth-level Wizard spells. Critical Gambler and Storm Sharpshooter gain Overkill. Karlach can finish with fifth-level pact slots or take the extra Illrigger feat."
       }
     ]
   },
@@ -983,14 +995,14 @@
       "note": "Author description and revision history through 1.2.2. Verify the installed console release."
     }
   ],
-  "revision": "v21",
+  "revision": "v22",
   "careful": [
     {
       "title": "One point buys a successful save",
       "text": "Metamagic Adept provides two points per long rest. Each Careful cast costs one. Save both for crowded fights or spend a point on the other option. Use one option per spell."
     },
     {
-      "title": "Astarion and Gale · level 5",
+      "title": "Gale at 5 · Astarion at 7",
       "text": "Both take Careful before learning Hypnotic Pattern. The automatic ally saves have no apparent CHA cap. Astarion’s 8 CHA leaves his Wizard spell DC and this protection intact."
     },
     {
@@ -999,7 +1011,7 @@
     },
     {
       "title": "Who needs Careful Spell?",
-      "text": "Glamour Lae’zel takes the feat at 16. Clockwork gets Careful through Sorcerer at 14. Karlach leaves crowd control to her teammates and keeps her spell slots for smites and utility."
+      "text": "Glamour Lae’zel takes the feat at 17. Clockwork gets Careful through Sorcerer at 7. Karlach leaves control to her teammates and keeps slots for smites and utility."
     }
   ],
   "fighter": [
@@ -1013,7 +1025,7 @@
     },
     {
       "title": "Banneret + Conquest · hold the front",
-      "text": "Frighten nearby enemies and add +5 to saves for allies who can stand within 3 m at Paladin 6."
+      "text": "Frighten nearby enemies. At level 13, Paladin 6 adds +4 to saves for allies within 3 m. The bonus reaches +5 at level 15 with the default feats."
     },
     {
       "title": "Banneret + Clockwork · prevent damage",

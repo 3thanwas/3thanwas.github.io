@@ -50,7 +50,9 @@ export function readPartyLink(hash, chars, valid) {
 export function taskFor(b, plan, n) {
   if (!b.levels[n - 1]) return null;
   const taken = b.base.feats.filter((f) => f.level <= n).length;
-  return { key: b.id + '/' + n, value: [plan.id, ...plan.choices.slice(0, taken)].join('~') };
+  // Earlier saves can describe a different class at this same party level.
+  const revision = n >= b.base.revisedFrom ? 'v22~' : '';
+  return { key: b.id + '/' + n, value: revision + [plan.id, ...plan.choices.slice(0, taken)].join('~') };
 }
 
 export function restoreTasks(chars, saved) {

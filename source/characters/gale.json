@@ -28,7 +28,7 @@
     "Pact of the Blade is available at Warlock 1 in this mod and grants the bound weapon’s proficiency and Charisma attacks.",
     "Valor supplies the weapon-plus-cantrip routine; the early dip delays it to character level 7.",
     "Human Gale receives Emissary’s self-Bless when he Inspires an ally, giving him a direct benefit while supporting someone else.",
-    "Magical Secrets can supply Warding Bond at Bard 10, character level 11, for the gnome.",
+    "Magical Secrets can supply Warding Bond at Bard 10, character level 13, for the gnome.",
     "Celestial’s spell healing and short-rest pact slots support the same Charisma-based role. The subclass itself arrives much later, at Warlock 3."
   ],
   "levels": [
@@ -36,121 +36,211 @@
       "level": 1,
       "take": "Bard 1",
       "split": "Bard 1",
-      "gain": "Take Healing Word, Cure Wounds and Inspiration. Shadowheart carries Holy Fervor until Gale takes over healing."
+      "gain": "Take Healing Word, Cure Wounds and Inspiration. Shadowheart carries Holy Fervor until Gale takes over healing.",
+      "counts": {
+        "Bard": 1
+      }
     },
     {
       "level": 2,
       "take": "Warlock 1",
       "split": "Bard 1 / Warlock 1",
-      "gain": "Choose Pact of the Blade; bind the actual Holy Fervor flail for Charisma attacks and proficiency."
+      "gain": "Choose Pact of the Blade; bind the actual Holy Fervor flail for Charisma attacks and proficiency.",
+      "counts": {
+        "Bard": 1,
+        "Warlock": 1
+      },
+      "milestone": "Pact weapon"
     },
     {
       "level": 3,
       "take": "Bard 2",
       "split": "Bard 2 / Warlock 1",
-      "gain": "Song of Rest and expertise."
+      "gain": "Song of Rest and expertise.",
+      "counts": {
+        "Bard": 2,
+        "Warlock": 1
+      },
+      "milestone": "Song of Rest"
     },
     {
       "level": 4,
       "take": "Bard 3",
-      "split": "Valor 3 / Warlock 1",
-      "gain": "Choose Valor; shield and martial weapon proficiency."
+      "split": "Bard 3 / Warlock 1",
+      "gain": "Choose Valor; shield and martial weapon proficiency.",
+      "counts": {
+        "Bard": 3,
+        "Warlock": 1
+      },
+      "milestone": "Valor"
     },
     {
       "level": 5,
       "take": "Bard 4",
-      "split": "Valor 4 / Warlock 1",
-      "gain": "Metamagic Adept · +1 CHA. CHA 18. Choose Careful Spell and Distant Spell."
+      "split": "Bard 4 / Warlock 1",
+      "gain": "Metamagic Adept · +1 CHA. CHA 18. Choose Careful Spell and Distant Spell.",
+      "counts": {
+        "Bard": 4,
+        "Warlock": 1
+      }
     },
     {
       "level": 6,
       "take": "Bard 5",
-      "split": "Valor 5 / Warlock 1",
-      "gain": "Learn Hypnotic Pattern. Careful now lets Gale use it in a crowded fight. Inspiration recharges on short rests."
+      "split": "Bard 5 / Warlock 1",
+      "gain": "Learn Hypnotic Pattern. Careful now lets Gale use it in a crowded fight. Inspiration recharges on short rests.",
+      "counts": {
+        "Bard": 5,
+        "Warlock": 1
+      },
+      "milestone": "Font of Inspiration"
     },
     {
       "level": 7,
       "take": "Bard 6",
-      "split": "Valor 6 / Warlock 1",
-      "gain": "Extra Attack and one cantrip in place of an attack. Check Combat for the Homebrew Blade Cantrips options."
+      "split": "Bard 6 / Warlock 1",
+      "gain": "Extra Attack and one cantrip in place of an attack. Check Combat for the Homebrew Blade Cantrips options.",
+      "counts": {
+        "Bard": 6,
+        "Warlock": 1
+      },
+      "milestone": "War Magic"
     },
     {
       "level": 8,
-      "take": "Bard 7",
-      "split": "Valor 7 / Warlock 1",
-      "gain": "Fourth-level Bard spells."
+      "take": "Warlock 2",
+      "split": "Bard 6 / Warlock 2",
+      "gain": "Choose Agonising Blast and Eldritch Mind. Eldritch Mind grants advantage on concentration saves.",
+      "counts": {
+        "Bard": 6,
+        "Warlock": 2
+      },
+      "milestone": "Eldritch Mind"
     },
     {
       "level": 9,
-      "take": "Bard 8",
-      "split": "Valor 8 / Warlock 1",
-      "gain": "+2 Charisma to 20."
+      "take": "Warlock 3",
+      "split": "Bard 6 / Warlock 3",
+      "gain": "Choose Celestial; Healing Light and Celestial healing/support spells.",
+      "counts": {
+        "Bard": 6,
+        "Warlock": 3
+      },
+      "milestone": "Healing Light"
     },
     {
       "level": 10,
-      "take": "Bard 9",
-      "split": "Valor 9 / Warlock 1",
-      "gain": "Fifth-level Bard spells."
+      "take": "Bard 7",
+      "split": "Bard 7 / Warlock 3",
+      "gain": "Fourth-level Bard spells.",
+      "counts": {
+        "Bard": 7,
+        "Warlock": 3
+      }
     },
     {
       "level": 11,
-      "take": "Bard 10",
-      "split": "Valor 10 / Warlock 1",
-      "gain": "Magical Secrets priority: Warding Bond."
+      "take": "Bard 8",
+      "split": "Bard 8 / Warlock 3",
+      "gain": "Ability improvement: +2 CHA. CHA 20.",
+      "counts": {
+        "Bard": 8,
+        "Warlock": 3
+      }
     },
     {
       "level": 12,
-      "take": "Bard 11",
-      "split": "Valor 11 / Warlock 1",
-      "gain": "Sixth-level spells; new Secrets pick priority: Counterspell."
+      "take": "Bard 9",
+      "split": "Bard 9 / Warlock 3",
+      "gain": "Fifth-level Bard spells.",
+      "counts": {
+        "Bard": 9,
+        "Warlock": 3
+      }
     },
     {
       "level": 13,
-      "take": "Bard 12",
-      "split": "Valor 12 / Warlock 1",
-      "gain": "+2 Dexterity to 18; new Secrets pick priority: Heal."
+      "take": "Bard 10",
+      "split": "Bard 10 / Warlock 3",
+      "gain": "Magical Secrets priority: Warding Bond.",
+      "counts": {
+        "Bard": 10,
+        "Warlock": 3
+      },
+      "milestone": "Magical Secrets"
     },
     {
       "level": 14,
-      "take": "Warlock 2",
-      "split": "Bard 12 / Warlock 2",
-      "gain": "Choose Agonising Blast and Eldritch Mind. Eldritch Mind grants advantage on concentration saves."
+      "take": "Bard 11",
+      "split": "Bard 11 / Warlock 3",
+      "gain": "Sixth-level spells; new Secrets pick priority: Counterspell.",
+      "counts": {
+        "Bard": 11,
+        "Warlock": 3
+      },
+      "milestone": "Sixth-level spells"
     },
     {
       "level": 15,
-      "take": "Warlock 3",
-      "split": "Bard 12 / Celestial 3",
-      "gain": "Choose Celestial; Healing Light and Celestial healing/support spells."
+      "take": "Bard 12",
+      "split": "Bard 12 / Warlock 3",
+      "gain": "Improve Dexterity by 2 to 18. Prioritize Heal for the next Magical Secrets choice.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 3
+      }
     },
     {
       "level": 16,
       "take": "Warlock 4",
-      "split": "Bard 12 / Celestial 4",
-      "gain": "Resilient: Constitution, +1 Constitution to 15."
+      "split": "Bard 12 / Warlock 4",
+      "gain": "Resilient: Constitution · +1 CON. CON 15; Constitution-save proficiency.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 4
+      }
     },
     {
       "level": 17,
       "take": "Warlock 5",
-      "split": "Bard 12 / Celestial 5",
-      "gain": "Third-level pact slots; Eldritch Smite and another Lessons invocation."
+      "split": "Bard 12 / Warlock 5",
+      "gain": "Third-level pact slots; Eldritch Smite and another Lessons invocation.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 5
+      },
+      "milestone": "Eldritch Smite"
     },
     {
       "level": 18,
       "take": "Warlock 6",
-      "split": "Bard 12 / Celestial 6",
-      "gain": "Radiant Soul supports radiant/fire spells, including radiant True Strike."
+      "split": "Bard 12 / Warlock 6",
+      "gain": "Radiant Soul supports radiant/fire spells, including radiant True Strike.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 6
+      },
+      "milestone": "Radiant Soul"
     },
     {
       "level": 19,
       "take": "Warlock 7",
-      "split": "Bard 12 / Celestial 7",
-      "gain": "Fourth-level pact slots and another invocation."
+      "split": "Bard 12 / Warlock 7",
+      "gain": "Fourth-level pact slots and another invocation.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 7
+      }
     },
     {
       "level": 20,
       "take": "Warlock 8",
-      "split": "Bard 12 / Celestial 8",
-      "gain": "Tough, +1 Constitution to 16. Final split reached."
+      "split": "Bard 12 / Warlock 8",
+      "gain": "Tough · +1 CON. CON 16; +40 maximum HP from Tough at level 20.",
+      "counts": {
+        "Bard": 12,
+        "Warlock": 8
+      }
     }
   ],
   "feats": [
@@ -160,12 +250,12 @@
       "result": "CHA 18. Choose Careful Spell and Distant Spell."
     },
     {
-      "level": 9,
+      "level": 11,
       "choice": "Ability improvement: +2 CHA",
       "result": "CHA 20."
     },
     {
-      "level": 13,
+      "level": 15,
       "choice": "Ability improvement: +2 DEX",
       "result": "DEX 18; better light-armor AC and initiative."
     },
@@ -253,7 +343,7 @@
   "notes": [
     "Healing Word and Inspiration both cost the bonus action with the uncommon attire; they cannot both be part of the same ordinary turn.",
     "Bind the actual flail for Charisma attacks. Remove the pact binding before returning the flail to Shadowheart. If necessary, bind a different weapon first.",
-    "Metamagic Adept takes the former War Caster slot. Eldritch Mind replaces the Alert invocation at character 14. Before then, stay out of reach when concentrating.",
+    "Metamagic Adept takes the former War Caster slot. Eldritch Mind replaces the Alert invocation at character 8. Before then, stay out of reach when concentrating.",
     "If the gnome needs Force resistance early, Shadowheart can provide Warding Bond at Cleric 3. Have Gale recast it after a swap once he has learned it.",
     "Warding Bond redirects damage to Gale. His high accuracy and supportive gear do not remove the need to protect his health and concentration."
   ],
@@ -322,7 +412,7 @@
     {
       "id": "healer",
       "label": "Dedicated healer / commander",
-      "summary": "Careful stays early; Healer and Inspiring Leader cap CHA by 13, then CON proficiency and Alert. Trade DEX 18 for more party support. If taking Healer here, replace its Lessons invocation.",
+      "summary": "Careful stays early; Healer and Inspiring Leader cap CHA by 15, then CON proficiency and Alert. Trade DEX 18 for more party support. If taking Healer here, replace its Lessons invocation.",
       "choices": [
         "MM-CHA",
         "HEAL-CHA",
@@ -342,7 +432,7 @@
     {
       "id": "battle",
       "label": "Battle support",
-      "summary": "Retain CHA 20 and DEX 18. Savage Attacker and Alert improve weapon turns and opening buffs; finish CON 16. Trade Resilient and Tough for these benefits; Eldritch Mind comes at 14.",
+      "summary": "Retain CHA 20 and DEX 18. Savage Attacker and Alert improve weapon turns and opening buffs; finish CON 16. Trade Resilient and Tough for these benefits; Eldritch Mind comes at 8.",
       "choices": [
         "MM-CHA",
         "ASI-CHA2",
@@ -362,7 +452,7 @@
     {
       "id": "defense",
       "label": "Concentration first",
-      "summary": "War Caster early, Careful at 9 and CHA 20 at 13 using a third half-feat. Choose a defensive spell or healing feature; trade DEX investment for support. Replace Eldritch Mind with a useful invocation.",
+      "summary": "War Caster early, Careful at 11 and CHA 20 at 15 using a third half-feat. Choose a defensive spell or healing feature; trade DEX investment for support. Replace Eldritch Mind with a useful invocation.",
       "choices": [
         "WC-CHA",
         "MM-CHA",
@@ -441,7 +531,7 @@
     "TO-CON"
   ],
   "featLevelExtras": {
-    "13": "New Magical Secrets pick priority: Heal."
+    "15": "New Magical Secrets pick priority: Heal."
   },
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Valor & Celestial",
@@ -455,5 +545,7 @@
   "tags": [
     "Support",
     "War Magic"
-  ]
+  ],
+  "revisedFrom": 8,
+  "routeNote": "Bind the flail at 2 and get the Valor cantrip turn at 7. Take Eldritch Mind and Healing Light immediately afterward. This gives you a second healing resource while pushing Warding Bond back to 13."
 }

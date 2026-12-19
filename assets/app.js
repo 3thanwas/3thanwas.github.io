@@ -1,12 +1,20 @@
-import { activeIds, orderParty, partyLink, readPartyLink, taskFor, restoreTasks, slots } from './lineup.js';
-import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js';
+import {
+  activeIds,
+  orderParty,
+  partyLink,
+  readPartyLink,
+  taskFor,
+  restoreTasks,
+  slots,
+} from './lineup.js?v=22';
+import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=22';
 import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js';
-import { indexGuide, queryGuide } from './search.js';
+import { indexGuide, queryGuide } from './search.js?v=22';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array } from './rules.js';
+import { createRules, array, critThresholds } from './rules.js?v=22';
 import { party } from './model.js?v=20';
-import { progression } from './combat.js';
+import { progression } from './combat.js?v=22';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {
@@ -871,7 +879,7 @@ export function mount(data) {
         .join('<span class="midsep"> · </span><wbr>') +
       '</div>' +
       (b.base.baseline && state.tab === 'levels' && N() <= 12
-        ? '<p class="baselineNote">For levels 13–20, choose Sea for damage or Stars for healing.</p>'
+        ? '<p class="baselineNote">Sea and Stars branch after Cleric 5. If you already have Cleric 12, add Druid 1–8 in order.</p>'
         : '') +
       '<div class="row wrap actions">' +
       (c.builds.length > 1
@@ -928,6 +936,51 @@ export function mount(data) {
       '</dl>'
     );
   }
+  function roadmap(b) {
+    const marks = b.base.levels.filter((l) => l.milestone);
+    if (!marks.length) return '';
+    const next = marks.find((l) => l.level > N());
+    const heading = next ? 'Next unlock · Lv. ' + next.level : 'Level roadmap';
+    return (
+      '<details class="roadmap" id="roadmap"><summary><span class="grow"><span class="label">' +
+      heading +
+      '</span><strong>' +
+      esc(next?.milestone || 'Review key levels') +
+      '</strong></span>' +
+      ic('down') +
+      '</summary><p>' +
+      esc(b.base.routeNote) +
+      '</p><p class="sub">Preview a level without changing your party.</p><ol>' +
+      marks
+        .map((l) => {
+          const here = l.level === N();
+          const inner =
+            '<span class="markNum">' +
+            l.level +
+            '</span><span class="grow">' +
+            esc(l.milestone) +
+            '<small>' +
+            esc(l.take) +
+            '</small></span>';
+          return (
+            '<li>' +
+            (here
+              ? '<div aria-current="step">' + inner + '<span class="now">Now</span></div>'
+              : '<button data-act="previewLevel:' +
+                l.level +
+                '" aria-label="' +
+                esc('Preview level ' + l.level + ' · ' + l.milestone + ' · ' + l.take) +
+                '">' +
+                inner +
+                ic('next') +
+                '</button>') +
+            '</li>'
+          );
+        })
+        .join('') +
+      '</ol></details>'
+    );
+  }
   function levels() {
     const b = B(),
       l = b.levels[N() - 1],
@@ -940,7 +993,9 @@ export function mount(data) {
     let core =
       '<div class="blank copy"><h3>Tempest Cleric ends at level 12</h3><p>Your party is at level ' +
       N() +
-      '. Choose Sea or Stars to continue at that level.</p><div class="actions row wrap">' +
+      '. Sea and Stars branch at level 6. If you already have Cleric 12, keep those levels and follow the Druid ranks in order. Your pick at this level is Druid ' +
+      (N() - 12) +
+      '.</p><div class="actions row wrap">' +
       btn('builds', 'View options', 'builds') +
       btn('previewLevel:12', 'Preview level 12') +
       '</div></div>';
@@ -954,7 +1009,9 @@ export function mount(data) {
         esc(l[1]) +
         '</p></div></div><p class="gain" id="gain">' +
         gainAt(b, N()) +
-        '</p></div><div class="statsBlock"><div class="labelrow"><span class="label">Ability scores</span><span class="sub">Level ' +
+        '</p></div>' +
+        roadmap(b) +
+        '<div class="statsBlock"><div class="labelrow"><span class="label">Ability scores</span><span class="sub">Level ' +
         N() +
         '</span></div>' +
         stats(score(b, N())) +
@@ -1076,9 +1133,7 @@ export function mount(data) {
     const g = c.Gunslinger || 0,
       m = c['Monster Hunter'] || 0,
       a = c.Artificer || 0;
-    const gear = st.r + st.g,
-      weapon = Math.max(2, 20 - (g >= 2 ? 1 : 0) - (g >= 9 ? 1 : 0) - (m >= 6 ? 1 : 0) - gear),
-      spell = Math.max(2, 20 - (m >= 6 ? 1 : 0) - gear);
+    const { weapon, spell } = critThresholds(c, st.r + st.g);
     const miss = (t) => {
         const x = (t - 1) / 20;
         return st.adv ? x * x : x;
@@ -2199,7 +2254,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V21 · ' +
+      '<footer class="footnote"><span>BG3 · V22 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),

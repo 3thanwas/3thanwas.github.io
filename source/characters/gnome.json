@@ -39,121 +39,205 @@
       "level": 1,
       "take": "Artificer 1",
       "split": "Artificer 1",
-      "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep the original INT-focused starting stats."
+      "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep the original INT-focused starting stats.",
+      "counts": {
+        "Artificer": 1
+      }
     },
     {
       "level": 2,
       "take": "Artificer 2",
       "split": "Artificer 2",
-      "gain": "Replicate Magic Item and first-level Artificer spells. Choose support replications for their actual effects."
+      "gain": "Replicate Magic Item and first-level Artificer spells. Choose support replications for their actual effects.",
+      "counts": {
+        "Artificer": 2
+      }
     },
     {
       "level": 3,
       "take": "Artificer 3",
-      "split": "Battle Smith 3",
-      "gain": "Choose Battle Smith. Battle Ready enables Intelligence-based weapon use; gain martial-weapon proficiency, Firearm Expert, Steel Defender, Heroism and Shield."
+      "split": "Artificer 3",
+      "gain": "Choose Battle Smith. Battle Ready enables Intelligence-based weapon use; gain martial-weapon proficiency, Firearm Expert, Steel Defender, Heroism and Shield.",
+      "counts": {
+        "Artificer": 3
+      },
+      "milestone": "Battle Ready"
     },
     {
       "level": 4,
       "take": "Artificer 4",
-      "split": "Battle Smith 4",
-      "gain": "War Caster; +1 Intelligence to 18."
+      "split": "Artificer 4",
+      "gain": "War Caster · +1 INT. INT 18; advantage on concentration saving throws.",
+      "counts": {
+        "Artificer": 4
+      }
     },
     {
       "level": 5,
       "take": "Artificer 5",
-      "split": "Battle Smith 5",
-      "gain": "Battle Smith 5: Extra Attack already gives two weapon attacks. Gain second-level Artificer spells, Branding Smite and Warding Bond; the Artificer-5 defender also gains Extra Attack."
+      "split": "Artificer 5",
+      "gain": "Battle Smith 5: Extra Attack already gives two weapon attacks. Gain second-level Artificer spells, Branding Smite and Warding Bond; the Artificer-5 defender also gains Extra Attack.",
+      "counts": {
+        "Artificer": 5
+      },
+      "milestone": "Extra Attack"
     },
     {
       "level": 6,
       "take": "Gunslinger 1",
-      "split": "Battle Smith 5 / Gunslinger 1",
-      "gain": "Gunslinger 1: Quick Draw; current source grants +5 initiative. Gain the checked firearm proficiencies; Firearm Expert overlaps Battle Smith."
+      "split": "Artificer 5 / Gunslinger 1",
+      "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
+      "counts": {
+        "Artificer": 5,
+        "Gunslinger": 1
+      }
     },
     {
       "level": 7,
       "take": "Gunslinger 2",
-      "split": "Battle Smith 5 / Gunslinger 2",
-      "gain": "Gunslinger 2: choose Archery. Gain four d8 Risk dice, Critical Shot and two Weapon Mastery choices matched to actual ranged weapons."
+      "split": "Artificer 5 / Gunslinger 2",
+      "gain": "Gunslinger 2: choose Archery. Gain four d8 Risk dice, Critical Shot and two Weapon Mastery choices matched to actual ranged weapons.",
+      "counts": {
+        "Artificer": 5,
+        "Gunslinger": 2
+      },
+      "milestone": "Critical Shot"
     },
     {
       "level": 8,
       "take": "Gunslinger 3",
-      "split": "Battle Smith 5 / High Roller 3",
-      "gain": "Choose High Roller. Gain Poker Face and Liar's Dice; its weapon-damage benefit explicitly excludes Finger Guns."
+      "split": "Artificer 5 / Gunslinger 3",
+      "gain": "Choose High Roller. Gain Poker Face and Liar's Dice; its weapon-damage benefit explicitly excludes Finger Guns.",
+      "counts": {
+        "Artificer": 5,
+        "Gunslinger": 3
+      },
+      "milestone": "Liar’s Dice"
     },
     {
       "level": 9,
       "take": "Gunslinger 4",
-      "split": "Battle Smith 5 / High Roller 4",
-      "gain": "Gunslinger 4: +2 Intelligence to 20."
+      "split": "Artificer 5 / Gunslinger 4",
+      "gain": "Ability improvement: +2 INT. INT 20 for Battle Ready firearm attacks, spells and Flash of Genius.",
+      "counts": {
+        "Artificer": 5,
+        "Gunslinger": 4
+      }
     },
     {
       "level": 10,
-      "take": "Gunslinger 5",
-      "split": "Battle Smith 5 / High Roller 5",
-      "gain": "Gunslinger 5: Gut Shot. Its Extra Attack duplicates Battle Smith's feature and does not add another attack."
+      "take": "Artificer 6",
+      "split": "Artificer 6 / Gunslinger 4",
+      "gain": "Artificer 6: three replications and stronger replication choices.",
+      "counts": {
+        "Artificer": 6,
+        "Gunslinger": 4
+      }
     },
     {
       "level": 11,
-      "take": "Gunslinger 6",
-      "split": "Battle Smith 5 / High Roller 6",
-      "gain": "Gunslinger 6: Risky Business; the Risk pool increases to five dice."
+      "take": "Artificer 7",
+      "split": "Artificer 7 / Gunslinger 4",
+      "gain": "Artificer 7: Flash of Genius; the defender also reaches its Artificer-7 version.",
+      "counts": {
+        "Artificer": 7,
+        "Gunslinger": 4
+      },
+      "milestone": "Flash of Genius"
     },
     {
       "level": 12,
-      "take": "Artificer 6",
-      "split": "Battle Smith 6 / High Roller 6",
-      "gain": "Artificer 6: three replications and stronger replication choices."
+      "take": "Artificer 8",
+      "split": "Artificer 8 / Gunslinger 4",
+      "gain": "Alert · +1 CON. CON 17; proficiency bonus to initiative. Quick Draw already supplies substantial initiative, so Alert is useful but less urgent.",
+      "counts": {
+        "Artificer": 8,
+        "Gunslinger": 4
+      }
     },
     {
       "level": 13,
-      "take": "Artificer 7",
-      "split": "Battle Smith 7 / High Roller 6",
-      "gain": "Artificer 7: Flash of Genius; the defender also reaches its Artificer-7 version."
+      "take": "Artificer 9",
+      "split": "Artificer 9 / Gunslinger 4",
+      "gain": "Battle Smith 9: Arcane Jolt adds 2d6 force damage or healing using its shared resource. Gain Aura of Vitality, Conjure Barrage and the Artificer-9 defender.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 4
+      },
+      "milestone": "Arcane Jolt"
     },
     {
       "level": 14,
-      "take": "Artificer 8",
-      "split": "Battle Smith 8 / High Roller 6",
-      "gain": "Artificer 8: Alert; +1 Constitution to 17."
+      "take": "Gunslinger 5",
+      "split": "Artificer 9 / Gunslinger 5",
+      "gain": "Gut Shot makes critical hits hinder the target. Extra Attack overlaps Battle Smith 5, so you still fire twice.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 5
+      }
     },
     {
       "level": 15,
-      "take": "Artificer 9",
-      "split": "Battle Smith 9 / High Roller 6",
-      "gain": "Battle Smith 9: Arcane Jolt adds 2d6 force damage or healing using its shared resource. Gain Aura of Vitality, Conjure Barrage and the Artificer-9 defender."
+      "take": "Gunslinger 6",
+      "split": "Artificer 9 / Gunslinger 6",
+      "gain": "Risk grows to 5d8. Risky Business can recover one spent die per turn at the cost of disadvantage. Save it for a low-stakes shot when missing is acceptable.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 6
+      },
+      "milestone": "Risky Business"
     },
     {
       "level": 16,
       "take": "Gunslinger 7",
-      "split": "Battle Smith 9 / High Roller 7",
-      "gain": "Gunslinger 7: Evasion."
+      "split": "Artificer 9 / Gunslinger 7",
+      "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 7
+      }
     },
     {
       "level": 17,
       "take": "Gunslinger 8",
-      "split": "Battle Smith 9 / High Roller 8",
-      "gain": "Gunslinger 8: Tough; +1 Constitution to 18."
+      "split": "Artificer 9 / Gunslinger 8",
+      "gain": "Tough · +1 CON. CON 18; +2 maximum HP per character level, reaching +40 at level 20.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 8
+      }
     },
     {
       "level": 18,
       "take": "Gunslinger 9",
-      "split": "Battle Smith 9 / High Roller 9",
-      "gain": "Gunslinger 9: Improved Critical Shot, normally reaching a critical threshold of 18–20 before other equipment."
+      "split": "Artificer 9 / Gunslinger 9",
+      "gain": "Gunslinger 9: Improved Critical Shot, normally reaching a critical threshold of 18–20 before other equipment.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 9
+      },
+      "milestone": "Improved Critical Shot"
     },
     {
       "level": 19,
       "take": "Gunslinger 10",
-      "split": "Battle Smith 9 / High Roller 10",
-      "gain": "Gunslinger 10: d10 Risk dice and Risk Taker's defensive d6 options without a Risk-die cost."
+      "split": "Artificer 9 / Gunslinger 10",
+      "gain": "Gunslinger 10: d10 Risk dice and Risk Taker's defensive d6 options without a Risk-die cost.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 10
+      }
     },
     {
       "level": 20,
       "take": "Gunslinger 11",
-      "split": "Battle Smith 9 / High Roller 11",
-      "gain": "Gunslinger 11: Overkill improves physical ranged-weapon damage. Final split is Battle Smith 9 / High Roller 11 with INT 20."
+      "split": "Artificer 9 / Gunslinger 11",
+      "gain": "Gunslinger 11: Overkill improves physical ranged-weapon damage. Final split is Battle Smith 9 / High Roller 11 with INT 20.",
+      "counts": {
+        "Artificer": 9,
+        "Gunslinger": 11
+      },
+      "milestone": "Overkill"
     }
   ],
   "feats": [
@@ -168,7 +252,7 @@
       "result": "INT 20 for Battle Ready firearm attacks, spells and Flash of Genius."
     },
     {
-      "level": 14,
+      "level": 12,
       "choice": "Alert; +1 CON",
       "result": "CON 17; proficiency bonus to initiative. Quick Draw already supplies substantial initiative, so Alert is useful but less urgent."
     },
@@ -290,7 +374,7 @@
   ],
   "notes": [
     "High Roller is the original choice. Storm Sharpshooter and Arcane Engineer show how Spellshot fits a cantrip into the attack sequence.",
-    "Level order: Artificer 1–5 → Gunslinger 1–6 → Artificer 6–9 → Gunslinger 7–11. Battle Ready starts at character level 3, Extra Attack at 5, High Roller at 8 and Arcane Jolt at 15.",
+    "Battle Ready comes at 3, Extra Attack at 5 and High Roller at 8. Take Gunslinger 4 for the feat. Return to Artificer for Flash of Genius at 11 and Arcane Jolt at 13, then stay with Gunslinger.",
     "The mod checks Intelligence against Strength and Dexterity. With a firearm equipped, inspect the ability modifier on an ordinary attack in the combat log. Treat the displayed roll as the verdict for this weapon and mod combination.",
     "Keep DEX 14. Heavy Ranged weapon penalties can still impose disadvantage below DEX 13 even when the attack ability is Intelligence.",
     "Battle Smith 5 and Gunslinger 5 Extra Attack do not stack. The normal action remains two attacks.",
@@ -300,7 +384,7 @@
     "The wearer's Arcane Jolt has not been verified to trigger Graviton Pulse. The defender's ordinary force damage belongs to the defender and is not assumed to trigger the owner's boots.",
     "Liar's Dice explicitly excludes Finger Guns. Its success adds one normal ranged-weapon damage packet rather than automatically doubling every rider or both attacks.",
     "Quick Draw's current source supplies +5 initiative despite its tooltip describing advantage. Alert is a later preference; Sharpshooter is an optional alternative only with a deliberate feat and ability-score rebalance.",
-    "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
+    "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
     "Armor of Resistance requires Artificer 10 and grants physical resistance in this mod. This Artificer-9 split cannot use it as a force-resistance solution.",
     "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
     "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
@@ -526,13 +610,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Gunslinger 1",
           "split": "Artificer 3 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 1
@@ -546,7 +631,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 2
-          }
+          },
+          "milestone": "Critical Shot"
         },
         {
           "level": 6,
@@ -556,13 +642,14 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Finger Guns"
         },
         {
           "level": 7,
           "take": "Gunslinger 4",
           "split": "Artificer 3 / Gunslinger 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 4
@@ -576,7 +663,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
@@ -586,7 +674,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Spellshot"
         },
         {
           "level": 10,
@@ -614,18 +703,19 @@
           "level": 12,
           "take": "Monster Hunter 3",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -636,78 +726,82 @@
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
-          "take": "Gunslinger 7",
-          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 5",
-          "gain": "Evasion.",
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. With Critical Shot, expect 18+ on ranged weapon attacks before equipment. Check actual rolls in your installed version.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 7,
-            "Monster Hunter": 5
-          }
+            "Gunslinger": 6,
+            "Monster Hunter": 6
+          },
+          "milestone": "18+ ranged crits"
         },
         {
           "level": 16,
-          "take": "Gunslinger 8",
-          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 5",
-          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 6",
+          "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 8,
-            "Monster Hunter": 5
+            "Gunslinger": 7,
+            "Monster Hunter": 6
           }
         },
         {
           "level": 17,
-          "take": "Gunslinger 9",
-          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 5",
-          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 6",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 9,
-            "Monster Hunter": 5
+            "Gunslinger": 8,
+            "Monster Hunter": 6
           }
         },
         {
           "level": 18,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 6",
+          "gain": "Improved Critical Shot lowers the ranged weapon threshold again. With Monster Hunter 6 the model now reaches 17+ before gear. Overkill adds damage later, without changing that threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 6
+          },
+          "milestone": "17+ ranged crits"
+        },
+        {
+          "level": 19,
           "take": "Gunslinger 10",
-          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 6",
           "gain": "Risk dice increase to d10. Counter-Mage: ranged concentration disruption, critical Antimagic Shot, and Inured to Magic save reaction. 5d10 Risk.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 10,
-            "Monster Hunter": 5
-          }
-        },
-        {
-          "level": 19,
-          "take": "Gunslinger 11",
-          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 5",
-          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
-          "counts": {
-            "Artificer": 3,
-            "Gunslinger": 11,
-            "Monster Hunter": 5
+            "Monster Hunter": 6
           }
         },
         {
           "level": 20,
-          "take": "Monster Hunter 6",
+          "take": "Gunslinger 11",
           "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 11,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Overkill"
         }
       ],
       "feats": [
@@ -722,7 +816,7 @@
           "result": "INT 20. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 16,
+          "level": 17,
           "choice": "Ability Improvement · +2 CON",
           "result": "CON 18. Direct ability investment; no additional feat passive."
         }
@@ -879,11 +973,7 @@
         "ASI-INT2",
         "ASI-CON2"
       ],
-      "featLevelExtras": {
-        "7": "Continue Gunslinger progression; review available class choices.",
-        "13": "Continue Monster Hunter progression; review available class choices.",
-        "16": "Continue Gunslinger progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "Spellslinger",
@@ -901,7 +991,9 @@
       "tags": [
         "Ranged striker",
         "Spellshot"
-      ]
+      ],
+      "revisedFrom": 15,
+      "routeNote": "A second attack makes Spellshot possible. Follow it with mutations and Expert Strike, then lower the threshold on both gun and spell rolls before taking Evasion."
     },
     {
       "id": "gnome-mh-hr",
@@ -1068,13 +1160,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Gunslinger 1",
           "split": "Artificer 3 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 1
@@ -1088,7 +1181,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 2
-          }
+          },
+          "milestone": "Critical Shot"
         },
         {
           "level": 6,
@@ -1098,13 +1192,14 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Liar’s Dice"
         },
         {
           "level": 7,
           "take": "Gunslinger 4",
           "split": "Artificer 3 / Gunslinger 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 4
@@ -1118,17 +1213,19 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
           "take": "Gunslinger 6",
           "split": "Artificer 3 / Gunslinger 6",
-          "gain": "Risk pool grows to 5d8. Risky Business: choose disadvantage on a qualifying successful ranged attack to restore one Risk die once per turn.",
+          "gain": "Risk grows to 5d8. Risky Business can recover one spent die per turn at the cost of disadvantage. Save it for a low-stakes shot when missing is acceptable.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Risky Business"
         },
         {
           "level": 10,
@@ -1156,18 +1253,19 @@
           "level": 12,
           "take": "Monster Hunter 3",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -1178,78 +1276,82 @@
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
-          "take": "Gunslinger 7",
-          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 5",
-          "gain": "Evasion.",
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. With Critical Shot, expect 18+ on ranged weapon attacks before equipment. Check actual rolls in your installed version.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 7,
-            "Monster Hunter": 5
-          }
+            "Gunslinger": 6,
+            "Monster Hunter": 6
+          },
+          "milestone": "18+ ranged crits"
         },
         {
           "level": 16,
-          "take": "Gunslinger 8",
-          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 5",
-          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 6",
+          "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 8,
-            "Monster Hunter": 5
+            "Gunslinger": 7,
+            "Monster Hunter": 6
           }
         },
         {
           "level": 17,
-          "take": "Gunslinger 9",
-          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 5",
-          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 6",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
-            "Gunslinger": 9,
-            "Monster Hunter": 5
+            "Gunslinger": 8,
+            "Monster Hunter": 6
           }
         },
         {
           "level": 18,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 6",
+          "gain": "Improved Critical Shot lowers the ranged weapon threshold again. With Monster Hunter 6 the model now reaches 17+ before gear. Overkill adds damage later, without changing that threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 6
+          },
+          "milestone": "17+ ranged crits"
+        },
+        {
+          "level": 19,
           "take": "Gunslinger 10",
-          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 6",
           "gain": "Risk dice increase to d10. Risk Taker: free d6 Maverick Spirit and Skin of Your Teeth options; 5d10 Risk.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 10,
-            "Monster Hunter": 5
-          }
-        },
-        {
-          "level": 19,
-          "take": "Gunslinger 11",
-          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 5",
-          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
-          "counts": {
-            "Artificer": 3,
-            "Gunslinger": 11,
-            "Monster Hunter": 5
+            "Monster Hunter": 6
           }
         },
         {
           "level": 20,
-          "take": "Monster Hunter 6",
+          "take": "Gunslinger 11",
           "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 11,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Overkill"
         }
       ],
       "feats": [
@@ -1264,7 +1366,7 @@
           "result": "INT 20. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 16,
+          "level": 17,
           "choice": "Ability Improvement · +2 CON",
           "result": "CON 18. Direct ability investment; no additional feat passive."
         }
@@ -1420,11 +1522,7 @@
         "ASI-INT2",
         "ASI-CON2"
       ],
-      "featLevelExtras": {
-        "7": "Continue Gunslinger progression; review available class choices.",
-        "13": "Continue Monster Hunter progression; review available class choices.",
-        "16": "Continue Gunslinger progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "High Roller",
@@ -1437,7 +1535,9 @@
       "tags": [
         "Ranged striker",
         "Critical hits"
-      ]
+      ],
+      "revisedFrom": 15,
+      "routeNote": "Get Liar’s Dice and a way to recover Risk, then take Hunter 5 and 6 back to back. The extra crit chance helps every later gun turn. Evasion and the third feat come one level later."
     },
     {
       "id": "gnome-mh-wh",
@@ -1605,13 +1705,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Gunslinger 1",
           "split": "Artificer 3 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 1
@@ -1625,7 +1726,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 2
-          }
+          },
+          "milestone": "Critical Shot"
         },
         {
           "level": 6,
@@ -1635,13 +1737,14 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Lay Down the Law"
         },
         {
           "level": 7,
           "take": "Gunslinger 4",
           "split": "Artificer 3 / Gunslinger 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 4
@@ -1655,7 +1758,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
@@ -1665,7 +1769,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Reach for the Skies"
         },
         {
           "level": 10,
@@ -1693,18 +1798,19 @@
           "level": 12,
           "take": "Monster Hunter 3",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -1715,29 +1821,31 @@
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
           "take": "Monster Hunter 6",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. With Critical Shot, expect 18+ on ranged weapon attacks before equipment. Check actual rolls in your installed version.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "18+ ranged crits"
         },
         {
           "level": 16,
           "take": "Gunslinger 7",
           "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 6",
-          "gain": "Evasion.",
+          "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 7,
@@ -1748,7 +1856,7 @@
           "level": 17,
           "take": "Gunslinger 8",
           "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 8,
@@ -1759,12 +1867,13 @@
           "level": 18,
           "take": "Gunslinger 9",
           "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 6",
-          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "gain": "Improved Critical Shot lowers the ranged weapon threshold again. With Monster Hunter 6 the model now reaches 17+ before gear. Overkill adds damage later, without changing that threshold.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 9,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "17+ ranged crits"
         },
         {
           "level": 19,
@@ -1786,7 +1895,8 @@
             "Artificer": 3,
             "Gunslinger": 11,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Overkill"
         }
       ],
       "feats": [
@@ -1957,11 +2067,7 @@
         "ASI-INT2",
         "ASI-CON2"
       ],
-      "featLevelExtras": {
-        "7": "Continue Gunslinger progression; review available class choices.",
-        "13": "Continue Monster Hunter progression; review available class choices.",
-        "17": "Continue Gunslinger progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "White Hat",
@@ -1974,7 +2080,8 @@
       "tags": [
         "Ranged control",
         "Reaction shots"
-      ]
+      ],
+      "routeNote": "Take White Hat through its crit payoff before investing in Hunter. Keep a reaction free for return fire, then lower the threshold at Hunter 6 before finishing Gunslinger."
     },
     {
       "id": "gnome-mh-wh-occ",
@@ -2143,13 +2250,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Gunslinger 1",
           "split": "Artificer 3 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 1
@@ -2173,13 +2281,14 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Lay Down the Law"
         },
         {
           "level": 7,
           "take": "Gunslinger 4",
           "split": "Artificer 3 / Gunslinger 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 4
@@ -2193,7 +2302,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
@@ -2203,7 +2313,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Reach for the Skies"
         },
         {
           "level": 10,
@@ -2236,13 +2347,14 @@
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -2253,23 +2365,25 @@
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
           "take": "Monster Hunter 6",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. With Critical Shot, expect 18+ on ranged weapon attacks before equipment. Check actual rolls in your installed version.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "18+ ranged crits"
         },
         {
           "level": 16,
@@ -2280,13 +2394,14 @@
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "Mage Hunter"
         },
         {
           "level": 17,
           "take": "Gunslinger 7",
           "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 7",
-          "gain": "Evasion.",
+          "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 7,
@@ -2297,7 +2412,7 @@
           "level": 18,
           "take": "Gunslinger 8",
           "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 7",
-          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 8,
@@ -2308,12 +2423,13 @@
           "level": 19,
           "take": "Gunslinger 9",
           "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 7",
-          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "gain": "Improved Critical Shot lowers the ranged weapon threshold again. With Monster Hunter 6 the model now reaches 17+ before gear. Overkill adds damage later, without changing that threshold.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 9,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "17+ ranged crits"
         },
         {
           "level": 20,
@@ -2324,7 +2440,8 @@
             "Artificer": 3,
             "Gunslinger": 10,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "Long Arm of the Law"
         }
       ],
       "feats": [
@@ -2495,11 +2612,7 @@
         "ASI-INT2",
         "ASI-CON2"
       ],
-      "featLevelExtras": {
-        "7": "Continue Gunslinger progression; review available class choices.",
-        "13": "Continue Monster Hunter progression; review available class choices.",
-        "18": "Continue Gunslinger progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "White Hat",
@@ -2515,7 +2628,8 @@
       ],
       "aliases": [
         "Witch Hunter"
-      ]
+      ],
+      "routeNote": "Start with White Hat’s reaction shot and crit payoff. Take Mage Hunter immediately after the crit reduction. Choose between disrupting a spell and returning fire each round."
     },
     {
       "id": "gnome-mh-engineer",
@@ -2698,13 +2812,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Artificer 4",
           "split": "Artificer 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Artificer progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 4
           }
@@ -2716,13 +2831,14 @@
           "gain": "Extra Attack, Branding Smite and Warding Bond. Extra Attack does not stack with Gunslinger.",
           "counts": {
             "Artificer": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
           "take": "Gunslinger 1",
           "split": "Artificer 5 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 1
@@ -2746,13 +2862,14 @@
           "counts": {
             "Artificer": 5,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Finger Guns"
         },
         {
           "level": 9,
           "take": "Gunslinger 4",
           "split": "Artificer 5 / Gunslinger 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 4
@@ -2762,7 +2879,7 @@
           "level": 10,
           "take": "Gunslinger 5",
           "split": "Artificer 5 / Gunslinger 5",
-          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "gain": "Gut Shot hinders enemies on critical hits. Extra Attack duplicates Battle Smith 5. Take Spellshot next to change what the second attack can do.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 5
@@ -2776,7 +2893,8 @@
           "counts": {
             "Artificer": 5,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Spellshot"
         },
         {
           "level": 12,
@@ -2804,18 +2922,19 @@
           "level": 14,
           "take": "Monster Hunter 3",
           "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 15,
           "take": "Monster Hunter 4",
           "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 6,
@@ -2826,12 +2945,13 @@
           "level": 16,
           "take": "Monster Hunter 5",
           "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 5,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 17,
@@ -2853,13 +2973,14 @@
             "Artificer": 7,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Flash of Genius"
         },
         {
           "level": 19,
           "take": "Artificer 8",
           "split": "Artificer 8 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Artificer progression; review available class choices.",
+          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat.",
           "counts": {
             "Artificer": 8,
             "Gunslinger": 6,
@@ -2875,7 +2996,8 @@
             "Artificer": 9,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Arcane Jolt"
         }
       ],
       "feats": [
@@ -3050,12 +3172,7 @@
         "PIERCE-DEX",
         "SHARP-DEX"
       ],
-      "featLevelExtras": {
-        "4": "Continue Artificer progression; review available class choices.",
-        "9": "Continue Gunslinger progression; review available class choices.",
-        "15": "Continue Monster Hunter progression; review available class choices.",
-        "19": "Continue Artificer progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "Spellslinger",
@@ -3073,7 +3190,8 @@
       "tags": [
         "Ranged support",
         "Spellshot"
-      ]
+      ],
+      "routeNote": "Battle Smith 5 gets you two attacks at 5. Add Spellslinger next for a repeatable cantrip turn, then rush Expert Strike. The cost of both attack upgrades is a late Arcane Jolt."
     },
     {
       "id": "gnome-mh-spellsave",
@@ -3248,13 +3366,14 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
           "take": "Gunslinger 1",
           "split": "Artificer 3 / Gunslinger 1",
-          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 1
@@ -3278,13 +3397,14 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 3
-          }
+          },
+          "milestone": "Finger Guns"
         },
         {
           "level": 7,
           "take": "Gunslinger 4",
           "split": "Artificer 3 / Gunslinger 4",
-          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 4
@@ -3298,7 +3418,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
@@ -3308,7 +3429,8 @@
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6
-          }
+          },
+          "milestone": "Spellshot"
         },
         {
           "level": 10,
@@ -3341,13 +3463,14 @@
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 13,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -3358,23 +3481,25 @@
           "level": 14,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 15,
           "take": "Monster Hunter 6",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. With Critical Shot, expect 18+ on ranged weapon attacks before equipment. Check actual rolls in your installed version.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "18+ ranged crits"
         },
         {
           "level": 16,
@@ -3385,13 +3510,14 @@
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "Mage Hunter"
         },
         {
           "level": 17,
           "take": "Monster Hunter 8",
           "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 8",
-          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 6,
@@ -3407,24 +3533,26 @@
             "Artificer": 3,
             "Gunslinger": 6,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         },
         {
           "level": 19,
           "take": "Gunslinger 7",
           "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 9",
-          "gain": "Evasion.",
+          "gain": "Evasion improves Dexterity saves against area damage. A successful save can leave you unhurt. Use this to hold a firing lane under pressure.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 7,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Evasion"
         },
         {
           "level": 20,
           "take": "Gunslinger 8",
           "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 9",
-          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Gunslinger progression; review available class choices.",
+          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat.",
           "counts": {
             "Artificer": 3,
             "Gunslinger": 8,
@@ -3604,12 +3732,7 @@
         "PIERCE-DEX",
         "SHARP-DEX"
       ],
-      "featLevelExtras": {
-        "7": "Continue Gunslinger progression; review available class choices.",
-        "13": "Continue Monster Hunter progression; review available class choices.",
-        "17": "Continue Monster Hunter progression; review available class choices.",
-        "20": "Continue Gunslinger progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
       "hunterMetrics": true,
       "gsSubclass": "Spellslinger",
@@ -3627,7 +3750,8 @@
       "tags": [
         "Ranged striker",
         "Spell saves"
-      ]
+      ],
+      "routeNote": "Build the firearm and cantrip turn first. Stay in Occultist after Expert Strike for crits, spell defense and INT to saves. Evasion waits until those defenses are in place."
     },
     {
       "id": "gnome-abjurer",
@@ -3637,7 +3761,7 @@
       "build": "Artillerist Artificer 9 / Abjuration Wizard 11",
       "role": "Protect the party with a finite Arcane Ward and control spells while retaining the Artillerist cannon and the tested Finger Guns option.",
       "accent": "var(--character-gnome)",
-      "summary": "Artificer 5 establishes the cannon and second-level spells; Wizard 3 then brings Arcane Ward online at character level 8. Return to Artificer 9 for stronger artillery at level 12, then finish Wizard 11 for earned sixth-level spells. The ward spends a finite reserve through prompts; it is not vanilla's per-hit ward intensity.",
+      "summary": "Use the cannon and second-level Artificer spells by 5. Add Arcane Ward at 8, then protect the group with Projected Ward from 11. The ward spends a finite reserve when you accept a prompt.",
       "stats": {
         "start": [
           8,
@@ -3670,121 +3794,204 @@
           "level": 1,
           "take": "Artificer 1",
           "split": "Artificer 1",
-          "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep Finger Guns available for the tested boots interaction."
+          "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep Finger Guns available for the tested boots interaction.",
+          "counts": {
+            "Artificer": 1
+          }
         },
         {
           "level": 2,
           "take": "Artificer 2",
           "split": "Artificer 2",
-          "gain": "Replicate Magic Item and first-level Artificer spells. Wand of the War Mage is a useful caster replication."
+          "gain": "Replicate Magic Item and first-level Artificer spells. Wand of the War Mage is a useful caster replication.",
+          "counts": {
+            "Artificer": 2
+          }
         },
         {
           "level": 3,
           "take": "Artificer 3",
-          "split": "Artillerist 3",
-          "gain": "Choose Artillerist. Gain the force cannon, Flamethrower and Protector options, plus Shield and Thunderwave."
+          "split": "Artificer 3",
+          "gain": "Choose Artillerist. Gain the force cannon, Flamethrower and Protector options, plus Shield and Thunderwave.",
+          "counts": {
+            "Artificer": 3
+          },
+          "milestone": "Eldritch Cannon"
         },
         {
           "level": 4,
           "take": "Artificer 4",
-          "split": "Artillerist 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Artificer already grants Constitution save proficiency. Choose Careful Spell and Distant Spell."
+          "split": "Artificer 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Artificer already grants Constitution save proficiency. Choose Careful Spell and Distant Spell.",
+          "counts": {
+            "Artificer": 4
+          }
         },
         {
           "level": 5,
           "take": "Artificer 5",
-          "split": "Artillerist 5",
-          "gain": "Arcane Firearm and second-level Artificer spells, including the subclass's Scorching Ray and Shatter."
+          "split": "Artificer 5",
+          "gain": "Arcane Firearm and second-level Artificer spells, including the subclass's Scorching Ray and Shatter.",
+          "counts": {
+            "Artificer": 5
+          },
+          "milestone": "Arcane Firearm"
         },
         {
           "level": 6,
           "take": "Wizard 1",
-          "split": "Artillerist 5 / Wizard 1",
-          "gain": "Wizard spellbook and Arcane Recovery. Add Magic Missile and useful first-level Wizard spells."
+          "split": "Artificer 5 / Wizard 1",
+          "gain": "Wizard spellbook and Arcane Recovery. Add Magic Missile and useful first-level Wizard spells.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 1
+          }
         },
         {
           "level": 7,
           "take": "Wizard 2",
-          "split": "Artillerist 5 / Wizard 2",
-          "gain": "Ritual Adept and Scholar. Choose a useful ritual and an expertise option."
+          "split": "Artificer 5 / Wizard 2",
+          "gain": "Ritual Adept and Scholar. Choose a useful ritual and an expertise option.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 2
+          }
         },
         {
           "level": 8,
           "take": "Wizard 3",
-          "split": "Artillerist 5 / Abjurer 3",
-          "gain": "Choose Abjurer. Arcane Ward arrives with a maximum of 10 points at Wizard 3 and Intelligence 18; second-level Wizard spells also become available."
+          "split": "Artificer 5 / Wizard 3",
+          "gain": "Choose Abjuration. Use Shield to protect yourself and build Arcane Ward. Add a second-level option such as Mirror Image.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 3
+          },
+          "milestone": "Arcane Ward"
         },
         {
           "level": 9,
-          "take": "Artificer 6",
-          "split": "Artillerist 6 / Abjurer 3",
-          "gain": "Artificer 6: three replications and stronger replication choices."
+          "take": "Wizard 4",
+          "split": "Artificer 5 / Wizard 4",
+          "gain": "Ability improvement: +2 INT. INT 20; stronger spell attacks, spell save DC, Flash of Genius and ward capacity.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 4
+          }
         },
         {
           "level": 10,
-          "take": "Artificer 7",
-          "split": "Artillerist 7 / Abjurer 3",
-          "gain": "Flash of Genius: use Intelligence to help an important failed saving throw."
+          "take": "Wizard 5",
+          "split": "Artificer 5 / Wizard 5",
+          "gain": "Wizard 5: third-level Wizard spells, including Counterspell and broader control.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 5
+          },
+          "milestone": "Counterspell"
         },
         {
           "level": 11,
-          "take": "Artificer 8",
-          "split": "Artillerist 8 / Abjurer 3",
-          "gain": "+2 Intelligence to 20. The ward's maximum increases with the improved Intelligence modifier."
+          "take": "Wizard 6",
+          "split": "Artificer 5 / Wizard 6",
+          "gain": "Wizard 6: Projected Ward can protect an ally within 9 m, spending ward points and the reaction.",
+          "counts": {
+            "Artificer": 5,
+            "Wizard": 6
+          },
+          "milestone": "Projected Ward"
         },
         {
           "level": 12,
-          "take": "Artificer 9",
-          "split": "Artillerist 9 / Abjurer 3",
-          "gain": "Artillerist 9: cannon damage and Protector improve by 1d8; gain third-level Artificer spells and Explosive Cannon."
+          "take": "Artificer 6",
+          "split": "Artificer 6 / Wizard 6",
+          "gain": "Artificer 6: three replications and stronger replication choices.",
+          "counts": {
+            "Artificer": 6,
+            "Wizard": 6
+          }
         },
         {
           "level": 13,
-          "take": "Wizard 4",
-          "split": "Artillerist 9 / Abjurer 4",
-          "gain": "Wizard 4: Alert; +1 Constitution to 17. Continue enlarging the ward reserve."
+          "take": "Artificer 7",
+          "split": "Artificer 7 / Wizard 6",
+          "gain": "Flash of Genius: use Intelligence to help an important failed saving throw.",
+          "counts": {
+            "Artificer": 7,
+            "Wizard": 6
+          },
+          "milestone": "Flash of Genius"
         },
         {
           "level": 14,
-          "take": "Wizard 5",
-          "split": "Artillerist 9 / Abjurer 5",
-          "gain": "Wizard 5: third-level Wizard spells, including Counterspell and broader control."
+          "take": "Artificer 8",
+          "split": "Artificer 8 / Wizard 6",
+          "gain": "Alert · +1 CON. CON 17; add proficiency bonus to initiative.",
+          "counts": {
+            "Artificer": 8,
+            "Wizard": 6
+          }
         },
         {
           "level": 15,
-          "take": "Wizard 6",
-          "split": "Artillerist 9 / Abjurer 6",
-          "gain": "Wizard 6: Projected Ward can protect an ally within 9 m, spending ward points and the reaction."
+          "take": "Artificer 9",
+          "split": "Artificer 9 / Wizard 6",
+          "gain": "Artillerist 9: cannon damage and Protector improve by 1d8; gain third-level Artificer spells and Explosive Cannon.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 6
+          },
+          "milestone": "Explosive Cannon"
         },
         {
           "level": 16,
           "take": "Wizard 7",
-          "split": "Artillerist 9 / Abjurer 7",
-          "gain": "Wizard 7: fourth-level Wizard spells and another Ritual Adept choice."
+          "split": "Artificer 9 / Wizard 7",
+          "gain": "Wizard 7: fourth-level Wizard spells and another Ritual Adept choice.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 7
+          }
         },
         {
           "level": 17,
           "take": "Wizard 8",
-          "split": "Artillerist 9 / Abjurer 8",
-          "gain": "Wizard 8: Tough; +1 Constitution to 18."
+          "split": "Artificer 9 / Wizard 8",
+          "gain": "Tough · +1 CON. CON 18; +2 maximum HP per character level, reaching +40 at level 20.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 8
+          }
         },
         {
           "level": 18,
           "take": "Wizard 9",
-          "split": "Artillerist 9 / Abjurer 9",
-          "gain": "Wizard 9: fifth-level Wizard spells, including Hold Monster and other strong control options."
+          "split": "Artificer 9 / Wizard 9",
+          "gain": "Wizard 9: fifth-level Wizard spells, including Hold Monster and other strong control options.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 9
+          }
         },
         {
           "level": 19,
           "take": "Wizard 10",
-          "split": "Artillerist 9 / Abjurer 10",
-          "gain": "Wizard 10: Spell Breaker grants protection against spells, always-prepared Counterspell and Dispel Magic, and a bonus-action Dispel Magic option."
+          "split": "Artificer 9 / Wizard 10",
+          "gain": "Wizard 10: Spell Breaker grants protection against spells, always-prepared Counterspell and Dispel Magic, and a bonus-action Dispel Magic option.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 10
+          }
         },
         {
           "level": 20,
           "take": "Wizard 11",
-          "split": "Artillerist 9 / Abjurer 11",
-          "gain": "Wizard 11: sixth-level Wizard spells. Final split is Artillerist 9 / Abjurer 11; the ward maximum is 27 points at Intelligence 20."
+          "split": "Artificer 9 / Wizard 11",
+          "gain": "Wizard 11: sixth-level Wizard spells. Final split is Artillerist 9 / Abjurer 11; the ward maximum is 27 points at Intelligence 20.",
+          "counts": {
+            "Artificer": 9,
+            "Wizard": 11
+          },
+          "milestone": "Sixth-level spells"
         }
       ],
       "feats": [
@@ -3794,12 +4001,12 @@
           "result": "INT 18. Artificer already grants Constitution save proficiency. Choose Careful Spell and Distant Spell."
         },
         {
-          "level": 11,
+          "level": 9,
           "choice": "Ability improvement: +2 INT",
           "result": "INT 20; stronger spell attacks, spell save DC, Flash of Genius and ward capacity."
         },
         {
-          "level": 13,
+          "level": 14,
           "choice": "Alert; +1 CON",
           "result": "CON 17; add proficiency bonus to initiative."
         },
@@ -3866,7 +4073,7 @@
         },
         {
           "title": "Wizard 5–7",
-          "text": "Counterspell, Hypnotic Pattern, Slow and fourth-level control or area damage offer useful action choices. Projected Ward becomes available at character level 15 on this route."
+          "text": "Counterspell, Hypnotic Pattern, Slow and fourth-level control or area damage offer useful action choices. Projected Ward becomes available at character level 11 on this route."
         },
         {
           "title": "Wizard 9–11",
@@ -3902,13 +4109,13 @@
       "notes": [
         "This Wizard 11 comparison trades War Caster for Careful Spell. The High Roller and Spellslinger gun builds keep their original feats.",
         "This branch and the three Gunslinger comparisons remain under consideration. High Roller is the active choice.",
-        "Level order: Artificer 1–5 → Wizard 1–3 → Artificer 6–9 → Wizard 4–11. Ward arrives at character level 8; stronger artillery at level 12; Projected Ward at level 15.",
+        "Take Artificer 5, Wizard 6, four more Artificer levels and the last five Wizard levels. The stronger cannon comes at 15. If incoming damage is manageable, swap the middle stretch to take Artificer 6–9 right after Wizard 3 for the cannon at 12 and Projected Ward at 15.",
         "Arcane Ward has a finite maximum of 2 × Wizard level + Intelligence modifier: 27 at Wizard 11 and INT 20. The implemented prompts spend this reserve; do not use vanilla ward-intensity calculations.",
         "Self-ward prompts do not spend a reaction point, but require the character to be able to react. Projected Ward explicitly spends a reaction and has a 9 m range.",
         "Spell Breaker grants resistance to damage from spells. This is not assumed to satisfy the boots' check for general force resistance.",
         "Protector grants temporary HP as a separate layer from the ward. A second temporary-HP source does not add another full pool on top.",
         "Arcane Firearm's extra d8 is not automatically budgeted onto Finger Guns or the cannon because their implementation flags differ from ordinary spells.",
-        "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
+        "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
         "Wizard 11 grants access to sixth-level Wizard spells; spell-slot availability alone is not treated as permission to learn higher-level spells. Total-level and multiclass-slot behavior still depends on the installed level-unlock setup.",
         "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
         "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
@@ -4074,7 +4281,9 @@
       "tags": [
         "Support",
         "Arcane Ward"
-      ]
+      ],
+      "revisedFrom": 9,
+      "routeNote": "Use the cannon for your bonus action. Get Counterspell and Projected Ward before upgrading the cannon so you can protect allies throughout the middle game. Explosive Cannon moves to 15."
     }
   ],
   "featPlans": [
@@ -4259,5 +4468,7 @@
   "tags": [
     "Ranged support",
     "Steel Defender"
-  ]
+  ],
+  "revisedFrom": 10,
+  "routeNote": "Get the defender and two shots first. Pick up Liar’s Dice and the second feat, then return for Flash of Genius and Arcane Jolt. Gunslinger 5 duplicates Extra Attack, so leave it until after Jolt."
 }

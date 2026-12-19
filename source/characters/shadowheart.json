@@ -6,7 +6,7 @@
   "subtitle": "Primary healer · lightning and thunder damage",
   "role": "Carry Holy Fervor and choose between storm damage, control and emergency healing each turn.",
   "accent": "var(--character-shadowheart)",
-  "summary": "Keep Tempest through 12. The flail rewards one well-timed heal, leaving room for damage on most turns. The selector compares two Wisdom-based ways to spend levels 13–20 if you decide to branch out.",
+  "summary": "Choose the straight Tempest path to keep Thunderbolt Strike at 6 and Heal at 11. The Sea and Stars routes branch after Call Lightning at 5. Each returns to Cleric 12 by the end.",
   "stats": {
     "start": [
       10,
@@ -56,73 +56,114 @@
       "level": 1,
       "take": "Cleric 1",
       "split": "Cleric 1",
-      "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield."
+      "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield.",
+      "counts": {
+        "Cleric": 1
+      }
     },
     {
       "level": 2,
       "take": "Cleric 2",
       "split": "Cleric 2",
-      "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest."
+      "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest.",
+      "counts": {
+        "Cleric": 2
+      }
     },
     {
       "level": 3,
       "take": "Cleric 3",
-      "split": "Tempest 3",
-      "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells."
+      "split": "Cleric 3",
+      "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells.",
+      "counts": {
+        "Cleric": 3
+      },
+      "milestone": "Tempest"
     },
     {
       "level": 4,
       "take": "Cleric 4",
-      "split": "Tempest 4",
-      "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell."
+      "split": "Cleric 4",
+      "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell.",
+      "counts": {
+        "Cleric": 4
+      }
     },
     {
       "level": 5,
       "take": "Cleric 5",
-      "split": "Tempest 5",
-      "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter."
+      "split": "Cleric 5",
+      "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter.",
+      "counts": {
+        "Cleric": 5
+      },
+      "milestone": "Call Lightning"
     },
     {
       "level": 6,
       "take": "Cleric 6",
-      "split": "Tempest 6",
-      "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use."
+      "split": "Cleric 6",
+      "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use.",
+      "counts": {
+        "Cleric": 6
+      },
+      "milestone": "Thunderbolt Strike"
     },
     {
       "level": 7,
       "take": "Cleric 7",
-      "split": "Tempest 7",
-      "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward."
+      "split": "Cleric 7",
+      "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward.",
+      "counts": {
+        "Cleric": 7
+      }
     },
     {
       "level": 8,
       "take": "Cleric 8",
-      "split": "Tempest 8",
-      "gain": "Raise WIS to 20. Your damaging spells, healing and spell save DC benefit."
+      "split": "Cleric 8",
+      "gain": "Raise WIS to 20. Your damaging spells, healing and spell save DC benefit.",
+      "counts": {
+        "Cleric": 8
+      }
     },
     {
       "level": 9,
       "take": "Cleric 9",
-      "split": "Tempest 9",
-      "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration."
+      "split": "Cleric 9",
+      "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration.",
+      "counts": {
+        "Cleric": 9
+      },
+      "milestone": "Destructive Wave"
     },
     {
       "level": 10,
       "take": "Cleric 10",
-      "split": "Tempest 10",
-      "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it."
+      "split": "Cleric 10",
+      "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it.",
+      "counts": {
+        "Cleric": 10
+      }
     },
     {
       "level": 11,
       "take": "Cleric 11",
-      "split": "Tempest 11",
-      "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter."
+      "split": "Cleric 11",
+      "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter.",
+      "counts": {
+        "Cleric": 11
+      },
+      "milestone": "Heal"
     },
     {
       "level": 12,
       "take": "Cleric 12",
-      "split": "Tempest 12",
-      "gain": "Take Resilient • Constitution to reach 16 CON and gain proficiency in Constitution saves, including concentration checks."
+      "split": "Cleric 12",
+      "gain": "Take Resilient • Constitution to reach 16 CON and gain proficiency in Constitution saves, including concentration checks.",
+      "counts": {
+        "Cleric": 12
+      }
     }
   ],
   "feats": [
@@ -176,7 +217,7 @@
     },
     {
       "title": "When the gnome needs Force resistance",
-      "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
+      "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
     },
     {
       "title": "Bright Blade · melee support",
@@ -209,18 +250,18 @@
   "alternatives": [
     {
       "title": "Want more burst? Choose Sea",
-      "text": "At character 17, Circle of the Sea gives Wisdom-based Lightning Bolt. It can benefit from Wet and Destructive Wrath without replacing your existing concentration spell."
+      "text": "At character 10, Circle of the Sea gives Wisdom-based Lightning Bolt. It can benefit from Wet and Destructive Wrath without replacing your existing concentration spell."
     },
     {
       "title": "Want more reliable healing? Choose Stars",
-      "text": "At 15, choose Chalice to follow up slot-based heals or Dragon to protect concentration. This option fits the shared healer slot especially well."
+      "text": "At 8, choose Chalice to follow up slot-based heals or Dragon to protect concentration. This option fits the shared healer slot especially well."
     },
     {
       "title": "Want more Careful casts? Consider Storm Sorcery",
       "text": "Sorcerer 2 grants a native Metamagic pool and Font of Magic. A later Storm Sorcery split favors mobility and additional uses. Keep offensive spells on the Cleric side because Sorcerer spells use CHA. Check the ability used on granted recast actions in the combat log."
     }
   ],
-  "pickerHelp": "Keep the current Cleric plan through level 12. Compare Sea or Stars to see two complete paths through 20.",
+  "pickerHelp": "The two level 20 plans branch after Cleric 5. Already at Cleric 12? Take your circle’s Druid levels in order from 13 to 20. The subclass then arrives at 15.",
   "variants": [
     {
       "id": "shadowheart-sea",
@@ -230,7 +271,7 @@
       "subtitle": "Storm damage and forced movement",
       "role": "Carry Holy Fervor and choose between storm damage, control and emergency healing each turn.",
       "accent": "var(--character-shadowheart)",
-      "summary": "Stay Cleric through 12. Take Sea to gain a Wisdom-based Lightning Bolt without sacrificing Heal. Wrath of the Sea adds a bonus-action cold attack for turns when nobody needs Healing Word.",
+      "summary": "Use Wrath of the Sea for bonus-action Cold damage at level 8. Add Lightning Bolt at 10, pick up Thunderbolt Strike at 11, then return to Cleric spells through Heal at 16.",
       "stats": {
         "start": [
           10,
@@ -281,121 +322,205 @@
           "level": 1,
           "take": "Cleric 1",
           "split": "Cleric 1",
-          "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield."
+          "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield.",
+          "counts": {
+            "Cleric": 1
+          }
         },
         {
           "level": 2,
           "take": "Cleric 2",
           "split": "Cleric 2",
-          "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest."
+          "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest.",
+          "counts": {
+            "Cleric": 2
+          }
         },
         {
           "level": 3,
           "take": "Cleric 3",
-          "split": "Tempest 3",
-          "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells."
+          "split": "Cleric 3",
+          "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells.",
+          "counts": {
+            "Cleric": 3
+          },
+          "milestone": "Tempest"
         },
         {
           "level": 4,
           "take": "Cleric 4",
-          "split": "Tempest 4",
-          "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell."
+          "split": "Cleric 4",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell.",
+          "counts": {
+            "Cleric": 4
+          }
         },
         {
           "level": 5,
           "take": "Cleric 5",
-          "split": "Tempest 5",
-          "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter."
+          "split": "Cleric 5",
+          "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter.",
+          "counts": {
+            "Cleric": 5
+          },
+          "milestone": "Call Lightning"
         },
         {
           "level": 6,
-          "take": "Cleric 6",
-          "split": "Tempest 6",
-          "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use."
+          "take": "Druid 1",
+          "split": "Cleric 5 / Druid 1",
+          "gain": "Take two Druid cantrips such as Thorn Whip and Starry Wisp. Choose the Frostbite Primal Order option. Prepare utility magic.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 1
+          }
         },
         {
           "level": 7,
-          "take": "Cleric 7",
-          "split": "Tempest 7",
-          "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward."
+          "take": "Druid 2",
+          "split": "Cleric 5 / Druid 2",
+          "gain": "Gain Wild Shape charges. Save them for your circle feature at Druid 3.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 2
+          },
+          "milestone": "Wild Shape"
         },
         {
           "level": 8,
-          "take": "Cleric 8",
-          "split": "Tempest 8",
-          "gain": "Raise WIS to 20. Your damaging spells, healing and spell save DC benefit."
+          "take": "Druid 3",
+          "split": "Cleric 5 / Druid 3",
+          "gain": "Choose Circle of the Sea. Wrath of the Sea uses Wild Shape and a bonus action. Add Ray of Frost and the circle spells.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 3
+          },
+          "milestone": "Wrath of the Sea"
         },
         {
           "level": 9,
-          "take": "Cleric 9",
-          "split": "Tempest 9",
-          "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration."
+          "take": "Druid 4",
+          "split": "Cleric 5 / Druid 4",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Maximize the spellcasting ability shared by Cleric and Druid. Gain another Druid cantrip.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 4
+          }
         },
         {
           "level": 10,
-          "take": "Cleric 10",
-          "split": "Tempest 10",
-          "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it."
+          "take": "Druid 5",
+          "split": "Cleric 5 / Druid 5",
+          "gain": "Learn Lightning Bolt through the circle. Have an ally apply Wet, then line up a shot that avoids the party.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 5
+          },
+          "milestone": "Lightning Bolt"
         },
         {
           "level": 11,
-          "take": "Cleric 11",
-          "split": "Tempest 11",
-          "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter."
+          "take": "Cleric 6",
+          "split": "Cleric 6 / Druid 5",
+          "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use.",
+          "counts": {
+            "Cleric": 6,
+            "Druid": 5
+          },
+          "milestone": "Thunderbolt Strike"
         },
         {
           "level": 12,
-          "take": "Cleric 12",
-          "split": "Tempest 12",
-          "gain": "Take Resilient • Constitution to reach 16 CON and gain proficiency in Constitution saves, including concentration checks."
+          "take": "Cleric 7",
+          "split": "Cleric 7 / Druid 5",
+          "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward.",
+          "counts": {
+            "Cleric": 7,
+            "Druid": 5
+          }
         },
         {
           "level": 13,
-          "take": "Druid 1",
-          "split": "Tempest 12 / Druid 1",
-          "gain": "Take two Druid cantrips such as Thorn Whip and Starry Wisp. Choose the Frostbite Primal Order option. Prepare utility magic."
+          "take": "Cleric 8",
+          "split": "Cleric 8 / Druid 5",
+          "gain": "Resilient · +1 CON. CON 16 and Constitution save proficiency. Useful while Warding Bond redirects damage.",
+          "counts": {
+            "Cleric": 8,
+            "Druid": 5
+          }
         },
         {
           "level": 14,
-          "take": "Druid 2",
-          "split": "Tempest 12 / Druid 2",
-          "gain": "Gain Wild Shape charges. Save them for your circle feature at Druid 3."
+          "take": "Cleric 9",
+          "split": "Cleric 9 / Druid 5",
+          "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration.",
+          "counts": {
+            "Cleric": 9,
+            "Druid": 5
+          },
+          "milestone": "Destructive Wave"
         },
         {
           "level": 15,
-          "take": "Druid 3",
-          "split": "Tempest 12 / Sea 3",
-          "gain": "Choose Circle of the Sea. Wrath of the Sea uses Wild Shape and a bonus action. Add Ray of Frost and the circle spells."
+          "take": "Cleric 10",
+          "split": "Cleric 10 / Druid 5",
+          "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it.",
+          "counts": {
+            "Cleric": 10,
+            "Druid": 5
+          }
         },
         {
           "level": 16,
-          "take": "Druid 4",
-          "split": "Tempest 12 / Sea 4",
-          "gain": "Take Alert for initiative and +1 CON, reaching 17. Gain another Druid cantrip."
+          "take": "Cleric 11",
+          "split": "Cleric 11 / Druid 5",
+          "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter.",
+          "counts": {
+            "Cleric": 11,
+            "Druid": 5
+          },
+          "milestone": "Heal"
         },
         {
           "level": 17,
-          "take": "Druid 5",
-          "split": "Tempest 12 / Sea 5",
-          "gain": "Learn Lightning Bolt through the circle. Have an ally apply Wet, then line up a shot that avoids the party."
+          "take": "Cleric 12",
+          "split": "Cleric 12 / Druid 5",
+          "gain": "Alert · +1 CON. CON 17. Improve initiative to act before the front line when setting up Wet.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 5
+          }
         },
         {
           "level": 18,
           "take": "Druid 6",
-          "split": "Tempest 12 / Sea 6",
-          "gain": "Aquatic Affinity expands the Wrath of the Sea area to 3 m."
+          "split": "Cleric 12 / Druid 6",
+          "gain": "Aquatic Affinity expands the Wrath of the Sea area to 3 m.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 6
+          },
+          "milestone": "Aquatic Affinity"
         },
         {
           "level": 19,
           "take": "Druid 7",
-          "split": "Tempest 12 / Sea 7",
-          "gain": "Druid 7 gives fourth-level Druid spells. Consider Conjure Woodland Being. Ice Storm already comes from Tempest."
+          "split": "Cleric 12 / Druid 7",
+          "gain": "Druid 7 gives fourth-level Druid spells. Consider Conjure Woodland Being. Ice Storm already comes from Tempest.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 7
+          }
         },
         {
           "level": 20,
           "take": "Druid 8",
-          "split": "Tempest 12 / Sea 8",
-          "gain": "Finish with Tough. Reach 18 CON and add 40 maximum HP from the feat. Preserve the Cleric healing and storm package."
+          "split": "Cleric 12 / Druid 8",
+          "gain": "Tough · +1 CON. CON 18. Gain 40 maximum HP from Tough at level 20.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 8
+          }
         }
       ],
       "feats": [
@@ -405,17 +530,17 @@
           "result": "WIS 18. Choose Careful Spell and Distant Spell."
         },
         {
-          "level": 8,
+          "level": 9,
           "choice": "Ability Improvement · +2 WIS",
           "result": "WIS 20. Maximize the spellcasting ability shared by Cleric and Druid."
         },
         {
-          "level": 12,
+          "level": 13,
           "choice": "Resilient · +1 CON",
           "result": "CON 16 and Constitution save proficiency. Useful while Warding Bond redirects damage."
         },
         {
-          "level": 16,
+          "level": 17,
           "choice": "Alert · +1 CON",
           "result": "CON 17. Improve initiative to act before the front line when setting up Wet."
         },
@@ -463,7 +588,7 @@
         },
         {
           "title": "When the gnome needs Force resistance",
-          "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
+          "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
         },
         {
           "title": "Bright Blade · melee support",
@@ -500,7 +625,7 @@
       "alternatives": [
         {
           "title": "Want more reliable healing? Choose Stars",
-          "text": "At 15, choose Chalice to follow up slot-based heals or Dragon to protect concentration. This option fits the shared healer slot especially well."
+          "text": "At 8, choose Chalice to follow up slot-based heals or Dragon to protect concentration. This option fits the shared healer slot especially well."
         },
         {
           "title": "Want more Careful casts? Consider Storm Sorcery",
@@ -531,7 +656,7 @@
         {
           "id": "storm",
           "label": "Storm specialist",
-          "summary": "Lightning resistance bypass and concentration advantage. Keep Careful and WIS 20, but trade early CON proficiency for spell-oriented feats. Recover CON proficiency at 16.",
+          "summary": "Lightning resistance bypass and concentration advantage. Keep Careful and WIS 20, but trade early CON proficiency for spell-oriented feats. Recover CON proficiency at 17.",
           "choices": [
             "MM-WIS",
             "ELEC-WIS",
@@ -551,7 +676,7 @@
         {
           "id": "healer",
           "label": "Healing and party preparation",
-          "summary": "Healer adds recovery to eligible heals; Inspiring Leader helps the party before combat. Still reach WIS 20 and keep Careful; CON proficiency returns at 16.",
+          "summary": "Healer adds recovery to eligible heals; Inspiring Leader helps the party before combat. Still reach WIS 20 and keep Careful; CON proficiency returns at 17.",
           "choices": [
             "MM-WIS",
             "HEAL-WIS",
@@ -571,7 +696,7 @@
         {
           "id": "sea",
           "label": "Sea · cold and lightning",
-          "summary": "Both damage types benefit from Wet; two Elemental Adept selections bypass their respective resistance. CON proficiency at 16; preserve Careful.",
+          "summary": "Both damage types benefit from Wet; two Elemental Adept selections bypass their respective resistance. CON proficiency at 17; preserve Careful.",
           "choices": [
             "MM-WIS",
             "ELEC-WIS",
@@ -646,16 +771,18 @@
         "TO-CON"
       ],
       "featLevelExtras": {
-        "16": "Gain another Druid cantrip."
+        "9": "Gain another Druid cantrip."
       },
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Circle of the Sea",
-      "pitch": "Continue past Cleric 12 with a burst damage focus.",
+      "pitch": "Branch after Cleric 5 for Lightning Bolt at 10.",
       "slug": "circle-of-the-sea",
       "tags": [
         "Burst caster",
         "Wet & lightning"
-      ]
+      ],
+      "revisedFrom": 6,
+      "routeNote": "Keep Call Lightning at 5, then rush Sea. Wrath gives you a bonus-action attack and Lightning Bolt arrives at 10. Thunderbolt Strike waits until 11 and Heal until 16."
     },
     {
       "id": "shadowheart-stars",
@@ -665,7 +792,7 @@
       "subtitle": "Healing and concentration",
       "role": "Carry Holy Fervor and choose between storm damage, control and emergency healing each turn.",
       "accent": "var(--character-shadowheart)",
-      "summary": "Stay Cleric through 12. Use Dragon for encounters built around concentration and Chalice when you expect to spend several spell slots on healing. Both forms let Shadowheart continue casting spells.",
+      "summary": "Use Dragon to protect concentration or Chalice to boost healing at level 8. Get Thunderbolt Strike at 9, Cosmic Omen at 14 and Heal at 17.",
       "stats": {
         "start": [
           10,
@@ -716,121 +843,205 @@
           "level": 1,
           "take": "Cleric 1",
           "split": "Cleric 1",
-          "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield."
+          "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield.",
+          "counts": {
+            "Cleric": 1
+          }
         },
         {
           "level": 2,
           "take": "Cleric 2",
           "split": "Cleric 2",
-          "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest."
+          "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest.",
+          "counts": {
+            "Cleric": 2
+          }
         },
         {
           "level": 3,
           "take": "Cleric 3",
-          "split": "Tempest 3",
-          "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells."
+          "split": "Cleric 3",
+          "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells.",
+          "counts": {
+            "Cleric": 3
+          },
+          "milestone": "Tempest"
         },
         {
           "level": 4,
           "take": "Cleric 4",
-          "split": "Tempest 4",
-          "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell."
+          "split": "Cleric 4",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell.",
+          "counts": {
+            "Cleric": 4
+          }
         },
         {
           "level": 5,
           "take": "Cleric 5",
-          "split": "Tempest 5",
-          "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter."
+          "split": "Cleric 5",
+          "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter.",
+          "counts": {
+            "Cleric": 5
+          },
+          "milestone": "Call Lightning"
         },
         {
           "level": 6,
-          "take": "Cleric 6",
-          "split": "Tempest 6",
-          "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use."
+          "take": "Druid 1",
+          "split": "Cleric 5 / Druid 1",
+          "gain": "Take two Druid cantrips such as Thorn Whip and Starry Wisp. Choose the Frostbite Primal Order option. Prepare utility magic.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 1
+          }
         },
         {
           "level": 7,
-          "take": "Cleric 7",
-          "split": "Tempest 7",
-          "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward."
+          "take": "Druid 2",
+          "split": "Cleric 5 / Druid 2",
+          "gain": "Gain Wild Shape charges. Save them for your circle feature at Druid 3.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 2
+          }
         },
         {
           "level": 8,
-          "take": "Cleric 8",
-          "split": "Tempest 8",
-          "gain": "Raise WIS to 20. Your damaging spells, healing and spell save DC benefit."
+          "take": "Druid 3",
+          "split": "Cleric 5 / Druid 3",
+          "gain": "Choose Circle of Stars. Use Chalice for healing, Dragon for concentration or Archer when the bonus action is free.",
+          "counts": {
+            "Cleric": 5,
+            "Druid": 3
+          },
+          "milestone": "Starry Form"
         },
         {
           "level": 9,
-          "take": "Cleric 9",
-          "split": "Tempest 9",
-          "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration."
+          "take": "Cleric 6",
+          "split": "Cleric 6 / Druid 3",
+          "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use.",
+          "counts": {
+            "Cleric": 6,
+            "Druid": 3
+          },
+          "milestone": "Thunderbolt Strike"
         },
         {
           "level": 10,
-          "take": "Cleric 10",
-          "split": "Tempest 10",
-          "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it."
+          "take": "Druid 4",
+          "split": "Cleric 6 / Druid 4",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Maximize the spellcasting ability shared by Cleric and Druid. Gain another Druid cantrip.",
+          "counts": {
+            "Cleric": 6,
+            "Druid": 4
+          },
+          "milestone": "Second feat"
         },
         {
           "level": 11,
-          "take": "Cleric 11",
-          "split": "Tempest 11",
-          "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter."
+          "take": "Cleric 7",
+          "split": "Cleric 7 / Druid 4",
+          "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward.",
+          "counts": {
+            "Cleric": 7,
+            "Druid": 4
+          },
+          "milestone": "Ice Storm"
         },
         {
           "level": 12,
-          "take": "Cleric 12",
-          "split": "Tempest 12",
-          "gain": "Take Resilient • Constitution to reach 16 CON and gain proficiency in Constitution saves, including concentration checks."
+          "take": "Cleric 8",
+          "split": "Cleric 8 / Druid 4",
+          "gain": "Resilient · +1 CON. CON 16 and Constitution save proficiency. Useful while Warding Bond redirects damage.",
+          "counts": {
+            "Cleric": 8,
+            "Druid": 4
+          }
         },
         {
           "level": 13,
-          "take": "Druid 1",
-          "split": "Tempest 12 / Druid 1",
-          "gain": "Take two Druid cantrips such as Thorn Whip and Starry Wisp. Choose the Frostbite Primal Order option. Prepare utility magic."
+          "take": "Druid 5",
+          "split": "Cleric 8 / Druid 5",
+          "gain": "Add third-level Druid options such as Plant Growth. Call Lightning is already prepared through Tempest.",
+          "counts": {
+            "Cleric": 8,
+            "Druid": 5
+          }
         },
         {
           "level": 14,
-          "take": "Druid 2",
-          "split": "Tempest 12 / Druid 2",
-          "gain": "Gain Wild Shape charges. Save them for your circle feature at Druid 3."
+          "take": "Druid 6",
+          "split": "Cleric 8 / Druid 6",
+          "gain": "Gain Cosmic Omen. Use Weal to help an ally or Woe to penalize an enemy’s save, depending on the omen.",
+          "counts": {
+            "Cleric": 8,
+            "Druid": 6
+          },
+          "milestone": "Cosmic Omen"
         },
         {
           "level": 15,
-          "take": "Druid 3",
-          "split": "Tempest 12 / Stars 3",
-          "gain": "Choose Circle of Stars. Use Chalice for healing, Dragon for concentration or Archer when the bonus action is free."
+          "take": "Cleric 9",
+          "split": "Cleric 9 / Druid 6",
+          "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration.",
+          "counts": {
+            "Cleric": 9,
+            "Druid": 6
+          },
+          "milestone": "Destructive Wave"
         },
         {
           "level": 16,
-          "take": "Druid 4",
-          "split": "Tempest 12 / Stars 4",
-          "gain": "Take Alert for initiative and +1 CON, reaching 17. Gain another Druid cantrip."
+          "take": "Cleric 10",
+          "split": "Cleric 10 / Druid 6",
+          "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it.",
+          "counts": {
+            "Cleric": 10,
+            "Druid": 6
+          }
         },
         {
           "level": 17,
-          "take": "Druid 5",
-          "split": "Tempest 12 / Stars 5",
-          "gain": "Add third-level Druid options such as Plant Growth. Call Lightning is already prepared through Tempest."
+          "take": "Cleric 11",
+          "split": "Cleric 11 / Druid 6",
+          "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter.",
+          "counts": {
+            "Cleric": 11,
+            "Druid": 6
+          },
+          "milestone": "Heal"
         },
         {
           "level": 18,
-          "take": "Druid 6",
-          "split": "Tempest 12 / Stars 6",
-          "gain": "Gain Cosmic Omen. Use Weal to help an ally or Woe to penalize an enemy’s save, depending on the omen."
+          "take": "Cleric 12",
+          "split": "Cleric 12 / Druid 6",
+          "gain": "Alert · +1 CON. CON 17. Improve initiative to act before the front line when setting up Wet.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 6
+          }
         },
         {
           "level": 19,
           "take": "Druid 7",
-          "split": "Tempest 12 / Stars 7",
-          "gain": "Gain fourth-level Druid magic. Consider Conjure Woodland Being or Polymorph. Polymorph uses concentration."
+          "split": "Cleric 12 / Druid 7",
+          "gain": "Gain fourth-level Druid magic. Consider Conjure Woodland Being or Polymorph. Polymorph uses concentration.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 7
+          }
         },
         {
           "level": 20,
           "take": "Druid 8",
-          "split": "Tempest 12 / Stars 8",
-          "gain": "Finish with Tough. Reach 18 CON and add 40 maximum HP from the feat. Preserve the Cleric healing and storm package."
+          "split": "Cleric 12 / Druid 8",
+          "gain": "Tough · +1 CON. CON 18. Gain 40 maximum HP from Tough at level 20.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 8
+          }
         }
       ],
       "feats": [
@@ -840,7 +1051,7 @@
           "result": "WIS 18. Choose Careful Spell and Distant Spell."
         },
         {
-          "level": 8,
+          "level": 10,
           "choice": "Ability Improvement · +2 WIS",
           "result": "WIS 20. Maximize the spellcasting ability shared by Cleric and Druid."
         },
@@ -850,7 +1061,7 @@
           "result": "CON 16 and Constitution save proficiency. Useful while Warding Bond redirects damage."
         },
         {
-          "level": 16,
+          "level": 18,
           "choice": "Alert · +1 CON",
           "result": "CON 17. Improve initiative to act before the front line when setting up Wet."
         },
@@ -898,7 +1109,7 @@
         },
         {
           "title": "When the gnome needs Force resistance",
-          "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
+          "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 13. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
         },
         {
           "title": "Bright Blade · melee support",
@@ -935,7 +1146,7 @@
       "alternatives": [
         {
           "title": "Want more burst? Choose Sea",
-          "text": "At character 17, Circle of the Sea gives Wisdom-based Lightning Bolt. It can benefit from Wet and Destructive Wrath without replacing your existing concentration spell."
+          "text": "At character 10, Circle of the Sea gives Wisdom-based Lightning Bolt. It can benefit from Wet and Destructive Wrath without replacing your existing concentration spell."
         },
         {
           "title": "Want more Careful casts? Consider Storm Sorcery",
@@ -966,7 +1177,7 @@
         {
           "id": "storm",
           "label": "Storm specialist",
-          "summary": "Lightning resistance bypass and concentration advantage. Keep Careful and WIS 20, but trade early CON proficiency for spell-oriented feats. Recover CON proficiency at 16.",
+          "summary": "Lightning resistance bypass and concentration advantage. Keep Careful and WIS 20, but trade early CON proficiency for spell-oriented feats. Recover CON proficiency at 18.",
           "choices": [
             "MM-WIS",
             "ELEC-WIS",
@@ -986,7 +1197,7 @@
         {
           "id": "healer",
           "label": "Healing and party preparation",
-          "summary": "Healer adds recovery to eligible heals; Inspiring Leader helps the party before combat. Still reach WIS 20 and keep Careful; CON proficiency returns at 16.",
+          "summary": "Healer adds recovery to eligible heals; Inspiring Leader helps the party before combat. Still reach WIS 20 and keep Careful; CON proficiency returns at 18.",
           "choices": [
             "MM-WIS",
             "HEAL-WIS",
@@ -1081,16 +1292,18 @@
         "TO-CON"
       ],
       "featLevelExtras": {
-        "16": "Gain another Druid cantrip."
+        "10": "Gain another Druid cantrip."
       },
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Circle of Stars",
-      "pitch": "Continue past Cleric 12 with a healing focus.",
+      "pitch": "Branch after Cleric 5 for Starry Form at 8.",
       "slug": "circle-of-stars",
       "tags": [
         "Healer",
         "Starry Form"
-      ]
+      ],
+      "revisedFrom": 6,
+      "routeNote": "Get Call Lightning, then add Starry Form to protect concentration or improve healing. Pick up the Tempest push before Druid 4. Cosmic Omen arrives at 14, with Heal delayed to 17."
     }
   ],
   "featPlans": [
@@ -1205,11 +1418,12 @@
   "featLevelExtras": {},
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
   "shortName": "Tempest Cleric",
-  "pitch": "Stop at Cleric 12 or continue to level 20 with Circle of the Sea for damage or Circle of Stars for healing.",
+  "pitch": "Stay Tempest for early Heal or add a Druid circle after Cleric 5.",
   "slug": "tempest-cleric",
   "tags": [
     "Caster",
     "Wet & lightning"
   ],
-  "baseline": "Level 12 baseline"
+  "baseline": "Level 12 baseline",
+  "routeNote": "Choose this path to keep Cleric spells on schedule. Use Wet with Call Lightning, add the push at 6 and keep going for Heal at 11. If you want a circle during the campaign, pick a hybrid before leaving Cleric 5."
 }

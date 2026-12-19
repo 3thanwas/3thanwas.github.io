@@ -94,13 +94,14 @@
       "gain": "Arcane Archer: Arcane Shots, INT save DC. Beguiling Arrow can set up Karlach; select other control shots.",
       "counts": {
         "Fighter": 3
-      }
+      },
+      "milestone": "Arcane Shot"
     },
     {
       "level": 4,
       "take": "Fighter 4",
       "split": "Fighter 4",
-      "gain": "Sharpshooter · +1 DEX. DEX 18. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Fighter progression; review available class choices.",
+      "gain": "Sharpshooter · +1 DEX. DEX 18. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat.",
       "counts": {
         "Fighter": 4
       }
@@ -112,13 +113,14 @@
       "gain": "Extra Attack.",
       "counts": {
         "Fighter": 5
-      }
+      },
+      "milestone": "Extra Attack"
     },
     {
       "level": 6,
       "take": "Monster Hunter 1",
       "split": "Fighter 5 / Monster Hunter 1",
-      "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+      "gain": "Choose masteries for your ranged weapon and backup melee weapon. Studied Response is next.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 1
@@ -128,27 +130,29 @@
       "level": 7,
       "take": "Monster Hunter 2",
       "split": "Fighter 5 / Monster Hunter 2",
-      "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+      "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free. Choose Defence if Archery is already covered and you wear armor.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 2
-      }
+      },
+      "milestone": "Studied Response"
     },
     {
       "level": 8,
       "take": "Monster Hunter 3",
       "split": "Fighter 5 / Monster Hunter 3",
-      "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+      "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 3
-      }
+      },
+      "milestone": "Mutations"
     },
     {
       "level": 9,
       "take": "Monster Hunter 4",
       "split": "Fighter 5 / Monster Hunter 4",
-      "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+      "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 4
@@ -158,27 +162,29 @@
       "level": 10,
       "take": "Monster Hunter 5",
       "split": "Fighter 5 / Monster Hunter 5",
-      "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+      "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 5
-      }
+      },
+      "milestone": "Expert Strike"
     },
     {
       "level": 11,
       "take": "Monster Hunter 6",
       "split": "Fighter 5 / Monster Hunter 6",
-      "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+      "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
       "counts": {
         "Fighter": 5,
         "Monster Hunter": 6
-      }
+      },
+      "milestone": "Critical threshold −1"
     },
     {
       "level": 12,
       "take": "Fighter 6",
       "split": "Fighter 6 / Monster Hunter 6",
-      "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Continue Fighter progression; review available class choices.",
+      "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive.",
       "counts": {
         "Fighter": 6,
         "Monster Hunter": 6
@@ -192,13 +198,14 @@
       "counts": {
         "Fighter": 7,
         "Monster Hunter": 6
-      }
+      },
+      "milestone": "Curving Shot"
     },
     {
       "level": 14,
       "take": "Fighter 8",
       "split": "Fighter 8 / Monster Hunter 6",
-      "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Fighter progression; review available class choices.",
+      "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
       "counts": {
         "Fighter": 8,
         "Monster Hunter": 6
@@ -232,7 +239,8 @@
       "counts": {
         "Fighter": 11,
         "Monster Hunter": 6
-      }
+      },
+      "milestone": "Third attack"
     },
     {
       "level": 18,
@@ -242,13 +250,14 @@
       "counts": {
         "Fighter": 11,
         "Monster Hunter": 7
-      }
+      },
+      "milestone": "Synchronized Response"
     },
     {
       "level": 19,
       "take": "Monster Hunter 8",
       "split": "Fighter 11 / Monster Hunter 8",
-      "gain": "Tough · +1 CON. CON 15. Add 2 maximum HP per character level. Continue Monster Hunter progression; review available class choices.",
+      "gain": "Tough · +1 CON. CON 15. Add 2 maximum HP per character level.",
       "counts": {
         "Fighter": 11,
         "Monster Hunter": 8
@@ -262,7 +271,8 @@
       "counts": {
         "Fighter": 11,
         "Monster Hunter": 9
-      }
+      },
+      "milestone": "Knowledgeable Defense"
     }
   ],
   "feats": [
@@ -384,13 +394,7 @@
     "ASI-INT2",
     "TO-CON"
   ],
-  "featLevelExtras": {
-    "4": "Continue Fighter progression; review available class choices.",
-    "9": "Continue Monster Hunter progression; review available class choices.",
-    "12": "Continue Fighter progression; review available class choices.",
-    "14": "Continue Fighter progression; review available class choices.",
-    "19": "Continue Monster Hunter progression; review available class choices."
-  },
+  "featLevelExtras": {},
   "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
   "variants": [
     {
@@ -489,13 +493,14 @@
           "gain": "Arcane Archer: Arcane Shots, INT save DC. Beguiling Arrow can set up Karlach; select other control shots.",
           "counts": {
             "Fighter": 3
-          }
+          },
+          "milestone": "Arcane Shot"
         },
         {
           "level": 4,
           "take": "Fighter 4",
           "split": "Fighter 4",
-          "gain": "Sharpshooter · +1 DEX. DEX 18. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Fighter progression; review available class choices.",
+          "gain": "Sharpshooter · +1 DEX. DEX 18. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat.",
           "counts": {
             "Fighter": 4
           }
@@ -507,13 +512,14 @@
           "gain": "Extra Attack.",
           "counts": {
             "Fighter": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
           "take": "Monster Hunter 1",
           "split": "Fighter 5 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "gain": "Choose masteries for your ranged weapon and backup melee weapon. Studied Response is next.",
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 1
@@ -523,11 +529,12 @@
           "level": 7,
           "take": "Monster Hunter 2",
           "split": "Fighter 5 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free. Choose Defence if Archery is already covered and you wear armor.",
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 2
-          }
+          },
+          "milestone": "Studied Response"
         },
         {
           "level": 8,
@@ -537,13 +544,14 @@
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 9,
           "take": "Monster Hunter 4",
           "split": "Fighter 5 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 4
@@ -553,97 +561,102 @@
           "level": 10,
           "take": "Monster Hunter 5",
           "split": "Fighter 5 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 11,
           "take": "Monster Hunter 6",
           "split": "Fighter 5 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Fighter": 5,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 12,
-          "take": "Fighter 6",
-          "split": "Fighter 6 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Continue Fighter progression; review available class choices.",
+          "take": "Monster Hunter 7",
+          "split": "Fighter 5 / Monster Hunter 7",
+          "gain": "Mage Hunter: spell-save advantage; source uses BreakConcentration on damage to concentrating targets.",
           "counts": {
-            "Fighter": 6,
-            "Monster Hunter": 6
-          }
+            "Fighter": 5,
+            "Monster Hunter": 7
+          },
+          "milestone": "Mage Hunter"
         },
         {
           "level": 13,
-          "take": "Fighter 7",
-          "split": "Fighter 7 / Monster Hunter 6",
-          "gain": "Subclass feature. Magic Arrow and Curving Shot.",
+          "take": "Fighter 6",
+          "split": "Fighter 6 / Monster Hunter 7",
+          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive.",
           "counts": {
-            "Fighter": 7,
-            "Monster Hunter": 6
+            "Fighter": 6,
+            "Monster Hunter": 7
           }
         },
         {
           "level": 14,
-          "take": "Fighter 8",
-          "split": "Fighter 8 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Fighter progression; review available class choices.",
+          "take": "Fighter 7",
+          "split": "Fighter 7 / Monster Hunter 7",
+          "gain": "Subclass feature. Magic Arrow and Curving Shot.",
           "counts": {
-            "Fighter": 8,
-            "Monster Hunter": 6
-          }
+            "Fighter": 7,
+            "Monster Hunter": 7
+          },
+          "milestone": "Curving Shot"
         },
         {
           "level": 15,
-          "take": "Fighter 9",
-          "split": "Fighter 9 / Monster Hunter 6",
-          "gain": "Indomitable and Tactical Master.",
+          "take": "Fighter 8",
+          "split": "Fighter 8 / Monster Hunter 7",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
-            "Fighter": 9,
-            "Monster Hunter": 6
+            "Fighter": 8,
+            "Monster Hunter": 7
           }
         },
         {
           "level": 16,
-          "take": "Fighter 10",
-          "split": "Fighter 10 / Monster Hunter 6",
-          "gain": "Arcane Archer resource/shot improvements.",
+          "take": "Fighter 9",
+          "split": "Fighter 9 / Monster Hunter 7",
+          "gain": "Indomitable and Tactical Master.",
           "counts": {
-            "Fighter": 10,
-            "Monster Hunter": 6
+            "Fighter": 9,
+            "Monster Hunter": 7
           }
         },
         {
           "level": 17,
-          "take": "Fighter 11",
-          "split": "Fighter 11 / Monster Hunter 6",
-          "gain": "Three attacks per Attack action.",
+          "take": "Fighter 10",
+          "split": "Fighter 10 / Monster Hunter 7",
+          "gain": "Arcane Archer resource/shot improvements.",
           "counts": {
-            "Fighter": 11,
-            "Monster Hunter": 6
+            "Fighter": 10,
+            "Monster Hunter": 7
           }
         },
         {
           "level": 18,
-          "take": "Monster Hunter 7",
+          "take": "Fighter 11",
           "split": "Fighter 11 / Monster Hunter 7",
-          "gain": "Mage Hunter: spell-save advantage; source uses BreakConcentration on damage to concentrating targets.",
+          "gain": "Three attacks per Attack action.",
           "counts": {
             "Fighter": 11,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "Third attack"
         },
         {
           "level": 19,
           "take": "Monster Hunter 8",
           "split": "Fighter 11 / Monster Hunter 8",
-          "gain": "Tough · +1 CON. CON 15. Add 2 maximum HP per character level. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Tough · +1 CON. CON 15. Add 2 maximum HP per character level.",
           "counts": {
             "Fighter": 11,
             "Monster Hunter": 8
@@ -657,7 +670,8 @@
           "counts": {
             "Fighter": 11,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         }
       ],
       "feats": [
@@ -672,12 +686,12 @@
           "result": "INT 18. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 12,
+          "level": 13,
           "choice": "Ability Improvement · +2 DEX",
           "result": "DEX 20. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 14,
+          "level": 15,
           "choice": "Ability Improvement · +2 INT",
           "result": "INT 20. Direct ability investment; no additional feat passive."
         },
@@ -779,13 +793,7 @@
         "ASI-INT2",
         "TO-CON"
       ],
-      "featLevelExtras": {
-        "4": "Continue Fighter progression; review available class choices.",
-        "9": "Continue Monster Hunter progression; review available class choices.",
-        "12": "Continue Fighter progression; review available class choices.",
-        "14": "Continue Fighter progression; review available class choices.",
-        "19": "Continue Monster Hunter progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Witch Hunter Archer",
       "pitch": "Disrupt spellcasters at range with Occultist tools.",
@@ -796,7 +804,9 @@
       ],
       "aliases": [
         "Witch Hunter"
-      ]
+      ],
+      "revisedFrom": 12,
+      "routeNote": "Open with two shots and an anti-caster reaction. Take one more Hunter level after the crit improvement for Mage Hunter at 12. The third arrow waits one extra level."
     },
     {
       "id": "wyll-pride",
@@ -890,13 +900,14 @@
           "gain": "Pride: spending Ki gives WIS temporary HP, doubled while Bloodied; add WIS to qualifying Bloodied attacks.",
           "counts": {
             "Monk": 3
-          }
+          },
+          "milestone": "Pride"
         },
         {
           "level": 4,
           "take": "Monk 4",
           "split": "Monk 4",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Continue Monk progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 4
           }
@@ -908,83 +919,87 @@
           "gain": "Extra Attack and Stunning Strike; d8 Martial Arts.",
           "counts": {
             "Monk": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
-          "take": "Monster Hunter 1",
-          "split": "Monk 5 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "take": "Monk 6",
+          "split": "Monk 6",
+          "gain": "Use Irrational Retaliation after taking a hit to spend a reaction and one Ki for advantage against that enemy. Redoubled Efforts gives you an extra critical die while bloodied.",
           "counts": {
-            "Monk": 5,
+            "Monk": 6
+          },
+          "milestone": "Irrational Retaliation"
+        },
+        {
+          "level": 7,
+          "take": "Monster Hunter 1",
+          "split": "Monk 6 / Monster Hunter 1",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
+          "counts": {
+            "Monk": 6,
             "Monster Hunter": 1
           }
         },
         {
-          "level": 7,
+          "level": 8,
           "take": "Monster Hunter 2",
-          "split": "Monk 5 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "split": "Monk 6 / Monster Hunter 2",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
           "counts": {
-            "Monk": 5,
+            "Monk": 6,
             "Monster Hunter": 2
           }
         },
         {
-          "level": 8,
+          "level": 9,
           "take": "Monster Hunter 3",
-          "split": "Monk 5 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "split": "Monk 6 / Monster Hunter 3",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
-            "Monk": 5,
+            "Monk": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
-          "level": 9,
+          "level": 10,
           "take": "Monster Hunter 4",
-          "split": "Monk 5 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "split": "Monk 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive.",
           "counts": {
-            "Monk": 5,
+            "Monk": 6,
             "Monster Hunter": 4
           }
         },
         {
-          "level": 10,
-          "take": "Monster Hunter 5",
-          "split": "Monk 5 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
-          "counts": {
-            "Monk": 5,
-            "Monster Hunter": 5
-          }
-        },
-        {
           "level": 11,
-          "take": "Monster Hunter 6",
-          "split": "Monk 5 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "take": "Monster Hunter 5",
+          "split": "Monk 6 / Monster Hunter 5",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
           "counts": {
-            "Monk": 5,
-            "Monster Hunter": 6
-          }
+            "Monk": 6,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 12,
-          "take": "Monk 6",
+          "take": "Monster Hunter 6",
           "split": "Monk 6 / Monster Hunter 6",
-          "gain": "Force unarmed damage and subclass feature. Irrational Retaliation and extra critical die while Bloodied.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Monk": 6,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 13,
           "take": "Monk 7",
           "split": "Monk 7 / Monster Hunter 6",
-          "gain": "Evasion.",
+          "gain": "Evasion helps against area damage that allows a Dexterity save for half damage. You take no damage on a success and half on a failure.",
           "counts": {
             "Monk": 7,
             "Monster Hunter": 6
@@ -994,7 +1009,7 @@
           "level": 14,
           "take": "Monk 8",
           "split": "Monk 8 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monk progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 8,
             "Monster Hunter": 6
@@ -1004,7 +1019,7 @@
           "level": 15,
           "take": "Monk 9",
           "split": "Monk 9 / Monster Hunter 6",
-          "gain": "Acrobatic Movement.",
+          "gain": "Acrobatic Movement helps you cross difficult ground. Look for a route into melee that saves your bonus action for Flurry.",
           "counts": {
             "Monk": 9,
             "Monster Hunter": 6
@@ -1018,7 +1033,8 @@
           "counts": {
             "Monk": 10,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Three-hit Flurry"
         },
         {
           "level": 17,
@@ -1028,7 +1044,8 @@
           "counts": {
             "Monk": 11,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "d10 Martial Arts"
         },
         {
           "level": 18,
@@ -1044,7 +1061,7 @@
           "level": 19,
           "take": "Monster Hunter 8",
           "split": "Monk 11 / Monster Hunter 8",
-          "gain": "Ability Improvement · +2 WIS. WIS 14. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 WIS. WIS 14. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 11,
             "Monster Hunter": 8
@@ -1058,7 +1075,8 @@
           "counts": {
             "Monk": 11,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         }
       ],
       "feats": [
@@ -1068,7 +1086,7 @@
           "result": "DEX 18. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 9,
+          "level": 10,
           "choice": "Ability Improvement · +2 INT",
           "result": "INT 18. Direct ability investment; no additional feat passive."
         },
@@ -1172,12 +1190,7 @@
         "ASI-INT2",
         "ASI-WIS2"
       ],
-      "featLevelExtras": {
-        "4": "Continue Monk progression; review available class choices.",
-        "9": "Continue Monster Hunter progression; review available class choices.",
-        "14": "Continue Monk progression; review available class choices.",
-        "19": "Continue Monster Hunter progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Undying Beast",
       "pitch": "Fight while Bloodied with a three-hit Flurry.",
@@ -1185,7 +1198,9 @@
       "tags": [
         "Frontline",
         "Bloodied"
-      ]
+      ],
+      "revisedFrom": 6,
+      "routeNote": "Get the reaction for advantage at 6, then look for extra criticals while bloodied. This costs one level on Expert Strike and the crit reduction. Return for the bigger Flurry before finishing Hunter."
     },
     {
       "id": "wyll-mystic",
@@ -1291,13 +1306,14 @@
           "gain": "Mystic Arts: Wisdom one-third spellcasting.",
           "counts": {
             "Monk": 3
-          }
+          },
+          "milestone": "Mystic Arts"
         },
         {
           "level": 4,
           "take": "Monk 4",
           "split": "Monk 4",
-          "gain": "Metamagic Adept · +1 WIS. WIS 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage. Continue Monk progression; review available class choices.",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
           "counts": {
             "Monk": 4
           }
@@ -1309,7 +1325,8 @@
           "gain": "Extra Attack and Stunning Strike; d8 Martial Arts.",
           "counts": {
             "Monk": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
@@ -1318,7 +1335,8 @@
           "gain": "Force unarmed damage and subclass feature. Mystic Focus: convert slots and Ki; War Magic cantrip substitution. Check Combat for the Homebrew Blade Cantrips options.",
           "counts": {
             "Monk": 6
-          }
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 7,
@@ -1328,7 +1346,8 @@
           "counts": {
             "Monk": 6,
             "Cleric": 1
-          }
+          },
+          "milestone": "Cleric cantrips"
         },
         {
           "level": 8,
@@ -1348,13 +1367,14 @@
           "counts": {
             "Monk": 6,
             "Cleric": 3
-          }
+          },
+          "milestone": "Reaper"
         },
         {
           "level": 10,
           "take": "Cleric 4",
           "split": "Monk 6 / Cleric 4",
-          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive. Continue Cleric progression; review available class choices.",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 6,
             "Cleric": 4
@@ -1368,13 +1388,14 @@
           "counts": {
             "Monk": 6,
             "Cleric": 5
-          }
+          },
+          "milestone": "Spirit Guardians"
         },
         {
           "level": 12,
           "take": "Monk 7",
           "split": "Monk 7 / Cleric 5",
-          "gain": "Evasion.",
+          "gain": "Evasion helps against area damage that allows a Dexterity save for half damage. You take no damage on a success and half on a failure.",
           "counts": {
             "Monk": 7,
             "Cleric": 5
@@ -1384,7 +1405,7 @@
           "level": 13,
           "take": "Monk 8",
           "split": "Monk 8 / Cleric 5",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Continue Monk progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 8,
             "Cleric": 5
@@ -1394,7 +1415,7 @@
           "level": 14,
           "take": "Monk 9",
           "split": "Monk 9 / Cleric 5",
-          "gain": "Acrobatic Movement.",
+          "gain": "Acrobatic Movement helps you cross difficult ground. Look for a route into melee that saves your bonus action for Flurry.",
           "counts": {
             "Monk": 9,
             "Cleric": 5
@@ -1408,7 +1429,8 @@
           "counts": {
             "Monk": 10,
             "Cleric": 5
-          }
+          },
+          "milestone": "Three-hit Flurry"
         },
         {
           "level": 16,
@@ -1418,13 +1440,14 @@
           "counts": {
             "Monk": 11,
             "Cleric": 5
-          }
+          },
+          "milestone": "d10 Martial Arts"
         },
         {
           "level": 17,
           "take": "Cleric 6",
           "split": "Monk 11 / Cleric 6",
-          "gain": "Domain feature.",
+          "gain": "Inescapable Destruction lets your spells ignore Necrotic resistance. Check immunity before committing the slot.",
           "counts": {
             "Monk": 11,
             "Cleric": 6
@@ -1444,7 +1467,7 @@
           "level": 19,
           "take": "Cleric 8",
           "split": "Monk 11 / Cleric 8",
-          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Continue Cleric progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 11,
             "Cleric": 8
@@ -1458,7 +1481,8 @@
           "counts": {
             "Monk": 11,
             "Cleric": 9
-          }
+          },
+          "milestone": "Fifth-level spells"
         }
       ],
       "feats": [
@@ -1573,12 +1597,7 @@
         "ASI-DEX2",
         "ASI-DEX2"
       ],
-      "featLevelExtras": {
-        "4": "Continue Monk progression; review available class choices.",
-        "10": "Continue Cleric progression; review available class choices.",
-        "13": "Continue Monk progression; review available class choices.",
-        "19": "Continue Cleric progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "meta": {
         "second": "Distant",
@@ -1596,7 +1615,8 @@
       "tags": [
         "Melee striker",
         "War Magic"
-      ]
+      ],
+      "routeNote": "Secure War Magic before adding Cleric cantrips. Try a blade cantrip after a weapon hit and keep your bonus action for Flurry. Stay with Cleric through Spirit Guardians, then improve the unarmed turn."
     },
     {
       "id": "wyll-sun",
@@ -1694,13 +1714,14 @@
           "gain": "Sun Soul: Radiant Sun Bolt ranged unarmed attack and two-bolt bonus action.",
           "counts": {
             "Monk": 3
-          }
+          },
+          "milestone": "Radiant Sun Bolt"
         },
         {
           "level": 4,
           "take": "Monk 4",
           "split": "Monk 4",
-          "gain": "Metamagic Adept · +1 WIS. WIS 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage. Continue Monk progression; review available class choices.",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
           "counts": {
             "Monk": 4
           }
@@ -1712,52 +1733,56 @@
           "gain": "Extra Attack and Stunning Strike; d8 Martial Arts.",
           "counts": {
             "Monk": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
-          "take": "Monk 6",
-          "split": "Monk 6",
-          "gain": "Force unarmed damage and subclass feature. Searing Arc Strike: Ki-powered bonus-action Burning Hands.",
-          "counts": {
-            "Monk": 6
-          }
-        },
-        {
-          "level": 7,
           "take": "Cleric 1",
-          "split": "Monk 6 / Cleric 1",
+          "split": "Monk 5 / Cleric 1",
           "gain": "WIS spellcasting; Divine Order.",
           "counts": {
-            "Monk": 6,
+            "Monk": 5,
             "Cleric": 1
           }
         },
         {
-          "level": 8,
+          "level": 7,
           "take": "Cleric 2",
-          "split": "Monk 6 / Cleric 2",
+          "split": "Monk 5 / Cleric 2",
           "gain": "Channel Divinity.",
           "counts": {
-            "Monk": 6,
+            "Monk": 5,
             "Cleric": 2
           }
         },
         {
-          "level": 9,
+          "level": 8,
           "take": "Cleric 3",
-          "split": "Monk 6 / Cleric 3",
+          "split": "Monk 5 / Cleric 3",
           "gain": "Choose domain; second-level spells. Light Cleric subclass; gain domain features.",
+          "counts": {
+            "Monk": 5,
+            "Cleric": 3
+          },
+          "milestone": "Light domain"
+        },
+        {
+          "level": 9,
+          "take": "Monk 6",
+          "split": "Monk 6 / Cleric 3",
+          "gain": "Force unarmed damage and subclass feature. Searing Arc Strike: Ki-powered bonus-action Burning Hands.",
           "counts": {
             "Monk": 6,
             "Cleric": 3
-          }
+          },
+          "milestone": "Searing Arc Strike"
         },
         {
           "level": 10,
           "take": "Cleric 4",
           "split": "Monk 6 / Cleric 4",
-          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive. Continue Cleric progression; review available class choices.",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 6,
             "Cleric": 4
@@ -1771,13 +1796,14 @@
           "counts": {
             "Monk": 6,
             "Cleric": 5
-          }
+          },
+          "milestone": "Spirit Guardians"
         },
         {
           "level": 12,
           "take": "Monk 7",
           "split": "Monk 7 / Cleric 5",
-          "gain": "Evasion.",
+          "gain": "Evasion helps against area damage that allows a Dexterity save for half damage. You take no damage on a success and half on a failure.",
           "counts": {
             "Monk": 7,
             "Cleric": 5
@@ -1787,7 +1813,7 @@
           "level": 13,
           "take": "Monk 8",
           "split": "Monk 8 / Cleric 5",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Continue Monk progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 8,
             "Cleric": 5
@@ -1797,7 +1823,7 @@
           "level": 14,
           "take": "Monk 9",
           "split": "Monk 9 / Cleric 5",
-          "gain": "Acrobatic Movement.",
+          "gain": "Acrobatic Movement helps you cross difficult ground. Look for a route into melee that saves your bonus action for Flurry.",
           "counts": {
             "Monk": 9,
             "Cleric": 5
@@ -1811,7 +1837,8 @@
           "counts": {
             "Monk": 10,
             "Cleric": 5
-          }
+          },
+          "milestone": "Three-hit Flurry"
         },
         {
           "level": 16,
@@ -1821,13 +1848,14 @@
           "counts": {
             "Monk": 11,
             "Cleric": 5
-          }
+          },
+          "milestone": "d10 Martial Arts"
         },
         {
           "level": 17,
           "take": "Monk 12",
           "split": "Monk 12 / Cleric 5",
-          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Continue Monk progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 12,
             "Cleric": 5
@@ -1837,7 +1865,7 @@
           "level": 18,
           "take": "Cleric 6",
           "split": "Monk 12 / Cleric 6",
-          "gain": "Domain feature.",
+          "gain": "Improved Warding Flare restores uses on a short rest and can give the target temporary HP. Use it to cover an ally under pressure.",
           "counts": {
             "Monk": 12,
             "Cleric": 6
@@ -1857,7 +1885,7 @@
           "level": 20,
           "take": "Cleric 8",
           "split": "Monk 12 / Cleric 8",
-          "gain": "Ability Improvement · +2 CON. CON 16. Direct ability investment; no additional feat passive. Continue Cleric progression; review available class choices.",
+          "gain": "Ability Improvement · +2 CON. CON 16. Direct ability investment; no additional feat passive.",
           "counts": {
             "Monk": 12,
             "Cleric": 8
@@ -1983,13 +2011,7 @@
         "ASI-DEX2",
         "ASI-CON2"
       ],
-      "featLevelExtras": {
-        "4": "Continue Monk progression; review available class choices.",
-        "10": "Continue Cleric progression; review available class choices.",
-        "13": "Continue Monk progression; review available class choices.",
-        "17": "Continue Monk progression; review available class choices.",
-        "20": "Continue Cleric progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "meta": {
         "second": "Distant",
@@ -2002,7 +2024,9 @@
       "tags": [
         "Ranged striker",
         "Radiant damage"
-      ]
+      ],
+      "revisedFrom": 6,
+      "routeNote": "Keep the ranged Monk opening, then take Light for defensive reactions before the next Monk feature. Spirit Guardians arrives at 11 for fights where enemies close the gap."
     },
     {
       "id": "wyll-blade",
@@ -2087,7 +2111,8 @@
           "gain": "Cunning Action.",
           "counts": {
             "Rogue": 2
-          }
+          },
+          "milestone": "Cunning Action"
         },
         {
           "level": 3,
@@ -2096,13 +2121,14 @@
           "gain": "Blade of Radiance: sanctified blade, Divine Points and Rend.",
           "counts": {
             "Rogue": 3
-          }
+          },
+          "milestone": "Sanctified blade"
         },
         {
           "level": 4,
           "take": "Monster Hunter 1",
           "split": "Rogue 3 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 1
@@ -2112,7 +2138,7 @@
           "level": 5,
           "take": "Monster Hunter 2",
           "split": "Rogue 3 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 2
@@ -2126,13 +2152,14 @@
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Close Quarters"
         },
         {
           "level": 7,
           "take": "Monster Hunter 4",
           "split": "Rogue 3 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 4
@@ -2142,131 +2169,138 @@
           "level": 8,
           "take": "Monster Hunter 5",
           "split": "Rogue 3 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 9,
           "take": "Monster Hunter 6",
           "split": "Rogue 3 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Rogue": 3,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 10,
-          "take": "Rogue 4",
-          "split": "Rogue 4 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive. Continue Rogue progression; review available class choices.",
-          "counts": {
-            "Rogue": 4,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 11,
-          "take": "Rogue 5",
-          "split": "Rogue 5 / Monster Hunter 6",
-          "gain": "Uncanny Dodge, Cunning Strike, 3d6 Sneak Attack.",
-          "counts": {
-            "Rogue": 5,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 12,
-          "take": "Rogue 6",
-          "split": "Rogue 6 / Monster Hunter 6",
-          "gain": "Continue Rogue progression; review available class choices.",
-          "counts": {
-            "Rogue": 6,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 13,
-          "take": "Rogue 7",
-          "split": "Rogue 7 / Monster Hunter 6",
-          "gain": "Evasion, 4d6 Sneak Attack.",
-          "counts": {
-            "Rogue": 7,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 14,
-          "take": "Rogue 8",
-          "split": "Rogue 8 / Monster Hunter 6",
-          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Continue Rogue progression; review available class choices.",
-          "counts": {
-            "Rogue": 8,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 15,
-          "take": "Rogue 9",
-          "split": "Rogue 9 / Monster Hunter 6",
-          "gain": "Chains of Judgement, Divine Retaliation, Erupting Blades; 5d6 Sneak Attack.",
-          "counts": {
-            "Rogue": 9,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 16,
           "take": "Monster Hunter 7",
-          "split": "Rogue 9 / Monster Hunter 7",
+          "split": "Rogue 3 / Monster Hunter 7",
           "gain": "True Grit: frightened immunity.",
           "counts": {
-            "Rogue": 9,
+            "Rogue": 3,
             "Monster Hunter": 7
           }
         },
         {
-          "level": 17,
+          "level": 11,
           "take": "Monster Hunter 8",
-          "split": "Rogue 9 / Monster Hunter 8",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "split": "Rogue 3 / Monster Hunter 8",
+          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive.",
           "counts": {
-            "Rogue": 9,
+            "Rogue": 3,
             "Monster Hunter": 8
           }
         },
         {
-          "level": 18,
+          "level": 12,
           "take": "Monster Hunter 9",
-          "split": "Rogue 9 / Monster Hunter 9",
+          "split": "Rogue 3 / Monster Hunter 9",
           "gain": "Knowledgeable Defense: add INT to all saves.",
           "counts": {
-            "Rogue": 9,
+            "Rogue": 3,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         },
         {
-          "level": 19,
+          "level": 13,
           "take": "Monster Hunter 10",
-          "split": "Rogue 9 / Monster Hunter 10",
+          "split": "Rogue 3 / Monster Hunter 10",
           "gain": "Terrorize the Terrors: reaction attacks can frighten enemies.",
           "counts": {
-            "Rogue": 9,
+            "Rogue": 3,
             "Monster Hunter": 10
           }
         },
         {
-          "level": 20,
+          "level": 14,
           "take": "Monster Hunter 11",
-          "split": "Rogue 9 / Monster Hunter 11",
+          "split": "Rogue 3 / Monster Hunter 11",
           "gain": "Extra Attack; Close Quarters increases to 4d6.",
+          "counts": {
+            "Rogue": 3,
+            "Monster Hunter": 11
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 15,
+          "take": "Rogue 4",
+          "split": "Rogue 4 / Monster Hunter 11",
+          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Rogue": 4,
+            "Monster Hunter": 11
+          }
+        },
+        {
+          "level": 16,
+          "take": "Rogue 5",
+          "split": "Rogue 5 / Monster Hunter 11",
+          "gain": "Uncanny Dodge, Cunning Strike, 3d6 Sneak Attack.",
+          "counts": {
+            "Rogue": 5,
+            "Monster Hunter": 11
+          },
+          "milestone": "Uncanny Dodge"
+        },
+        {
+          "level": 17,
+          "take": "Rogue 6",
+          "split": "Rogue 6 / Monster Hunter 11",
+          "gain": "Take two additional Expertise choices. Choose Perception and a social skill if you already have Stealth covered.",
+          "counts": {
+            "Rogue": 6,
+            "Monster Hunter": 11
+          }
+        },
+        {
+          "level": 18,
+          "take": "Rogue 7",
+          "split": "Rogue 7 / Monster Hunter 11",
+          "gain": "Evasion, 4d6 Sneak Attack.",
+          "counts": {
+            "Rogue": 7,
+            "Monster Hunter": 11
+          },
+          "milestone": "Evasion"
+        },
+        {
+          "level": 19,
+          "take": "Rogue 8",
+          "split": "Rogue 8 / Monster Hunter 11",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Rogue": 8,
+            "Monster Hunter": 11
+          }
+        },
+        {
+          "level": 20,
+          "take": "Rogue 9",
+          "split": "Rogue 9 / Monster Hunter 11",
+          "gain": "Chains of Judgement, Divine Retaliation, Erupting Blades; 5d6 Sneak Attack.",
           "counts": {
             "Rogue": 9,
             "Monster Hunter": 11
-          }
+          },
+          "milestone": "Chains of Judgement"
         }
       ],
       "feats": [
@@ -2276,17 +2310,17 @@
           "result": "DEX 18. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 10,
+          "level": 11,
           "choice": "Ability Improvement · +2 INT",
           "result": "INT 18. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 14,
+          "level": 15,
           "choice": "Ability Improvement · +2 DEX",
           "result": "DEX 20. Direct ability investment; no additional feat passive."
         },
         {
-          "level": 17,
+          "level": 19,
           "choice": "Ability Improvement · +2 INT",
           "result": "INT 20. Direct ability investment; no additional feat passive."
         }
@@ -2380,12 +2414,7 @@
         "ASI-DEX2",
         "ASI-INT2"
       ],
-      "featLevelExtras": {
-        "7": "Continue Monster Hunter progression; review available class choices.",
-        "10": "Continue Rogue progression; review available class choices.",
-        "14": "Continue Rogue progression; review available class choices.",
-        "17": "Continue Monster Hunter progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Blade of Frontiers",
       "pitch": "Bring Expert Strike and Sneak Attack to a finesse weapon.",
@@ -2393,7 +2422,9 @@
       "tags": [
         "Skirmisher",
         "Sneak Attack"
-      ]
+      ],
+      "revisedFrom": 10,
+      "routeNote": "Get the sanctified blade first. Stay in Carver after the crit reduction so the second attack and stronger reaction arrive at 14. Sneak Attack remains at 2d6 for longer, so prioritize landing a qualifying hit."
     },
     {
       "id": "wyll-double",
@@ -2479,7 +2510,8 @@
           "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
           "counts": {
             "Artificer": 3
-          }
+          },
+          "milestone": "Battle Ready"
         },
         {
           "level": 4,
@@ -2499,7 +2531,8 @@
           "counts": {
             "Artificer": 3,
             "Fighter": 2
-          }
+          },
+          "milestone": "Action Surge"
         },
         {
           "level": 6,
@@ -2509,13 +2542,14 @@
           "counts": {
             "Artificer": 3,
             "Fighter": 3
-          }
+          },
+          "milestone": "Arcane Shot"
         },
         {
           "level": 7,
           "take": "Fighter 4",
           "split": "Artificer 3 / Fighter 4",
-          "gain": "Lucky · +1 INT. INT 18. Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage. Continue Fighter progression; review available class choices.",
+          "gain": "Lucky · +1 INT. INT 18. Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
           "counts": {
             "Artificer": 3,
             "Fighter": 4
@@ -2529,13 +2563,14 @@
           "counts": {
             "Artificer": 3,
             "Fighter": 5
-          }
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 9,
           "take": "Monster Hunter 1",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "gain": "Choose masteries for your ranged weapon and backup melee weapon. Studied Response is next.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
@@ -2546,7 +2581,7 @@
           "level": 10,
           "take": "Monster Hunter 2",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free. Choose Defence if Archery is already covered and you wear armor.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
@@ -2557,18 +2592,19 @@
           "level": 11,
           "take": "Monster Hunter 3",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 3",
-          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "gain": "Choose Devourer. Try Infused on a qualifying weapon when the party can exploit a damage type. Use Resistance or Flight when survival or positioning matters more.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Mutations"
         },
         {
           "level": 12,
           "take": "Monster Hunter 4",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
@@ -2579,29 +2615,31 @@
           "level": 13,
           "take": "Monster Hunter 5",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Check the extra INT bonus separately from Battle Ready on a normal firearm hit.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 14,
           "take": "Monster Hunter 6",
           "split": "Artificer 3 / Fighter 5 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Artificer": 3,
             "Fighter": 5,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 15,
           "take": "Fighter 6",
           "split": "Artificer 3 / Fighter 6 / Monster Hunter 6",
-          "gain": "Alert · +1 CON. CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Continue Fighter progression; review available class choices.",
+          "gain": "Alert · +1 CON. CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets.",
           "counts": {
             "Artificer": 3,
             "Fighter": 6,
@@ -2617,13 +2655,14 @@
             "Artificer": 3,
             "Fighter": 7,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Curving Shot"
         },
         {
           "level": 17,
           "take": "Fighter 8",
           "split": "Artificer 3 / Fighter 8 / Monster Hunter 6",
-          "gain": "Tough · +1 CON. CON 18. Add 2 maximum HP per character level. Continue Fighter progression; review available class choices.",
+          "gain": "Tough · +1 CON. CON 18. Add 2 maximum HP per character level.",
           "counts": {
             "Artificer": 3,
             "Fighter": 8,
@@ -2661,7 +2700,8 @@
             "Artificer": 3,
             "Fighter": 11,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Third attack"
         }
       ],
       "feats": [
@@ -2775,12 +2815,7 @@
         "AL-CON",
         "TO-CON"
       ],
-      "featLevelExtras": {
-        "7": "Continue Fighter progression; review available class choices.",
-        "12": "Continue Monster Hunter progression; review available class choices.",
-        "15": "Continue Fighter progression; review available class choices.",
-        "17": "Continue Fighter progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Arcane Marksman",
       "pitch": "Test Battle Ready and Expert Strike on a bow.",
@@ -2788,7 +2823,8 @@
       "tags": [
         "Ranged striker",
         "Expert Strike"
-      ]
+      ],
+      "routeNote": "Build around INT from the first three Artificer levels. Get Arcane Shot and the second arrow before adding Hunter. Take the crit reduction immediately after Expert Strike, then finish Fighter."
     },
     {
       "id": "wyll-slayer",
@@ -2866,7 +2902,7 @@
           "level": 2,
           "take": "Wizard 2",
           "split": "Wizard 2",
-          "gain": "Continue Wizard progression; review available class choices.",
+          "gain": "Take Scholar for an Intelligence skill and use Ritual Adept for utility. Save Shield for the hits it can stop.",
           "counts": {
             "Wizard": 2
           }
@@ -2878,13 +2914,14 @@
           "gain": "Bladesinger and Bladesong: INT weapon override in song; no armor/shield.",
           "counts": {
             "Wizard": 3
-          }
+          },
+          "milestone": "Bladesong"
         },
         {
           "level": 4,
           "take": "Wizard 4",
           "split": "Wizard 4",
-          "gain": "Metamagic Adept · +1 INT. INT 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage. Continue Wizard progression; review available class choices.",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
           "counts": {
             "Wizard": 4
           }
@@ -2896,7 +2933,8 @@
           "gain": "Third-level spells including Hypnotic Pattern and Counterspell.",
           "counts": {
             "Wizard": 5
-          }
+          },
+          "milestone": "Third-level spells"
         },
         {
           "level": 6,
@@ -2905,13 +2943,14 @@
           "gain": "Extra Attack and cantrip substitution. Check Combat for the Homebrew Blade Cantrips options.",
           "counts": {
             "Wizard": 6
-          }
+          },
+          "milestone": "War Magic"
         },
         {
           "level": 7,
           "take": "Monster Hunter 1",
           "split": "Wizard 6 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 1
@@ -2921,7 +2960,7 @@
           "level": 8,
           "take": "Monster Hunter 2",
           "split": "Wizard 6 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 2
@@ -2935,13 +2974,14 @@
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Arcane Interference"
         },
         {
           "level": 10,
           "take": "Monster Hunter 4",
           "split": "Wizard 6 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 4
@@ -2951,21 +2991,23 @@
           "level": 11,
           "take": "Monster Hunter 5",
           "split": "Wizard 6 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 5
-          }
+          },
+          "milestone": "Expert Strike"
         },
         {
           "level": 12,
           "take": "Monster Hunter 6",
           "split": "Wizard 6 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 6
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 13,
@@ -2975,13 +3017,14 @@
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 7
-          }
+          },
+          "milestone": "Mage Hunter"
         },
         {
           "level": 14,
           "take": "Monster Hunter 8",
           "split": "Wizard 6 / Monster Hunter 8",
-          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 DEX. DEX 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 8
@@ -2995,7 +3038,8 @@
           "counts": {
             "Wizard": 6,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         },
         {
           "level": 16,
@@ -3011,7 +3055,7 @@
           "level": 17,
           "take": "Wizard 8",
           "split": "Wizard 8 / Monster Hunter 9",
-          "gain": "Alert · +1 DEX. DEX 19. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Continue Wizard progression; review available class choices.",
+          "gain": "Alert · +1 DEX. DEX 19. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets.",
           "counts": {
             "Wizard": 8,
             "Monster Hunter": 9
@@ -3021,17 +3065,18 @@
           "level": 18,
           "take": "Wizard 9",
           "split": "Wizard 9 / Monster Hunter 9",
-          "gain": "Fifth-level spells.",
+          "gain": "Learn Hold Monster to set up the melee line. Keep an alternative such as Cone of Cold ready for groups.",
           "counts": {
             "Wizard": 9,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Hold Monster"
         },
         {
           "level": 19,
           "take": "Wizard 10",
           "split": "Wizard 10 / Monster Hunter 9",
-          "gain": "Song of Defence.",
+          "gain": "Use Song of Defence during Bladesong to spend a spell slot on damage reduction. Compare it against Shield before committing your reaction.",
           "counts": {
             "Wizard": 10,
             "Monster Hunter": 9
@@ -3041,11 +3086,12 @@
           "level": 20,
           "take": "Wizard 11",
           "split": "Wizard 11 / Monster Hunter 9",
-          "gain": "Sixth-level spells.",
+          "gain": "Take a sixth-level option such as Globe of Invulnerability. Save it for a lethal burst and position the edge away from enemies.",
           "counts": {
             "Wizard": 11,
             "Monster Hunter": 9
-          }
+          },
+          "milestone": "Sixth-level spells"
         }
       ],
       "feats": [
@@ -3161,12 +3207,7 @@
         "ASI-DEX2",
         "AL-DEX"
       ],
-      "featLevelExtras": {
-        "4": "Continue Wizard progression; review available class choices.",
-        "10": "Continue Monster Hunter progression; review available class choices.",
-        "14": "Continue Monster Hunter progression; review available class choices.",
-        "17": "Continue Wizard progression; review available class choices."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "meta": {
         "second": "Extended",
@@ -3184,7 +3225,8 @@
       "tags": [
         "Mage hunter",
         "War Magic"
-      ]
+      ],
+      "routeNote": "Take Bladesong and War Magic at full speed, then go straight to Occultist. Your reaction can disrupt spells while you work toward INT to saves. Higher Wizard spells wait until those defenses are ready."
     },
     {
       "id": "wyll-infernal",
@@ -3260,7 +3302,8 @@
           "gain": "Pact of the Blade: bind weapon for CHA attacks.",
           "counts": {
             "Warlock": 1
-          }
+          },
+          "milestone": "Pact weapon"
         },
         {
           "level": 2,
@@ -3278,13 +3321,14 @@
           "gain": "Hexblade patron; Shield and utility.",
           "counts": {
             "Warlock": 3
-          }
+          },
+          "milestone": "Hexblade"
         },
         {
           "level": 4,
           "take": "Warlock 4",
           "split": "Warlock 4",
-          "gain": "Fey Touched · +1 CHA. CHA 18. Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action. Continue Warlock progression; review available class choices.",
+          "gain": "Fey Touched · +1 CHA. CHA 18. Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action.",
           "counts": {
             "Warlock": 4
           }
@@ -3296,13 +3340,14 @@
           "gain": "Thirsting Blade and Eldritch Smite; third-level pact slots.",
           "counts": {
             "Warlock": 5
-          }
+          },
+          "milestone": "Thirsting Blade"
         },
         {
           "level": 6,
           "take": "Monster Hunter 1",
           "split": "Warlock 5 / Monster Hunter 1",
-          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "gain": "Choose masteries for your melee weapon and backup. Check the mastery on your equipped weapon before fighting. Studied Response is next.",
           "counts": {
             "Warlock": 5,
             "Monster Hunter": 1
@@ -3312,7 +3357,7 @@
           "level": 7,
           "take": "Monster Hunter 2",
           "split": "Warlock 5 / Monster Hunter 2",
-          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "gain": "Studied Response lets you answer a qualifying attack against an ally with a reaction strike. Check range and keep your reaction free.",
           "counts": {
             "Warlock": 5,
             "Monster Hunter": 2
@@ -3326,70 +3371,78 @@
           "counts": {
             "Warlock": 5,
             "Monster Hunter": 3
-          }
+          },
+          "milestone": "Close Quarters"
         },
         {
           "level": 9,
-          "take": "Monster Hunter 4",
-          "split": "Warlock 5 / Monster Hunter 4",
-          "gain": "Ability Improvement · +2 CHA. CHA 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
-          "counts": {
-            "Warlock": 5,
-            "Monster Hunter": 4
-          }
-        },
-        {
-          "level": 10,
-          "take": "Monster Hunter 5",
-          "split": "Warlock 5 / Monster Hunter 5",
-          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
-          "counts": {
-            "Warlock": 5,
-            "Monster Hunter": 5
-          }
-        },
-        {
-          "level": 11,
-          "take": "Monster Hunter 6",
-          "split": "Warlock 5 / Monster Hunter 6",
-          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
-          "counts": {
-            "Warlock": 5,
-            "Monster Hunter": 6
-          }
-        },
-        {
-          "level": 12,
           "take": "Paladin 1",
-          "split": "Warlock 5 / Monster Hunter 6 / Paladin 1",
+          "split": "Warlock 5 / Monster Hunter 3 / Paladin 1",
           "gain": "Paladin spells and Lay on Hands.",
           "counts": {
             "Warlock": 5,
-            "Monster Hunter": 6,
+            "Monster Hunter": 3,
             "Paladin": 1
           }
         },
         {
-          "level": 13,
+          "level": 10,
           "take": "Paladin 2",
-          "split": "Warlock 5 / Monster Hunter 6 / Paladin 2",
+          "split": "Warlock 5 / Monster Hunter 3 / Paladin 2",
           "gain": "Divine Smite uses bonus action; fighting style.",
           "counts": {
             "Warlock": 5,
-            "Monster Hunter": 6,
+            "Monster Hunter": 3,
             "Paladin": 2
+          },
+          "milestone": "Divine Smite"
+        },
+        {
+          "level": 11,
+          "take": "Paladin 3",
+          "split": "Warlock 5 / Monster Hunter 3 / Paladin 3",
+          "gain": "Devotion Sacred Weapon: additive CHA to attack, not damage.",
+          "counts": {
+            "Warlock": 5,
+            "Monster Hunter": 3,
+            "Paladin": 3
+          },
+          "milestone": "Sacred Weapon"
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 4",
+          "split": "Warlock 5 / Monster Hunter 4 / Paladin 3",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Warlock": 5,
+            "Monster Hunter": 4,
+            "Paladin": 3
           }
         },
         {
+          "level": 13,
+          "take": "Monster Hunter 5",
+          "split": "Warlock 5 / Monster Hunter 5 / Paladin 3",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon and unarmed attack and damage rolls. Use the combat log to check the modifier on your usual attack.",
+          "counts": {
+            "Warlock": 5,
+            "Monster Hunter": 5,
+            "Paladin": 3
+          },
+          "milestone": "Expert Strike"
+        },
+        {
           "level": 14,
-          "take": "Paladin 3",
+          "take": "Monster Hunter 6",
           "split": "Warlock 5 / Monster Hunter 6 / Paladin 3",
-          "gain": "Devotion Sacred Weapon: additive CHA to attack, not damage.",
+          "gain": "Improved Monster Hunting lowers the critical threshold by one. Expect 19+ before gear. Look for the extra criticals on weapon and unarmed hits.",
           "counts": {
             "Warlock": 5,
             "Monster Hunter": 6,
             "Paladin": 3
-          }
+          },
+          "milestone": "Critical threshold −1"
         },
         {
           "level": 15,
@@ -3406,7 +3459,7 @@
           "level": 16,
           "take": "Monster Hunter 8",
           "split": "Warlock 5 / Monster Hunter 8 / Paladin 3",
-          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "gain": "Ability Improvement · +2 INT. INT 18. Direct ability investment; no additional feat passive.",
           "counts": {
             "Warlock": 5,
             "Monster Hunter": 8,
@@ -3422,13 +3475,14 @@
             "Warlock": 5,
             "Monster Hunter": 9,
             "Paladin": 3
-          }
+          },
+          "milestone": "Knowledgeable Defense"
         },
         {
           "level": 18,
           "take": "Warlock 6",
           "split": "Warlock 6 / Monster Hunter 9 / Paladin 3",
-          "gain": "Continue Warlock progression; review available class choices.",
+          "gain": "Look for Life Stealer. Try finishing a target you cursed with Hex to recover HP. Check the trigger on your version before counting on the heal.",
           "counts": {
             "Warlock": 6,
             "Monster Hunter": 9,
@@ -3444,13 +3498,14 @@
             "Warlock": 7,
             "Monster Hunter": 9,
             "Paladin": 3
-          }
+          },
+          "milestone": "Fourth-level pact slots"
         },
         {
           "level": 20,
           "take": "Warlock 8",
           "split": "Warlock 8 / Monster Hunter 9 / Paladin 3",
-          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Feat.",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive.",
           "counts": {
             "Warlock": 8,
             "Monster Hunter": 9,
@@ -3465,7 +3520,7 @@
           "result": "CHA 18. Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action."
         },
         {
-          "level": 9,
+          "level": 12,
           "choice": "Ability Improvement · +2 CHA",
           "result": "CHA 20. Direct ability investment; no additional feat passive."
         },
@@ -3572,12 +3627,7 @@
         "ASI-INT2",
         "ASI-INT2"
       ],
-      "featLevelExtras": {
-        "4": "Continue Warlock progression; review available class choices.",
-        "9": "Continue Monster Hunter progression; review available class choices.",
-        "16": "Continue Monster Hunter progression; review available class choices.",
-        "20": "Feat."
-      },
+      "featLevelExtras": {},
       "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation.",
       "shortName": "Infernal Monster Slayer",
       "pitch": "Combine a pact weapon, Expert Strike and Sacred Weapon.",
@@ -3585,7 +3635,9 @@
       "tags": [
         "Melee striker",
         "Sacred Weapon"
-      ]
+      ],
+      "revisedFrom": 9,
+      "routeNote": "Start with two pact attacks, then take Carver for the reaction strike. Add Divine Smite and Sacred Weapon before resuming Hunter. This trades three levels of delay on Expert Strike for accuracy and burst on demand."
     }
   ],
   "compare": {
@@ -3644,5 +3696,6 @@
   "tags": [
     "Ranged striker",
     "Elemental shots"
-  ]
+  ],
+  "routeNote": "Protect two shots at 5. Add mutations, Expert Strike and the crit reduction in one stretch. Then go back for the Fighter feats, Curving Shot and a third arrow before taking more mutations."
 }

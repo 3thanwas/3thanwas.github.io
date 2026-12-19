@@ -93,6 +93,7 @@ export function taskList(tasks, level) {
           '<span class="sub">' +
           esc(b.name) +
           '</span>' +
+          (step?.milestone ? '<span class="taskFeat">' + esc(step.milestone) + '</span>' : '') +
           (feat
             ? '<span class="taskFeat">' +
               ic('feats') +

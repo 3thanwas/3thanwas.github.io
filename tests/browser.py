@@ -255,6 +255,22 @@ def run(browser):
         assert p.locator('.previewBar').is_visible()
         assert p.evaluate('document.body.scrollWidth<=innerWidth')
         assert p.evaluate("JSON.parse(localStorage.getItem('bg3-field-guide:party-v17')).n")==11
+    for path,level,target,take in [
+        ('astarion/arcane-duelist',3,4,'Wizard 1'),
+        ('ashlyn/kensei-wildheart',4,6,'Monk 5'),
+        ('gnome/critical-gambler',14,15,'Monster Hunter 6')
+    ]:
+        open_app(p,f'builds/{path}/?level={level}&plan=default#levels')
+        assert f'Lv. {target}' in p.locator('#roadmap summary').text_content()
+        p.locator('#roadmap summary').click()
+        assert p.evaluate('document.body.scrollWidth<=innerWidth')
+        p.locator(f'#roadmap button[data-act="previewLevel:{target}"]').click()
+        assert p.locator('.take').inner_text()==take
+        assert p.evaluate("JSON.parse(localStorage.getItem('bg3-field-guide:party-v17')).n")==11
+        if target==15:
+            assert '18+' in p.locator('#levelFacts').text_content()
+            assert '18+' in p.locator('#storm').text_content()
+    print('Milestone previews, crit display and saved party level passed')
     open_app(p,'#gnome/gnome-mh-hr/feats/7/default')
     assert '/builds/gnome/critical-gambler/' in p.url
     p.locator('#pick-0').select_option(index=1)

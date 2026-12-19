@@ -17,7 +17,7 @@ export function progression(b) {
       open(
         1,
         'Set up Sneak Attack',
-        'Use an ally’s position or advantage to land a qualifying weapon hit. Start with the 1d6 Sneak Attack.',
+        'Use an ally’s position or advantage to land a qualifying weapon hit. Use a finesse weapon or a bow.',
       );
     open(
       'Wizard 1',
@@ -55,14 +55,19 @@ export function progression(b) {
       step(
         'Rogue 2',
         'Move after the opening round',
-        'Once Bladesong is active, use Cunning Action to disengage or hide.',
+        'Use Cunning Action to Hide before a ranged attack or Disengage after a melee hit.',
         'mobility',
       );
       step(
         'Rogue 3',
-        'Choose the mark',
-        'Check the Bloodthirst target before spending the bonus action. Keep a qualifying Sneak Attack available.',
+        'Watch for Bloodthirst',
+        'When a visible enemy within 9 m survives a hit at half HP or less, consider teleporting in for a melee attack. Decline if the landing is unsafe or you need your reaction for defense.',
         'mobility',
+      );
+      guard(
+        'Rogue 5',
+        'Weigh Uncanny Dodge against Shield',
+        'Halve a dangerous hit with Uncanny Dodge or spend a spell slot on Shield when it can stop several attacks. Keep Counterspell in mind against casters.',
       );
       step(
         'Rogue 9',
@@ -161,8 +166,15 @@ export function progression(b) {
         step(
           'Gunslinger 3',
           'Liar’s Dice',
-          'Gamble one Risk die on a qualifying weapon hit. Keep it for a later turn if the target is nearly down.',
+          'Before shooting, use your bonus action and one Risk die to gamble on the next ranged weapon hit. Skip the gamble if a normal hit would finish the target.',
           'setup',
+        );
+      if (has('High Roller'))
+        step(
+          'Gunslinger 6',
+          'Recover Risk selectively',
+          'Risky Business trades accuracy for a Risk die. Use it on a low-priority shot and keep your best shot for Liar’s Dice.',
+          'risk',
         );
       if (has('White Hat'))
         guard(
@@ -193,7 +205,17 @@ export function progression(b) {
   }
   if (id.startsWith('ashlyn')) {
     open(
-      1,
+      'Monk 1',
+      'Open with a dagger',
+      'Make a dagger attack and use your bonus action for a Martial Arts strike.',
+    );
+    open(
+      'Monk 3',
+      'Set up Agile Parry',
+      'Use the Attack action with a Kensei dagger. Keep a reaction available for Deflect Attacks.',
+    );
+    open(
+      'Barbarian 1',
       'Start Rage and attack',
       'Enter Rage for a sustained fight, then attack with the daggers. Use the Nick strike when available.',
     );
@@ -208,6 +230,11 @@ export function progression(b) {
         'Buff before Rage',
         'Cast lasting, non-concentration buffs such as Longstrider before entering Rage.',
         'setup',
+      );
+      open(
+        'Druid 2',
+        'Free the opening bonus action',
+        'With Shaman’s Garb, spend a Wild Shape charge on Primal Rite when entering a Heart Rage. Now you can Flurry on the same turn.',
       );
       step(
         'Druid 3',
@@ -225,7 +252,7 @@ export function progression(b) {
     step(
       'Monk 2',
       'Flurry on a free bonus action',
-      'If Rage took your bonus action, wait until next turn to spend Focus on Flurry.',
+      'Spend Focus for two unarmed strikes when you have a bonus action left.',
       'bonus',
     );
     step(
@@ -235,8 +262,7 @@ export function progression(b) {
       'bonus',
     );
     guard('Monk 3', 'Deflect Attacks', 'Save the reaction for a dangerous incoming attack.');
-    const extra = has('Spores') ? 'Monk 5' : 'Barbarian 5';
-    step(extra, 'Extra Attack', 'Make two main-hand attacks. Add Nick when eligible.', 'extra');
+    step('Monk 5', 'Extra Attack', 'Make two main-hand attacks. Add Nick when eligible.', 'extra');
     step(
       'Monk 5',
       'Stunning Strike',
@@ -298,6 +324,12 @@ export function progression(b) {
         'Set up Beguiling Magic',
         'Use Mirror Image when you need defense and a chance to set up a target for Karlach.',
         'support',
+      );
+      step(
+        'Bard 5',
+        'Control a cluster',
+        'Place Hypnotic Pattern clear of allies unless you already have Careful Spell available. Keep attacking unaffected enemies.',
+        'control',
       );
       step(
         'Paladin 3',
@@ -657,6 +689,24 @@ export function progression(b) {
     'Divine Smite',
     'Leave your bonus action available for a critical Divine Smite when possible.',
     'smite',
+  );
+  step(
+    'Paladin 6',
+    'Cover allies with your aura',
+    'Position within 3 m of allies facing dangerous saves. Check their bonuses before ending your turn.',
+    'aura',
+  );
+  step(
+    'Monster Hunter 5',
+    'Check Expert Strike',
+    'Check the extra Intelligence bonus on a weapon or unarmed hit before choosing which attack to repeat.',
+    'expert',
+  );
+  step(
+    'Monster Hunter 6',
+    'Use the lower crit threshold',
+    'Look for the extra criticals in the combat log. Use advantage and reaction attacks to get more qualifying rolls.',
+    'expert',
   );
   if (has('Devotion'))
     step(

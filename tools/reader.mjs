@@ -66,7 +66,7 @@ function frame(content, accent = 'var(--mint)') {
     ic('party') +
     ' All builds</a></div></header><main id="view" data-section="levels" tabindex="-1" class="readWidth">' +
     content +
-    '<footer class="footnote"><span>BG3 · V21 · Static guide</span><a href="#view">Back to top</a></footer></main></div>'
+    '<footer class="footnote"><span>BG3 · V22 · Static guide</span><a href="#view">Back to top</a></footer></main></div>'
   );
 }
 export function overview(chars, data) {
@@ -232,6 +232,24 @@ export function buildReader(c, b, data) {
       stats('Final scores', p.stats.end) +
       '</article>',
   );
+  const roadmap =
+    '<div class="readingRow"><h3>Level roadmap</h3><p>' +
+    e(r.routeNote) +
+    '</p><ul class="readMarks">' +
+    tags(
+      r.levels.filter((l) => l.milestone),
+      (l) =>
+        '<li><a href="#level-' +
+        l.level +
+        '">Lv. ' +
+        l.level +
+        ' · ' +
+        e(l.milestone) +
+        '</a> <small>' +
+        e(l.take) +
+        '</small></li>',
+    ) +
+    '</ul></div>';
   const intro =
     '<article class="readIntro paper"><div class="buildNameLine">' +
     badges(b) +
@@ -263,7 +281,7 @@ export function buildReader(c, b, data) {
     hero(c.name, b.name, b.build, data.setup) +
       nav +
       intro +
-      block('levels', 'Level plan', levels) +
+      block('levels', 'Level plan', roadmap + levels) +
       block('feats', 'Feat paths', feats) +
       block('gear', 'Equipment', pairs(r.gear)) +
       block(

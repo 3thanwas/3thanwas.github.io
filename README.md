@@ -14,6 +14,12 @@ npm run serve
 
 Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root so the build paths, ES modules, fonts and data resolve correctly. Opening the HTML files directly from disk does not run the planner.
 
+## Level plans
+
+Open **Next unlock** on a build to preview milestones without changing your party level. The static guide links each milestone to its full level entry.
+
+Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The V22 checklist ignores earlier marks from `revisedFrom` onward when a route changed. Keep this boundary when making text corrections.
+
 ## Party tools
 
 * **Edit party** selects six active characters. Switching between active and reserve keeps each character’s build and feat picks. Search respects the active lineup. The static guide and tactics describe the default party.

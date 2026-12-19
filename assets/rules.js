@@ -1,5 +1,12 @@
 // Shared by the build-time reader and the interactive planner.
 export const array = (value) => (Array.isArray(value) ? value : []);
+// Critical Shot applies to ranged weapons. Hunter 6 also changes the
+// predicted spell threshold. Keep the calculator and level details in sync.
+export function critThresholds(counts, gear = 0) {
+  const g = counts.Gunslinger || 0;
+  const shared = 20 - (counts['Monster Hunter'] >= 6 ? 1 : 0) - gear;
+  return { weapon: Math.max(2, shared - (g >= 2 ? 1 : 0) - (g >= 9 ? 1 : 0)), spell: Math.max(2, shared) };
+}
 export function createRules(featCatalog) {
   const abilityNames = ['STR', 'DEX', 'CON', 'INT', 'WIS', 'CHA'];
   const mod = (score) => Math.floor((score - 10) / 2);
@@ -70,6 +77,7 @@ export function createRules(featCatalog) {
         description;
       return { level: f.level, choice: option.label, result, key: choices[i] };
     });
+    const unlock = (take) => 'Level ' + base.levels.find((row) => row.take === take)?.level;
     b.levels = base.levels.map((original) => {
       const item = { ...original };
       const level = item.level;
@@ -85,29 +93,32 @@ export function createRules(featCatalog) {
           feat.result +
           (base.featLevelExtras?.[level] ? ' ' + base.featLevelExtras[level] : '');
       if (base.id === 'gale') {
-        if (level === 6 && (!b.meta || level < b.meta.level))
+        if (item.take === 'Bard 5' && (!b.meta || level < b.meta.level))
           item.gain =
             'Learn Hypnotic Pattern. Keep allies out of its area until Careful Spell is available. Inspiration recharges on short rests.';
-        if (level === 14 && groups.includes('WC'))
+        if (item.take === 'Warlock 2' && groups.includes('WC'))
           item.gain =
             'Agonising Blast and a useful replacement invocation (e.g. a legal Lessons option); War Caster already supplies concentration advantage.';
-        if (level === 17 && groups.includes('HEAL'))
+        if (item.take === 'Warlock 5' && groups.includes('HEAL'))
           item.gain =
             'Third-level pact slots; Eldritch Smite and a different eligible Lessons invocation. Healer is already selected as a feat.';
       }
-      let facts = array(original.facts).map(([label, value]) => {
-        if (label === 'Charisma') value = scores[5];
-        if (label === 'Ally cap' && level >= 3) value = Math.max(1, cha);
-        if (label === 'Save aura' && level >= 18) value = '+' + cha + ' · 3 m';
-        if (label === 'Careful Spell' && b.meta)
-          value = level >= b.meta.level ? 'Available' : 'Level ' + b.meta.level;
-        return [label, value];
-      });
+      const ranks = item.counts || {};
+      const {
+        Rogue: r = 0,
+        Wizard: w = 0,
+        'Monster Hunter': h = 0,
+        Fighter: f = 0,
+        Cleric: c = 0,
+        Paladin: pal = 0,
+        Monk: monk = 0,
+        Barbarian: barb = 0,
+        Illrigger: ill = 0,
+        Druid: druid = 0,
+      } = ranks;
+      let facts = array(original.facts).slice();
       if (base.id === 'astarion' || base.id.startsWith('astarion-mh-')) {
-        const r = item.rogue || 0,
-          w = item.wizard || 0,
-          h = item.hunter || 0,
-          dex = mod(scores[1]),
+        const dex = mod(scores[1]),
           str = mod(scores[0]),
           pb = 2 + Math.floor((level - 1) / 4),
           weapon = Math.max(dex, str),
@@ -125,9 +136,13 @@ export function createRules(featCatalog) {
           ['Flat damage · singing (no gear)', w >= 3 ? '+' + (sing + expert) : '—'],
           ['Attack bonus · outside song', '+' + (weapon + expert + pb)],
           ['Weapon crit · before gear', (h >= 6 ? 19 : 20) + '+'],
-          ['Expert Strike', h >= 5 ? '+' + int + ' hit & damage' : 'Hunter 5'],
+          ...(base.levels.at(-1).counts['Monster Hunter']
+            ? [['Expert Strike', h >= 5 ? '+' + int + ' hit & damage' : unlock('Monster Hunter 5')]]
+            : []),
           ['Attacks / action', w >= 6 ? 2 : 1],
-          ['Strike Fear', r >= 9 ? 'Available' : '—'],
+          ...(base.levels.at(-1).counts.Rogue >= 9
+            ? [['Strike Fear', r >= 9 ? 'Available' : unlock('Rogue 9')]]
+            : []),
           ['Careful Spell', b.meta && level >= b.meta.level ? 'Available' : 'Not yet'],
         ];
         if (h >= 9)
@@ -136,20 +151,57 @@ export function createRules(featCatalog) {
             ['INT contribution to CON save (song)', '+' + (int + (w >= 3 ? int : 0))],
           );
       }
-      if (!facts.length && b.meta) {
-        facts = [
-          ['Careful Spell', level >= b.meta.level ? 'Available' : 'Level ' + b.meta.level],
-          ['Sorcery points', level >= b.meta.level ? '2 per long rest' : '—'],
-        ];
-        if (base.id.startsWith('shadowheart'))
-          facts.push(['Wisdom', scores[4]], ['Channel Divinity', level >= 6 ? 3 : level >= 2 ? 2 : '—']);
-        if (['laezel', 'laezel-ek', 'laezel-banneret'].includes(base.id))
+      if (base.id.startsWith('ashlyn')) {
+        facts.push(
+          ['Attacks / action', monk >= 5 ? 2 : 1],
+          ['Martial Arts', monk >= 11 ? 'd10' : monk >= 5 ? 'd8' : 'd6'],
+          ['Flurry hits', monk >= 10 ? 3 : monk >= 2 ? 2 : unlock('Monk 2')],
+          ['Rage', barb >= 3 ? 'Heart Rages' : barb ? 'Available' : unlock('Barbarian 1')],
+        );
+        if (base.id === 'ashlyn')
           facts.push(
-            ['Ward capacity', level < 15 ? 'Level 15' : (level - 12) * 2 + int],
-            base.id === 'laezel-banneret'
-              ? ['Ally cap', level < 3 ? '—' : cha]
-              : ['Attacks', level < 5 ? 1 : level < 11 ? 2 : 3],
+            ['Primal Rite · garb', druid >= 2 ? 'Available' : unlock('Druid 2')],
+            ['Symbiotic Entity', druid >= 3 ? 4 * druid + ' temp HP' : unlock('Druid 3')],
           );
+        else facts.push(['Wolverine', barb >= 6 ? 'Available' : unlock('Barbarian 6')]);
+      }
+      if (base.id.startsWith('shadowheart'))
+        facts.push(['Wisdom', scores[4]], ['Channel Divinity', c >= 6 ? 3 : c >= 2 ? 2 : '—']);
+      if (base.build.includes('Banneret')) {
+        facts.push(['Charisma', scores[5]], ['Ally cap', f >= 3 ? Math.max(1, cha) : unlock('Fighter 3')]);
+      }
+      if (base.id.startsWith('laezel') && base.id !== 'laezel-astral-giant')
+        facts.push(['Attacks', f >= 11 ? 3 : f >= 5 ? 2 : 1]);
+      if (['laezel', 'laezel-ek', 'gnome-abjurer'].includes(base.id))
+        facts.push(
+          ['Ward capacity', w >= 3 ? 2 * w + int : unlock('Wizard 3')],
+          ['Projected Ward', w >= 6 ? 'Available' : unlock('Wizard 6')],
+        );
+      if (base.id === 'karlach-oath')
+        facts.push(
+          ['Seals', ill >= 7 ? 5 : ill >= 3 ? 4 : 3],
+          ['Burn per seal', ill >= 10 ? '3d6' : ill >= 5 ? '2d6' : '1d6'],
+          ['Divine Smite', pal >= 5 ? '3d8' : pal >= 2 ? '2d8' : unlock('Paladin 2')],
+        );
+      if (['karlach-oath', 'laezel-conquest'].includes(base.id))
+        facts.push(['Save aura', pal >= 6 ? '+' + cha + ' · 3 m' : unlock('Paladin 6')]);
+      if (base.id.startsWith('wyll')) {
+        facts.push([
+          'Attacks / action',
+          f >= 11 ? 3 : f >= 5 || monk >= 5 || h >= 11 || w >= 6 || ranks.Warlock >= 5 ? 2 : 1,
+        ]);
+        if (r) facts.push(['Sneak Attack', Math.ceil(r / 2) + 'd6']);
+        if (base.levels.at(-1).counts['Monster Hunter'])
+          facts.push(
+            ['Expert Strike', h >= 5 ? 'Available' : unlock('Monster Hunter 5')],
+            ['Weapon crit · before gear', h >= 6 ? '19+' : '20+'],
+          );
+      }
+      if (b.meta && !facts.some(([key]) => key === 'Careful Spell')) {
+        facts.push(
+          ['Careful Spell', level >= b.meta.level ? 'Available' : 'Level ' + b.meta.level],
+          ['Sorcery points', level < b.meta.level ? '—' : b.meta.via ? ranks.Sorcerer : '2 per long rest'],
+        );
       }
       if (base.hunterMetrics && item.counts) {
         const c = item.counts,
@@ -160,7 +212,7 @@ export function createRules(featCatalog) {
           str = mod(scores[0]),
           pb = 2 + Math.floor((level - 1) / 4);
         const weaponMod = a >= 3 && int >= Math.max(str, dex) ? int : dex;
-        const crit = 20 - (g >= 2 ? 1 : 0) - (g >= 9 ? 1 : 0) - (m >= 6 ? 1 : 0);
+        const crit = critThresholds(c).weapon;
         const bonus = weaponMod + (m >= 5 ? int : 0),
           archery = g >= 2 || m >= 2 ? 2 : 0;
         facts = [
@@ -228,6 +280,9 @@ export function createRules(featCatalog) {
           Fighter: ['STR', 'CON'],
           Rogue: ['DEX', 'INT'],
           Artificer: ['CON', 'INT'],
+          Monk: ['STR', 'DEX'],
+          Wizard: ['INT', 'WIS'],
+          Warlock: ['WIS', 'CHA'],
           Barbarian: ['STR', 'CON'],
           Cleric: ['WIS', 'CHA'],
           Bard: ['DEX', 'CHA'],

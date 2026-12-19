@@ -36,6 +36,9 @@
       "take": "Illrigger 1",
       "split": "Illrigger 1",
       "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+      "counts": {
+        "Illrigger": 1
+      },
       "facts": [
         [
           "Seals",
@@ -60,6 +63,10 @@
       "take": "Illrigger 2",
       "split": "Illrigger 2",
       "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+      "counts": {
+        "Illrigger": 2
+      },
+      "milestone": "Lies",
       "facts": [
         [
           "Seals",
@@ -82,8 +89,12 @@
     {
       "level": 3,
       "take": "Illrigger 3",
-      "split": "Hellspeaker 3",
+      "split": "Illrigger 3",
       "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+      "counts": {
+        "Illrigger": 3
+      },
+      "milestone": "Honey-Sweet Blade",
       "facts": [
         [
           "Seals",
@@ -106,8 +117,11 @@
     {
       "level": 4,
       "take": "Illrigger 4",
-      "split": "Hellspeaker 4",
+      "split": "Illrigger 4",
       "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+      "counts": {
+        "Illrigger": 4
+      },
       "facts": [
         [
           "Seals",
@@ -130,8 +144,12 @@
     {
       "level": 5,
       "take": "Illrigger 5",
-      "split": "Hellspeaker 5",
+      "split": "Illrigger 5",
       "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+      "counts": {
+        "Illrigger": 5
+      },
+      "milestone": "Extra Attack",
       "facts": [
         [
           "Seals",
@@ -154,8 +172,12 @@
     {
       "level": 6,
       "take": "Warlock 1",
-      "split": "Hellspeaker 5 / Warlock 1",
+      "split": "Illrigger 5 / Warlock 1",
       "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+      "counts": {
+        "Illrigger": 5,
+        "Warlock": 1
+      },
       "facts": [
         [
           "Seals",
@@ -178,8 +200,12 @@
     {
       "level": 7,
       "take": "Warlock 2",
-      "split": "Hellspeaker 5 / Warlock 2",
+      "split": "Illrigger 5 / Warlock 2",
       "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+      "counts": {
+        "Illrigger": 5,
+        "Warlock": 2
+      },
       "facts": [
         [
           "Seals",
@@ -202,8 +228,13 @@
     {
       "level": 8,
       "take": "Warlock 3",
-      "split": "Hellspeaker 5 / Hexblade 3",
+      "split": "Illrigger 5 / Warlock 3",
       "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+      "counts": {
+        "Illrigger": 5,
+        "Warlock": 3
+      },
+      "milestone": "Hexblade",
       "facts": [
         [
           "Seals",
@@ -226,8 +257,12 @@
     {
       "level": 9,
       "take": "Warlock 4",
-      "split": "Hellspeaker 5 / Hexblade 4",
+      "split": "Illrigger 5 / Warlock 4",
       "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+      "counts": {
+        "Illrigger": 5,
+        "Warlock": 4
+      },
       "facts": [
         [
           "Seals",
@@ -250,8 +285,13 @@
     {
       "level": 10,
       "take": "Warlock 5",
-      "split": "Hellspeaker 5 / Hexblade 5",
+      "split": "Illrigger 5 / Warlock 5",
       "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+      "counts": {
+        "Illrigger": 5,
+        "Warlock": 5
+      },
+      "milestone": "Eldritch Smite",
       "facts": [
         [
           "Seals",
@@ -274,8 +314,12 @@
     {
       "level": 11,
       "take": "Illrigger 6",
-      "split": "Hellspeaker 6 / Hexblade 5",
+      "split": "Illrigger 6 / Warlock 5",
       "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+      "counts": {
+        "Illrigger": 6,
+        "Warlock": 5
+      },
       "facts": [
         [
           "Seals",
@@ -298,8 +342,13 @@
     {
       "level": 12,
       "take": "Illrigger 7",
-      "split": "Hellspeaker 7 / Hexblade 5",
+      "split": "Illrigger 7 / Warlock 5",
       "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+      "counts": {
+        "Illrigger": 7,
+        "Warlock": 5
+      },
+      "milestone": "Fifth seal",
       "facts": [
         [
           "Seals",
@@ -322,8 +371,12 @@
     {
       "level": 13,
       "take": "Illrigger 8",
-      "split": "Hellspeaker 8 / Hexblade 5",
+      "split": "Illrigger 8 / Warlock 5",
       "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+      "counts": {
+        "Illrigger": 8,
+        "Warlock": 5
+      },
       "facts": [
         [
           "Seals",
@@ -346,8 +399,12 @@
     {
       "level": 14,
       "take": "Illrigger 9",
-      "split": "Hellspeaker 9 / Hexblade 5",
+      "split": "Illrigger 9 / Warlock 5",
       "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+      "counts": {
+        "Illrigger": 9,
+        "Warlock": 5
+      },
       "facts": [
         [
           "Seals",
@@ -370,8 +427,13 @@
     {
       "level": 15,
       "take": "Illrigger 10",
-      "split": "Hellspeaker 10 / Hexblade 5",
+      "split": "Illrigger 10 / Warlock 5",
       "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+      "counts": {
+        "Illrigger": 10,
+        "Warlock": 5
+      },
+      "milestone": "3d6 burns",
       "facts": [
         [
           "Seals",
@@ -394,8 +456,13 @@
     {
       "level": 16,
       "take": "Illrigger 11",
-      "split": "Hellspeaker 11 / Hexblade 5",
+      "split": "Illrigger 11 / Warlock 5",
       "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+      "counts": {
+        "Illrigger": 11,
+        "Warlock": 5
+      },
+      "milestone": "Terrorizing Force",
       "facts": [
         [
           "Seals",
@@ -418,8 +485,12 @@
     {
       "level": 17,
       "take": "Warlock 6",
-      "split": "Hellspeaker 11 / Hexblade 6",
+      "split": "Illrigger 11 / Warlock 6",
       "gain": "Life Stealer rewards using Hex. Spend the bonus action on Hex when a target cannot be charmed or the fight will last several rounds.",
+      "counts": {
+        "Illrigger": 11,
+        "Warlock": 6
+      },
       "facts": [
         [
           "Seals",
@@ -442,8 +513,12 @@
     {
       "level": 18,
       "take": "Warlock 7",
-      "split": "Hellspeaker 11 / Hexblade 7",
+      "split": "Illrigger 11 / Warlock 7",
       "gain": "Choose Tough through Lessons of the First Ones. Fourth-level pact slots raise Eldritch Smite to 5d8. Staggering Smite adds a Psychic control option.",
+      "counts": {
+        "Illrigger": 11,
+        "Warlock": 7
+      },
       "facts": [
         [
           "Seals",
@@ -466,8 +541,12 @@
     {
       "level": 19,
       "take": "Warlock 8",
-      "split": "Hellspeaker 11 / Hexblade 8",
+      "split": "Illrigger 11 / Warlock 8",
       "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+      "counts": {
+        "Illrigger": 11,
+        "Warlock": 8
+      },
       "facts": [
         [
           "Seals",
@@ -490,8 +569,13 @@
     {
       "level": 20,
       "take": "Warlock 9",
-      "split": "Hellspeaker 11 / Hexblade 9",
+      "split": "Illrigger 11 / Warlock 9",
       "gain": "Choose Lifedrinker for an extra 1d6 on a qualifying melee hit once per turn. Two fifth-level pact slots now give 6d8 Eldritch Smites. Steel Wind Strike offers another use for a slot.",
+      "counts": {
+        "Illrigger": 11,
+        "Warlock": 9
+      },
+      "milestone": "Fifth-level pact slots",
       "facts": [
         [
           "Seals",
@@ -687,7 +771,7 @@
       {
         "target": "karlach-oath",
         "title": "12 / 8 · Paladin aura",
-        "text": "Divine Smite comes at 7. The save aura comes at 18. Needs a free bonus action to smite."
+        "text": "Divine Smite at 7 and Aura of Protection at 11. Keep a bonus action free to smite."
       }
     ]
   },
@@ -730,6 +814,9 @@
           "take": "Illrigger 1",
           "split": "Illrigger 1",
           "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+          "counts": {
+            "Illrigger": 1
+          },
           "facts": [
             [
               "Seals",
@@ -754,6 +841,10 @@
           "take": "Illrigger 2",
           "split": "Illrigger 2",
           "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+          "counts": {
+            "Illrigger": 2
+          },
+          "milestone": "Lies",
           "facts": [
             [
               "Seals",
@@ -776,8 +867,12 @@
         {
           "level": 3,
           "take": "Illrigger 3",
-          "split": "Hellspeaker 3",
+          "split": "Illrigger 3",
           "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+          "counts": {
+            "Illrigger": 3
+          },
+          "milestone": "Honey-Sweet Blade",
           "facts": [
             [
               "Seals",
@@ -800,8 +895,11 @@
         {
           "level": 4,
           "take": "Illrigger 4",
-          "split": "Hellspeaker 4",
+          "split": "Illrigger 4",
           "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+          "counts": {
+            "Illrigger": 4
+          },
           "facts": [
             [
               "Seals",
@@ -824,8 +922,12 @@
         {
           "level": 5,
           "take": "Illrigger 5",
-          "split": "Hellspeaker 5",
+          "split": "Illrigger 5",
           "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+          "counts": {
+            "Illrigger": 5
+          },
+          "milestone": "Extra Attack",
           "facts": [
             [
               "Seals",
@@ -848,8 +950,12 @@
         {
           "level": 6,
           "take": "Warlock 1",
-          "split": "Hellspeaker 5 / Warlock 1",
+          "split": "Illrigger 5 / Warlock 1",
           "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 1
+          },
           "facts": [
             [
               "Seals",
@@ -872,8 +978,12 @@
         {
           "level": 7,
           "take": "Warlock 2",
-          "split": "Hellspeaker 5 / Warlock 2",
+          "split": "Illrigger 5 / Warlock 2",
           "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 2
+          },
           "facts": [
             [
               "Seals",
@@ -896,8 +1006,13 @@
         {
           "level": 8,
           "take": "Warlock 3",
-          "split": "Hellspeaker 5 / Hexblade 3",
+          "split": "Illrigger 5 / Warlock 3",
           "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 3
+          },
+          "milestone": "Hexblade",
           "facts": [
             [
               "Seals",
@@ -920,8 +1035,12 @@
         {
           "level": 9,
           "take": "Warlock 4",
-          "split": "Hellspeaker 5 / Hexblade 4",
+          "split": "Illrigger 5 / Warlock 4",
           "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 4
+          },
           "facts": [
             [
               "Seals",
@@ -944,8 +1063,13 @@
         {
           "level": 10,
           "take": "Warlock 5",
-          "split": "Hellspeaker 5 / Hexblade 5",
+          "split": "Illrigger 5 / Warlock 5",
           "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 5
+          },
+          "milestone": "Eldritch Smite",
           "facts": [
             [
               "Seals",
@@ -968,8 +1092,12 @@
         {
           "level": 11,
           "take": "Illrigger 6",
-          "split": "Hellspeaker 6 / Hexblade 5",
+          "split": "Illrigger 6 / Warlock 5",
           "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "counts": {
+            "Illrigger": 6,
+            "Warlock": 5
+          },
           "facts": [
             [
               "Seals",
@@ -992,8 +1120,13 @@
         {
           "level": 12,
           "take": "Illrigger 7",
-          "split": "Hellspeaker 7 / Hexblade 5",
+          "split": "Illrigger 7 / Warlock 5",
           "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "counts": {
+            "Illrigger": 7,
+            "Warlock": 5
+          },
+          "milestone": "Fifth seal",
           "facts": [
             [
               "Seals",
@@ -1016,8 +1149,12 @@
         {
           "level": 13,
           "take": "Illrigger 8",
-          "split": "Hellspeaker 8 / Hexblade 5",
+          "split": "Illrigger 8 / Warlock 5",
           "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "counts": {
+            "Illrigger": 8,
+            "Warlock": 5
+          },
           "facts": [
             [
               "Seals",
@@ -1040,8 +1177,12 @@
         {
           "level": 14,
           "take": "Illrigger 9",
-          "split": "Hellspeaker 9 / Hexblade 5",
+          "split": "Illrigger 9 / Warlock 5",
           "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "counts": {
+            "Illrigger": 9,
+            "Warlock": 5
+          },
           "facts": [
             [
               "Seals",
@@ -1064,8 +1205,13 @@
         {
           "level": 15,
           "take": "Illrigger 10",
-          "split": "Hellspeaker 10 / Hexblade 5",
+          "split": "Illrigger 10 / Warlock 5",
           "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "counts": {
+            "Illrigger": 10,
+            "Warlock": 5
+          },
+          "milestone": "3d6 burns",
           "facts": [
             [
               "Seals",
@@ -1088,8 +1234,13 @@
         {
           "level": 16,
           "take": "Illrigger 11",
-          "split": "Hellspeaker 11 / Hexblade 5",
+          "split": "Illrigger 11 / Warlock 5",
           "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "counts": {
+            "Illrigger": 11,
+            "Warlock": 5
+          },
+          "milestone": "Terrorizing Force",
           "facts": [
             [
               "Seals",
@@ -1112,8 +1263,12 @@
         {
           "level": 17,
           "take": "Warlock 6",
-          "split": "Hellspeaker 11 / Hexblade 6",
+          "split": "Illrigger 11 / Warlock 6",
           "gain": "Life Stealer rewards using Hex. Spend the bonus action on Hex when a target cannot be charmed or the fight will last several rounds.",
+          "counts": {
+            "Illrigger": 11,
+            "Warlock": 6
+          },
           "facts": [
             [
               "Seals",
@@ -1136,8 +1291,13 @@
         {
           "level": 18,
           "take": "Warlock 7",
-          "split": "Hellspeaker 11 / Hexblade 7",
+          "split": "Illrigger 11 / Warlock 7",
           "gain": "Choose Tough through Lessons of the First Ones. Fourth-level pact slots raise Eldritch Smite to 5d8. Staggering Smite adds a Psychic control option.",
+          "counts": {
+            "Illrigger": 11,
+            "Warlock": 7
+          },
+          "milestone": "Fourth-level pact slots",
           "facts": [
             [
               "Seals",
@@ -1160,8 +1320,12 @@
         {
           "level": 19,
           "take": "Warlock 8",
-          "split": "Hellspeaker 11 / Hexblade 8",
+          "split": "Illrigger 11 / Warlock 8",
           "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+          "counts": {
+            "Illrigger": 11,
+            "Warlock": 8
+          },
           "facts": [
             [
               "Seals",
@@ -1184,8 +1348,13 @@
         {
           "level": 20,
           "take": "Illrigger 12",
-          "split": "Hellspeaker 12 / Hexblade 8",
+          "split": "Illrigger 12 / Warlock 8",
           "gain": "Ability Improvement · +2 CON. CON 16. Raise HP and concentration saves.",
+          "counts": {
+            "Illrigger": 12,
+            "Warlock": 8
+          },
+          "milestone": "Fifth feat",
           "facts": [
             [
               "Seals",
@@ -1508,7 +1677,8 @@
       "tags": [
         "Melee striker",
         "Charm & smite"
-      ]
+      ],
+      "routeNote": "Get the same early charm and critical smite as Pact Smite. Keep the Cold rider on time and upgrade pact slots before taking the fifth feat. This keeps the extra feat as a late decision."
     },
     {
       "id": "karlach-both",
@@ -1548,6 +1718,9 @@
           "take": "Illrigger 1",
           "split": "Illrigger 1",
           "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+          "counts": {
+            "Illrigger": 1
+          },
           "facts": [
             [
               "Seals",
@@ -1572,6 +1745,10 @@
           "take": "Illrigger 2",
           "split": "Illrigger 2",
           "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+          "counts": {
+            "Illrigger": 2
+          },
+          "milestone": "Lies",
           "facts": [
             [
               "Seals",
@@ -1594,8 +1771,12 @@
         {
           "level": 3,
           "take": "Illrigger 3",
-          "split": "Hellspeaker 3",
+          "split": "Illrigger 3",
           "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+          "counts": {
+            "Illrigger": 3
+          },
+          "milestone": "Honey-Sweet Blade",
           "facts": [
             [
               "Seals",
@@ -1618,8 +1799,11 @@
         {
           "level": 4,
           "take": "Illrigger 4",
-          "split": "Hellspeaker 4",
+          "split": "Illrigger 4",
           "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+          "counts": {
+            "Illrigger": 4
+          },
           "facts": [
             [
               "Seals",
@@ -1642,8 +1826,12 @@
         {
           "level": 5,
           "take": "Illrigger 5",
-          "split": "Hellspeaker 5",
+          "split": "Illrigger 5",
           "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+          "counts": {
+            "Illrigger": 5
+          },
+          "milestone": "Extra Attack",
           "facts": [
             [
               "Seals",
@@ -1666,8 +1854,12 @@
         {
           "level": 6,
           "take": "Warlock 1",
-          "split": "Hellspeaker 5 / Warlock 1",
+          "split": "Illrigger 5 / Warlock 1",
           "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 1
+          },
           "facts": [
             [
               "Seals",
@@ -1690,8 +1882,12 @@
         {
           "level": 7,
           "take": "Warlock 2",
-          "split": "Hellspeaker 5 / Warlock 2",
+          "split": "Illrigger 5 / Warlock 2",
           "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 2
+          },
           "facts": [
             [
               "Seals",
@@ -1714,8 +1910,13 @@
         {
           "level": 8,
           "take": "Warlock 3",
-          "split": "Hellspeaker 5 / Hexblade 3",
+          "split": "Illrigger 5 / Warlock 3",
           "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 3
+          },
+          "milestone": "Hexblade",
           "facts": [
             [
               "Seals",
@@ -1738,8 +1939,12 @@
         {
           "level": 9,
           "take": "Warlock 4",
-          "split": "Hellspeaker 5 / Hexblade 4",
+          "split": "Illrigger 5 / Warlock 4",
           "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 4
+          },
           "facts": [
             [
               "Seals",
@@ -1762,8 +1967,13 @@
         {
           "level": 10,
           "take": "Warlock 5",
-          "split": "Hellspeaker 5 / Hexblade 5",
+          "split": "Illrigger 5 / Warlock 5",
           "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 5
+          },
+          "milestone": "Eldritch Smite",
           "facts": [
             [
               "Seals",
@@ -1786,8 +1996,13 @@
         {
           "level": 11,
           "take": "Paladin 1",
-          "split": "Hellspeaker 5 / Hexblade 5 / Paladin 1",
+          "split": "Illrigger 5 / Warlock 5 / Paladin 1",
           "gain": "Gain Lay on Hands. Choose different masteries for spare weapons. Keep using the maul or greatsword for primary attacks.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 5,
+            "Paladin": 1
+          },
           "facts": [
             [
               "Seals",
@@ -1810,8 +2025,14 @@
         {
           "level": 12,
           "take": "Paladin 2",
-          "split": "Hellspeaker 5 / Hexblade 5 / Paladin 2",
+          "split": "Illrigger 5 / Warlock 5 / Paladin 2",
           "gain": "Choose Defence for +1 AC in armor. Turn on the critical Divine Smite prompts. Reserve the bonus action for a smite on turns when a teammate supplies the opening.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 5,
+            "Paladin": 2
+          },
+          "milestone": "Divine Smite",
           "facts": [
             [
               "Seals",
@@ -1834,8 +2055,14 @@
         {
           "level": 13,
           "take": "Paladin 3",
-          "split": "Hellspeaker 5 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 5 / Warlock 5 / Paladin 3",
           "gain": "Choose Devotion. Sacred Weapon costs Channel Oath, adds Charisma to attack rolls and changes the weapon damage to Radiant. Check enemy defenses before activating it.",
+          "counts": {
+            "Illrigger": 5,
+            "Warlock": 5,
+            "Paladin": 3
+          },
+          "milestone": "Sacred Weapon",
           "facts": [
             [
               "Seals",
@@ -1858,8 +2085,13 @@
         {
           "level": 14,
           "take": "Illrigger 6",
-          "split": "Hellspeaker 6 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 6 / Warlock 5 / Paladin 3",
           "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "counts": {
+            "Illrigger": 6,
+            "Warlock": 5,
+            "Paladin": 3
+          },
           "facts": [
             [
               "Seals",
@@ -1882,8 +2114,14 @@
         {
           "level": 15,
           "take": "Illrigger 7",
-          "split": "Hellspeaker 7 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 7 / Warlock 5 / Paladin 3",
           "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "counts": {
+            "Illrigger": 7,
+            "Warlock": 5,
+            "Paladin": 3
+          },
+          "milestone": "Fifth seal",
           "facts": [
             [
               "Seals",
@@ -1906,8 +2144,13 @@
         {
           "level": 16,
           "take": "Illrigger 8",
-          "split": "Hellspeaker 8 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 8 / Warlock 5 / Paladin 3",
           "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "counts": {
+            "Illrigger": 8,
+            "Warlock": 5,
+            "Paladin": 3
+          },
           "facts": [
             [
               "Seals",
@@ -1930,8 +2173,13 @@
         {
           "level": 17,
           "take": "Illrigger 9",
-          "split": "Hellspeaker 9 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 9 / Warlock 5 / Paladin 3",
           "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "counts": {
+            "Illrigger": 9,
+            "Warlock": 5,
+            "Paladin": 3
+          },
           "facts": [
             [
               "Seals",
@@ -1954,8 +2202,14 @@
         {
           "level": 18,
           "take": "Illrigger 10",
-          "split": "Hellspeaker 10 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 10 / Warlock 5 / Paladin 3",
           "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "counts": {
+            "Illrigger": 10,
+            "Warlock": 5,
+            "Paladin": 3
+          },
+          "milestone": "3d6 burns",
           "facts": [
             [
               "Seals",
@@ -1978,8 +2232,14 @@
         {
           "level": 19,
           "take": "Illrigger 11",
-          "split": "Hellspeaker 11 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 11 / Warlock 5 / Paladin 3",
           "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "counts": {
+            "Illrigger": 11,
+            "Warlock": 5,
+            "Paladin": 3
+          },
+          "milestone": "Terrorizing Force",
           "facts": [
             [
               "Seals",
@@ -2002,8 +2262,13 @@
         {
           "level": 20,
           "take": "Illrigger 12",
-          "split": "Hellspeaker 12 / Hexblade 5 / Devotion 3",
+          "split": "Illrigger 12 / Warlock 5 / Paladin 3",
           "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+          "counts": {
+            "Illrigger": 12,
+            "Warlock": 5,
+            "Paladin": 3
+          },
           "facts": [
             [
               "Seals",
@@ -2326,7 +2591,8 @@
       "tags": [
         "Melee striker",
         "Twin smites"
-      ]
+      ],
+      "routeNote": "Eldritch Smite comes first because a manual seal spends your bonus action. Add Divine Smite two levels later for rounds when a teammate supplies the charm. More smite options push the Cold rider to 19."
     },
     {
       "id": "karlach-oath",
@@ -2335,7 +2601,7 @@
       "build": "Hellspeaker Illrigger 12 / Devotion Paladin 8",
       "role": "Let a teammate supply the opening, then use the bonus action for Divine Smite and keep nearby allies safe.",
       "subtitle": "Ally-assisted criticals · melee protection",
-      "summary": "Choose this if Lae’zel or Astarion often acts before Karlach. Start Illrigger 5 → Paladin 4 → Illrigger 12 → Paladin 8. Divine Smite arrives at character 7 and Sacred Weapon at 8.",
+      "summary": "Use Illrigger 5 to secure two attacks. Follow with six Paladin levels for Divine Smite at 7, Sacred Weapon at 8 and Aura of Protection at 11. This works especially well when another character sets up the charm.",
       "accent": "var(--character-karlach)",
       "stats": {
         "start": [
@@ -2358,7 +2624,7 @@
       "why": [
         "Lies handles Charisma attacks, so Karlach can stay on just two classes. Sacred Weapon adds Charisma to accuracy while active.",
         "A teammate’s charm leaves Karlach’s bonus action available. On a normal turn, her own Place Seal and Divine Smite compete for it.",
-        "By Paladin 6, Aura of Protection gives nearby allies +5 to saves. If Lae’zel is also taking Conquest, compare how often both auras would cover the same characters."
+        "At 11 the default aura adds +4 to nearby allies’ saves. It rises to +5 with CHA 20 at 14. Check coverage if Lae’zel also takes Conquest."
       ],
       "levels": [
         {
@@ -2366,480 +2632,204 @@
           "take": "Illrigger 1",
           "split": "Illrigger 1",
           "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
-          "facts": [
-            [
-              "Seals",
-              3
-            ],
-            [
-              "Burn per seal",
-              "1d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 1
+          }
         },
         {
           "level": 2,
           "take": "Illrigger 2",
           "split": "Illrigger 2",
           "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
-          "facts": [
-            [
-              "Seals",
-              3
-            ],
-            [
-              "Burn per seal",
-              "1d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 2
+          },
+          "milestone": "Lies"
         },
         {
           "level": 3,
           "take": "Illrigger 3",
-          "split": "Hellspeaker 3",
+          "split": "Illrigger 3",
           "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "1d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 3
+          },
+          "milestone": "Honey-Sweet Blade"
         },
         {
           "level": 4,
           "take": "Illrigger 4",
-          "split": "Hellspeaker 4",
+          "split": "Illrigger 4",
           "gain": "Fey Touched · +1 CHA. CHA 18. Gain Misty Step and a first-level Enchantment or Divination spell. Each can be cast once per long rest without a slot.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "1d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 4
+          }
         },
         {
           "level": 5,
           "take": "Illrigger 5",
-          "split": "Hellspeaker 5",
+          "split": "Illrigger 5",
           "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 5
+          },
+          "milestone": "Extra Attack"
         },
         {
           "level": 6,
           "take": "Paladin 1",
-          "split": "Hellspeaker 5 / Paladin 1",
+          "split": "Illrigger 5 / Paladin 1",
           "gain": "Gain Lay on Hands. Choose different masteries for spare weapons. Keep using the maul or greatsword for primary attacks.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "Level 7"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 1
+          }
         },
         {
           "level": 7,
           "take": "Paladin 2",
-          "split": "Hellspeaker 5 / Paladin 2",
+          "split": "Illrigger 5 / Paladin 2",
           "gain": "Choose Defence for +1 AC in armor. Turn on the critical Divine Smite prompts. Reserve the bonus action for a smite on turns when a teammate supplies the opening.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 2
+          },
+          "milestone": "Divine Smite"
         },
         {
           "level": 8,
           "take": "Paladin 3",
-          "split": "Hellspeaker 5 / Devotion 3",
+          "split": "Illrigger 5 / Paladin 3",
           "gain": "Choose Devotion. Sacred Weapon costs Channel Oath, adds Charisma to attack rolls and changes the weapon damage to Radiant. Check enemy defenses before activating it.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 3
+          },
+          "milestone": "Sacred Weapon"
         },
         {
           "level": 9,
           "take": "Paladin 4",
-          "split": "Hellspeaker 5 / Devotion 4",
+          "split": "Illrigger 5 / Paladin 4",
           "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 4
+          }
         },
         {
           "level": 10,
-          "take": "Illrigger 6",
-          "split": "Hellspeaker 6 / Devotion 4",
-          "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
-          "facts": [
-            [
-              "Seals",
-              4
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Paladin 5",
+          "split": "Illrigger 5 / Paladin 5",
+          "gain": "Prepare Aid and a second-level smite. Extra Attack overlaps Illrigger 5. Take Paladin 6 next for Aura of Protection.",
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 5
+          }
         },
         {
           "level": 11,
-          "take": "Illrigger 7",
-          "split": "Hellspeaker 7 / Devotion 4",
-          "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Paladin 6",
+          "split": "Illrigger 5 / Paladin 6",
+          "gain": "Activate Aura of Protection. Stay within 3 m of allies who need your Charisma modifier on their saving throws. Check the current bonus below.",
+          "counts": {
+            "Illrigger": 5,
+            "Paladin": 6
+          },
+          "milestone": "Aura of Protection"
         },
         {
           "level": 12,
-          "take": "Illrigger 8",
-          "split": "Hellspeaker 8 / Devotion 4",
-          "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Illrigger 6",
+          "split": "Illrigger 6 / Paladin 6",
+          "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "counts": {
+            "Illrigger": 6,
+            "Paladin": 6
+          }
         },
         {
           "level": 13,
-          "take": "Illrigger 9",
-          "split": "Hellspeaker 9 / Devotion 4",
-          "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "2d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Illrigger 7",
+          "split": "Illrigger 7 / Paladin 6",
+          "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "counts": {
+            "Illrigger": 7,
+            "Paladin": 6
+          }
         },
         {
           "level": 14,
-          "take": "Illrigger 10",
-          "split": "Hellspeaker 10 / Devotion 4",
-          "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Illrigger 8",
+          "split": "Illrigger 8 / Paladin 6",
+          "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "counts": {
+            "Illrigger": 8,
+            "Paladin": 6
+          },
+          "milestone": "Third feat"
         },
         {
           "level": 15,
-          "take": "Illrigger 11",
-          "split": "Hellspeaker 11 / Devotion 4",
-          "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Paladin 7",
+          "split": "Illrigger 8 / Paladin 7",
+          "gain": "Aura of Devotion protects nearby friends against charm. Karlach already has her own protection through Intransigent.",
+          "counts": {
+            "Illrigger": 8,
+            "Paladin": 7
+          },
+          "milestone": "Aura of Devotion"
         },
         {
           "level": 16,
-          "take": "Illrigger 12",
-          "split": "Hellspeaker 12 / Devotion 4",
-          "gain": "Savage Attacker · +1 DEX. DEX 14 for medium armor. Improve the weapon damage rolls on a hit.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "2d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Illrigger 9",
+          "split": "Illrigger 9 / Paladin 7",
+          "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "counts": {
+            "Illrigger": 9,
+            "Paladin": 7
+          }
         },
         {
           "level": 17,
-          "take": "Paladin 5",
-          "split": "Hellspeaker 12 / Devotion 5",
-          "gain": "Second-level Paladin spells include Aid and Lesser Restoration. The second Extra Attack feature adds no new swing.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "3d8"
-            ],
-            [
-              "Save aura",
-              "Level 18"
-            ]
-          ]
+          "take": "Illrigger 10",
+          "split": "Illrigger 10 / Paladin 7",
+          "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "counts": {
+            "Illrigger": 10,
+            "Paladin": 7
+          }
         },
         {
           "level": 18,
-          "take": "Paladin 6",
-          "split": "Hellspeaker 12 / Devotion 6",
-          "gain": "Activate Aura of Protection. At 20 CHA the bonus to saving throws is +5 within 3 m.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "3d8"
-            ],
-            [
-              "Save aura",
-              "+5 · 3 m"
-            ]
-          ]
+          "take": "Illrigger 11",
+          "split": "Illrigger 11 / Paladin 7",
+          "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "counts": {
+            "Illrigger": 11,
+            "Paladin": 7
+          },
+          "milestone": "Terrorizing Force"
         },
         {
           "level": 19,
-          "take": "Paladin 7",
-          "split": "Hellspeaker 12 / Devotion 7",
-          "gain": "Aura of Devotion protects nearby friends against charm. Karlach already has her own protection through Intransigent.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "3d8"
-            ],
-            [
-              "Save aura",
-              "+5 · 3 m"
-            ]
-          ]
+          "take": "Illrigger 12",
+          "split": "Illrigger 12 / Paladin 7",
+          "gain": "Savage Attacker · +1 DEX. DEX 14 for medium armor. Improve the weapon damage rolls on a hit.",
+          "counts": {
+            "Illrigger": 12,
+            "Paladin": 7
+          }
         },
         {
           "level": 20,
           "take": "Paladin 8",
-          "split": "Hellspeaker 12 / Devotion 8",
+          "split": "Illrigger 12 / Paladin 8",
           "gain": "Ability Improvement · +2 CON. CON 16. Raise HP and concentration saves.",
-          "facts": [
-            [
-              "Seals",
-              5
-            ],
-            [
-              "Burn per seal",
-              "3d6"
-            ],
-            [
-              "Divine Smite",
-              "3d8"
-            ],
-            [
-              "Save aura",
-              "+5 · 3 m"
-            ]
-          ]
+          "counts": {
+            "Illrigger": 12,
+            "Paladin": 8
+          }
         }
       ],
       "feats": [
@@ -2854,12 +2844,12 @@
           "result": "STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action."
         },
         {
-          "level": 12,
+          "level": 14,
           "choice": "Ability Improvement · +2 CHA",
           "result": "CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered."
         },
         {
-          "level": 16,
+          "level": 19,
           "choice": "Savage Attacker · +1 DEX",
           "result": "DEX 14 for medium armor. Improve the weapon damage rolls on a hit."
         },
@@ -2948,8 +2938,8 @@
           "text": "With another mod removing the racial prerequisite, it can improve an advantaged Charisma attack before the first critical. It also helps after the forced critical is spent. Check the attack stat in the combat log. Strength attacks cannot trigger it."
         },
         {
-          "title": "Want the aura earlier?",
-          "text": "After Illrigger 5, take Paladin straight to 6. The aura arrives at character 11. Finish Illrigger 12 and then Paladin 8. The table prioritizes Illrigger first."
+          "title": "Prefer Cold damage sooner?",
+          "text": "After Paladin 4, go straight to Illrigger 11 for the Cold rider at 15. Take Paladin 5–7 next, then Illrigger 12 and Paladin 8. The save aura waits until 17."
         },
         {
           "title": "Want the seal and smite together?",
@@ -3134,12 +3124,14 @@
       "featLevelExtras": {},
       "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
       "shortName": "Devotion Aura",
-      "pitch": "Gain Divine Smite at level 7 and a saving throw aura at 18.",
+      "pitch": "Gain Divine Smite at 7 and a saving throw aura at 11.",
       "slug": "devotion-aura",
       "tags": [
         "Frontline",
         "Aura of Protection"
-      ]
+      ],
+      "revisedFrom": 10,
+      "routeNote": "Get two hits and charm, then take Devotion through Aura of Protection. You pass through a duplicate Extra Attack for a party-wide defensive payoff at 11. Return for the CHA feat before the charm aura."
     }
   ],
   "featDefault": "rush",
@@ -3284,5 +3276,6 @@
   "tags": [
     "Melee striker",
     "Charm & smite"
-  ]
+  ],
+  "routeNote": "Take the seal and charm package through Extra Attack, then go straight to the pact smite. It works on the turn you spend your bonus action on a seal. Improve every hit with Cold before upgrading the pact slots."
 }

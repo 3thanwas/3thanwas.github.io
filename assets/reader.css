@@ -479,3 +479,22 @@
     grid-column: 1/-1;
   }
 }
+
+.readMarks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  list-style: none;
+  padding: 0;
+  gap: 4px 20px;
+}
+.readMarks small {
+  display: block;
+  color: var(--muted);
+}
+.readMarks li {
+  padding: 6px 0;
+}
+.readMarks a {
+  display: inline-block;
+  padding: 4px 0;
+}
