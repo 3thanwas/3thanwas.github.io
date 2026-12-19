@@ -983,7 +983,7 @@
       "note": "Author description and revision history through 1.2.2. Verify the installed console release."
     }
   ],
-  "revision": "v20",
+  "revision": "v21",
   "careful": [
     {
       "title": "One point buys a successful save",

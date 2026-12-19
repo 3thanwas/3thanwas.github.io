@@ -1,3 +1,5 @@
+import { activeIds, orderParty, partyLink, readPartyLink, taskFor, restoreTasks, slots } from './lineup.js';
+import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js';
 import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js';
 import { indexGuide, queryGuide } from './search.js';
 import { guideThemes } from './themes.js';
@@ -43,7 +45,7 @@ export function mount(data) {
         '</div>'
       );
     }
-    return group('Active party', chars.slice(0, 6)) + group('In reserve', chars.slice(6));
+    return group('Active party', playing()) + group('In reserve', resting());
   }
   function stepper(n = N(), label = preview ? 'Preview level' : 'Party level') {
     return (
@@ -123,6 +125,8 @@ export function mount(data) {
     plans: {},
     picks: {},
     storm: {},
+    active: activeIds(chars, old?.active),
+    done: restoreTasks(chars, old?.done),
     showFacts: true,
     spells: false,
   };
@@ -348,11 +352,11 @@ export function mount(data) {
       search +
       themeSwitch() +
       '<button class="btn share" data-act="share" aria-label="' +
-      (state.home ? 'Copy party level link' : 'Copy link to this build') +
+      (state.home ? 'Share party or level' : 'Copy link to this build') +
       '">' +
       ic('share') +
       '<span>' +
-      (state.home ? 'Copy level link' : 'Copy link') +
+      (state.home ? 'Share party' : 'Copy link') +
       '</span></button></div>';
     syncThemeUI();
     $('party').innerHTML =
@@ -372,11 +376,134 @@ export function mount(data) {
   let lastPlace = place(),
     undoEdit = null,
     historyBusy = false;
+  const lineup = () => orderParty(chars, state.active);
+  const playing = () => lineup().slice(0, slots);
+  const resting = () => lineup().slice(slots);
+  let draftIds = [],
+    sharedParty,
+    undoParty = null;
+
+  function tasks() {
+    return playing().map((c) => {
+      const b = chosen(c),
+        p = P(b),
+        task = taskFor(b, p, state.n);
+      return {
+        c,
+        b,
+        task,
+        step: p.r.levels[state.n - 1],
+        feat: p.r.feats.find((f) => f.level === state.n),
+        done: !!task && state.done[task.key] === task.value,
+      };
+    });
+  }
+  const completed = () => tasks().filter((t) => t.done).length;
+  function syncTasks() {
+    const count = completed();
+    $('taskCount').textContent =
+      count === slots ? 'All six complete' : count + ' of ' + slots + ' complete';
+    $('taskProgress').value = count;
+    const badge = $('view').querySelector('.countDone');
+    if (badge) badge.textContent = count + '/' + slots;
+  }
+  function syncDraft() {
+    const count = draftIds.length,
+      diff = slots - count;
+    $('lineupCount').textContent =
+      diff < 0 ? 'Remove ' + -diff + ' to save' : diff > 0 ? 'Choose ' + diff + ' more' : '6 of 6 active';
+    for (const tile of pop.querySelectorAll('.lineupTile')) {
+      tile.setAttribute('aria-pressed', String(draftIds.includes(tile.dataset.act.split(':')[1])));
+    }
+    pop.querySelector('[data-act="saveParty"]').disabled = !!diff;
+  }
+  function selection() {
+    const { active, n, build, plans, picks } = state;
+    return JSON.stringify({ active, n, build, plans, picks });
+  }
+  function setParty(snapshot) {
+    const before = selection();
+    state.active = activeIds(chars, snapshot ? snapshot.members.map((m) => m.c.id) : draftIds);
+    if (snapshot) {
+      clearPreview();
+      state.home = true;
+      state.n = snapshot.level;
+      expandedParty = showGains();
+      for (const { c, b, p, choices } of snapshot.members) {
+        state.build[c.id] = b.id;
+        applyPicks(b, p, choices);
+      }
+      undoEdit = null;
+    }
+    const after = selection();
+    if (before !== after) undoParty = { before, after, imported: !!snapshot };
+    sharedParty = undefined;
+    navigate(true, '[data-act="lineup"]');
+    if (before === after) toast('Party already matches');
+  }
+  function undoPartyView() {
+    if (!undoParty || preview) return '';
+    return (
+      '<div class="undoBar row between" role="status"><span>' +
+      (undoParty.imported ? 'Shared party applied' : 'Active party updated') +
+      '</span>' +
+      btn('undoParty', 'Undo', 'undo') +
+      '</div>'
+    );
+  }
+  function packageParty() {
+    return partyLink(
+      N(),
+      playing().map((c) => {
+        const b = chosen(c),
+          p = preset(b);
+        return { b, p, choices: picksFor(b, p) };
+      }),
+    );
+  }
+  async function copyParty(full) {
+    const url = new URL(full ? packageParty() : linkUrl(), location.origin).href;
+    const feedback = $('copyFeedback');
+    try {
+      await navigator.clipboard.writeText(url);
+      feedback.textContent = full ? 'Party link copied' : 'Level link copied';
+      if (!feedback.isConnected) toast(feedback.textContent);
+    } catch {
+      feedback.innerHTML =
+        '<label for="copyPartyText">Copy this link</label><textarea readonly id="copyPartyText" rows="3">' +
+        esc(url) +
+        '</textarea>';
+      feedback.querySelector('textarea').select();
+    }
+  }
+  // Preserve the shared fragment on reload. Opening it alone never writes a save.
+  function openShared() {
+    sharedParty = readPartyLink(location.hash, chars, valid);
+    if (sharedParty === undefined) return false;
+    if (sharedParty) {
+      sharedParty.leaving = playing()
+        .filter((c) => !sharedParty.members.some((m) => m.c === c))
+        .map((c) => c.name);
+      for (const member of sharedParty.members) {
+        const { c, b, p, choices } = member;
+        member.changes = [
+          !state.active.includes(c.id) && 'Joining',
+          chosen(c) !== b && 'New build',
+          (p !== preset(b) || !same(choices, picksFor(b, p))) && 'New feats',
+        ].filter(Boolean);
+      }
+    }
+    render();
+    dialogView('received');
+    return true;
+  }
+
   function place() {
     const { c, tab, spells, home } = state;
     return { c, tab, spells, home };
   }
   function persist() {
+    if (undoParty && selection() !== undoParty.after) undoParty = null;
     if (!preview && !incoming) lastPlace = place();
     try {
       localStorage.setItem(storageKey, JSON.stringify({ ...state, ...lastPlace }));
@@ -418,14 +545,14 @@ export function mount(data) {
     }
     startPreview(selected, n || state.n, !!history.state?.look);
   }
-  function route(replace = false) {
+  function route(replace = false, save = true) {
     const url = destination();
     const record = { guide: true, look: !!preview };
     try {
       if (replace || url !== currentPath(location) || history.state?.dialog)
         history[replace ? 'replaceState' : 'pushState'](record, '', url);
     } catch {}
-    persist();
+    if (save) persist();
   }
   function previewBar() {
     if (!preview) return '';
@@ -580,7 +707,7 @@ export function mount(data) {
     });
   }
   function openDialogEntry(type) {
-    if (historyBusy) return;
+    if (historyBusy || type === 'received') return;
     if (type === 'search' || !pop.open) {
       holdPlace();
       try {
@@ -599,6 +726,7 @@ export function mount(data) {
     }
     historyBusy = true;
     try {
+      if (openShared()) return;
       readRoute(true);
       const entry = history.state || {};
       if (state.home) expandedParty = preview ? (entry.scene?.gains ?? true) : showGains();
@@ -620,6 +748,12 @@ export function mount(data) {
           $('hits').scrollTop = s.scroll;
           pop.scrollTop = s.top;
         }
+      } else if (entry.dialog === 'checklist') {
+        dialogView('checklist');
+        const target = [...pop.querySelectorAll('.taskOpen')].find(
+          (el) => el.dataset.act === 'char:' + entry.taskId,
+        );
+        target?.focus();
       } else if (entry.dialog) dialogView(entry.dialog);
     } finally {
       historyBusy = false;
@@ -632,6 +766,24 @@ export function mount(data) {
   let expandedParty = showGains(),
     pathOpen = false;
   function partyView() {
+    function memberGain(b, feat) {
+      if (!feat) return gainAt(b, N());
+      let body = gainAt(b, N());
+      const prefix = esc(feat.choice) + '. ';
+      if (body.startsWith(prefix)) body = body.slice(prefix.length);
+      else if (
+        /^[^.]*\+\d+ (Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma) to [0-9]+\.$/.test(body)
+      )
+        body = esc(feat.result);
+      return (
+        '<b class="featFlag">' +
+        ic('feats') +
+        ' ' +
+        esc(feat.choice.replace(/[:;] /g, ' · ')) +
+        '</b>' +
+        body
+      );
+    }
     function rows(group) {
       return group
         .map((c) => {
@@ -661,12 +813,7 @@ export function mount(data) {
             '</span>' +
             ic('next') +
             '</span>' +
-            (expandedParty
-              ? '<span class="memberGain">' +
-                (f ? '<b class="featFlag">' + ic('feats') + ' ' + esc(f.choice) + '</b>' : '') +
-                gainAt(b, N()) +
-                '</span>'
-              : '') +
+            (expandedParty ? '<span class="memberGain">' + memberGain(b, f) + '</span>' : '') +
             '</button>'
           );
         })
@@ -685,6 +832,7 @@ export function mount(data) {
       '</h2>' +
       stepper() +
       '</div>' +
+      (preview ? '' : partyTools(completed()) + undoPartyView()) +
       '<div class="row between homeGroup"><h3>Active party</h3><button class="row toggle" data-act="expand" aria-pressed="' +
       expandedParty +
       '">' +
@@ -692,13 +840,13 @@ export function mount(data) {
       ' level gains' +
       ic('down') +
       '</button></div><div class="memberGrid">' +
-      rows(chars.slice(0, 6)) +
+      rows(playing()) +
       '</div>' +
       '<div class="row between homeGroup"><h3>In reserve</h3></div><div class="memberGrid">' +
-      rows(chars.slice(6)) +
+      rows(resting()) +
       '</div>' +
       '<div class="row wrap homeBottom">' +
-      btn('tactics', 'Party tactics', 'notes') +
+      (preview ? btn('tactics', 'Party tactics', 'notes') : '') +
       '<span class="sub row">' +
       ic('feats') +
       ' Feat choice this level</span></div>'
@@ -1194,7 +1342,7 @@ export function mount(data) {
       '<div class="topicTools"><select class="drop" id="topicJump" aria-label="Jump to a topic"><option value="">Jump to topic</option>' +
       nav.map(([id, name]) => '<option value="' + id + '">' + esc(name) + '</option>').join('') +
       '</select><button class="btn" data-act="allTactics">Expand all</button></div>' +
-      '<p class="sub topicIntro">These tactics use the default builds. Check your selected builds for changes.</p>' +
+      '<p class="sub topicIntro">These tactics assume the original six and their default builds. Check your active lineup for changes.</p>' +
       groups
         .map(
           (g) =>
@@ -1698,7 +1846,7 @@ export function mount(data) {
     const { q, groups, category, matchCount } = queryGuide(searchRows, value, {
       scope,
       chosen,
-      chars,
+      chars: lineup(),
       active: state.home ? null : B(),
       level: N(),
     });
@@ -1907,6 +2055,27 @@ export function mount(data) {
       body = themeCards();
       focus = '[aria-pressed=true]';
     }
+    if (type === 'lineup') {
+      label = 'Active party';
+      title = 'Edit party';
+      draftIds = state.active.slice();
+      body = editParty(chars, chosen, draftIds);
+    }
+    if (type === 'checklist') {
+      label = 'Level ' + state.n;
+      title = 'Level-up checklist';
+      body = taskList(tasks(), state.n);
+    }
+    if (type === 'sendParty') {
+      label = 'Level ' + N();
+      title = 'Share party';
+      body = shareOptions(N());
+    }
+    if (type === 'received') {
+      label = 'Shared party';
+      title = sharedParty ? 'Level ' + sharedParty.level + ' party preview' : 'Party unavailable';
+      body = reviewParty(sharedParty, featCatalog, state.n);
+    }
     if (type === 'party') {
       label = 'Tao’s party';
       title = 'Choose a character';
@@ -1964,6 +2133,8 @@ export function mount(data) {
       '</div>';
     if (!wasOpen) pop.showModal();
     pop.scrollTop = 0;
+    if (type === 'lineup') syncDraft();
+    if (type === 'checklist') syncTasks();
     if (type === 'search') searchFor('');
     if (type === 'tactics')
       pop.style.setProperty('--dialog-header', pop.querySelector('.dialogHead').offsetHeight + 'px');
@@ -1976,6 +2147,13 @@ export function mount(data) {
   }
   function dismiss() {
     if (!pop.open) return;
+    if (pop.dataset.type === 'received') {
+      closeDialog();
+      sharedParty = undefined;
+      route(true, false);
+      $('view').focus({ preventScroll: true });
+      return;
+    }
     if (history.state?.dialog) {
       history.back();
       return;
@@ -2021,7 +2199,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V20 · ' +
+      '<footer class="footnote"><span>BG3 · V21 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),
@@ -2049,13 +2227,13 @@ export function mount(data) {
   }
   function navigate(replace = false, focus = '', top = true) {
     const fromDialog = pop.open,
-      search = fromDialog && pop.dataset.type === 'search';
+      keepDialog = fromDialog && ['search', 'checklist'].includes(pop.dataset.type);
     if (!fromDialog && !replace) holdPlace();
     if (fromDialog) pop.close();
     if (incoming && (state.home || incoming.b !== B())) incoming = null;
     if (!state.home && state.tab === 'feats' && focus === '#preset') pathOpen = true;
     if (focus.startsWith('#pick-')) pathOpen = false;
-    route(replace || (fromDialog && !search));
+    route(replace || (fromDialog && !keepDialog));
     render();
     if (top) window.scrollTo(0, 0);
     const el = (focus && document.querySelector(focus)) || $('view');
@@ -2132,7 +2310,20 @@ export function mount(data) {
     const el = e.target.closest('[data-act]');
     if (!el) return;
     const [k, v] = el.dataset.act.split(':');
-    if (['party', 'tactics', 'compare', 'builds', 'paths', 'search', 'timeline', 'themes'].includes(k)) {
+    if (
+      [
+        'lineup',
+        'checklist',
+        'party',
+        'tactics',
+        'compare',
+        'builds',
+        'paths',
+        'search',
+        'timeline',
+        'themes',
+      ].includes(k)
+    ) {
       alternative = null;
       compareLevel = N();
       dialogView(k);
@@ -2152,8 +2343,39 @@ export function mount(data) {
       bar?.querySelector('button')?.focus({ preventScroll: true });
       return;
     }
+    if (k === 'toggleMember') {
+      draftIds = draftIds.includes(v) ? draftIds.filter((id) => id !== v) : [...draftIds, v];
+      syncDraft();
+      return;
+    }
+    if (k === 'defaultParty') {
+      draftIds = activeIds(chars);
+      syncDraft();
+      return;
+    }
+    if (k === 'saveParty') {
+      if (draftIds.length === slots) setParty();
+      return;
+    }
+    if (k === 'useParty') {
+      if (sharedParty) setParty(sharedParty);
+      return;
+    }
+    if (k === 'undoParty') {
+      if (!undoParty || undoParty.after !== selection()) return;
+      Object.assign(state, JSON.parse(undoParty.before));
+      undoParty = null;
+      navigate(true, '[data-act="lineup"]');
+      toast('Previous party restored');
+      return;
+    }
+    if (k === 'copyParty' || k === 'copyLevel') {
+      copyParty(k === 'copyParty');
+      return;
+    }
     if (k === 'share') {
-      share();
+      if (state.home) dialogView('sendParty');
+      else share();
       return;
     }
     if (k === 'expand') {
@@ -2215,6 +2437,7 @@ export function mount(data) {
       toast('Preset restored · Undo available');
       return;
     }
+    if (k === 'char' && pop.open && pop.dataset.type === 'checklist') replaceEntry({ taskId: v });
     if (k === 'char') {
       const isPartyLevel = state.home && preview,
         requested = N();
@@ -2282,6 +2505,17 @@ export function mount(data) {
     true,
   );
   document.addEventListener('change', (e) => {
+    if (e.target.dataset.task) {
+      const task = tasks().find((x) => x.c.id === e.target.dataset.task)?.task;
+      if (task) {
+        if (e.target.checked) state.done[task.key] = task.value;
+        else delete state.done[task.key];
+        persist();
+        syncTasks();
+        if (!canSave) $('taskCount').textContent += ' · Session only';
+      }
+      return;
+    }
     if (e.target.id === 'topicJump' && e.target.value) {
       showTopic($('topic-' + e.target.value));
       e.target.value = '';
@@ -2356,7 +2590,9 @@ export function mount(data) {
   matchMedia('(max-width:780px)').addEventListener('change', () => {
     if (!state.home && state.tab === 'feats') render();
   });
-  readRoute();
-  render();
-  route(true);
+  if (!openShared()) {
+    readRoute();
+    render();
+    route(true);
+  }
 }

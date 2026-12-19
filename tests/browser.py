@@ -89,8 +89,119 @@ def discovery(browser, width):
     p.close()
     print('Mod setup, topics, keyboard search, Back and saved labels passed at',width,'px',flush=True)
 
+def party_flow(browser, width):
+    p=browser.new_page(viewport={'width':width,'height':740},is_mobile=width<600,reduced_motion='reduce')
+    errors=[]
+    def watch(page):
+        page.set_default_timeout(5000)
+        page.on('pageerror',lambda e: errors.append(str(e)))
+    def saved():
+        return p.evaluate("JSON.parse(localStorage.getItem('bg3-field-guide:party-v17'))")
+    def click(action):
+        scope=p.locator('dialog') if p.locator('dialog').is_visible() else p
+        scope.locator(f'[data-act="{action}"]:visible').first.click()
+    def close():
+        click('close')
+        p.locator('dialog').wait_for(state='hidden')
+    def level(n):
+        p.locator('#view [data-choose=level]').select_option(str(n))
+    watch(p)
+    p.context.grant_permissions(['clipboard-write','clipboard-read'])
+    open_app(p)
+    level(7)
+    start=saved()
+    click('lineup')
+    click('toggleMember:wyll')
+    assert p.locator('[data-act=saveParty]').is_disabled()
+    click('toggleMember:laezel')
+    close()
+    assert saved()==start
+    click('lineup')
+    click('toggleMember:laezel')
+    click('toggleMember:wyll')
+    click('saveParty')
+    assert 'wyll' in saved()['active'] and 'laezel' not in saved()['active']
+    p.reload()
+    p.locator('#mast').wait_for()
+    click('search')
+    p.locator('#searchScope').select_option('active')
+    assert p.locator('.hitName').count()==6
+    assert 'Mutant Marksman' in p.locator('.hitName').all_inner_texts()
+    assert 'Psi Warrior' not in p.locator('.hitName').all_inner_texts()
+    close()
+    click('checklist')
+    p.locator('[data-task=gnome]').check()
+    assert '1 of 6' in p.locator('#taskCount').inner_text()
+    click('char:gnome')
+    p.get_by_role('heading',name='Original Battle Smith',exact=True).wait_for()
+    p.go_back()
+    p.locator('[data-task=gnome]').wait_for()
+    assert p.locator('[data-task=gnome]').is_checked()
+    close()
+    level(8)
+    assert p.locator('.countDone').inner_text()=='0/6'
+    level(7)
+    assert p.locator('.countDone').inner_text()=='1/6'
+    p.locator('.member[data-act="char:gnome"]').click()
+    click('builds')
+    click('build:gnome-mh-hr')
+    click('tab:feats')
+    p.locator('#pick-0').select_option(index=1)
+    pick=p.locator('#pick-0').input_value()
+    if width<941:
+        click('party')
+    click('home')
+    assert p.locator('.countDone').inner_text()=='0/6'
+    click('checklist')
+    p.locator('[data-task=wyll]').check()
+    close()
+    click('share')
+    click('copyLevel')
+    p.locator('#copyFeedback').get_by_text('Level link copied').wait_for()
+    assert p.evaluate('navigator.clipboard.readText()')==base+'#party/7'
+    click('copyParty')
+    p.locator('#copyFeedback').get_by_text('Party link copied').wait_for()
+    link=p.evaluate('navigator.clipboard.readText()')
+    assert link.startswith(base+'#party/7?lineup=') and pick in link
+    p.close()
+
+    p=browser.new_page(viewport={'width':width,'height':740},is_mobile=width<600,reduced_motion='reduce')
+    watch(p)
+    open_app(p)
+    level(3)
+    click('checklist')
+    p.locator('[data-task=astarion]').check()
+    close()
+    before=saved()
+    p.goto(link[:-2])
+    p.locator('dialog').get_by_text('Party unavailable').wait_for()
+    assert saved()==before
+    close()
+    p.goto(link)
+    p.locator('.partyReview').wait_for()
+    assert saved()==before
+    assert 'Joining' in p.locator('.partyReview').inner_text()
+    p.reload()
+    p.locator('.partyReview').wait_for()
+    assert saved()==before
+    close()
+    assert saved()==before
+    p.goto(link)
+    p.locator('.partyReview').wait_for()
+    click('useParty')
+    assert saved()['n']==7 and 'wyll' in saved()['active']
+    assert saved()['done']==before['done']
+    assert saved()['build']['gnome']=='gnome-mh-hr'
+    assert saved()['picks']['gnome-mh-hr/default'][0]==pick
+    click('undoParty')
+    assert saved()==before
+    assert not errors,errors
+    p.close()
+    print('Lineup, progress, sharing, validation, explicit adoption and Undo passed at',width,'px',flush=True)
+
 def run(browser):
     for width in (320,1440):
+        party_flow(browser,width)
         discovery(browser,width)
     for width in [320,390,1440]:
         p=browser.new_page(java_script_enabled=False,viewport={'width':width,'height':844},is_mobile=width<600)

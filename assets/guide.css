@@ -3499,3 +3499,481 @@ dialog[data-type='tactics'] summary {
     position: static;
   }
 }
+
+/* Party planning */
+.partyTools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  margin: 4px 0 0;
+  padding-bottom: 4px;
+}
+.partyTools .btn {
+  background: transparent;
+  border-color: transparent;
+  padding: 8px 12px;
+  gap: 8px;
+  font-size: 14px;
+}
+.partyTools .btn:last-child {
+  margin-left: auto;
+}
+.partyTools .btn svg,
+.taskFeat svg {
+  color: var(--gold);
+}
+.partyTools .btn svg {
+  width: 18px;
+  height: 18px;
+}
+.countDone {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.partyTools + .homeGroup {
+  margin-top: 10px;
+}
+dialog:is([data-type='lineup'], [data-type='checklist'], [data-type='received'], [data-type='sendParty']) {
+  width: min(560px, 100%);
+  overscroll-behavior: contain;
+}
+dialog[data-type='lineup'] {
+  width: min(760px, 100%);
+}
+.lineupGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.lineupTile {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border: 1px solid var(--soft-line);
+  border-radius: 11px;
+  padding: 13px;
+  position: relative;
+  scroll-margin-block: 130px;
+  background: var(--bg);
+}
+.lineupTile:hover {
+  border-color: var(--tint);
+}
+.lineupTile[aria-pressed='true'] {
+  background: linear-gradient(130deg, color-mix(in srgb, var(--tint) 13%, var(--base)), var(--base));
+  border-color: color-mix(in srgb, var(--tint) 68%, var(--base));
+}
+.lineupTile > .row {
+  width: 100%;
+  margin-bottom: 6px;
+}
+.lineupTile strong,
+.taskRow strong,
+.partyReview strong {
+  font-size: 15px;
+  font-weight: 620;
+}
+.lineupTile .sub {
+  line-height: 1.35;
+}
+.lineupTile .sigil {
+  width: 34px;
+  height: 34px;
+}
+.checkMark {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--boundary);
+  border-radius: 50%;
+  color: transparent;
+}
+.checkMark svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2.6;
+}
+.lineupTile[aria-pressed='true'] .checkMark,
+.taskCheck input:checked + .checkMark {
+  background: var(--tint);
+  border-color: var(--tint);
+  color: var(--bg);
+}
+.partyFoot {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--base);
+  padding: 10px 0;
+  margin: 15px 0 -10px;
+  border-top: 1px solid var(--line);
+}
+.partyFoot > .row {
+  margin: -6px 0 6px;
+}
+.partyFoot .flat {
+  font-size: 13px;
+  color: var(--gold);
+  padding-inline: 9px;
+}
+.partyButtons {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.28fr);
+  gap: 10px;
+}
+#lineupCount,
+#taskCount {
+  font-size: 14px;
+  font-weight: 570;
+  color: var(--accent);
+}
+.taskMeter {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 0 0 14px;
+}
+#taskProgress {
+  flex: 1;
+  min-width: 60px;
+  width: 100px;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 6px;
+  appearance: none;
+  color: var(--accent);
+  background: var(--line);
+  accent-color: var(--accent);
+}
+#taskProgress::-webkit-progress-bar {
+  background: var(--line);
+}
+#taskProgress::-webkit-progress-value {
+  background: var(--accent);
+  border-radius: 10px;
+}
+#taskProgress::-moz-progress-bar {
+  background: var(--accent);
+}
+.taskList,
+.partyReview {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg);
+}
+.taskRow {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: center;
+  scroll-margin-block: 100px;
+}
+.taskRow + .taskRow,
+.partyReview details + details {
+  border-top: 1px solid var(--line);
+}
+.taskCheck,
+.taskMissing {
+  display: grid;
+  place-items: center;
+  position: relative;
+  align-self: stretch;
+  min-height: 48px;
+  color: var(--gold);
+}
+.taskCheck input {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.taskCheck input:focus-visible + .checkMark {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+.taskCheck:hover .checkMark {
+  border-color: var(--tint);
+}
+.taskRow:has(:checked) {
+  background: color-mix(in srgb, var(--tint) 6%, transparent);
+}
+.taskRow:has(:checked) strong {
+  color: var(--tint);
+}
+.taskOpen {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 12px 12px 2px;
+}
+.taskOpen > svg,
+.copyOption > svg:last-child {
+  width: 16px;
+  color: var(--muted);
+}
+.taskOpen .row {
+  align-items: baseline;
+}
+.taskOpen .sub,
+.partyReview .sub,
+.copyOption .sub {
+  display: block;
+  margin-top: 2px;
+  font-weight: 420;
+}
+.taskTake {
+  color: var(--tint);
+  font-size: 13px;
+  max-width: 48%;
+  text-align: right;
+  font-weight: 610;
+}
+.taskFeat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 7px 0 2px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.taskFeat svg {
+  width: 15px;
+  height: 15px;
+}
+.dialogBody > .taskHint.sub {
+  font-size: 13px;
+  margin: 13px 0 0;
+}
+.partyOptions {
+  display: grid;
+  gap: 12px;
+}
+.copyOption {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  background: var(--control);
+  border: 1px solid var(--soft-line);
+  padding: 18px 14px;
+  border-radius: 10px;
+}
+.copyOption:hover {
+  border-color: var(--gold);
+}
+.copyOption > svg:first-child {
+  width: 23px;
+  height: 23px;
+  color: var(--gold);
+}
+.copyOption strong {
+  font: 530 20px/1.25 var(--serif);
+}
+.copyOption .sub {
+  margin-top: 6px;
+  font-size: 14px;
+}
+#copyFeedback:not(:empty) {
+  margin-top: 14px;
+  color: var(--accent);
+  font-size: 14px;
+}
+#copyPartyText {
+  display: block;
+  width: 100%;
+  font: inherit;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--boundary);
+  border-radius: 6px;
+  padding: 8px;
+  margin-top: 8px;
+}
+.partyReview summary {
+  padding: 10px 13px;
+  gap: 12px;
+  scroll-margin-block: 100px;
+}
+.partyReview .sigil svg {
+  color: var(--tint);
+  transform: none;
+}
+.partyReview .reviewBody {
+  margin: 0 12px 14px 60px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.reviewBody ul {
+  padding-left: 16px;
+  margin: 8px 0 0;
+}
+@media (max-width: 710px) {
+  .lineupGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .lineupTile {
+    padding: 9px 11px;
+  }
+  .lineupTile > .row {
+    margin-bottom: 1px;
+  }
+  .lineupTile .sigil {
+    width: 26px;
+    height: 26px;
+  }
+  .lineupTile .sigil svg {
+    width: 18px;
+    height: 18px;
+  }
+  .lineupTile .sub {
+    font-size: 12px;
+  }
+  .partyTools {
+    justify-content: space-between;
+    gap: 0;
+    margin-top: 2px;
+    padding-bottom: 2px;
+  }
+  .partyTools .btn {
+    gap: 6px;
+    padding: 6px 4px;
+    font-size: 13px;
+  }
+  .partyTools .btn:last-child {
+    margin: 0;
+  }
+  .partyTools .btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .partyTools + .homeGroup {
+    margin: 6px 0 5px;
+  }
+  .partyFoot {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+    margin-top: 10px;
+  }
+  .taskRow {
+    grid-template-columns: 46px minmax(0, 1fr);
+  }
+  .taskOpen {
+    padding-right: 9px;
+    gap: 6px;
+  }
+  .taskOpen .row {
+    gap: 6px;
+  }
+}
+@media (max-width: 374px) {
+  .partyTools .btn {
+    gap: 4px;
+    padding-inline: 1px;
+    font-size: 12px;
+  }
+  .partyTools .btn svg {
+    width: 15px;
+  }
+  .taskOpen strong {
+    font-size: 14px;
+  }
+  .taskTake {
+    font-size: 12px;
+  }
+  .partyButtons .btn {
+    padding-inline: 6px;
+  }
+  .lineupTile strong {
+    font-size: 14px;
+  }
+  .partyReview .reviewBody {
+    margin-left: 15px;
+  }
+}
+@media (max-height: 490px) {
+  .partyFoot {
+    position: static;
+  }
+}
+.reviewChanges {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  color: var(--gold);
+  font-weight: 570;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.partyTools + .undoBar {
+  padding: 5px 12px;
+  margin: 8px 0;
+}
+@media (max-width: 710px) and (max-height: 760px) {
+  dialog[data-type='lineup'] .dialogBody {
+    padding-top: 10px;
+  }
+  dialog[data-type='lineup'] .dialogBody > .sub {
+    margin: 0 0 9px;
+    line-height: 1.35;
+    font-size: 12px;
+  }
+  .lineupGrid {
+    gap: 6px;
+  }
+  .lineupTile {
+    padding: 6px 8px;
+    gap: 1px;
+  }
+  .lineupTile > .row {
+    margin: 0;
+  }
+  .lineupTile .sigil {
+    width: 21px;
+    height: 21px;
+    border: 0;
+    background: none;
+  }
+  .lineupTile .sigil svg {
+    width: 20px;
+    height: 20px;
+  }
+  .lineupTile strong {
+    font-size: 14px;
+  }
+  .lineupTile .sub {
+    font-size: 12px;
+  }
+  .lineupTile .checkMark {
+    width: 19px;
+    height: 19px;
+  }
+  .partyFoot {
+    padding-top: 5px;
+    margin-top: 7px;
+  }
+  .partyFoot > .row {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 374px) {
+  .partyReview summary {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+  .partyReview .sigil {
+    width: 28px;
+    height: 28px;
+  }
+  .partyReview .sigil svg {
+    width: 18px;
+    height: 18px;
+  }
+}

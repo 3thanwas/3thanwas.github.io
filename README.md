@@ -14,6 +14,12 @@ npm run serve
 
 Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root so the build paths, ES modules, fonts and data resolve correctly. Opening the HTML files directly from disk does not run the planner.
 
+## Party tools
+
+* **Edit party** selects six active characters. Switching between active and reserve keeps each character’s build and feat picks. Search respects the active lineup. The static guide and tactics describe the default party.
+* **Checklist** stores progress locally by build, level, feat path and feats taken so far. Changing future picks leaves past levels intact.
+* **Share party** offers a link for the active six or a level-only link. The full version includes the level, build IDs, feat paths and feat IDs in the URL fragment. It excludes reserves, theme, checkmarks and calculator settings. Shared choices appear in a preview until explicitly applied. Undo is available in the current session until another lineup, level or build selection changes. Interactive party tools require JavaScript.
+
 ## Where to make changes
 
 | Files | Purpose |
@@ -23,6 +29,7 @@ Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root s
 | `assets/rules.js`, `model.js`, `combat.js` | Shared calculations, build paths and level milestones |
 | `assets/themes.js`, `guide.css`, `reader.css`, `art.js` | Palette registry, interactive and static styles, character symbols and landscape |
 | `assets/catalog.js`, `assets/search.js` | Shared labels and topic groups, search index, matching and ranking |
+| `assets/lineup.js`, `assets/party-ui.js` | Party selection, link validation, checklist state and party dialogs |
 | `assets/start.js`, `app.js`, `routes.js` | Startup and recovery, interactive views, URL handling and browser history |
 | `tools/reader.mjs`, `shell.html`, `build.mjs` | Reading view, interactive shell, metadata, links and page generation |
 
