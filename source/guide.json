@@ -1,0 +1,2061 @@
+{
+  "title": "Tao’s new party",
+  "subtitle": "Party progression, build comparisons and combat plans",
+  "updated": "18 December 2026",
+  "assumptions": [
+    "Psi Warrior is Lae’zel’s current subclass. Karlach keeps Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
+    "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
+    "The recommendations use current BEYOND source data, where many feats grant a +1 ability increase. If your installed level-up screen differs, use its actual options and adjust the arithmetic.",
+    "BEYOND officially targets level 12. The plans above 12 depend on compatibility with your version of Unlock Level Curve. No route relies on spells above sixth level.",
+    "Your observed Lae’zel loop and Finger Guns/Graviton Pulse interaction are treated as established. Exact Mental Fatigue stack counts and untested multi-hit proc behavior are not part of the damage assumptions.",
+    "New Monster Hunter plans use current published BEYOND source. Additive accuracy, critical thresholds, weapon conversion, firearm reaction branches and separate damage packets are predictions, not tested in the installed game. Standard one reaction per round and PB +6 at 17–20 assumed.",
+    "User is playing an earlier console-compatible BEYOND release without Sorrow Knight. Rune Knight and Archfey predate it, but exact installed release is unknown; verify later changes to runes, invocations, and teleport mechanics. No dependency on newest UA in the replacement."
+  ],
+  "overview": {
+    "summary": "Who sets up Karlach’s first hit? She can charm a target herself, or Lae’zel can open the fight for her. Compare their builds below. Shadowheart carries Holy Fervor until Gale steps in as healer.",
+    "roles": [
+      {
+        "id": "astarion",
+        "name": "Astarion",
+        "build": "Arcane Duelist · original 9/11 or four Hunter variants",
+        "role": "Stellar Dance, Bloodthirst and Careful control. Hunter variants add Expert Strike; Devourer converts weapon damage, Occultist adds anti-magic utility."
+      },
+      {
+        "id": "gnome",
+        "name": "Artificer gnome",
+        "build": "Eight distinct build options",
+        "role": "Original Battle Smith, Storm Sharpshooter, Critical Gambler, Critical Lawman, Witch Hunter, Arcane Engineer, Defensive Spellshot and Artillerist Ward Mage. Feats are selected within each build."
+      },
+      {
+        "id": "ashlyn",
+        "name": "Ashlyn",
+        "build": "Kensei / Wildheart · optional Spores",
+        "role": "Fight with daggers and Flurry. Compare the 12/4/4 Druid path with 12/8 Wildheart."
+      },
+      {
+        "id": "laezel",
+        "name": "Lae’zel",
+        "build": "Psi Warrior · Banneret · Eldritch Knight · Rune Knight",
+        "role": "Protect allies, lead the team, weave spells or become an astral giant with Rune Knight / Archfey."
+      },
+      {
+        "name": "Karlach",
+        "build": "Hellspeaker · Hexblade or Paladin",
+        "role": "Turn a charmed hit into a critical, then keep swinging. Compare four builds and choose a level 4 feat for each.",
+        "accent": "var(--character-karlach)",
+        "id": "karlach"
+      },
+      {
+        "id": "shadowheart",
+        "name": "Shadowheart",
+        "build": "Tempest Cleric · primary healer",
+        "role": "Holy Fervor, Careful Spell and lightning damage. Compare Sea and Stars after Cleric 12."
+      }
+    ],
+    "reserves": [
+      {
+        "id": "gale",
+        "name": "Gale",
+        "build": "Valor Bard 12 / Celestial Warlock 8",
+        "role": "Takes Holy Fervor when replacing Shadowheart. Rebind it for Charisma attacks and bring Emissary’s Attire."
+      },
+      {
+        "id": "wyll",
+        "name": "Wyll",
+        "build": "Monster Hunter / Monk / Archer experiments",
+        "role": "Reserve specialist. Compare nine level-20 concepts, including elemental bows, anti-mage reactions and unconventional monks."
+      }
+    ],
+    "reserveNote": "Wyll now has reserve build options. Halsin can rotate in for quests; Minthara was saved and can join once recruited.",
+    "tactics": [
+      {
+        "title": "Who can weave in a blade cantrip?",
+        "text": "Look for War Magic on a build, then check its cantrip list. Astarion reaches it at character level 7, as do Eldritch Knight Lae’zel and Gale. Wyll’s Arcane Monster Slayer and Spellfist reach it at 6. Spellshot gnomes should plan around ranged Wizard cantrips. Regular Extra Attack alone gives no such exchange."
+      },
+      {
+        "title": "Homebrew Blade Cantrips · test one turn",
+        "text": "Use a fresh turn without Haste, Action Surge, a kill or a free bonus attack. Make one ordinary main-hand attack. Check whether the homebrew cantrip lights up with no extra action cost, then cast it. Confirm the hit, ability modifier and remaining attacks in the log. Turn off automatic dual wielding for this test. The current BEYOND code checks for an action cantrip. Console versions and mod order can change which spells qualify."
+      },
+      {
+        "title": "Blade Cantrip Adept · when is a feat worth it?",
+        "text": "The feat offers two blade cantrips and a separate bonus-action melee follow-up after casting. The author lists full weapon damage for that follow-up from level 6. First check whether you can learn the blade and substitute it through your class. Budget the bonus action against Bladesong, Inspiration, Flurry, a smite or mobility. Check the attack ability in the log before changing your stats."
+      },
+      {
+        "title": "Wet targets · Tidal Blade or Static Blade?",
+        "text": "On a Wet enemy, test Tidal Blade for cold damage and a chance to knock it prone. The mod’s newer versions use a bludgeoning weapon hit with cold riders. For clustered enemies try Static Blade. Newer versions discharge near the marked target at the start of its turn. Check the installed tooltip for the trigger. Neither is your plan for applying Wet. Keep allies clear of the party’s lightning follow-up."
+      },
+      {
+        "title": "Who has the flail?",
+        "text": "Shadowheart starts with Holy Fervor. Transfer the same flail and bind it when Gale takes over. Use a leveled heal in combat on an injured attacker to grant +2d4 on attack rolls for the rest of the fight."
+      },
+      {
+        "title": "Which spells need Careful?",
+        "text": "Use it when Hypnotic Pattern would disable allies. Successful saves can still mean half damage. Keep Wet allies clear of lightning, and take care around surfaces."
+      },
+      {
+        "title": "Give Astarion an opening",
+        "text": "Have Lae’zel hit a priority enemy with her psychic greatsword. The Braindrain Gloves apply Mental Fatigue, weakening Wisdom saves against Hold Person, Terrify and the sword’s Dominate Person."
+      },
+      {
+        "title": "Who applies Charmed?",
+        "text": "With Eldritch Smite, Karlach can spend her bonus action on Place Seal. With Divine Smite, let Glamour Lae’zel try to charm first. If Astarion lands Hold Person, use the close-range critical and save Honey-Sweet Blade."
+      },
+      {
+        "title": "One short rest, several payoffs",
+        "text": "Song of Rest from a Bard can recover Karlach’s seals, her critical conversion and her pact slots. Save those slots for smites unless a utility spell can prevent a worse outcome."
+      },
+      {
+        "title": "Choose between a spell and a strike",
+        "text": "A dangerous humanoid is a good reason to open with Hold Person. If allies already have the fight under control, activate Bladesong and attack. From level 7, Astarion can replace his second attack with Booming Blade."
+      },
+      {
+        "title": "Leave a target for Bloodthirst",
+        "text": "When a companion wounds an enemy within 9 m of Astarion, check the landing spot. Spend the reaction on a teleport attack if the enemy is bloodied and the position is worth it."
+      },
+      {
+        "title": "Apply Wet just before a burst",
+        "text": "BEYOND’s Create Water applies one turn of Wet. Have a teammate set it up before Shadowheart’s lightning, or use her action to set up Astarion. A water surface can outlast Wet."
+      },
+      {
+        "title": "Prepare Ashlyn’s opening",
+        "text": "Shaman’s Garb adds Lightning damage during Rage. If Ashlyn takes Spores, Symbiotic Entity adds Necrotic damage while its temporary HP last. Primal Rite can use the other Wild Shape charge to leave room for Flurry."
+      },
+      {
+        "title": "Watch the gnome’s combat log",
+        "text": "Finger Guns triggers Graviton Pulse and can slow the caster without Force resistance. The Artillerist cannon did not trigger it in this run. Test physical attacks and Arcane Jolt separately."
+      },
+      {
+        "title": "Who can cover Graviton Pulse?",
+        "text": "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared."
+      },
+      {
+        "title": "White Hat or High Roller?",
+        "text": "High Roller amplifies physical weapon packets and recovers Risk; White Hat trades gambling for protection, fear on criticals and restraint. Studied Response and Lay Down the Law compete for the same normal reaction. Fear supports Astarion’s Strike Fear."
+      },
+      {
+        "title": "Gnome storm engine",
+        "text": "Spellsparkler + likely Amethyst Wizard’s Pendant + Scholars Slippers. Try uncharged pendant Force damage for Force Resonance, then a conventional cantrip and firearm via Spellshot. Wet supports cold/lightning; Graviton Pulse is a different boot loadout."
+      },
+      {
+        "title": "Astarion · Expert Strike alternatives",
+        "text": "Original Scion 9/Bladesinger 11 remains default. 6/8/6 Devourer adds crit range, 7/8/5 Devourer keeps Evasion and Reliable Talent, 9/6/5 Occultist retains Strike Fear, and 3/8/9 Occultist adds INT to all saves. All retain War Magic and Bloodthirst. Wet conversion and double-INT stacking need combat-log verification."
+      },
+      {
+        "title": "Lae’zel’s astral giant alternative",
+        "text": "Rune Knight 11 / Archfey 9 combines the psychic greatsword, three attacks, Giant’s Might, Stone Rune and Dreadful Step. Use Mental Fatigue before WIS-save controls; test the exact older-version features."
+      }
+    ],
+    "milestones": [
+      {
+        "level": 3,
+        "text": "Shadowheart chooses Tempest and can bond the gnome. Lae’zel chooses her Fighter subclass. Karlach gains Charm Enemy and Honey-Sweet Blade."
+      },
+      {
+        "level": 4,
+        "text": "Shadowheart takes Metamagic Adept. Astarion learns Bladesong and Hold Person. Ashlyn reaches Kensei on the Druid route. Karlach reaches 18 CHA."
+      },
+      {
+        "level": 5,
+        "text": "Astarion and reserve Gale take Metamagic Adept. Shadowheart gains Call Lightning. The Battle Smith and Lae’zel gain Extra Attack. Karlach gains Extra Attack and 2d6 burns."
+      },
+      {
+        "level": 6,
+        "text": "Astarion and Gale reach third-level spells. Shadowheart adds Thunderbolt Strike. Ashlyn gains Extra Attack and Stunning Strike."
+      },
+      {
+        "level": 7,
+        "text": "Astarion learns Hypnotic Pattern and War Magic. Lae’zel gains psionic movement, Team Tactics or War Magic."
+      },
+      {
+        "level": 8,
+        "text": "The gnome reaches High Roller. Shadowheart reaches 20 WIS. Eldritch Knight gains Careful Spell."
+      },
+      {
+        "level": 9,
+        "text": "Astarion unlocks Bloodthirst. Shadowheart gains Destructive Wave and Ashlyn can gain Symbiotic Entity."
+      },
+      {
+        "level": 10,
+        "text": "Astarion takes War Caster. Lae’zel gains Guarded Mind, Rallying Surge or Eldritch Strike. Karlach’s Warlock builds unlock a 4d8 Eldritch Smite."
+      },
+      {
+        "level": 11,
+        "text": "Astarion gains Greater Invisibility, Shadowheart gains Heal, Lae’zel gains her third attack and Ashlyn reaches Wildheart on the Spores route."
+      },
+      {
+        "level": 12,
+        "text": "Elven Accuracy gives Astarion 20 INT. Banneret can target five eligible allies. Shadowheart finishes the shared Cleric progression."
+      },
+      {
+        "level": 13,
+        "text": "Lae’zel begins her second class. Ashlyn’s Spores route adds Careful Spell. Shadowheart can remain Cleric or branch into Druid."
+      },
+      {
+        "level": 15,
+        "text": "Lae’zel gains Beguiling Magic, Conquering Presence, Restore Balance or Arcane Ward. The gnome gains Arcane Jolt. Shadowheart can choose Sea or Stars."
+      },
+      {
+        "level": 16,
+        "text": "Astarion reaches 18 DEX. Glamour Lae’zel takes Careful Spell. On the 11/9 route Karlach adds 1d8 Cold to weapon hits and weakens Wisdom and Charisma saves."
+      },
+      {
+        "level": 17,
+        "text": "Astarion gains fifth-level spells. Sea gives Shadowheart Lightning Bolt. Lae’zel’s Bard, Sorcerer and Wizard routes reach third-level spells."
+      },
+      {
+        "level": 18,
+        "text": "Lae’zel’s routes offer Mantle of Majesty, Aura of Protection, Bastion of Law or Projected Ward. Stars adds Cosmic Omen. Astarion gains Song of Defence."
+      },
+      {
+        "level": 19,
+        "text": "Astarion reaches Wizard 11 and sixth-level spells. Ashlyn reaches a d10 Martial Arts die on the Spores route."
+      },
+      {
+        "level": 20,
+        "text": "Astarion reaches 5d6 Sneak Attack and Strike Fear. Karlach’s 11/9 route reaches two fifth-level pact slots and Lifedrinker. All Banneret plans have 20 STR and 20 CHA."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "classes",
+      "title": "BEYOND class progression",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/classes.json",
+      "note": "Class levels, resources, ability priorities, fighting styles, and invocations."
+    },
+    {
+      "id": "subclasses",
+      "title": "BEYOND subclass progression",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/subclasses.json",
+      "note": "Kensei, Wildheart, Spores, Psi Warrior, Banneret, Artillerist, Battle Smith, Abjurer, High Roller, Spellslinger, Valor, Celestial, and Watchers."
+    },
+    {
+      "id": "feats",
+      "title": "BEYOND feat descriptions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/feats.json",
+      "note": "The current feat effects, including the revised Great Weapon Master and Alert."
+    },
+    {
+      "id": "featselectors",
+      "title": "BEYOND feat ability increases",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Feats/Feats.lsx",
+      "note": "Actual +1 ability selectors used in the starting-to-final ability calculations."
+    },
+    {
+      "id": "spells",
+      "title": "BEYOND spell data",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/spells.json",
+      "note": "Spell descriptions, concentration, class lists, and revised effects."
+    },
+    {
+      "id": "passives",
+      "title": "BEYOND passive implementation",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt",
+      "note": "Battle Ready, Arcane Ward, High Roller’s Finger Guns exclusion, Archery, and class-specific support implementations."
+    },
+    {
+      "id": "targets",
+      "title": "BEYOND attack and spell actions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt",
+      "note": "Nick, True Strike, and replication actions."
+    },
+    {
+      "id": "status",
+      "title": "BEYOND status implementation",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt",
+      "note": "Battle Ready’s Intelligence override, ward mitigation, support auras, Spell Breaker, and Warding Bond."
+    },
+    {
+      "id": "progressions",
+      "title": "BEYOND level-up selectors",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx",
+      "note": "Class and subclass levels, feat breakpoints, spell selections, and resource pools."
+    },
+    {
+      "id": "spelllists",
+      "title": "BEYOND selectable spell lists",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Lists/SpellLists.lsx",
+      "note": "Warding Bond, Counterspell, and Heal are in the expanded Bard selection."
+    },
+    {
+      "id": "warlockhelper",
+      "title": "BEYOND Warlock cantrip rules",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Scripts/thoth/helpers/Warlock.khn",
+      "note": "Explicit recognition of True Strike and blade cantrips by the mod’s Warlock helper."
+    },
+    {
+      "id": "levelmaps",
+      "title": "BEYOND level scaling",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Levelmaps/LevelMapValues.lsx",
+      "note": "Martial Arts damage and other class-level scaling."
+    },
+    {
+      "id": "ampweapon",
+      "title": "AMP weapon effects",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/AncientWeaponry.txt",
+      "note": "Very Rare Holy Fervor: +2 weapon, +1d6 Radiant, and the combat-long +2d4 attack bonus after qualifying healing."
+    },
+    {
+      "id": "amparmour",
+      "title": "AMP armor effects",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/AncientArmoury.txt",
+      "note": "Exact rarity versions of Shaman’s Garb, Emissary’s Attire, and Crown of Vengeful Spirits; Shaman’s Garb robe inheritance and legacy Bestial Heart critical gate."
+    },
+    {
+      "id": "blesspatch",
+      "title": "AMP Bless-family update",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_BlessFamily.txt",
+      "note": "Emissary’s uncommon aura remains 4 m and recognizes qualifying Bless variants."
+    },
+    {
+      "id": "crownpatch",
+      "title": "AMP crown trigger guard",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_DRS_Bridge_Fix.txt",
+      "note": "The current crown effect has a per-turn, per-target guard. The plan preserves your observed working interaction."
+    },
+    {
+      "id": "graviton",
+      "title": "AMP Graviton Pulse",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/Arcanizer_Main.txt",
+      "note": "The matching passive checks force resistance or immunity before applying self-Slow. Your installed boots and tested triggers take priority over item-slot differences in the repository."
+    },
+    {
+      "id": "supportscope",
+      "title": "BEYOND author’s compatibility scope",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/discussions/1499",
+      "note": "Official level-12 scope, subclass level 3, scroll restrictions, and War Magic guidance."
+    },
+    {
+      "id": "shamanrider",
+      "title": "AMP Plus Shaman’s Garb damage rider",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_RiderSplit.txt",
+      "note": "The Rare version grants 1d8 Lightning on melee weapon and unarmed attacks while raging, without requiring a Bestial Heart."
+    },
+    {
+      "id": "shamanfixes",
+      "title": "AMP Plus Shaman’s Garb critical update",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_ItemFixes.txt",
+      "note": "Shaman’s Garb critical descriptions and the revised beast-form critical reduction; the normal-form legacy passive condition remains separate."
+    },
+    {
+      "id": "wildheartrages",
+      "title": "BEYOND Wildheart Rage actions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt",
+      "note": "The revised Heart Rage actions used with the level-3 all-Hearts grant."
+    },
+    {
+      "id": "interrupts",
+      "title": "BEYOND reactions and on-hit choices",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt",
+      "note": "Psionic Strike, Protective Field, Arcane Ward, Arcane Shot, and the costs of their prompts."
+    },
+    {
+      "id": "projectiles",
+      "title": "BEYOND Finger Guns and ranged actions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Projectile.txt",
+      "note": "Finger Guns, its explicit Overkill damage, and the cannon actions."
+    },
+    {
+      "id": "attackhelpers",
+      "title": "BEYOND attack classification",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Scripts/thoth/helpers/Attacks.khn",
+      "note": "Finger Guns is deliberately included in weapon and ranged-weapon attack checks."
+    },
+    {
+      "id": "extraattackhelpers",
+      "title": "BEYOND Extra Attack compatibility",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Scripts/thoth/helpers/ExtraAttack.khn",
+      "note": "The regular Finger Guns projectiles are included in Extra Attack eligibility."
+    },
+    {
+      "id": "classdefinitions",
+      "title": "BEYOND class definitions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/ClassDescriptions/ClassDescriptions.lsx",
+      "note": "Gunslinger is a full class; High Roller and Spellslinger are subclasses."
+    },
+    {
+      "id": "characters",
+      "title": "BEYOND summoned creature data",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Character.txt",
+      "note": "Steel Defender resources and progression; it acts as a separate creature."
+    },
+    {
+      "id": "artificerhelpers",
+      "title": "BEYOND Artificer weapon ability rules",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Mods/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Scripts/thoth/helpers/Artificer.khn",
+      "note": "Battle Ready compares Intelligence with Strength and Dexterity modifiers."
+    },
+    {
+      "id": "primalrite",
+      "title": "AMP Primal Rite and supported Rage actions",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Mods/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Scripts/thoth/helpers/amp_conditions.khn",
+      "note": "The garb’s Wild Shape-charge cost substitution recognizes the current Wildheart Rage actions and falls back to normal Rage cost at zero charges."
+    },
+    {
+      "id": "shamanbridge",
+      "title": "AMP Shaman’s Garb transformation bridge",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Mods/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Story/RawFiles/Goals/AMP_Armour_C_28_WildShape.txt",
+      "note": "Actual beast-form checks, Rage tracking, and temporary HP on Rage/shape transitions. Spending a Wild Shape charge alone is not beast transformation."
+    },
+    {
+      "id": "shamancritbridge",
+      "title": "AMP Plus Shaman’s Garb shape critical bridge",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Mods/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Story/RawFiles/Goals/AMP_Plus_ShamanGarbCrit.txt",
+      "note": "The shape-specific critical benefit is opened to garb wearers; the separate normal-form passive retains its own condition."
+    },
+    {
+      "id": "shaperules",
+      "title": "BEYOND transformation rules",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Shapeshift/Rulebook.lsx",
+      "note": "Beast transformation disables equipment slots and replaces prior actions. The humanoid attack routine is not assumed to carry over."
+    },
+    {
+      "id": "symbiotic",
+      "title": "Symbiotic Entity inherited action behavior",
+      "url": "https://bg3.wiki/wiki/Symbiotic_Entity",
+      "note": "Base-game action cost, weapon/unarmed rider, temporary-HP condition, and ending on animal Wild Shape. BEYOND supplies the subclass at Druid 3 and keeps the described 4 × Druid-level temporary HP."
+    },
+    {
+      "id": "stellar",
+      "title": "Stellar Dance · legendary effects",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/Arcanizer_Main.txt#L3359-L3427",
+      "note": "The legendary sword’s enchantment, Drawn String damage, Singing Mark, and Wisdom save for Dominate Person."
+    },
+    {
+      "id": "drawn",
+      "title": "Drawn String · action costs",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/Arcanizer_Main.txt#L3156-L3210",
+      "note": "The legendary action inherits the base action cost and the bonus action for the paired strike. The base mark also defines the nearby unlock."
+    },
+    {
+      "id": "bladework",
+      "title": "Bladesong and Bladework",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L12819-L12841",
+      "note": "Equipment restrictions, AC, Constitution saving throws and weapon bonuses during Bladesong."
+    },
+    {
+      "id": "nick",
+      "title": "Nick · main-hand attack fix",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/commit/f86198966feb39652855a5287ffd9509418fd8c1",
+      "note": "The BEYOND fix lets a normal attack trigger Nick after using Bladesong, even with automatic dual wielding switched off."
+    },
+    {
+      "id": "snap",
+      "title": "Cold Snap · off-hand bonuses",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Weapon.txt#L282-L291",
+      "note": "The dagger grants one AC, Nick and Chilling Counter in the off hand."
+    },
+    {
+      "id": "strikefear",
+      "title": "Scion · Strike Fear",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L5735-L5752",
+      "note": "Strike Fear checks for Frightened on the target. Terrify is one of the Cunning Strike toggles."
+    },
+    {
+      "id": "scion",
+      "title": "Scion · Terrify and Bloodthirst",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L1932-L1992",
+      "note": "Sneak Attack eligibility, the Dexterity-based Wisdom save for Terrify, and the reaction costs of Bloodthirst and Uncanny Dodge."
+    },
+    {
+      "id": "fatigue",
+      "title": "Mental Fatigue",
+      "url": "https://bg3.wiki/wiki/Mental_Fatigue_(Condition)",
+      "note": "Mental Fatigue penalizes Intelligence, Wisdom and Charisma saves. Lae’zel can set up Astarion’s control spells."
+    },
+    {
+      "id": "gistealth",
+      "title": "Greater Invisibility · Stealth checks",
+      "url": "https://bg3.wiki/wiki/Greater_Invisibility",
+      "note": "Standard BG3 Stealth checks during Greater Invisibility. Treat the installed spell and combat log as decisive if the mod changes them."
+    },
+    {
+      "id": "ma",
+      "title": "Metamagic Adept · feat selection",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Feats/Feats.lsx#L450-L455",
+      "note": "Select two Metamagic options and increase INT, WIS or CHA by one."
+    },
+    {
+      "id": "points",
+      "title": "Metamagic Adept · resource",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L9566-L9569",
+      "note": "Two sorcery points. The feat description lists a long-rest refresh."
+    },
+    {
+      "id": "careful",
+      "title": "Careful Spell · BEYOND",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6343-L6357",
+      "note": "Careful inherits the BG3 passive. The mod adds toggle tracking. Distant Spell extends most ranged or touch spells."
+    },
+    {
+      "id": "carefulbg",
+      "title": "Careful Spell · ally saves",
+      "url": "https://bg3.wiki/wiki/Metamagic:_Careful_Spell",
+      "note": "Allies succeed on spell saves. Check each spell’s effect on a successful save."
+    },
+    {
+      "id": "pattern",
+      "title": "Hypnotic Pattern",
+      "url": "https://bg3.wiki/wiki/Hypnotic_Pattern",
+      "note": "A control spell that can catch allies and benefits directly from Careful Spell."
+    },
+    {
+      "id": "slotrule",
+      "title": "BEYOND · spell slot per turn",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/rules.json",
+      "note": "A character can spend one spell slot per turn. This matters when combining Healing Word and an action spell."
+    },
+    {
+      "id": "banner",
+      "title": "Banneret · target counts",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L16939-L17090",
+      "note": "Group Recovery and Rallying Surge both reach 9 m. Their target limits rise as Charisma improves."
+    },
+    {
+      "id": "team",
+      "title": "Team Tactics",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L9162-L9171",
+      "note": "Recipients roll attacks, saves and ability checks with advantage until the source’s next turn."
+    },
+    {
+      "id": "ward",
+      "title": "Abjurer · ward reserve",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L7259-L7291",
+      "note": "The Intelligence contribution starts at one. The Wizard progression adds two points per class level."
+    },
+    {
+      "id": "project",
+      "title": "Projected Ward",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L2493-L2561",
+      "note": "Ally protection within 9 m and the separate point costs for a personal ward."
+    },
+    {
+      "id": "ek",
+      "title": "Eldritch Knight · progression",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx#L3072-L3157",
+      "note": "Spell selections, War Magic and Eldritch Strike in the Fighter progression."
+    },
+    {
+      "id": "strikelae",
+      "title": "Eldritch Strike · source check",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L986-L992",
+      "note": "The disadvantage prompt checks the caster who applied the mark."
+    },
+    {
+      "id": "wmagic",
+      "title": "War Magic · attack sequence",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L189-L208",
+      "note": "The cantrip occupies one attack in the normal or improved attack sequence."
+    },
+    {
+      "id": "slots",
+      "title": "Multiclass spell slots",
+      "url": "https://bg3.wiki/wiki/Spells#Spell_slots",
+      "note": "Standard BG3 effective caster levels and slot distribution. Confirm these in a modded save."
+    },
+    {
+      "id": "scribe",
+      "title": "Wizard scrolls",
+      "url": "https://bg3.wiki/wiki/Transcribing_scrolls",
+      "note": "Base game transcription uses available slots. Check the actual Learn Spell menu when using level-cap mods."
+    },
+    {
+      "id": "holy",
+      "title": "Flail of Holy Fervor · very rare",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/AncientWeaponry.txt#L1967-L2010",
+      "note": "The in-combat heal trigger, once-per-turn limit and +2d4 attack bonus through combat end."
+    },
+    {
+      "id": "cleric",
+      "title": "BEYOND · Cleric progression",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx#L1100-L1289",
+      "note": "Divine Order, Channel Divinity, Blessed Strikes and feat levels."
+    },
+    {
+      "id": "tempest",
+      "title": "BEYOND · Tempest Domain",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx#L1761-L1823",
+      "note": "The active subclass features start at Cleric 3."
+    },
+    {
+      "id": "sea",
+      "title": "Circle of the Sea and Stars",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx#L2618-L2727",
+      "note": "Druid options for the eight levels after Tempest 12."
+    },
+    {
+      "id": "wet",
+      "title": "Create Water · duration",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L10334-L10346",
+      "note": "The revised spell applies one turn of Wet. The water surface has its own duration."
+    },
+    {
+      "id": "wettick",
+      "title": "Wet · expiration",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L242-L248",
+      "note": "Wet ticks at the start of the source’s turn."
+    },
+    {
+      "id": "wetvuln",
+      "title": "Wet · vulnerabilities",
+      "url": "https://bg3.wiki/wiki/Wet_(Condition)",
+      "note": "Wet normally makes a creature vulnerable to lightning and cold."
+    },
+    {
+      "id": "lightning",
+      "title": "Call Lightning",
+      "url": "https://bg3.wiki/wiki/Call_Lightning",
+      "note": "Half damage on a successful save. Later uses require concentration and do not need another slot."
+    },
+    {
+      "id": "wave",
+      "title": "Thunderwave",
+      "url": "https://bg3.wiki/wiki/Thunderwave",
+      "note": "A successful save halves damage and prevents the spell’s own push."
+    },
+    {
+      "id": "bond",
+      "title": "Warding Bond · range",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L1215-L1235",
+      "note": "The 18 m aura provides resistance, armor and save bonuses, with redirected damage."
+    },
+    {
+      "id": "mind",
+      "title": "Eldritch Mind",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6463-L6472",
+      "note": "Warlock invocation supporting concentration after Gale spends his first feat on Metamagic."
+    },
+    {
+      "id": "sentinel",
+      "title": "Watchers · initiative aura",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L9908-L9927",
+      "note": "This version uses a 3 m aura and a late initiative bonus of +4."
+    },
+    {
+      "id": "lies",
+      "title": "Lies · Charisma attacks",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L13068-L13086",
+      "note": "Lies and Pact of the Blade use different weapon statuses. Eldritch Smite checks the pact binding."
+    },
+    {
+      "id": "heavy",
+      "title": "Heavy melee · 13 STR",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L299-L308",
+      "note": "The Heavy melee property checks Strength even when the attack uses Charisma."
+    },
+    {
+      "id": "auto",
+      "title": "Baleful Interdict · on hit",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L7862-L7872",
+      "note": "The default toggle spends a seal on a successful weapon hit. It applies Interdicted and can trigger Incontrovertible."
+    },
+    {
+      "id": "charm",
+      "title": "Place Seal · Charm Enemy",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L19710-L19725",
+      "note": "The targeted version uses a seal and a bonus action at 9 m. Hellspeaker adds Charmed directly."
+    },
+    {
+      "id": "honey",
+      "title": "Honey-Sweet Blade · advantage",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L8195-L8202",
+      "note": "The weapon attack advantage check and critical conversion are separate."
+    },
+    {
+      "id": "crit",
+      "title": "Honey-Sweet Blade · critical",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L2842-L2854",
+      "note": "Checks the Charmed status group on the target. The roll conversion has a once-per-short-rest cooldown."
+    },
+    {
+      "id": "bind",
+      "title": "Bind Pact Weapon",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt#L10522-L10568",
+      "note": "Bind the actual main-hand weapon before spending bonus actions on seals."
+    },
+    {
+      "id": "eld",
+      "title": "Eldritch Smite · eligibility",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6754-L6765",
+      "note": "Warlock 5 and Pact of the Blade unlock the smite prompts."
+    },
+    {
+      "id": "eldcrit",
+      "title": "Eldritch Smite · costs and damage",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L2393-L2431",
+      "note": "The critical-hit options use one pact slot. The main-hand weapon must be bound and the target must survive the triggering hit."
+    },
+    {
+      "id": "divcrit",
+      "title": "Divine Smite · costs and damage",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L1377-L1436",
+      "note": "A slotted Divine Smite and the free Paladin’s Smite both consume a bonus action."
+    },
+    {
+      "id": "sacred",
+      "title": "Sacred Weapon · activation",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt#L9312-L9318",
+      "note": "Spend Channel Oath to apply the effect to the main hand for 100 turns."
+    },
+    {
+      "id": "sacredhit",
+      "title": "Sacred Weapon · accuracy",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L9704-L9713",
+      "note": "Adds the Charisma modifier to attack rolls and changes weapon damage to Radiant."
+    },
+    {
+      "id": "cold",
+      "title": "Terrorizing Force · Cold",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L8062-L8072",
+      "note": "Illrigger 11 offers an extra 1d8 Cold on a weapon hit."
+    },
+    {
+      "id": "incontro",
+      "title": "Incontrovertible · Hellspeaker 11",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L13185-L13192",
+      "note": "Disadvantage on Wisdom and Charisma saves."
+    },
+    {
+      "id": "life",
+      "title": "Lifedrinker · Warlock 9",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6835-L6846",
+      "note": "Once per turn, extra damage on a qualifying hit with a bound melee weapon."
+    },
+    {
+      "id": "begtrigger",
+      "title": "Beguiling Magic · trigger",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L1869-L1879",
+      "note": "Casting an Enchantment or Illusion with a spell slot enables the follow-up."
+    },
+    {
+      "id": "beg",
+      "title": "Beguiling Magic · follow-up",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L15182-L15282",
+      "note": "Charm or frighten a target within 18 m on a failed Wisdom save. The follow-up spends Bardic Inspiration."
+    },
+    {
+      "id": "cq",
+      "title": "Conquering Presence",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt#L9358-L9402",
+      "note": "An action and Channel Oath force a Wisdom save on enemies within 9 m."
+    },
+    {
+      "id": "cqa",
+      "title": "Aura of Conquest",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L9874-L9897",
+      "note": "Within 3 m, frightened enemies take Psychic damage at the start of their turns."
+    },
+    {
+      "id": "bastion",
+      "title": "Bastion of Law · cast",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L18813-L18886",
+      "note": "Spend an action and one to five Sorcery Points to protect a creature within 9 m."
+    },
+    {
+      "id": "bastiondie",
+      "title": "Bastion of Law · reduction",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L12217-L12282",
+      "note": "The ward uses layers of 1d8 damage reduction."
+    },
+    {
+      "id": "sorcery",
+      "title": "Aberrant and Clockwork features",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6068-L6112",
+      "note": "Psychic Defenses, Restore Balance and Bastion of Law."
+    },
+    {
+      "id": "hrchoice",
+      "title": "Heroic Rush · feat selection",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Feats/Feats.lsx#L324-L329",
+      "note": "Choose +1 CHA or CON. The mod lists no racial prerequisite for this feat."
+    },
+    {
+      "id": "hrcrit",
+      "title": "Heroic Rush · critical trigger",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L11093-L11111",
+      "note": "Triumphant Boost checks for critical damage. Victorious Inspiration checks for a killing blow."
+    },
+    {
+      "id": "hrstatus",
+      "title": "Triumphant Boost · duration",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L15903-L15912",
+      "note": "Three additional meters of movement and advantage on attack rolls. The effect ticks down at the end of the turn."
+    },
+    {
+      "id": "hrinspire",
+      "title": "Victorious Inspiration · use",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt#L20677-L20689",
+      "note": "The separate ally inspiration ability has a once-per-short-rest cooldown."
+    },
+    {
+      "id": "eareq",
+      "title": "Elven Accuracy · eligibility",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Feats/Feats.lsx#L164-L170",
+      "note": "Elf, half-elf or drow tags are required. Eligible characters can select +1 CHA, DEX, INT or WIS."
+    },
+    {
+      "id": "eaattack",
+      "title": "Elven Accuracy · reroll",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L3263-L3273",
+      "note": "The attack must have advantage and use DEX, INT, WIS or CHA. The interrupt excludes existing critical hits and sleeping or paralyzed targets."
+    },
+    {
+      "id": "wartools",
+      "title": "Warlock · third-level utility",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Lists/SpellLists.lsx#L1556-L1560",
+      "note": "The third-level spell selection includes Counterspell, Dispel Magic and Fly."
+    },
+    {
+      "id": "feat-paths-v9",
+      "title": "BEYOND official feat directory",
+      "url": "https://yoonmoonsik.github.io/bg3dnd/feats.html",
+      "note": "Feat prerequisites and ability increases used by the alternative path planner. Options assume the same level-cap setup as the original guide; runtime interactions are not tested in-game."
+    },
+    {
+      "id": "mh-expert",
+      "title": "Monster Hunter attack and save modifiers",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L8650-L8792",
+      "note": "Expert Strike is additive; Improved Monster Hunting reduces threshold; Knowledgeable Defense adds INT to saves."
+    },
+    {
+      "id": "mh-response",
+      "title": "Reactive attacks",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L2971-L3027",
+      "note": "Studied Response and Arcane Interference consume the normal reaction. Ranged branch checks source visibility and 18 m distance."
+    },
+    {
+      "id": "mh-mutations",
+      "title": "Devourer mutations",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt#L11220-L11465",
+      "note": "Infused changes damage type on equipped weapons; mutation costs and durations."
+    },
+    {
+      "id": "mh-infused",
+      "title": "Infused and mutation statuses",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L13520-L13649",
+      "note": "WeaponDamageTypeOverride; no assumed conversion of separate riders."
+    },
+    {
+      "id": "whitehat",
+      "title": "White Hat and Gunslinger passives",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L7700-L7858",
+      "note": "Critical Shot, Gut Shot, Overkill, Reach for the Skies and Long Arm. Critical trigger directly applies FRIGHTENED."
+    },
+    {
+      "id": "law",
+      "title": "Lay Down the Law",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt#L2754-L2770",
+      "note": "Costs one reaction and one Risk die; checks ally hit and 18 m ally distance."
+    },
+    {
+      "id": "law-thp",
+      "title": "Lay Down the Law temporary HP",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt#L12996-L13008",
+      "note": "Risk die temporary HP applied to ally."
+    },
+    {
+      "id": "fg-expert",
+      "title": "Finger Guns damage",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Projectile.txt#L333-L405",
+      "note": "Ranged spell attack, 2d6 force; Overkill explicitly adds casting ability modifier."
+    },
+    {
+      "id": "mystic-focus",
+      "title": "Mystic Focus conversions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt#L9192-L9298",
+      "note": "Slot recovery is gated by Monk levels; 11 can recover first and second level."
+    },
+    {
+      "id": "sun-bolt",
+      "title": "Sun Bolt",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Projectile.txt#L3833-L3876",
+      "note": "RangedUnarmedAttack, two-target bonus action."
+    },
+    {
+      "id": "pride",
+      "title": "Pride monk",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L4419-L4490",
+      "note": "Bloodied damage and temporary HP; inspect unarmed item compatibility."
+    },
+    {
+      "id": "storm-staff",
+      "title": "Very Rare Spellsparkler",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/Vanilla_Branches.txt#L54-L100",
+      "note": "+2 weapon; inherited spell-damage trigger grants three Lightning Charges per qualifying hit."
+    },
+    {
+      "id": "storm-arc",
+      "title": "Arc Discharge (AMP Plus)",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_Spellsparkler.txt#L14-L26",
+      "note": "4d6 lightning line, half on save, action and once-per-turn cooldown; no spell slot in listed costs."
+    },
+    {
+      "id": "storm-neck",
+      "title": "Amethyst Wizard’s Pendant",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Stats/Generated/Data/AncientJewelry.txt#L1039-L1136",
+      "note": "SculptSpells, start-turn resource priority and rarity-dependent Force damage, leveled-spell damage grants acuity."
+    },
+    {
+      "id": "storm-shoes",
+      "title": "Adept Scholars Slippers text",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Mods/REL_Full_Ancient_c6c0d2bd-6198-de9e-30ad-e8cda1793025/Localization/English/ExtraItems.loca.xml",
+      "note": "Extremity Surge and Force Resonance; exact VR threshold and duration not verified."
+    },
+    {
+      "id": "storm-shoes-plus",
+      "title": "Slippers critical-miss patch",
+      "url": "https://github.com/Paramonov86/AncientMegaPack-BG3/blob/main/Public/AMP_Plus_fcf1d25f-1309-a9f7-ff14-974e39880e42/Stats/Generated/Data/AMP_Plus_WildSurgeBoots.txt",
+      "note": "AMP Plus overrides self-damage on critical miss to MaxHP/4 Force; actual resistance and proc behavior require testing."
+    },
+    {
+      "id": "storm-crit",
+      "title": "BEYOND critical and Spellshot passives",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt",
+      "note": "Gunslinger reductions apply to ranged weapon attacks; MH6 reduction is unconditional in code; normal spell attack does not inherit GS reductions."
+    },
+    {
+      "id": "archfey-legacy",
+      "title": "Archfey earlier implementation",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/commit/21f51d521bc7066ce0653975b6092dbb6da10bd6",
+      "note": "Archfey update March 31 2026, predates Sorrow Knight."
+    },
+    {
+      "id": "rune-legacy",
+      "title": "Rune Knight earlier implementation",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/commit/2b2d5199934410e971820dc52999151f3a6786ad",
+      "note": "Rune Knight update 4.2.6, April 8 2026."
+    },
+    {
+      "id": "rune-rework",
+      "title": "BEYOND changelog",
+      "url": "https://www.nexusmods.com/baldursgate3/mods/12727?source_placement=requirements&tab=logs",
+      "note": "Rune Knight runes reworked 4.13.12.4; Sorrow Knight added 4.14.5.0."
+    },
+    {
+      "id": "fey-teleport",
+      "title": "Archfey teleport actions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Teleportation.txt",
+      "note": "Dreadful Step uses origin-area projectile, bonus action and Misty Step charge."
+    },
+    {
+      "id": "fey-projectile",
+      "title": "Dreadful Step damage",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Projectile.txt",
+      "note": "Inherits Taunting Step; damage on failed save 2d10 psychic."
+    },
+    {
+      "id": "homebrew-blades",
+      "title": "Homebrew Blade Cantrips · zx10rx",
+      "url": "https://www.nexusmods.com/baldursgate3/mods/20418",
+      "note": "Author description and revision history through 1.2.2. Verify the installed console release."
+    }
+  ],
+  "revision": "v19",
+  "careful": [
+    {
+      "title": "One point buys a successful save",
+      "text": "Metamagic Adept provides two points per long rest. Each Careful cast costs one. Save both for crowded fights or spend a point on the other option. Use one option per spell."
+    },
+    {
+      "title": "Astarion and Gale · level 5",
+      "text": "Both take Careful before learning Hypnotic Pattern. The automatic ally saves have no apparent CHA cap. Astarion’s 8 CHA leaves his Wizard spell DC and this protection intact."
+    },
+    {
+      "title": "Shadowheart · level 4",
+      "text": "Careful Thunderwave prevents the spell’s push but still deals half damage. Wet allies can take substantial lightning damage even when they save."
+    },
+    {
+      "title": "Who needs Careful Spell?",
+      "text": "Glamour Lae’zel takes the feat at 16. Clockwork gets Careful through Sorcerer at 14. Karlach leaves crowd control to her teammates and keeps her spell slots for smites and utility."
+    }
+  ],
+  "fighter": [
+    {
+      "title": "Psi Warrior · protection",
+      "text": "Use Intelligence for psionics and Wizard spells. Ideal when Lae’zel needs to interrupt damage to a companion. The final ward holds 21 points."
+    },
+    {
+      "title": "Banneret + Glamour · set up a critical",
+      "text": "Use Beguiling Magic to try to charm Karlach’s target or frighten Astarion’s. Song of Rest gives the party another short rest."
+    },
+    {
+      "title": "Banneret + Conquest · hold the front",
+      "text": "Frighten nearby enemies and add +5 to saves for allies who can stand within 3 m at Paladin 6."
+    },
+    {
+      "title": "Banneret + Clockwork · prevent damage",
+      "text": "Use Charisma, take Careful Spell at Sorcerer 2 and put Bastion of Law on a teammate before a dangerous fight."
+    },
+    {
+      "title": "Eldritch Knight · control",
+      "text": "Combine a psychic hit and Eldritch Strike for Lae’zel’s next spell. Use Mind Sliver to set up another caster. The final ward holds 21 points."
+    },
+    {
+      "title": "Rune Knight + Archfey · astral giant",
+      "text": "Pact-bound greatsword, giant form, rune control and bonus-action psychic teleports; established subclasses rather than recent UA."
+    }
+  ],
+  "karlachFeats": [
+    {
+      "id": "rush",
+      "label": "Heroic Rush",
+      "result": "CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+      "tip": "After Honey-Sweet Blade turns a hit into a critical, check for Triumphant Boost. If it appears, Karlach can carry advantage to her next enemy even if the first one loses Charmed. The boost costs no bonus action."
+    },
+    {
+      "id": "accuracy",
+      "label": "Elven Accuracy",
+      "hint": "requires an override",
+      "result": "CHA 18. Only use this if the feat is unlocked for Karlach. Reroll one die on an eligible Charisma attack with advantage.",
+      "tip": "BEYOND requires an elf, half-elf or drow. If your setup removes that restriction, check that the attack uses CHA and has advantage. This can help the opening hit connect and improve natural critical odds. It cannot guarantee a hit."
+    },
+    {
+      "id": "fey",
+      "label": "Fey Touched",
+      "result": "CHA 18. Gain Misty Step and a first-level Enchantment or Divination spell. Each can be cast once per long rest without a slot.",
+      "tip": "Choose this if reaching the enemy costs Karlach more attacks than missing does. Misty Step uses the same bonus action as Place Seal. Teleport on a turn when an ally supplies the opening."
+    }
+  ],
+  "featCatalog": {
+    "MM-INT": {
+      "name": "Metamagic Adept",
+      "group": "MM",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
+      "label": "Metamagic Adept · +1 INT"
+    },
+    "WC-INT": {
+      "name": "War Caster",
+      "group": "WC",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Advantage on concentration saves and an optional spell opportunity reaction.",
+      "label": "War Caster · +1 INT"
+    },
+    "EA-INT": {
+      "name": "Elven Accuracy",
+      "group": "EA",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+      "label": "Elven Accuracy · +1 INT"
+    },
+    "ASI-DEX2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "DEX": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 DEX"
+    },
+    "ASI-INT2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "INT": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 INT"
+    },
+    "EA-DEX": {
+      "name": "Elven Accuracy",
+      "group": "EA",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+      "label": "Elven Accuracy · +1 DEX"
+    },
+    "NIM-DEX": {
+      "name": "Nimbleness",
+      "group": "NIM",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Passive +1 AC without a shield while able to act.",
+      "label": "Nimbleness · +1 DEX"
+    },
+    "SA-DEX": {
+      "name": "Savage Attacker",
+      "group": "SA",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Roll weapon damage dice twice and use the better roll. Check which separate modded riders are eligible.",
+      "label": "Savage Attacker · +1 DEX"
+    },
+    "EA-WIS": {
+      "name": "Elven Accuracy",
+      "group": "EA",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+      "label": "Elven Accuracy · +1 WIS"
+    },
+    "EA-CHA": {
+      "name": "Elven Accuracy",
+      "group": "EA",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+      "label": "Elven Accuracy · +1 CHA"
+    },
+    "MM-WIS": {
+      "name": "Metamagic Adept",
+      "group": "MM",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
+      "label": "Metamagic Adept · +1 WIS"
+    },
+    "MM-CHA": {
+      "name": "Metamagic Adept",
+      "group": "MM",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Careful Spell and a second Metamagic; two points per long rest. Careful guarantees eligible allied saves, not zero damage.",
+      "label": "Metamagic Adept · +1 CHA"
+    },
+    "WC-WIS": {
+      "name": "War Caster",
+      "group": "WC",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Advantage on concentration saves and an optional spell opportunity reaction.",
+      "label": "War Caster · +1 WIS"
+    },
+    "WC-CHA": {
+      "name": "War Caster",
+      "group": "WC",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Advantage on concentration saves and an optional spell opportunity reaction.",
+      "label": "War Caster · +1 CHA"
+    },
+    "DD-DEX": {
+      "name": "Defensive Duellist",
+      "group": "DD",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Finesse weapon parry: reactive AC boost against melee attacks. Competes with Bloodthirst, Shield and other reactions.",
+      "label": "Defensive Duellist · +1 DEX"
+    },
+    "SA-STR": {
+      "name": "Savage Attacker",
+      "group": "SA",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Roll weapon damage dice twice and use the better roll. Check which separate modded riders are eligible.",
+      "label": "Savage Attacker · +1 STR"
+    },
+    "PIERCE-STR": {
+      "name": "Piercer",
+      "group": "PIERCE",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported.",
+      "label": "Piercer · +1 STR"
+    },
+    "PIERCE-DEX": {
+      "name": "Piercer",
+      "group": "PIERCE",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported.",
+      "label": "Piercer · +1 DEX"
+    },
+    "ATH-STR": {
+      "name": "Athlete",
+      "group": "ATH",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Cheap jump once per turn and faster recovery from Prone. Can be useful with Stellar Dance; verify Jump classification.",
+      "label": "Athlete · +1 STR"
+    },
+    "ATH-DEX": {
+      "name": "Athlete",
+      "group": "ATH",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Cheap jump once per turn and faster recovery from Prone. Can be useful with Stellar Dance; verify Jump classification.",
+      "label": "Athlete · +1 DEX"
+    },
+    "AL-DEX": {
+      "name": "Alert",
+      "group": "AL",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Add proficiency bonus to initiative; particularly helpful for acting before party setup targets.",
+      "label": "Alert · +1 DEX"
+    },
+    "AL-CON": {
+      "name": "Alert",
+      "group": "AL",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Add proficiency bonus to initiative; particularly helpful for acting before party setup targets.",
+      "label": "Alert · +1 CON"
+    },
+    "LUCK-STR": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 STR"
+    },
+    "LUCK-DEX": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 DEX"
+    },
+    "LUCK-CON": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 CON"
+    },
+    "LUCK-INT": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 INT"
+    },
+    "LUCK-WIS": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 WIS"
+    },
+    "LUCK-CHA": {
+      "name": "Lucky",
+      "group": "LUCK",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Limited rerolls/advantage and defensive insurance. Does not automatically add a third die to existing advantage.",
+      "label": "Lucky · +1 CHA"
+    },
+    "FEY-INT": {
+      "name": "Fey Touched",
+      "group": "FEY",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action.",
+      "label": "Fey Touched · +1 INT"
+    },
+    "FEY-WIS": {
+      "name": "Fey Touched",
+      "group": "FEY",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action.",
+      "label": "Fey Touched · +1 WIS"
+    },
+    "FEY-CHA": {
+      "name": "Fey Touched",
+      "group": "FEY",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots; teleport uses a bonus action.",
+      "label": "Fey Touched · +1 CHA"
+    },
+    "SKILL-STR": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "STR": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 STR"
+    },
+    "SKILL-DEX": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 DEX"
+    },
+    "SKILL-CON": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "CON": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 CON"
+    },
+    "SKILL-INT": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "INT": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 INT"
+    },
+    "SKILL-WIS": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 WIS"
+    },
+    "SKILL-CHA": {
+      "name": "Skill Expert",
+      "group": "SKILL",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "One skill proficiency and one Expertise; choose a useful skill not already covered.",
+      "label": "Skill Expert · +1 CHA"
+    },
+    "SPELLRES-DEX": {
+      "name": "Spell Resistant",
+      "group": "SPELLRES",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Choose necrotic, psychic, radiant or thunder resistance and a limited magical-save boost.",
+      "label": "Spell Resistant · +1 DEX"
+    },
+    "SPELLRES-CON": {
+      "name": "Spell Resistant",
+      "group": "SPELLRES",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Choose necrotic, psychic, radiant or thunder resistance and a limited magical-save boost.",
+      "label": "Spell Resistant · +1 CON"
+    },
+    "SNIP-INT": {
+      "name": "Spell Sniper",
+      "group": "SNIP",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Range and close-quarters benefits for spell attacks. Does not improve ordinary firearm weapon attacks.",
+      "label": "Spell Sniper · +1 INT"
+    },
+    "SNIP-WIS": {
+      "name": "Spell Sniper",
+      "group": "SNIP",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Range and close-quarters benefits for spell attacks. Does not improve ordinary firearm weapon attacks.",
+      "label": "Spell Sniper · +1 WIS"
+    },
+    "SNIP-CHA": {
+      "name": "Spell Sniper",
+      "group": "SNIP",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Range and close-quarters benefits for spell attacks. Does not improve ordinary firearm weapon attacks.",
+      "label": "Spell Sniper · +1 CHA"
+    },
+    "ENCH-INT": {
+      "name": "Enchantment Adept",
+      "group": "ENCH",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Adds enchantment spell access and subtle eligible enchantment casting. Control spells still need saves.",
+      "label": "Enchantment Adept · +1 INT"
+    },
+    "ENCH-WIS": {
+      "name": "Enchantment Adept",
+      "group": "ENCH",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Adds enchantment spell access and subtle eligible enchantment casting. Control spells still need saves.",
+      "label": "Enchantment Adept · +1 WIS"
+    },
+    "ENCH-CHA": {
+      "name": "Enchantment Adept",
+      "group": "ENCH",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Adds enchantment spell access and subtle eligible enchantment casting. Control spells still need saves.",
+      "label": "Enchantment Adept · +1 CHA"
+    },
+    "ABJ-INT": {
+      "name": "Abjuration Adept",
+      "group": "ABJ",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Adds prepared abjuration spells and a temporary-HP benefit on eligible slot casts. Useful even without a Wizard dip.",
+      "label": "Abjuration Adept · +1 INT"
+    },
+    "ABJ-WIS": {
+      "name": "Abjuration Adept",
+      "group": "ABJ",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Adds prepared abjuration spells and a temporary-HP benefit on eligible slot casts. Useful even without a Wizard dip.",
+      "label": "Abjuration Adept · +1 WIS"
+    },
+    "ABJ-CHA": {
+      "name": "Abjuration Adept",
+      "group": "ABJ",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Adds prepared abjuration spells and a temporary-HP benefit on eligible slot casts. Useful even without a Wizard dip.",
+      "label": "Abjuration Adept · +1 CHA"
+    },
+    "TO-CON": {
+      "name": "Tough",
+      "group": "TO",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Add 2 maximum HP per character level.",
+      "label": "Tough · +1 CON"
+    },
+    "FADE-INT": {
+      "name": "Fade Away",
+      "group": "FADE",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
+      "label": "Fade Away · +1 INT"
+    },
+    "SHARP-DEX": {
+      "name": "Sharpshooter",
+      "group": "SHARP",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat.",
+      "label": "Sharpshooter · +1 DEX"
+    },
+    "SPEED-CON": {
+      "name": "Speedy",
+      "group": "SPEED",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Extra movement, easier Dash over difficult terrain, and disadvantage on opportunity attacks against you.",
+      "label": "Speedy · +1 CON"
+    },
+    "FADE-DEX": {
+      "name": "Fade Away",
+      "group": "FADE",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition.",
+      "label": "Fade Away · +1 DEX"
+    },
+    "SPEED-DEX": {
+      "name": "Speedy",
+      "group": "SPEED",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Extra movement, easier Dash over difficult terrain, and disadvantage on opportunity attacks against you.",
+      "label": "Speedy · +1 DEX"
+    },
+    "CLEAR-INT": {
+      "name": "Clearcasting",
+      "group": "CLEAR",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Spell criticals can enable a reaction cantrip; improves low force spell damage rolls. Best with spell attacks, not ordinary bullets.",
+      "label": "Clearcasting · +1 INT"
+    },
+    "COLD-INT": {
+      "name": "Cold Caster",
+      "group": "COLD",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Ray of Frost and a save penalty after qualifying cold attack hits, once per turn. Test weapon-rider eligibility.",
+      "label": "Cold Caster · +1 INT"
+    },
+    "COLD-WIS": {
+      "name": "Cold Caster",
+      "group": "COLD",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Ray of Frost and a save penalty after qualifying cold attack hits, once per turn. Test weapon-rider eligibility.",
+      "label": "Cold Caster · +1 WIS"
+    },
+    "COLD-CHA": {
+      "name": "Cold Caster",
+      "group": "COLD",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Ray of Frost and a save penalty after qualifying cold attack hits, once per turn. Test weapon-rider eligibility.",
+      "label": "Cold Caster · +1 CHA"
+    },
+    "ASI-CON1INT1": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "INT": 1,
+        "CON": 1
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +1 CON / +1 INT"
+    },
+    "TWF-DEX": {
+      "name": "Fighting Initiate: Two-Weapon Fighting",
+      "group": "TWF",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Add the relevant ability modifier to off-hand damage. Nick, not this feat, frees the bonus action.",
+      "label": "Fighting Initiate: Two-Weapon Fighting · +1 DEX"
+    },
+    "ASI-DEX1WIS1": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "DEX": 1,
+        "WIS": 1
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +1 DEX / +1 WIS"
+    },
+    "ASI-WIS2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "WIS": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 WIS"
+    },
+    "TB-CON": {
+      "name": "Tavern Brawler",
+      "group": "TB",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Reroll unarmed damage dice and keep the higher result in BEYOND; not the vanilla double-Strength attack bonus.",
+      "label": "Tavern Brawler · +1 CON"
+    },
+    "ASI-DEX1CON1": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "DEX": 1,
+        "CON": 1
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +1 DEX / +1 CON"
+    },
+    "TWF-STR": {
+      "name": "Fighting Initiate: Two-Weapon Fighting",
+      "group": "TWF",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Add the relevant ability modifier to off-hand damage. Nick, not this feat, frees the bonus action.",
+      "label": "Fighting Initiate: Two-Weapon Fighting · +1 STR"
+    },
+    "DW-STR": {
+      "name": "Dual Wielder",
+      "group": "DW",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Non-Light dual-wield options and an extra bonus-action attack with Nick. Best if your off-hand gear justifies it.",
+      "label": "Dual Wielder · +1 STR"
+    },
+    "DW-DEX": {
+      "name": "Dual Wielder",
+      "group": "DW",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Non-Light dual-wield options and an extra bonus-action attack with Nick. Best if your off-hand gear justifies it.",
+      "label": "Dual Wielder · +1 DEX"
+    },
+    "TB-STR": {
+      "name": "Tavern Brawler",
+      "group": "TB",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Reroll unarmed damage dice and keep the higher result in BEYOND; not the vanilla double-Strength attack bonus.",
+      "label": "Tavern Brawler · +1 STR"
+    },
+    "MAGE-STR": {
+      "name": "Mage Slayer",
+      "group": "MAGE",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Pressure enemy concentration and gain a limited mental-save rescue.",
+      "label": "Mage Slayer · +1 STR"
+    },
+    "MAGE-DEX": {
+      "name": "Mage Slayer",
+      "group": "MAGE",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Pressure enemy concentration and gain a limited mental-save rescue.",
+      "label": "Mage Slayer · +1 DEX"
+    },
+    "HEAL-INT": {
+      "name": "Healer",
+      "group": "HEAL",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Additional healing equal to proficiency bonus when restoring HP, plus limited bonus-action healing. The nonspell heal is not a guaranteed flail trigger.",
+      "label": "Healer · +1 INT"
+    },
+    "HEAL-WIS": {
+      "name": "Healer",
+      "group": "HEAL",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Additional healing equal to proficiency bonus when restoring HP, plus limited bonus-action healing. The nonspell heal is not a guaranteed flail trigger.",
+      "label": "Healer · +1 WIS"
+    },
+    "HEAL-CHA": {
+      "name": "Healer",
+      "group": "HEAL",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Additional healing equal to proficiency bonus when restoring HP, plus limited bonus-action healing. The nonspell heal is not a guaranteed flail trigger.",
+      "label": "Healer · +1 CHA"
+    },
+    "GWM-STR": {
+      "name": "Great Weapon Master",
+      "group": "GWM",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Heavy-weapon proficiency-bonus damage; Hew grants a bonus-action attack after a melee critical or kill. Needs STR 13.",
+      "label": "Great Weapon Master · +1 STR"
+    },
+    "ASI-STR2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "STR": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 STR"
+    },
+    "ASI-DEX1INT1": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "INT": 1,
+        "DEX": 1
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +1 DEX / +1 INT"
+    },
+    "HAM-CON": {
+      "name": "Heavy Armour Master",
+      "group": "HAM",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Reduce eligible physical damage from attacks while wearing heavy armor. Check actual armor type.",
+      "label": "Heavy Armour Master · +1 CON"
+    },
+    "ASI-CON2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "CON": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 CON"
+    },
+    "HAM-STR": {
+      "name": "Heavy Armour Master",
+      "group": "HAM",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Reduce eligible physical damage from attacks while wearing heavy armor. Check actual armor type.",
+      "label": "Heavy Armour Master · +1 STR"
+    },
+    "SENT-STR": {
+      "name": "Sentinel",
+      "group": "SENT",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Reactive melee control and movement denial. Competes with other reactions; prone/positioning can affect ranged allies.",
+      "label": "Sentinel · +1 STR"
+    },
+    "SENT-DEX": {
+      "name": "Sentinel",
+      "group": "SENT",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Reactive melee control and movement denial. Competes with other reactions; prone/positioning can affect ranged allies.",
+      "label": "Sentinel · +1 DEX"
+    },
+    "SLASH-STR": {
+      "name": "Slasher",
+      "group": "SLASH",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Slashing hits can reduce movement; criticals can hinder the target’s attacks.",
+      "label": "Slasher · +1 STR"
+    },
+    "SLASH-DEX": {
+      "name": "Slasher",
+      "group": "SLASH",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Slashing hits can reduce movement; criticals can hinder the target’s attacks.",
+      "label": "Slasher · +1 DEX"
+    },
+    "ASI-CHA2": {
+      "name": "Ability Improvement",
+      "group": "ASI",
+      "delta": {
+        "CHA": 2
+      },
+      "description": "Direct ability investment; no additional feat passive.",
+      "label": "Ability Improvement · +2 CHA"
+    },
+    "RES-WIS": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 WIS"
+    },
+    "LEAD-CHA": {
+      "name": "Inspiring Leader",
+      "group": "LEAD",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "With WIS or CHA 13+, grant party temporary HP after rests. Temporary HP does not stack; coordinate with Symbiotic Entity.",
+      "label": "Inspiring Leader · +1 CHA"
+    },
+    "LEAD-INT": {
+      "name": "Inspiring Leader",
+      "group": "LEAD",
+      "delta": {
+        "INT": 1
+      },
+      "description": "With WIS or CHA 13+, grant party temporary HP after rests. Temporary HP does not stack; coordinate with Symbiotic Entity.",
+      "label": "Inspiring Leader · +1 INT"
+    },
+    "LEAD-WIS": {
+      "name": "Inspiring Leader",
+      "group": "LEAD",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "With WIS or CHA 13+, grant party temporary HP after rests. Temporary HP does not stack; coordinate with Symbiotic Entity.",
+      "label": "Inspiring Leader · +1 WIS"
+    },
+    "RUSH-CON": {
+      "name": "Heroic Rush",
+      "group": "RUSH",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Criticals grant movement and attack advantage through the end of your next turn. Kills can inspire an ally once per short rest.",
+      "label": "Heroic Rush · +1 CON"
+    },
+    "RUSH-CHA": {
+      "name": "Heroic Rush",
+      "group": "RUSH",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Criticals grant movement and attack advantage through the end of your next turn. Kills can inspire an ally once per short rest.",
+      "label": "Heroic Rush · +1 CHA"
+    },
+    "LORD-STR": {
+      "name": "Lords’ Alliance Agent",
+      "group": "LORD",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Critical hits grant Heroic Inspiration once per turn; taking damage can give advantage against the attacker.",
+      "label": "Lords’ Alliance Agent · +1 STR"
+    },
+    "LORD-CHA": {
+      "name": "Lords’ Alliance Agent",
+      "group": "LORD",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Critical hits grant Heroic Inspiration once per turn; taking damage can give advantage against the attacker.",
+      "label": "Lords’ Alliance Agent · +1 CHA"
+    },
+    "FAIRY-DEX": {
+      "name": "Fairy Trickster",
+      "group": "FAIRY",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "On hit, attempt a Wisdom save to impose disadvantage on later saves. Limited long-rest uses; useful with party mental-save debuffs.",
+      "label": "Fairy Trickster · +1 DEX"
+    },
+    "FAIRY-CHA": {
+      "name": "Fairy Trickster",
+      "group": "FAIRY",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "On hit, attempt a Wisdom save to impose disadvantage on later saves. Limited long-rest uses; useful with party mental-save debuffs.",
+      "label": "Fairy Trickster · +1 CHA"
+    },
+    "RES-STR": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 STR"
+    },
+    "RES-DEX": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "DEX": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 DEX"
+    },
+    "RES-CON": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 CON"
+    },
+    "RES-INT": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 INT"
+    },
+    "RES-CHA": {
+      "name": "Resilient",
+      "group": "RES",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Proficiency in the chosen ability’s saving throws; avoid an already proficient save.",
+      "label": "Resilient · +1 CHA"
+    },
+    "CRUSH-CON": {
+      "name": "Crusher",
+      "group": "CRUSH",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Bludgeoning attacks can reposition enemies; a bludgeoning critical grants party attack advantage against the target.",
+      "label": "Crusher · +1 CON"
+    },
+    "CRUSH-STR": {
+      "name": "Crusher",
+      "group": "CRUSH",
+      "delta": {
+        "STR": 1
+      },
+      "description": "Bludgeoning attacks can reposition enemies; a bludgeoning critical grants party attack advantage against the target.",
+      "label": "Crusher · +1 STR"
+    },
+    "INFERNAL-CON": {
+      "name": "Infernal Constitution",
+      "group": "INFERNAL",
+      "delta": {
+        "CON": 1
+      },
+      "description": "Tiefling-only cold/poison resistance and advantage against poison.",
+      "label": "Infernal Constitution · +1 CON"
+    },
+    "GENIE-INT": {
+      "name": "Genie Magic",
+      "group": "GENIE",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Adds two 1st-level and one 2nd-level slot according to BEYOND’s feat; useful for utility or eligible Divine Smite, not pact-slot-only Eldritch Smite.",
+      "label": "Genie Magic · +1 INT"
+    },
+    "GENIE-WIS": {
+      "name": "Genie Magic",
+      "group": "GENIE",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Adds two 1st-level and one 2nd-level slot according to BEYOND’s feat; useful for utility or eligible Divine Smite, not pact-slot-only Eldritch Smite.",
+      "label": "Genie Magic · +1 WIS"
+    },
+    "GENIE-CHA": {
+      "name": "Genie Magic",
+      "group": "GENIE",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Adds two 1st-level and one 2nd-level slot according to BEYOND’s feat; useful for utility or eligible Divine Smite, not pact-slot-only Eldritch Smite.",
+      "label": "Genie Magic · +1 CHA"
+    },
+    "ELEC-WIS": {
+      "name": "Elemental Adept: Lightning",
+      "group": "ELEC",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Ignore lightning resistance, improve low lightning spell dice. Does not remove immunity or protect Wet allies.",
+      "label": "Elemental Adept: Lightning · +1 WIS"
+    },
+    "ELEC-INT": {
+      "name": "Elemental Adept: Lightning",
+      "group": "ELEC",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Ignore lightning resistance, improve low lightning spell dice. Does not remove immunity or protect Wet allies.",
+      "label": "Elemental Adept: Lightning · +1 INT"
+    },
+    "ELEC-CHA": {
+      "name": "Elemental Adept: Lightning",
+      "group": "ELEC",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Ignore lightning resistance, improve low lightning spell dice. Does not remove immunity or protect Wet allies.",
+      "label": "Elemental Adept: Lightning · +1 CHA"
+    },
+    "ICE-INT": {
+      "name": "Elemental Adept: Cold",
+      "group": "ICE",
+      "delta": {
+        "INT": 1
+      },
+      "description": "Ignore cold resistance and improve low cold spell dice. Particularly relevant with Wet; does not remove immunity.",
+      "label": "Elemental Adept: Cold · +1 INT"
+    },
+    "ICE-WIS": {
+      "name": "Elemental Adept: Cold",
+      "group": "ICE",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "Ignore cold resistance and improve low cold spell dice. Particularly relevant with Wet; does not remove immunity.",
+      "label": "Elemental Adept: Cold · +1 WIS"
+    },
+    "ICE-CHA": {
+      "name": "Elemental Adept: Cold",
+      "group": "ICE",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "Ignore cold resistance and improve low cold spell dice. Particularly relevant with Wet; does not remove immunity.",
+      "label": "Elemental Adept: Cold · +1 CHA"
+    },
+    "EVOC-INT": {
+      "name": "Evocation Adept",
+      "group": "EVOC",
+      "delta": {
+        "INT": 1
+      },
+      "description": "More evocation options and limited extra evocation damage paid with hit dice. Does not grant Sculpt Spells.",
+      "label": "Evocation Adept · +1 INT"
+    },
+    "EVOC-WIS": {
+      "name": "Evocation Adept",
+      "group": "EVOC",
+      "delta": {
+        "WIS": 1
+      },
+      "description": "More evocation options and limited extra evocation damage paid with hit dice. Does not grant Sculpt Spells.",
+      "label": "Evocation Adept · +1 WIS"
+    },
+    "EVOC-CHA": {
+      "name": "Evocation Adept",
+      "group": "EVOC",
+      "delta": {
+        "CHA": 1
+      },
+      "description": "More evocation options and limited extra evocation damage paid with hit dice. Does not grant Sculpt Spells.",
+      "label": "Evocation Adept · +1 CHA"
+    }
+  },
+  "roster": [
+    "astarion",
+    "gnome",
+    "ashlyn",
+    "laezel",
+    "karlach",
+    "shadowheart",
+    "gale",
+    "wyll"
+  ]
+}

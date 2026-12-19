@@ -1,0 +1,3855 @@
+{
+  "id": "laezel",
+  "name": "Lae’zel",
+  "variantLabel": "Psi Warrior 12 / Abjurer 8 · current Fighter",
+  "subtitle": "Psychic greatsword · psionic protection",
+  "build": "Psi Warrior Fighter 12 / Abjuration Wizard 8",
+  "role": "Keep the psychic greatsword combination as her normal attack engine, then add telekinetic control and protection for herself and nearby allies.",
+  "accent": "var(--character-laezel)",
+  "summary": "Keep the three attacks and the psionic toolkit. At character level 13, start Wizard for reactive defenses. Intelligence powers both classes, and Projected Ward gives a second pool for protecting allies.",
+  "stats": {
+    "start": [
+      17,
+      10,
+      14,
+      16,
+      8,
+      8
+    ],
+    "end": [
+      20,
+      12,
+      14,
+      20,
+      8,
+      8
+    ]
+  },
+  "why": [
+    "The existing sword, crown, and gloves already supply psychic damage and conditions. Psi Warrior complements that equipment with protection and telekinesis instead of requiring a new item package.",
+    "Intelligence improves Psionic Strike, Protective Field, and Telekinetic Thrust’s save DC. It later becomes the Wizard spellcasting ability and contributes to Arcane Ward capacity.",
+    "Psionic Strike adds Force damage once on her own turn and spends a psionic die; it does not consume her reaction. The sword remains the psychic source for Braindrain Gloves.",
+    "Protective Field gives her a useful reaction to reduce damage to herself or a nearby ally. Guarded Mind adds psychic resistance and immunity to Charmed and Frightened at Fighter 10.",
+    "Fighter 11 provides three attacks per Attack action. Taking Fighter 12 before multiclassing preserves that milestone and four Fighter feats.",
+    "Abjuration works in heavy armor. Shield and the ward let Lae’zel spend most actions attacking."
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "take": "Fighter 1",
+      "split": "Fighter 1",
+      "gain": "Defence fighting style; Graze mastery for the greatsword; heavy armor and Second Wind."
+    },
+    {
+      "level": 2,
+      "take": "Fighter 2",
+      "split": "Fighter 2",
+      "gain": "Action Surge and Tactical Mind. Keep ordinary greatsword attacks as the default."
+    },
+    {
+      "level": 3,
+      "take": "Fighter 3",
+      "split": "Psi Warrior 3",
+      "gain": "Choose Psi Warrior: Psionic Strike, Protective Field, and Telekinetic Movement. Start with four d6 Psionic Energy Dice."
+    },
+    {
+      "level": 4,
+      "take": "Fighter 4",
+      "split": "Psi Warrior 4",
+      "gain": "Great Weapon Master, +1 Strength to 18."
+    },
+    {
+      "level": 5,
+      "take": "Fighter 5",
+      "split": "Psi Warrior 5",
+      "gain": "Extra Attack and Tactical Shift; the psionic pool becomes six d8s."
+    },
+    {
+      "level": 6,
+      "take": "Fighter 6",
+      "split": "Psi Warrior 6",
+      "gain": "+2 Strength to 20."
+    },
+    {
+      "level": 7,
+      "take": "Fighter 7",
+      "split": "Psi Warrior 7",
+      "gain": "Psi-Powered Leap and Telekinetic Thrust: choose prone or push after a qualifying Psionic Strike. Thrust uses a Strength save."
+    },
+    {
+      "level": 8,
+      "take": "Fighter 8",
+      "split": "Psi Warrior 8",
+      "gain": "+2 Intelligence to 18, improving psionic damage, protection, and save DC."
+    },
+    {
+      "level": 9,
+      "take": "Fighter 9",
+      "split": "Psi Warrior 9",
+      "gain": "Indomitable and Tactical Master: add Push, Sap, or Slow to weapon attacks. The psionic pool increases to eight dice."
+    },
+    {
+      "level": 10,
+      "take": "Fighter 10",
+      "split": "Psi Warrior 10",
+      "gain": "Guarded Mind: psychic resistance and immunity to Charmed and Frightened."
+    },
+    {
+      "level": 11,
+      "take": "Fighter 11",
+      "split": "Psi Warrior 11",
+      "gain": "Improved Extra Attack: three main-hand attacks per Attack action. Psionic Energy Dice improve to d10s."
+    },
+    {
+      "level": 12,
+      "take": "Fighter 12",
+      "split": "Psi Warrior 12",
+      "gain": "Take Alert for +1 DEX, reaching 11. Finish Fighter 12 with four Fighter feats."
+    },
+    {
+      "level": 13,
+      "take": "Wizard 1",
+      "split": "Psi Warrior 12 / Wizard 1",
+      "gain": "Start Wizard. Learn Shield, Absorb Elements and Magic Missile. Use utility picks for the remaining spells."
+    },
+    {
+      "level": 14,
+      "take": "Wizard 2",
+      "split": "Psi Warrior 12 / Wizard 2",
+      "gain": "Ritual Adept and Scholar; expand utility while retaining greatsword attacks as the normal action."
+    },
+    {
+      "level": 15,
+      "take": "Wizard 3",
+      "split": "Psi Warrior 12 / Abjurer 3",
+      "gain": "Choose Abjuration. Arcane Ward capacity is 10 points at Intelligence 18. Gain second-level Wizard spells such as Misty Step, Mirror Image, and Hold Person."
+    },
+    {
+      "level": 16,
+      "take": "Wizard 4",
+      "split": "Psi Warrior 12 / Abjurer 4",
+      "gain": "Metamagic Adept · +1 INT. INT 19. Fighter provides Constitution save proficiency. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 17,
+      "take": "Wizard 5",
+      "split": "Psi Warrior 12 / Abjurer 5",
+      "gain": "Third-level Wizard spells: prioritize Counterspell and a useful control or support spell such as Hypnotic Pattern, Dispel Magic, or Haste."
+    },
+    {
+      "level": 18,
+      "take": "Wizard 6",
+      "split": "Psi Warrior 12 / Abjurer 6",
+      "gain": "Projected Ward can protect an ally within 9 m. It uses a reaction, competing with Protective Field, Shield, and Counterspell."
+    },
+    {
+      "level": 19,
+      "take": "Wizard 7",
+      "split": "Psi Warrior 12 / Abjurer 7",
+      "gain": "Fourth-level Wizard spells, including Banishment and Dimension Door. Choose the options that complement the other casters."
+    },
+    {
+      "level": 20,
+      "take": "Wizard 8",
+      "split": "Psi Warrior 12 / Abjurer 8",
+      "gain": "Add +1 INT and +1 DEX. Reach 20 STR, 20 INT and 12 DEX with a 21-point Arcane Ward."
+    }
+  ],
+  "feats": [
+    {
+      "level": 4,
+      "choice": "Great Weapon Master; +1 STR",
+      "result": "STR 18; proficiency-bonus damage on eligible Heavy-weapon attacks and a bonus attack after a melee crit or kill."
+    },
+    {
+      "level": 6,
+      "choice": "Ability improvement: +2 STR",
+      "result": "STR 20, without relying on a Strength elixir."
+    },
+    {
+      "level": 8,
+      "choice": "Ability improvement: +2 INT",
+      "result": "INT 18; strengthen psionic damage, damage prevention, and Telekinetic Thrust."
+    },
+    {
+      "level": 12,
+      "choice": "Alert; +1 DEX",
+      "result": "DEX 11. Improve initiative. The final feat rounds DEX to 12."
+    },
+    {
+      "level": 16,
+      "choice": "Metamagic Adept · +1 INT",
+      "result": "INT 19. Fighter provides Constitution save proficiency. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 20,
+      "choice": "Ability improvement: +1 INT and +1 DEX",
+      "result": "INT 20 and DEX 12. Final abilities: STR 20 / DEX 12 / CON 14 / INT 20 / WIS 8 / CHA 8."
+    }
+  ],
+  "gear": [
+    {
+      "name": "Uncommon Crown of Vengeful Spirits",
+      "text": "Keep the crown in the established condition/psychic combination. Lae’zel is githyanki, so she avoids the crown’s non-githyanki drawback. Current AMP limits its extra damage by turn and enemy; this guide does not multiply the chain without bound."
+    },
+    {
+      "name": "Uncommon Githyanki Greatsword",
+      "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+    },
+    {
+      "name": "Braindrain Gloves",
+      "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+    },
+    {
+      "name": "Armor and remaining equipment",
+      "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+    }
+  ],
+  "spells": [
+    {
+      "title": "Psionic Strike and Protective Field",
+      "text": "Choose Psionic Strike for a worthwhile hit on your own turn. Keep some dice for Protective Field when preventing damage matters more than adding it. Both use the same Psionic Energy Dice, but only Protective Field spends a reaction."
+    },
+    {
+      "title": "Telekinetic control",
+      "text": "Telekinetic Thrust adds prone or a 3 m push after Psionic Strike, subject to its Strength save. Psi-Powered Leap helps reach a useful angle; Telekinetic Movement can reposition a willing ally or an eligible object."
+    },
+    {
+      "title": "Wizard 1–2: reactive defense and utility",
+      "text": "Shield and Absorb Elements are the first priorities. Magic Missile offers a reliable ranged option; choose other utility spells around what Astarion and the gnome already provide. Arcane Recovery helps maintain the small spell-slot reserve."
+    },
+    {
+      "title": "Wizard 3–4: positioning and control",
+      "text": "Misty Step and Mirror Image support melee positioning and survival. Hold Person targets Wisdom, so the party’s Mental Fatigue can help it land against an eligible humanoid."
+    },
+    {
+      "title": "Wizard 5–6: protect the party",
+      "text": "Counterspell, Dispel Magic, Glyph of Warding, Hypnotic Pattern, and Haste are candidates. Choose between concentration effects rather than planning to maintain them together. Haste’s added action allows only one attack in this BEYOND implementation."
+    },
+    {
+      "title": "Wizard 7–8: fourth-level options",
+      "text": "Banishment attacks a Charisma save and complements Mental Fatigue. Dimension Door rescues or relocates a pair of allies. This eight-level Wizard extension does not reach fifth- or sixth-level Wizard spells."
+    },
+    {
+      "title": "Arcane Ward in this mod",
+      "text": "The current implementation uses a ward-point reserve spent on selectable damage-reduction prompts. At Wizard 8 and INT 20 the capacity is 21 points, not 21 damage reduction on every hit. Abjuration casts replenish the reserve; a bonus-action spell-slot conversion is also available."
+    },
+    {
+      "title": "Blade cantrips · action cost",
+      "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+    }
+  ],
+  "rotation": [
+    {
+      "title": "Ordinary weapon turn",
+      "text": "Use the psychic greatsword to establish the tested gloves/crown effects. From Fighter 9, add the Tactical Master option that best helps the encounter, then spend Psionic Strike on a meaningful hit."
+    },
+    {
+      "title": "Choose the right save to attack",
+      "text": "Use Telekinetic Thrust against an enemy likely to fail its Strength save. Mental Fatigue does not improve that chance. Hold Person, Hypnotic Pattern, and Banishment instead target mental saves and can benefit from the party’s setup."
+    },
+    {
+      "title": "Protect someone before adding damage",
+      "text": "Reserve psionic dice when an ally is exposed. Protective Field reduces an incoming hit; after Wizard 6, compare it with Projected Ward before spending the single reaction."
+    },
+    {
+      "title": "Burst turn",
+      "text": "Action Surge supplies another Attack action for more greatsword attacks. It does not refresh Psionic Strike’s once-on-your-turn allowance or the crown’s per-target trigger guard."
+    },
+    {
+      "title": "After defensive spells arrive",
+      "text": "Favor reactive protection when it lets Lae’zel keep making three attacks. Casting a normal action spell is a deliberate alternative to that Attack action; Abjurer does not grant cantrip substitution."
+    },
+    {
+      "title": "Manage bonus actions",
+      "text": "Choose among a Great Weapon Master bonus attack, Second Wind, Psi-Powered Leap, Misty Step, or manual ward recharge. Use the option that solves the immediate problem rather than assuming all are available together."
+    }
+  ],
+  "notes": [
+    "Psi Warrior is the current subclass. The full plans keep the Fighter 11 third attack and Fighter 12 feat before branching.",
+    "The starting array is legal 27-point buy: base STR 15, DEX 10, CON 14, INT 15, WIS 8, CHA 8; apply +2 STR and +1 INT.",
+    "BEYOND Great Weapon Master uses its revised proficiency-bonus damage feature, not vanilla BG3’s −5 attack / +10 damage toggle.",
+    "Psionic Strike deals Force damage and does not spend a reaction. It is not itself an additional psychic trigger for Braindrain Gloves.",
+    "Mental Fatigue weakens Intelligence, Wisdom, and Charisma saves. It does not weaken Telekinetic Thrust’s Strength save or the revised Counterspell’s Constitution save.",
+    "Heavy armor remains compatible with Abjuration. This is not a Bladesong build, and no armor restriction from Bladesinger is imported.",
+    "The self-ward prompt spends ward points without a ReactionActionPoint cost. Projected Ward spends a reaction; Protective Field, Shield, and Counterspell also compete for that reaction. Set important prompts to Ask.",
+    "Ward points buy discrete reductions in the current code; for example, 7 points reduce a hit by 10 and 16 points reduce one by 25. Refill the reserve through useful Abjuration spells rather than treating its maximum as permanent damage reduction.",
+    "Wizard 8 does not reach Abjurer 10’s Spell Breaker. Do not assume spell-damage resistance or its bonus-action Dispel Magic feature in this build.",
+    "The crown’s established working interaction is retained without reopening the two-stack versus two-turn discussion."
+  ],
+  "alternatives": [
+    {
+      "title": "Would a whole-party buff help more?",
+      "text": "Banneret can reach five eligible allies. Glamour helps Karlach set up her critical, Conquest supports a tight melee group and Clockwork can protect an ally at range."
+    },
+    {
+      "title": "Eldritch Knight",
+      "text": "Choose it to weave Mind Sliver or Booming Blade into the Attack action. This route has the deepest spell slots."
+    },
+    {
+      "title": "Want offensive control instead?",
+      "text": "Rune Knight / Archfey trades ward mitigation for Giant’s Might, psychic teleports and rune control."
+    }
+  ],
+  "sourceIds": [
+    "classes",
+    "subclasses",
+    "feats",
+    "featselectors",
+    "spells",
+    "passives",
+    "targets",
+    "status",
+    "progressions",
+    "interrupts",
+    "levelmaps",
+    "amparmour",
+    "ampweapon",
+    "crownpatch",
+    "ma",
+    "points",
+    "careful",
+    "carefulbg",
+    "slotrule",
+    "ward",
+    "project",
+    "fatigue",
+    "pattern"
+  ],
+  "meta": {
+    "level": 16,
+    "second": "Distant",
+    "usage": "At Wizard 5, Careful Hypnotic Pattern can protect allies while Lae’zel handles crowd control. Distant can extend the reach of an eligible targeted spell."
+  },
+  "variants": [
+    {
+      "id": "laezel-glamour",
+      "name": "Lae’zel",
+      "variantLabel": "Banneret 12 / Glamour 8 · charm and fear",
+      "subtitle": "Charm and fear",
+      "build": "Banneret Fighter 12 / Glamour Bard 8",
+      "role": "Let Lae’zel open the fight for Karlach, then choose who gets the next advantage or extra action.",
+      "accent": "var(--character-laezel)",
+      "summary": "If Karlach wants to use Divine Smite, who charms the target? A slotted Mirror Image gives Lae’zel a chance to do it while making herself harder to hit. Pick this route when the group can exploit the opening before the target takes damage.",
+      "stats": {
+        "start": [
+          17,
+          10,
+          14,
+          8,
+          8,
+          16
+        ],
+        "end": [
+          20,
+          10,
+          14,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "20 CHA supports five allies and powers Bard spell saves. The greatsword still attacks with 20 STR.",
+        "Beguiling Magic can charm one enemy for Karlach or frighten one for Astarion. Mental Fatigue helps the Wisdom save go your way.",
+        "Song of Rest helps the whole party recover, including Karlach’s seals and critical conversion. It also restores pact slots if she chose Warlock."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Take Defence, Graze for the greatsword and heavy armor. Second Wind covers early damage.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Action Surge and Tactical Mind.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Banneret 3",
+          "gain": "Choose Banneret. Group Recovery can heal three eligible allies within 9 m. Knightly Envoy improves social skills.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Banneret 4",
+          "gain": "Great Weapon Master, +1 Strength to 18.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Banneret 5",
+          "gain": "Extra Attack and Tactical Shift.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Banneret 6",
+          "gain": "+2 Strength to 20.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Banneret 7",
+          "gain": "Team Tactics gives Group Recovery recipients advantage on D20 tests until the start of Lae’zel’s next turn.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Banneret 8",
+          "gain": "Ability Improvement · +2 CHA. CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Fighter 9",
+          "split": "Banneret 9",
+          "gain": "Indomitable and Tactical Master. Choose Push, Sap or Slow to suit the next enemy.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Fighter 10",
+          "split": "Banneret 10",
+          "gain": "Rallying Surge offers Action Surge benefits to selected allies within 9 m. Coordinate it with the party’s most valuable burst turn.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Fighter 11",
+          "split": "Banneret 11",
+          "gain": "Improved Extra Attack gives three greatsword swings per Attack action.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Fighter 12",
+          "split": "Banneret 12",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Each group ability can select all five other party members within 9 m when eligible.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Bard 1",
+          "split": "Banneret 12 / Bard 1",
+          "gain": "Take Bardic Inspiration. Learn Healing Word for emergencies and Dissonant Whispers for Psychic damage.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Bard 2",
+          "split": "Banneret 12 / Bard 2",
+          "gain": "Song of Rest provides another short rest. Add Expertise in two proficient skills and Jack of All Trades.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Bard 3",
+          "split": "Banneret 12 / Glamour 3",
+          "gain": "Choose Glamour. Mirror Image enables Beguiling Magic. Spend Bardic Inspiration to attempt charm or fear. Mantle of Inspiration offers mobility instead.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Level 16"
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Bard 4",
+          "split": "Banneret 12 / Glamour 4",
+          "gain": "Metamagic Adept raises WIS to 9. Take Careful and Extended Spell.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Available"
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Bard 5",
+          "split": "Banneret 12 / Glamour 5",
+          "gain": "Font of Inspiration refreshes Bardic Inspiration on short rests. Learn Hypnotic Pattern to control a group.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Available"
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Bard 6",
+          "split": "Banneret 12 / Glamour 6",
+          "gain": "Mantle of Majesty adds Command. Use it when disrupting an enemy matters more than another group heal.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Available"
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Bard 7",
+          "split": "Banneret 12 / Glamour 7",
+          "gain": "Countercharm and fourth-level spells. Choose Greater Invisibility for an ally who can keep passing Stealth checks.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Available"
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Bard 8",
+          "split": "Banneret 12 / Glamour 8",
+          "gain": "Resilient raises WIS to 10 and grants Wisdom save proficiency. Consider Dimension Door for an emergency rescue.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Careful Spell",
+              "Available"
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 18. Take the bonus swing after a critical or kill when Group Recovery can wait."
+        },
+        {
+          "level": 6,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 20. The greatsword stays on Strength."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10."
+        },
+        {
+          "level": 12,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. Each group ability can select all five other party members within 9 m when eligible."
+        },
+        {
+          "level": 16,
+          "choice": "Metamagic Adept · +1 WIS",
+          "result": "WIS 9. Choose Careful and Extended. The first crowded Hypnotic Pattern comes next level."
+        },
+        {
+          "level": 20,
+          "choice": "Resilient · +1 WIS",
+          "result": "WIS 10 and Wisdom save proficiency. Keep Lae’zel active when enemies cast control spells."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the uncommon crown with the psychic greatsword and gloves. Lae’zel avoids its non-githyanki penalty. Count the fatigue you see in combat, without assuming an unlimited damage loop."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Armor and remaining equipment",
+          "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Group Recovery",
+          "text": "Spend a bonus action and a Second Wind charge to heal selected allies within 9 m for 1d10 + Fighter level. Charisma sets the target cap."
+        },
+        {
+          "title": "Team Tactics",
+          "text": "From Fighter 7, Group Recovery’s recipients gain advantage on attack rolls, saving throws, and ability checks until the start of Lae’zel’s next turn. Time it before allies make their important rolls."
+        },
+        {
+          "title": "Rallying Surge",
+          "text": "From Fighter 10, use the ally-targeting surge action for a coordinated party burst. Select allies within 9 m who can use the additional action productively, and observe the mod’s normal restrictions on what that action permits."
+        },
+        {
+          "title": "Mirror Image → Beguiling Magic",
+          "text": "Spend a slot on an Enchantment or Illusion. Mirror Image needs no enemy save. Follow with the charm or fear option within 18 m. It costs one Bardic Inspiration and the enemy rolls a Wisdom save."
+        },
+        {
+          "title": "Mantle of Inspiration",
+          "text": "A bonus action and Bardic Inspiration give up to five allies temporary HP and a safe chance to reposition. Use it when they need to move or are outside Group Recovery’s 9 m reach."
+        },
+        {
+          "title": "Crowded encounters",
+          "text": "Careful Hypnotic Pattern controls a group. Save a separate Beguiling Magic attempt for a priority enemy. Check for Charmed before asking Karlach to spend her critical."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Check the formation",
+          "text": "Move within 9 m of intended recipients before using Group Recovery or Rallying Surge. At Fighter 12 the cap reaches five."
+        },
+        {
+          "title": "Pick a target with initiative in mind",
+          "text": "Prefer a foe Karlach can reach before anyone else damages it. A previous psychic hit can already have applied Mental Fatigue."
+        },
+        {
+          "title": "Decide whether the action is worth spending",
+          "text": "Mirror Image replaces three swings on an ordinary turn. If Karlach has Eldritch Smite and can charm the target herself, use the greatsword or control a different threat."
+        },
+        {
+          "title": "Use the follow-up",
+          "text": "Choose Charmed and check the status. If it lands, leave that enemy alone for Karlach. Otherwise she can place her own seal, or you can focus on another enemy."
+        },
+        {
+          "title": "Support the rest of the group",
+          "text": "The follow-up leaves a bonus action for Group Recovery. Time Rallying Surge for allies in reach who can put the extra action to work."
+        }
+      ],
+      "notes": [
+        "Start at 15 / 10 / 14 / 8 / 8 / 15, then add +2 STR and +1 CHA. Use heavy armor and look for initiative bonuses.",
+        "At 16, 18 and 20 CHA, the group actions can select three, four and five eligible allies within 9 m. Group Recovery excludes Undead and Constructs.",
+        "Team Tactics supplies advantage once. The attack bonus from Holy Fervor can still help a recipient who already has advantage.",
+        "The charm follow-up and Honey-Sweet Blade check match in the published data. Confirm the interaction in your save before relying on it. Keep Astarion’s Hold Person ready as a fallback."
+      ],
+      "alternatives": [
+        {
+          "title": "Prefer a mostly martial turn?",
+          "text": "Choose Conquest. The save aura works while Lae’zel attacks. It helps nearby allies even when charm and fear both fail."
+        },
+        {
+          "title": "Want spells earlier?",
+          "text": "After Fighter 5, take Bard 3, then finish Fighter 12 and Bard 8. Beguiling Magic arrives at character 8, with the third attack delayed to 14. The table above keeps Fighter first."
+        }
+      ],
+      "sourceIds": [
+        "banner",
+        "team",
+        "fatigue",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "begtrigger",
+        "beg",
+        "crit",
+        "divcrit",
+        "strikefear",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "pattern",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "spells",
+        "progressions",
+        "slotrule"
+      ],
+      "meta": {
+        "level": 16,
+        "second": "Extended",
+        "usage": "Use Careful when Hypnotic Pattern catches friends. If everyone is clear, Extended is an alternative for a qualifying control spell."
+      },
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "MM-WIS",
+            "RES-WIS"
+          ],
+          "end": [
+            20,
+            10,
+            14,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "command",
+          "label": "Command first · 5 allies sooner",
+          "summary": "Max CHA by Fighter 8, so Team Tactics and Rallying Surge can reach five companions earlier. Delay STR 20 until 12.",
+          "choices": [
+            "GWM-STR",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "ASI-STR2",
+            "MM-WIS",
+            "RES-WIS"
+          ],
+          "end": [
+            20,
+            10,
+            14,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "leader",
+          "label": "Inspiring commander",
+          "summary": "Pre-fight temporary HP for the party; use Metamagic Adept as the second CHA half-feat before the caster dip. Finish with CON 16.",
+          "choices": [
+            "GWM-STR",
+            "LEAD-CHA",
+            "ASI-CHA2",
+            "MM-CHA",
+            "ASI-STR2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "GWM-STR",
+        "SA-STR",
+        "SA-DEX",
+        "HAM-STR",
+        "HAM-CON",
+        "SENT-STR",
+        "SENT-DEX",
+        "SLASH-STR",
+        "SLASH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "MM-INT",
+        "MM-WIS",
+        "MM-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "HEAL-INT",
+        "HEAL-WIS",
+        "HEAL-CHA",
+        "LEAD-INT",
+        "LEAD-WIS",
+        "LEAD-CHA",
+        "RUSH-CON",
+        "RUSH-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ENCH-INT",
+        "ENCH-WIS",
+        "ENCH-CHA",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": true,
+      "featBaseline": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CHA2",
+        "MM-WIS",
+        "RES-WIS"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Banneret & Glamour",
+      "pitch": "Use charm or fear to set up Karlach and Astarion.",
+      "slug": "banneret-glamour"
+    },
+    {
+      "id": "laezel-conquest",
+      "name": "Lae’zel",
+      "variantLabel": "Banneret 12 / Conquest 8 · fear and saving throws",
+      "subtitle": "Fear and saving throws",
+      "build": "Banneret Fighter 12 / Conquest Paladin 8",
+      "role": "Lead the melee group. Make nearby allies harder to disable while Astarion takes advantage of frightened enemies.",
+      "accent": "var(--character-laezel)",
+      "summary": "This is the pick when Karlach can charm for herself and Lae’zel wants to keep attacking. Aura of Protection supports the allies closest to her. The two Banneret actions can still reach the rest of the team.",
+      "stats": {
+        "start": [
+          17,
+          10,
+          14,
+          8,
+          8,
+          16
+        ],
+        "end": [
+          20,
+          10,
+          16,
+          8,
+          8,
+          20
+        ]
+      },
+      "why": [
+        "A close group of Ashlyn, Karlach and Lae’zel can share a +5 bonus to saves. Gale and the gnome may prefer to stay farther away.",
+        "Mental Fatigue helps Conquering Presence and Hold Person. Astarion’s Strike Fear can exploit Frightened at Scion 9.",
+        "Conquest has a job even against immune enemies. The defensive aura stays useful, and Guided Strike can rescue an important attack."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Take Defence, Graze for the greatsword and heavy armor. Second Wind covers early damage.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Action Surge and Tactical Mind.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Banneret 3",
+          "gain": "Choose Banneret. Group Recovery can heal three eligible allies within 9 m. Knightly Envoy improves social skills.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Banneret 4",
+          "gain": "Great Weapon Master, +1 Strength to 18.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Banneret 5",
+          "gain": "Extra Attack and Tactical Shift.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Banneret 6",
+          "gain": "+2 Strength to 20.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Banneret 7",
+          "gain": "Team Tactics gives Group Recovery recipients advantage on D20 tests until the start of Lae’zel’s next turn.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Banneret 8",
+          "gain": "Ability Improvement · +2 CHA. CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Fighter 9",
+          "split": "Banneret 9",
+          "gain": "Indomitable and Tactical Master. Choose Push, Sap or Slow to suit the next enemy.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Fighter 10",
+          "split": "Banneret 10",
+          "gain": "Rallying Surge offers Action Surge benefits to selected allies within 9 m. Coordinate it with the party’s most valuable burst turn.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Fighter 11",
+          "split": "Banneret 11",
+          "gain": "Improved Extra Attack gives three greatsword swings per Attack action.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Fighter 12",
+          "split": "Banneret 12",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Each group ability can select all five other party members within 9 m when eligible.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Paladin 1",
+          "split": "Banneret 12 / Paladin 1",
+          "gain": "Lay on Hands adds an emergency heal. Choose masteries for backup weapons.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Paladin 2",
+          "split": "Banneret 12 / Paladin 2",
+          "gain": "Take Great Weapon Fighting alongside Fighter’s Defence. Divine Smite and Group Recovery both need the bonus action.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Paladin 3",
+          "split": "Banneret 12 / Conquest 3",
+          "gain": "Oath of Conquest adds Conquering Presence, Guided Strike, Armour of Agathys and Command.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Paladin 4",
+          "split": "Banneret 12 / Conquest 4",
+          "gain": "Alert raises CON to 15 and improves initiative. Set up the attackers before they act.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Paladin 5",
+          "split": "Banneret 12 / Conquest 5",
+          "gain": "Hold Person and Spiritual Weapon. Paladin Extra Attack adds no further swing to Fighter’s three.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Paladin 6",
+          "split": "Banneret 12 / Conquest 6",
+          "gain": "Activate Aura of Protection. With 20 CHA it adds +5 to saves for Lae’zel and allies within 3 m.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Paladin 7",
+          "split": "Banneret 12 / Conquest 7",
+          "gain": "Activate Aura of Conquest. Nearby frightened enemies take Psychic damage at the start of their turns.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Paladin 8",
+          "split": "Banneret 12 / Conquest 8",
+          "gain": "Tough raises CON to 16 and increases maximum HP. Keep the front covered while repositioning.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 18. Take the bonus swing after a critical or kill when Group Recovery can wait."
+        },
+        {
+          "level": 6,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 20. The greatsword stays on Strength."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10."
+        },
+        {
+          "level": 12,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. Each group ability can select all five other party members within 9 m when eligible."
+        },
+        {
+          "level": 16,
+          "choice": "Alert · +1 CON",
+          "result": "CON 15. Add proficiency to initiative to act earlier."
+        },
+        {
+          "level": 20,
+          "choice": "Tough · +1 CON",
+          "result": "CON 16. Gain another 40 maximum HP from Tough at level 20."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the uncommon crown with the psychic greatsword and gloves. Lae’zel avoids its non-githyanki penalty. Count the fatigue you see in combat, without assuming an unlimited damage loop."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Armor and remaining equipment",
+          "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Group Recovery",
+          "text": "Spend a bonus action and a Second Wind charge to heal selected allies within 9 m for 1d10 + Fighter level. Charisma sets the target cap."
+        },
+        {
+          "title": "Team Tactics",
+          "text": "From Fighter 7, Group Recovery’s recipients gain advantage on attack rolls, saving throws, and ability checks until the start of Lae’zel’s next turn. Time it before allies make their important rolls."
+        },
+        {
+          "title": "Rallying Surge",
+          "text": "From Fighter 10, use the ally-targeting surge action for a coordinated party burst. Select allies within 9 m who can use the additional action productively, and observe the mod’s normal restrictions on what that action permits."
+        },
+        {
+          "title": "Conquering Presence",
+          "text": "Spend an action and Channel Oath to frighten nearby enemies on a failed Wisdom save within 9 m. Use it against several susceptible targets."
+        },
+        {
+          "title": "Hold Person",
+          "text": "A paralyzed humanoid gives Karlach close-range critical hits without spending Honey-Sweet Blade. Let another caster maintain it when Lae’zel needs to attack."
+        },
+        {
+          "title": "Two auras, one formation",
+          "text": "Both operate at 3 m. Protection adds your Charisma modifier to saving throws. Conquest checks for frightened enemies and deals Psychic damage. Treat additional movement effects as dependent on the fear condition."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Check the formation",
+          "text": "Move within 9 m of intended recipients before using Group Recovery or Rallying Surge. At Fighter 12 the cap reaches five."
+        },
+        {
+          "title": "Choose the center of the group",
+          "text": "Place Lae’zel near companions who are most at risk of losing a turn. Avoid clustering everyone around her when enemy area damage is likely."
+        },
+        {
+          "title": "Select help or damage",
+          "text": "Group Recovery can set up several allies before an attack. Use Divine Smite on a valuable critical only if the bonus action is free."
+        },
+        {
+          "title": "Time the fear",
+          "text": "When a group already has Mental Fatigue, consider spending an action on Conquering Presence. Against one enemy, use the three attacks and reserve Channel Oath for Guided Strike."
+        },
+        {
+          "title": "Exploit the status",
+          "text": "Give Astarion a frightened enemy. If Shadowheart or Astarion instead paralyzes someone, let Karlach use that opening and keep her charm conversion for later."
+        }
+      ],
+      "notes": [
+        "Start at 15 / 10 / 14 / 8 / 8 / 15, then add +2 STR and +1 CHA. Use heavy armor and look for initiative bonuses.",
+        "At 16, 18 and 20 CHA, the group actions can select three, four and five eligible allies within 9 m. Group Recovery excludes Undead and Constructs.",
+        "Team Tactics supplies advantage once. The attack bonus from Holy Fervor can still help a recipient who already has advantage.",
+        "The 9 m Banneret range and 3 m auras serve different formations. If Karlach chooses Devotion 8, spread the two Paladins out."
+      ],
+      "alternatives": [
+        {
+          "title": "Watchers 8",
+          "text": "If the most dangerous threats act first, keep the same split and feats and choose Watchers. The initiative aura replaces the fear payoff."
+        },
+        {
+          "title": "Banneret 12 / Blade Warlock 1 / Conquest 7",
+          "text": "For a Charisma greatsword, take Fighter 1, Pact of the Blade at 2, then Fighter to 12 and Paladin to 7. Start at 13 / 10 / 16 / 8 / 10 / 17 with +1 CON and +2 CHA. Bind the sword and raise CHA first. Lose a feat and delay both extra attacks by one level. Warlock 1 cannot smite with a pact weapon through Eldritch Smite."
+        }
+      ],
+      "sourceIds": [
+        "banner",
+        "team",
+        "fatigue",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "cq",
+        "cqa",
+        "strikefear",
+        "sentinel",
+        "divcrit",
+        "status",
+        "bind",
+        "heavy",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "spells",
+        "progressions",
+        "slotrule"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        },
+        {
+          "id": "command",
+          "label": "Command first · 5 allies sooner",
+          "summary": "Max CHA by Fighter 8, so Team Tactics and Rallying Surge can reach five companions earlier. Delay STR 20 until 12.",
+          "choices": [
+            "GWM-STR",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "ASI-STR2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        },
+        {
+          "id": "leader",
+          "label": "Inspiring commander",
+          "summary": "Pre-fight temporary HP for the party; use Heroic Rush for post-critical mobility and advantage. Finish with CON 16.",
+          "choices": [
+            "GWM-STR",
+            "LEAD-CHA",
+            "ASI-CHA2",
+            "RUSH-CHA",
+            "ASI-STR2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "GWM-STR",
+        "SA-STR",
+        "SA-DEX",
+        "HAM-STR",
+        "HAM-CON",
+        "SENT-STR",
+        "SENT-DEX",
+        "SLASH-STR",
+        "SLASH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "HEAL-INT",
+        "HEAL-WIS",
+        "HEAL-CHA",
+        "LEAD-INT",
+        "LEAD-WIS",
+        "LEAD-CHA",
+        "RUSH-CON",
+        "RUSH-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CHA2",
+        "AL-CON",
+        "TO-CON"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Banneret & Conquest",
+      "pitch": "Stand near allies to bolster their saving throws.",
+      "slug": "banneret-conquest"
+    },
+    {
+      "id": "laezel-clockwork",
+      "name": "Lae’zel",
+      "variantLabel": "Banneret 12 / Clockwork 8 · protective magic",
+      "subtitle": "Protective magic",
+      "build": "Banneret Fighter 12 / Clockwork Sorcerer 8",
+      "role": "Use Charisma for the defensive caster role and keep the greatsword for turns when a spell is unnecessary.",
+      "accent": "var(--character-laezel)",
+      "summary": "If what appealed to you about Abjurer was protecting another party member, try Clockwork. It gives Lae’zel native Metamagic and lets her prepare a ward on a vulnerable ally before combat.",
+      "stats": {
+        "start": [
+          17,
+          10,
+          14,
+          8,
+          8,
+          16
+        ],
+        "end": [
+          20,
+          10,
+          16,
+          8,
+          8,
+          20
+        ]
+      },
+      "why": [
+        "Sorcerer gets Careful Spell at level 2, leaving both late feats open. 20 CHA powers the new spells and both Banneret actions.",
+        "Bastion of Law is useful when you can anticipate damage. It competes with Metamagic for Sorcery Points.",
+        "Quickened Spell leaves the action available for three attacks. It uses the bonus action you might otherwise give to Group Recovery."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Take Defence, Graze for the greatsword and heavy armor. Second Wind covers early damage.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Action Surge and Tactical Mind.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              "Level 3"
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Banneret 3",
+          "gain": "Choose Banneret. Group Recovery can heal three eligible allies within 9 m. Knightly Envoy improves social skills.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Banneret 4",
+          "gain": "Great Weapon Master, +1 Strength to 18.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              1
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Banneret 5",
+          "gain": "Extra Attack and Tactical Shift.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Banneret 6",
+          "gain": "+2 Strength to 20.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Banneret 7",
+          "gain": "Team Tactics gives Group Recovery recipients advantage on D20 tests until the start of Lae’zel’s next turn.",
+          "facts": [
+            [
+              "Charisma",
+              16
+            ],
+            [
+              "Ally cap",
+              3
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Banneret 8",
+          "gain": "Ability Improvement · +2 CHA. CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Fighter 9",
+          "split": "Banneret 9",
+          "gain": "Indomitable and Tactical Master. Choose Push, Sap or Slow to suit the next enemy.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Fighter 10",
+          "split": "Banneret 10",
+          "gain": "Rallying Surge offers Action Surge benefits to selected allies within 9 m. Coordinate it with the party’s most valuable burst turn.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              2
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Fighter 11",
+          "split": "Banneret 11",
+          "gain": "Improved Extra Attack gives three greatsword swings per Attack action.",
+          "facts": [
+            [
+              "Charisma",
+              18
+            ],
+            [
+              "Ally cap",
+              4
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Fighter 12",
+          "split": "Banneret 12",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Each group ability can select all five other party members within 9 m when eligible.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Sorcerer 1",
+          "split": "Banneret 12 / Sorcerer 1",
+          "gain": "Take Shield for defense and Mind Sliver to help the next saving throw effect. Use a weapon when three swings are worth more.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              "Level 14"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Sorcerer 2",
+          "split": "Banneret 12 / Sorcerer 2",
+          "gain": "Choose Careful Spell and Quickened Spell. Your Sorcery Point pool begins at two.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              2
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Sorcerer 3",
+          "split": "Banneret 12 / Clockwork 3",
+          "gain": "Choose Clockwork Sorcery. Restore Balance can remove advantage or disadvantage from a crucial roll. Add Misty Step for positioning.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              3
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Sorcerer 4",
+          "split": "Banneret 12 / Clockwork 4",
+          "gain": "Alert raises CON to 15. Acting early makes Team Tactics easier to share.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              4
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Sorcerer 5",
+          "split": "Banneret 12 / Clockwork 5",
+          "gain": "Learn Hypnotic Pattern and cover an allied cluster with Careful. Haste is an alternative concentration choice.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              5
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Sorcerer 6",
+          "split": "Banneret 12 / Clockwork 6",
+          "gain": "Bastion of Law unlocks. Before an important fight, give a vulnerable ally the ward and leave points for control.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              6
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Sorcerer 7",
+          "split": "Banneret 12 / Clockwork 7",
+          "gain": "Fourth-level spells. Choose Dimension Door for rescues or Greater Invisibility for a stealthy attacker.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              7
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Sorcerer 8",
+          "split": "Banneret 12 / Clockwork 8",
+          "gain": "Tough brings CON to 16. The base pool reaches eight Sorcery Points.",
+          "facts": [
+            [
+              "Charisma",
+              20
+            ],
+            [
+              "Ally cap",
+              5
+            ],
+            [
+              "Attacks",
+              3
+            ],
+            [
+              "Sorcery points",
+              8
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 18. Take the bonus swing after a critical or kill when Group Recovery can wait."
+        },
+        {
+          "level": 6,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 20. The greatsword stays on Strength."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 18. Group Recovery can reach four allies. Rallying Surge will share that cap at Fighter 10."
+        },
+        {
+          "level": 12,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. Each group ability can select all five other party members within 9 m when eligible."
+        },
+        {
+          "level": 16,
+          "choice": "Alert · +1 CON",
+          "result": "CON 15. Add proficiency to initiative to act earlier."
+        },
+        {
+          "level": 20,
+          "choice": "Tough · +1 CON",
+          "result": "CON 16. Gain another 40 maximum HP from Tough at level 20."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the uncommon crown with the psychic greatsword and gloves. Lae’zel avoids its non-githyanki penalty. Count the fatigue you see in combat, without assuming an unlimited damage loop."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Armor and remaining equipment",
+          "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Group Recovery",
+          "text": "Spend a bonus action and a Second Wind charge to heal selected allies within 9 m for 1d10 + Fighter level. Charisma sets the target cap."
+        },
+        {
+          "title": "Team Tactics",
+          "text": "From Fighter 7, Group Recovery’s recipients gain advantage on attack rolls, saving throws, and ability checks until the start of Lae’zel’s next turn. Time it before allies make their important rolls."
+        },
+        {
+          "title": "Rallying Surge",
+          "text": "From Fighter 10, use the ally-targeting surge action for a coordinated party burst. Select allies within 9 m who can use the additional action productively, and observe the mod’s normal restrictions on what that action permits."
+        },
+        {
+          "title": "Restore Balance",
+          "text": "Check who benefits before canceling advantage or disadvantage. Keep the reaction free for Shield when Lae’zel is the one in trouble."
+        },
+        {
+          "title": "Bastion of Law",
+          "text": "Spend an action and one to five Sorcery Points within 9 m. The protection uses layers of 1d8 damage reduction. Start with two or three layers on a teammate likely to take several hits."
+        },
+        {
+          "title": "Careful or Quickened",
+          "text": "Choose Careful if Hypnotic Pattern would catch allies. Choose Quickened when the area is clear and Lae’zel can still reach a target with her sword. Each cast gets one option."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Check the formation",
+          "text": "Move within 9 m of intended recipients before using Group Recovery or Rallying Surge. At Fighter 12 the cap reaches five."
+        },
+        {
+          "title": "Protect the likely target",
+          "text": "Before combat, consider a ward on the healer sharing damage through Warding Bond. Check for the ward icon."
+        },
+        {
+          "title": "Open with the right bonus action",
+          "text": "When allies need advantage, use Group Recovery and follow with regular attacks. If they are already covered, Quickened Spell can make room for both control and attacks."
+        },
+        {
+          "title": "Pick a different enemy",
+          "text": "Leave incapacitated targets alone. Apply Mental Fatigue to another threat for Karlach or Astarion."
+        },
+        {
+          "title": "Keep the reaction available",
+          "text": "Cancel a dangerous advantage with Restore Balance or save Shield for a round when Lae’zel expects to be surrounded."
+        }
+      ],
+      "notes": [
+        "Start at 15 / 10 / 14 / 8 / 8 / 15, then add +2 STR and +1 CHA. Use heavy armor and look for initiative bonuses.",
+        "At 16, 18 and 20 CHA, the group actions can select three, four and five eligible allies within 9 m. Group Recovery excludes Undead and Constructs.",
+        "Team Tactics supplies advantage once. The attack bonus from Holy Fervor can still help a recipient who already has advantage.",
+        "The Clockwork ward is assigned in advance. If a last-second reaction matters more, the original Psi Warrior and Abjurer pairing is still available."
+      ],
+      "alternatives": [
+        {
+          "title": "Prefer psionic flavor?",
+          "text": "Choose Aberrant Sorcery on this same schedule. Keep Careful and Quickened. At Sorcerer 6, Psychic Defenses grants Psychic resistance and immunity to Charmed and Frightened. You give up Bastion of Law."
+        },
+        {
+          "title": "Prefer a passive benefit?",
+          "text": "Choose Conquest if Lae’zel rarely has time to prepare protection or needs her points and bonus action for other abilities."
+        }
+      ],
+      "sourceIds": [
+        "banner",
+        "team",
+        "fatigue",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "bastion",
+        "bastiondie",
+        "sorcery",
+        "careful",
+        "carefulbg",
+        "pattern",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "spells",
+        "progressions",
+        "slotrule"
+      ],
+      "meta": {
+        "level": 14,
+        "second": "Quickened",
+        "via": "Sorcerer 2 · native Metamagic",
+        "usage": "At Sorcerer 8 you have eight base Sorcery Points. Reserve at least one for Careful before deciding how much to put into Bastion of Law."
+      },
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        },
+        {
+          "id": "command",
+          "label": "Command first · 5 allies sooner",
+          "summary": "Max CHA by Fighter 8, so Team Tactics and Rallying Surge can reach five companions earlier. Delay STR 20 until 12.",
+          "choices": [
+            "GWM-STR",
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "ASI-STR2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        },
+        {
+          "id": "leader",
+          "label": "Inspiring commander",
+          "summary": "Pre-fight temporary HP for the party; use Heroic Rush for post-critical mobility and advantage. Finish with CON 16.",
+          "choices": [
+            "GWM-STR",
+            "LEAD-CHA",
+            "ASI-CHA2",
+            "RUSH-CHA",
+            "ASI-STR2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            8,
+            8,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "GWM-STR",
+        "SA-STR",
+        "SA-DEX",
+        "HAM-STR",
+        "HAM-CON",
+        "SENT-STR",
+        "SENT-DEX",
+        "SLASH-STR",
+        "SLASH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "HEAL-INT",
+        "HEAL-WIS",
+        "HEAL-CHA",
+        "LEAD-INT",
+        "LEAD-WIS",
+        "LEAD-CHA",
+        "RUSH-CON",
+        "RUSH-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ENCH-INT",
+        "ENCH-WIS",
+        "ENCH-CHA",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-CHA2",
+        "ASI-CHA2",
+        "AL-CON",
+        "TO-CON"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Banneret & Clockwork",
+      "pitch": "Split Sorcery Points between wards and Metamagic.",
+      "slug": "banneret-clockwork"
+    },
+    {
+      "id": "laezel-ek",
+      "name": "Lae’zel",
+      "variantLabel": "Eldritch Knight 12 / Abjurer 8 · spell control",
+      "subtitle": "War Magic · Eldritch Strike · higher spell slots",
+      "build": "Eldritch Knight Fighter 12 / Abjuration Wizard 8",
+      "role": "Attack with the psychic greatsword, replace one attack with a cantrip and set up the next saving throw.",
+      "accent": "var(--character-laezel)",
+      "summary": "Choose this route if Lae’zel should land her own disabling spells. Eldritch Strike helps her spell, while Mental Fatigue also helps Astarion and Karlach. A successful Mind Sliver can help whichever ally forces the next save.",
+      "stats": {
+        "start": [
+          17,
+          10,
+          14,
+          16,
+          8,
+          8
+        ],
+        "end": [
+          20,
+          12,
+          14,
+          20,
+          8,
+          8
+        ]
+      },
+      "why": [
+        "A normal weapon hit can set up both Eldritch Strike and Mental Fatigue. Hold Person attacks Wisdom, so both effects can matter.",
+        "War Magic comes online at Fighter 7. At Fighter 11, use two weapon attacks and one action cantrip in a single Attack action.",
+        "Eldritch Knight contributes four effective caster levels at Fighter 12. The final spell slot pool is deeper than on the other two Fighter routes."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Defence fighting style; Graze mastery for the greatsword; heavy armor and Second Wind."
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Action Surge and Tactical Mind. Keep ordinary greatsword attacks as the default."
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Eldritch Knight 3",
+          "gain": "Choose Eldritch Knight and bind the greatsword. Take Booming Blade and Mind Sliver, then Shield, Absorb Elements and Magic Missile."
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Eldritch Knight 4",
+          "gain": "Great Weapon Master raises STR to 18. Add Thunderwave for a close-range push."
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Eldritch Knight 5",
+          "gain": "Extra Attack and Tactical Shift. Choose two weapon attacks when you want two chances to apply Mental Fatigue."
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Eldritch Knight 6",
+          "gain": "+2 Strength to 20."
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Eldritch Knight 7",
+          "gain": "War Magic replaces one attack with an action cantrip. Pick Hold Person and Misty Step for second-level magic. Check Combat for the Homebrew Blade Cantrips options."
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Eldritch Knight 8",
+          "gain": "Metamagic Adept · +1 INT. INT 17. Fighter already grants Constitution save proficiency. Choose Careful Spell and Extended Spell."
+        },
+        {
+          "level": 9,
+          "take": "Fighter 9",
+          "split": "Eldritch Knight 9",
+          "gain": "Gain Indomitable and Tactical Master. Choose Push, Sap or Slow to suit the target."
+        },
+        {
+          "level": 10,
+          "take": "Fighter 10",
+          "split": "Eldritch Knight 10",
+          "gain": "Eldritch Strike gives the target disadvantage on its next save against your own spell before the end of your next turn. Pick a utility cantrip."
+        },
+        {
+          "level": 11,
+          "take": "Fighter 11",
+          "split": "Eldritch Knight 11",
+          "gain": "Three attacks. Use all three for greatsword strikes or replace one with a cantrip such as Booming Blade."
+        },
+        {
+          "level": 12,
+          "take": "Fighter 12",
+          "split": "Eldritch Knight 12",
+          "gain": "Take Alert for +1 DEX, reaching 11. Finish Fighter 12 with four Fighter feats."
+        },
+        {
+          "level": 13,
+          "take": "Wizard 1",
+          "split": "Eldritch Knight 12 / Wizard 1",
+          "gain": "Begin Wizard. Add utility spells such as Feather Fall, Find Familiar and Longstrider. Avoid duplicating known Eldritch Knight choices."
+        },
+        {
+          "level": 14,
+          "take": "Wizard 2",
+          "split": "Eldritch Knight 12 / Wizard 2",
+          "gain": "Ritual Adept and Scholar. Use the spellbook for utility and leave defensive reactions ready."
+        },
+        {
+          "level": 15,
+          "take": "Wizard 3",
+          "split": "Eldritch Knight 12 / Abjurer 3",
+          "gain": "Become an Abjurer. At INT 17 the ward starts at 9 points. Add Mirror Image and a second-level option you have not learned yet."
+        },
+        {
+          "level": 16,
+          "take": "Wizard 4",
+          "split": "Eldritch Knight 12 / Abjurer 4",
+          "gain": "Ability Improvement · +2 INT. Reach INT 19. This improves Wizard and Eldritch Knight spell DCs and ward capacity."
+        },
+        {
+          "level": 17,
+          "take": "Wizard 5",
+          "split": "Eldritch Knight 12 / Abjurer 5",
+          "gain": "Learn Counterspell and Hypnotic Pattern. Choose Careful when the pattern includes the front line."
+        },
+        {
+          "level": 18,
+          "take": "Wizard 6",
+          "split": "Eldritch Knight 12 / Abjurer 6",
+          "gain": "Projected Ward protects an ally within 9 m. Shield, Counterspell and Projected Ward compete for the reaction."
+        },
+        {
+          "level": 19,
+          "take": "Wizard 7",
+          "split": "Eldritch Knight 12 / Abjurer 7",
+          "gain": "Learn Banishment and Dimension Door. Spend higher slots on upcasts if the installed level curve supports them."
+        },
+        {
+          "level": 20,
+          "take": "Wizard 8",
+          "split": "Eldritch Knight 12 / Abjurer 8",
+          "gain": "Add +1 INT and +1 DEX. Reach 20 STR, 20 INT and 12 DEX with a 21-point Arcane Ward."
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Great Weapon Master; +1 STR",
+          "result": "STR 18; proficiency-bonus damage on eligible Heavy-weapon attacks and a bonus attack after a melee crit or kill."
+        },
+        {
+          "level": 6,
+          "choice": "Ability improvement: +2 STR",
+          "result": "STR 20, without relying on a Strength elixir."
+        },
+        {
+          "level": 8,
+          "choice": "Metamagic Adept · +1 INT",
+          "result": "INT 17. Fighter already grants Constitution save proficiency. Choose Careful Spell and Extended Spell."
+        },
+        {
+          "level": 12,
+          "choice": "Alert; +1 DEX",
+          "result": "DEX 11. Improve initiative. The final feat rounds DEX to 12."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "Reach INT 19. This improves Wizard and Eldritch Knight spell DCs and ward capacity."
+        },
+        {
+          "level": 20,
+          "choice": "Ability improvement: +1 INT and +1 DEX",
+          "result": "INT 20 and DEX 12. Final abilities: STR 20 / DEX 12 / CON 14 / INT 20 / WIS 8 / CHA 8."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the crown in the established condition/psychic combination. Lae’zel is githyanki, so she avoids the crown’s non-githyanki drawback. Current AMP limits its extra damage by turn and enemy; this guide does not multiply the chain without bound."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Armor and remaining equipment",
+          "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Cerebral Blade · psychic pressure",
+          "text": "Check whether the psychic rider applies Mental Fatigue through the Braindrain Gloves. Your gear already deals psychic damage, so count the actual stacks in the log. Avoid extra saves if you are preserving Eldritch Strike for Hold Person."
+        },
+        {
+          "title": "Corrosive Blade · team focus",
+          "text": "An AC penalty can help the remaining attacks from the party. If War Magic accepts it before the last swing, try one hit, Corrosive Blade and the third hit from Fighter 11."
+        },
+        {
+          "title": "Weapon Bond and cantrips",
+          "text": "Bind the existing greatsword. Use Booming Blade for a melee hit or Mind Sliver to target Intelligence and penalize the next saving throw by 1d4 on a failed save."
+        },
+        {
+          "title": "Eldritch Strike",
+          "text": "Only the spell cast by the character who landed the hit gets its disadvantage. Astarion benefits from Mental Fatigue and can benefit from Mind Sliver."
+        },
+        {
+          "title": "Higher slots and known spells",
+          "text": "Under standard slot pooling, Fighter 12 contributes 4 caster levels and Wizard 8 adds 8. Expect 4 / 3 / 3 / 3 / 2 / 1 slots from first through sixth level. Wizard 8 grants fourth-level choices on level-up. Use higher slots to upcast. Verify any higher scrolls in Learn Spell before counting on them."
+        },
+        {
+          "title": "Abjuration",
+          "text": "At Wizard 8 with INT 20, the ward holds 21 points. Abjuration spells spent from slots can replenish it. Keep enough reserve to project protection at the healer."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "If Lae’zel will cast the control spell",
+          "text": "Land a weapon hit first. Cast Hold Person on a humanoid by the end of her next turn. A saving-throw cantrip in between can consume the Eldritch Strike setup."
+        },
+        {
+          "title": "If Astarion will cast it",
+          "text": "Make two greatsword attacks, then finish with Mind Sliver at Fighter 11. Let Astarion force the next save. This avoids spending the 1d4 penalty on another intervening effect."
+        },
+        {
+          "title": "If damage matters most",
+          "text": "Replace one of the three attacks with Booming Blade. Keep the bonus action open for a Great Weapon Master follow-up or Misty Step."
+        },
+        {
+          "title": "If the party is surrounded",
+          "text": "Once Wizard 5 arrives, consider a Careful Hypnotic Pattern. Coordinate targets so the other five characters leave disabled enemies alone."
+        }
+      ],
+      "notes": [
+        "This path keeps 20 STR and 20 INT. Metamagic comes before the INT improvement because Eldritch Knight already casts at Fighter 3.",
+        "War Magic replaces an attack. Hold Person costs a spellcasting action and cannot take the cantrip slot.",
+        "Only one spell slot can be spent per turn in BEYOND. Action Surge does not bypass that restriction.",
+        "Check slot progression when adding Wizard in your installation. No part of the normal routine requires a fifth- or sixth-level spell learned from a scroll."
+      ],
+      "alternatives": [
+        {
+          "title": "Prefer psionic protection?",
+          "text": "The Psi Warrior uses its own dice for Protective Field and Psionic Strike, avoiding the need to use a spell for every intervention."
+        },
+        {
+          "title": "Prefer group support?",
+          "text": "Banneret can grant all five eligible allies advantage or shared burst turns when the group is in range."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "spells",
+        "passives",
+        "targets",
+        "status",
+        "progressions",
+        "interrupts",
+        "levelmaps",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "slotrule",
+        "ek",
+        "strikelae",
+        "wmagic",
+        "scribe",
+        "slots",
+        "spelllists",
+        "ward",
+        "project",
+        "fatigue",
+        "pattern",
+        "homebrew-blades"
+      ],
+      "meta": {
+        "level": 8,
+        "second": "Extended",
+        "usage": "Use Careful for a crowded Thunderwave now or Hypnotic Pattern later. Extended is an alternative when the party is clear of a qualifying control effect."
+      },
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "MM-INT",
+            "AL-DEX",
+            "ASI-INT2",
+            "ASI-DEX1INT1"
+          ],
+          "end": [
+            20,
+            12,
+            14,
+            20,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "armored",
+          "label": "Armoured guardian",
+          "summary": "Keep STR and INT capped and Careful available; trade DEX/Alert for Heavy Armour Master and CON 16. Use heavy armor.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "MM-INT",
+            "HAM-CON",
+            "ASI-INT2",
+            "ASI-CON1INT1"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            20,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "utility",
+          "label": "Arcane utility",
+          "summary": "Fey Touched or War Caster in an INT half-feat slot, with CON 16. No Alert. Careful arrives at Fighter 8.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "MM-INT",
+            "WC-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            20,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "int-first",
+          "label": "Intelligence sooner",
+          "summary": "Strength stays at 18 until level 12; improve spellcasting and get Careful earlier.",
+          "choices": [
+            "GWM-STR",
+            "MM-INT",
+            "ASI-DEX1INT1",
+            "ASI-STR2",
+            "ASI-INT2",
+            "AL-DEX"
+          ],
+          "end": [
+            20,
+            12,
+            14,
+            20,
+            8,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "GWM-STR",
+        "SA-STR",
+        "SA-DEX",
+        "HAM-STR",
+        "HAM-CON",
+        "SENT-STR",
+        "SENT-DEX",
+        "SLASH-STR",
+        "SLASH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "MM-INT",
+        "MM-WIS",
+        "MM-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "ABJ-INT",
+        "ABJ-WIS",
+        "ABJ-CHA",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ENCH-INT",
+        "ENCH-WIS",
+        "ENCH-CHA",
+        "ASI-STR2",
+        "ASI-INT2",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": true,
+      "featBaseline": [
+        "GWM-STR",
+        "ASI-STR2",
+        "MM-INT",
+        "AL-DEX",
+        "ASI-INT2",
+        "ASI-DEX1INT1"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Eldritch Knight",
+      "pitch": "Mix cantrips and greatsword hits to set up saving throws.",
+      "blade": {
+        "at": 7,
+        "feature": "War Magic",
+        "tip": "Use a greatsword hit, then Cerebral Blade against a caster. At Fighter 11, make two ordinary attacks and use one cantrip. Keep Mind Sliver as the finisher when setting up an ally’s save."
+      },
+      "slug": "eldritch-knight"
+    },
+    {
+      "id": "laezel-astral-giant",
+      "name": "Lae’zel",
+      "accent": "var(--character-laezel)",
+      "variantLabel": "Rune Knight 11 / Archfey 9 · astral giant",
+      "subtitle": "Giant greatsword · teleport bursts · rune magic",
+      "build": "Rune Knight Fighter 11 / Archfey Warlock 9",
+      "role": "A mobile giant-sized githyanki spellblade with rune control, psychic teleport damage and three greatsword attacks.",
+      "summary": "Grow Large with Giant’s Might, bind the psychic greatsword to CHA, carve control runes and teleport around the enemy front line. Dreadful Step attacks Wisdom saves already weakened by Mental Fatigue. Established subclasses predate Sorrow Knight; exact older-version rune and teleport behavior must be checked.",
+      "stats": {
+        "start": [
+          13,
+          12,
+          15,
+          8,
+          10,
+          17
+        ],
+        "end": [
+          14,
+          12,
+          18,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "Keep the existing psychic greatsword, Braindrain Gloves and crown. Pact of the Blade lets the bound weapon use CHA, while 13+ STR avoids the Heavy-weapon penalty.",
+        "Rune Knight supplies Giant’s Might and short-rest runes. Stone Rune attacks Wisdom with a CON-based DC in the current implementation; Mental Fatigue helps land it. Fire Rune provides a different control option when mental saves are strong.",
+        "Archfey gives free teleport uses and eventually Dreadful Step, a psychic burst against a Wisdom save. Teleport after greatsword hits to exploit Mental Fatigue instead of spending an ordinary action on a spell.",
+        "Fighter 11 retains three attacks; Warlock 9 grants two fifth-level pact slots and access to Lifedrinker in the current source. Eldritch Smite is optional burst on a surviving target.",
+        "Five conventional feats and native CHA spellcasting; keep Careful Spell for crowded control. Unlike Banneret, this is individual mobility and control rather than team-wide extra actions."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Begin Fighter: heavy armor, STR/CON save proficiency, Defence style, Graze mastery and Second Wind.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 0
+          }
+        },
+        {
+          "level": 2,
+          "take": "Warlock 1",
+          "split": "Fighter 1 / Warlock 1",
+          "gain": "Pact of the Blade invocation; bind the existing psychic greatsword for CHA attack/damage. Keep STR 13 or higher for Heavy weapons. Learn Eldritch Blast and Armour of Agathys.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1
+          }
+        },
+        {
+          "level": 3,
+          "take": "Fighter 2",
+          "split": "Fighter 2 / Warlock 1",
+          "gain": "Action Surge and Tactical Mind. Keep the psychic greatsword equipped.",
+          "counts": {
+            "Fighter": 2,
+            "Warlock": 1
+          }
+        },
+        {
+          "level": 4,
+          "take": "Fighter 3",
+          "split": "Rune Knight 3 / Warlock 1",
+          "gain": "Rune Knight: Giant’s Might and two runes. Choose Stone and Cloud (or Fire if you prefer restraint); check their exact effects on your older version.",
+          "counts": {
+            "Fighter": 3,
+            "Warlock": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Fighter 4",
+          "split": "Rune Knight 4 / Warlock 1",
+          "gain": "Metamagic Adept · +1 CHA. CHA 18. Choose Careful and Extended Spell. Two sorcery points per long rest.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 1
+          }
+        },
+        {
+          "level": 6,
+          "take": "Fighter 5",
+          "split": "Rune Knight 5 / Warlock 1",
+          "gain": "Extra Attack and Tactical Shift. Two normal greatsword attacks.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 1
+          }
+        },
+        {
+          "level": 7,
+          "take": "Warlock 2",
+          "split": "Rune Knight 5 / Warlock 2",
+          "gain": "Choose Agonising Blast and Eldritch Mind for ranged fallback and concentration advantage. If a feat path includes War Caster, replace Eldritch Mind with another eligible invocation such as Repelling Blast.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 2
+          }
+        },
+        {
+          "level": 8,
+          "take": "Warlock 3",
+          "split": "Rune Knight 5 / Archfey 3",
+          "gain": "Archfey patron: Steps of the Fey, free Misty Step uses based on CHA, Refreshing and Taunting Step. Faerie Fire and Phantasmal Force are useful options.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 3
+          }
+        },
+        {
+          "level": 9,
+          "take": "Warlock 4",
+          "split": "Rune Knight 5 / Archfey 4",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 4
+          }
+        },
+        {
+          "level": 10,
+          "take": "Warlock 5",
+          "split": "Rune Knight 5 / Archfey 5",
+          "gain": "Third-level pact slots. Select Eldritch Smite and an eligible utility invocation (e.g. Repelling Blast). Learn Counterspell or Hypnotic Pattern. Skip Thirsting Blade: Fighter Extra Attack already supplies two attacks.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 5
+          }
+        },
+        {
+          "level": 11,
+          "take": "Warlock 6",
+          "split": "Rune Knight 5 / Archfey 6",
+          "gain": "Misty Escape; Dreadful Step and Disappearing Step. Dreadful Step is a bonus-action teleport with a psychic burst against a Wisdom save; in current source the burst is at departure. Test targeting and spell interaction in your installed version.",
+          "counts": {
+            "Fighter": 5,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 12,
+          "take": "Fighter 6",
+          "split": "Rune Knight 6 / Archfey 6",
+          "gain": "Great Weapon Master · +1 STR. STR 14. Heavy-weapon proficiency-bonus damage; Hew grants a bonus-action attack after a melee critical or kill. Needs STR 13.",
+          "counts": {
+            "Fighter": 6,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 13,
+          "take": "Fighter 7",
+          "split": "Rune Knight 7 / Archfey 6",
+          "gain": "Runic Shield and a third rune. Choose Hill for physical mitigation or another rune if your older version differs. Runic Shield uses the ordinary reaction.",
+          "counts": {
+            "Fighter": 7,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 14,
+          "take": "Fighter 8",
+          "split": "Rune Knight 8 / Archfey 6",
+          "gain": "Tough · +1 CON. CON 16. Add 2 maximum HP per character level.",
+          "counts": {
+            "Fighter": 8,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 15,
+          "take": "Fighter 9",
+          "split": "Rune Knight 9 / Archfey 6",
+          "gain": "Indomitable and Tactical Master: select Push, Sap or Slow to suit the encounter.",
+          "counts": {
+            "Fighter": 9,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 16,
+          "take": "Fighter 10",
+          "split": "Rune Knight 10 / Archfey 6",
+          "gain": "Great Stature upgrades Giant’s Might to 1d8 (once per turn in current rules); fourth rune. Pick Fire if not already taken, or Storm for roll manipulation if available.",
+          "counts": {
+            "Fighter": 10,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 17,
+          "take": "Fighter 11",
+          "split": "Rune Knight 11 / Archfey 6",
+          "gain": "Improved Extra Attack: three normal attacks per Attack action. Action Surge can provide another Attack action.",
+          "counts": {
+            "Fighter": 11,
+            "Warlock": 6
+          }
+        },
+        {
+          "level": 18,
+          "take": "Warlock 7",
+          "split": "Rune Knight 11 / Archfey 7",
+          "gain": "Fourth-level pact slots; Greater Invisibility and Dominate Beast from Archfey. Take an eligible invocation such as Savage Attacker via Lessons if offered, without assuming additional stat increases.",
+          "counts": {
+            "Fighter": 11,
+            "Warlock": 7
+          }
+        },
+        {
+          "level": 19,
+          "take": "Warlock 8",
+          "split": "Rune Knight 11 / Archfey 8",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive.",
+          "counts": {
+            "Fighter": 11,
+            "Warlock": 8
+          }
+        },
+        {
+          "level": 20,
+          "take": "Warlock 9",
+          "split": "Rune Knight 11 / Archfey 9",
+          "gain": "Fifth-level pact slots; Dominate Person and Seeming from Archfey. Choose Lifedrinker if available in your version; current implementation adds a once-per-turn 1d6 bound-melee-weapon damage rider.",
+          "counts": {
+            "Fighter": 11,
+            "Warlock": 9
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 5,
+          "choice": "Metamagic Adept · +1 CHA",
+          "result": "CHA 18. Choose Careful and Extended Spell. Two sorcery points per long rest."
+        },
+        {
+          "level": 9,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 12,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 14. Heavy-weapon proficiency-bonus damage; Hew grants a bonus-action attack after a melee critical or kill. Needs STR 13."
+        },
+        {
+          "level": 14,
+          "choice": "Tough · +1 CON",
+          "result": "CON 16. Add 2 maximum HP per character level."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the crown in the established condition/psychic combination. Lae’zel is githyanki, so she avoids the crown’s non-githyanki drawback. Current AMP limits its extra damage by turn and enemy; this guide does not multiply the chain without bound."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Pact binding and heavy armor",
+          "text": "Bind the actual main-hand psychic greatsword, not a summoned replacement. Check the attack log for CHA and verify that the AMP psychic rider survives binding. Heavy armor suits the build; DEX 12 aids initiative/saves, not heavy-armor AC."
+        },
+        {
+          "name": "Elemental defenses and mobility",
+          "text": "Look for Cold/Lightning resistance to mitigate Aquamancer’s Amulet Wet exposure, and movement or initiative bonuses in free slots. Giant form may make tight terrain awkward; teleport or use normal size if necessary."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Giant’s Might",
+          "text": "Bonus action, limited uses. Become Large, gain STR check/save advantage and one extra weapon-damage die per turn in current rules (d6 initially, d8 at Fighter 10). No blanket advantage on attacks; do not budget the die on every attack."
+        },
+        {
+          "title": "Rune choices",
+          "text": "Stone + Cloud at Fighter 3; Hill at 7; Fire or Storm at 10. Current Stone Rune is a bonus action, CON-based DC versus WIS. Cloud and Runic Shield compete for the ordinary reaction. Rune behavior was revised in BEYOND 4.13.12.4, so read the actual tooltip."
+        },
+        {
+          "title": "Steps of the Fey · Warlock 3/6",
+          "text": "Refreshing Step supplies temporary HP; Taunting Step can hinder attacks against allies. Dreadful Step adds 2d10 psychic on a failed WIS save to nearby targets at departure in current source; Disappearing Step supplies invisibility. Five free step charges at CHA 20 under current rules. Verify the affected area and save in your installed version."
+        },
+        {
+          "title": "Armour of Agathys",
+          "text": "Pre-cast with a pact slot for cold retaliation while its temporary HP lasts. Wet can double incoming cold damage to vulnerable attackers. Refreshing Step temporary HP does not stack; check which effect your game retains before using it."
+        },
+        {
+          "title": "Pact spells and invocations",
+          "text": "Eldritch Smite from Warlock 5 on a bound-weapon hit; at Warlock 9 a fifth-level pact slot fuels 6d8 Force in current rules. Lifedrinker at 9 adds a once-per-turn damage rider if available. No extra attack from Thirsting Blade on top of Fighter's three."
+        },
+        {
+          "title": "Control and ranged fallback",
+          "text": "Hypnotic Pattern, Counterspell, Greater Invisibility and Dominate Person; choose among concentration spells. Eldritch Blast plus Agonising Blast for out-of-reach threats. Careful helps allies save against eligible spells, but not guaranteed immunity to half damage."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before combat",
+          "text": "Bind the sword and, where useful, cast Armour of Agathys or a setup spell. Start Giant’s Might before initiative only if the duration will survive into combat."
+        },
+        {
+          "title": "Apply psychic damage",
+          "text": "Make two attacks early, three at Fighter 11. The existing sword/crown/glove combination applies Mental Fatigue. Use Giant’s Might once when appropriate, not as a per-hit rider."
+        },
+        {
+          "title": "Teleport after the attacks",
+          "text": "Use Dreadful Step to leave a cluster after weakening its Wisdom saves, if the enemy-only targeting and burst work in your version. Reposition toward the next target. Alternatively use Stone Rune for single-target control."
+        },
+        {
+          "title": "Use the right bonus action",
+          "text": "Giant’s Might, Fey steps, Stone/Hill Rune and Great Weapon Master Hew compete. Plan one meaningful choice per turn. Eldritch Smite uses a pact slot, not the ordinary bonus action."
+        },
+        {
+          "title": "Choose one reaction",
+          "text": "Misty Escape, Cloud Rune, Runic Shield, Counterspell and opportunity attacks compete. Use Ask for key prompts and do not assume more than one normal reaction per round."
+        }
+      ],
+      "notes": [
+        "27-point buy before bonuses: 13 STR / 12 DEX / 14 CON / 8 INT / 10 WIS / 15 CHA; +1 CON and +2 CHA. Default end: 14 STR / 12 DEX / 18 CON / 8 INT / 10 WIS / 20 CHA.",
+        "Both Rune Knight and Archfey were in BEYOND months before Sorrow Knight (4.14.5.0). Exact installed console-compatible version unknown. Rune effects changed in 4.13.12.4; Dreadful Step, Pact of the Blade and other revised mechanics must be checked against your tooltips and combat log.",
+        "At level 20 with standard PB +6, CHA 20 gives spell DC 19 before gear, and CON 18 gives rune DC 18. Mental Fatigue affects mental saves, not CON/STR.",
+        "Five feats at levels 5/9/12/14/19. Warlock pact slots recover on short rests; the native steps resource is separate. Giant's Might and step activation do not grant additional attack actions.",
+        "Current Dreadful Step uses an origin-area explosion and deals 2d10 psychic on a failed WIS save. Confirm whether damage counts as Lae’zel’s damage and applies Braindrain/Crown; do not count an extra equipment loop until tested.",
+        "Older BEYOND may differ on rune uses, Lifedrinker, invocation selections, spell DC and action costs. No reliance on Sorrow Knight, Hollow Warden, recent UA or level-13+ single-class features."
+      ],
+      "alternatives": [
+        {
+          "title": "Fighter-first if you want the third attack sooner",
+          "text": "Fighter 1 → Warlock 1 → Fighter 11 → Warlock 9. Three attacks at character 12 instead of 17, but Dreadful Step arrives at 17 instead of 11. The same five final feats remain; the level-by-level plan above prioritizes the unusual teleport feature."
+        },
+        {
+          "title": "If Rune Knight is different in your version",
+          "text": "Champion 11 / Archfey 9 uses the same class order and feat opportunities. Swap rune CON investment for durability; Champion grants crit range and its own initiative/critical features. No new UA required."
+        },
+        {
+          "title": "Choose the form that fits the room",
+          "text": "If a fight has narrow paths or requires a support reaction, stay normal-sized and use the psychic sword plus a rune or teleport when useful."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "spells",
+        "passives",
+        "targets",
+        "status",
+        "progressions",
+        "interrupts",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "slotrule",
+        "fatigue",
+        "bind",
+        "eld",
+        "life",
+        "mind",
+        "archfey-legacy",
+        "rune-legacy",
+        "rune-rework",
+        "fey-teleport",
+        "fey-projectile"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Astral giant · CHA first",
+          "summary": "Careful Spell, CHA 20 at level 9, Great Weapon Master at 12, then Tough and CON 18 for runes.",
+          "choices": [
+            "MM-CHA",
+            "ASI-CHA2",
+            "GWM-STR",
+            "TO-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            12,
+            18,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "greatsword-first",
+          "label": "Greatsword first",
+          "summary": "Great Weapon Master at level 5; Careful at level 9 and CHA 20 at 12. Alert improves early positioning.",
+          "choices": [
+            "GWM-STR",
+            "MM-CHA",
+            "ASI-CHA2",
+            "AL-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            12,
+            18,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "runes-first",
+          "label": "Runic bulwark · early CON",
+          "summary": "Careful at 5; CON 17 at 9; Heavy Armour Master rounds CON to 18 at 12. Reach CHA 20 at 14 and add Great Weapon Master at 19.",
+          "choices": [
+            "MM-CHA",
+            "ASI-CON2",
+            "HAM-CON",
+            "ASI-CHA2",
+            "GWM-STR"
+          ],
+          "end": [
+            14,
+            12,
+            18,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "concentration",
+          "label": "Fey commander · concentration and support",
+          "summary": "Careful, War Caster and Inspiring Leader reach CHA 20 via three half-feats. Trade two CON points for concentration advantage and rest-based party temporary HP.",
+          "choices": [
+            "MM-CHA",
+            "WC-CHA",
+            "LEAD-CHA",
+            "GWM-STR",
+            "TO-CON"
+          ],
+          "end": [
+            14,
+            12,
+            16,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "MM-CHA",
+        "ASI-CHA2",
+        "GWM-STR",
+        "TO-CON",
+        "ASI-CON2",
+        "AL-CON",
+        "HAM-CON",
+        "WC-CHA",
+        "LEAD-CHA",
+        "SA-STR",
+        "HAM-STR",
+        "MAGE-STR",
+        "SLASH-STR",
+        "SENT-STR",
+        "LUCK-STR",
+        "LUCK-CHA",
+        "FEY-CHA",
+        "RUSH-CHA",
+        "RUSH-CON",
+        "SPEED-CON",
+        "SPELLRES-CON"
+      ],
+      "featMetaRequired": true,
+      "featBaseline": [
+        "MM-CHA",
+        "ASI-CHA2",
+        "GWM-STR",
+        "TO-CON",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "This build has five feats. Change the order to prioritize greatsword damage, rune DC or spell support. If choosing War Caster, replace Eldritch Mind instead of paying twice for concentration advantage.",
+      "meta": {
+        "level": 5,
+        "second": "Extended",
+        "usage": "Careful is for eligible area-control spells such as Hypnotic Pattern; Extended for an eligible spell when useful. Do not assume either affects Dreadful Step, which is a special teleport action."
+      },
+      "shortName": "Astral Giant",
+      "pitch": "Trade early extra swings for giant form, runes and Fey teleports.",
+      "slug": "astral-giant"
+    }
+  ],
+  "pickerHelp": "Psi Warrior is the current subclass. For Banneret, start with Glamour if Karlach takes Paladin, Conquest for a close formation or Clockwork for protection at range.",
+  "compare": {
+    "heading": "Which job should Lae’zel take? Select a plan to explore.",
+    "items": [
+      {
+        "target": "laezel",
+        "title": "Psi Warrior · protect one ally",
+        "text": "Keep the current psionic subclass. Intelligence also powers the later Wizard levels."
+      },
+      {
+        "target": "laezel-glamour",
+        "title": "Banneret + Glamour · charm or fear",
+        "text": "Set up Karlach or Astarion. Song of Rest refreshes several key resources. Casting Mirror Image costs an action."
+      },
+      {
+        "target": "laezel-conquest",
+        "title": "Banneret + Conquest · lead from melee",
+        "text": "Keep swinging the greatsword. The save aura is passive, but its 3 m radius favors your front line."
+      },
+      {
+        "target": "laezel-clockwork",
+        "title": "Banneret + Clockwork · prevent damage",
+        "text": "Give one ally a protective ward. Spend Sorcery Points on that ward or on Careful and Quickened Spell."
+      },
+      {
+        "target": "laezel-ek",
+        "title": "Eldritch Knight · weave in a cantrip",
+        "text": "Keep Intelligence high. Use Eldritch Strike for your own spells and Mind Sliver to help another caster."
+      },
+      {
+        "target": "laezel-astral-giant",
+        "title": "Rune Knight + Archfey · astral giant",
+        "text": "A giant-sized pact greatsword fighter with runic control, free teleports, psychic bursts and fifth-level pact slots."
+      }
+    ]
+  },
+  "featPlans": [
+    {
+      "id": "default",
+      "label": "Original / balanced",
+      "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+      "choices": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-INT2",
+        "AL-DEX",
+        "MM-INT",
+        "ASI-DEX1INT1"
+      ],
+      "end": [
+        20,
+        12,
+        14,
+        20,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "armored",
+      "label": "Armoured guardian",
+      "summary": "Keep STR and INT capped and Careful available; trade DEX/Alert for Heavy Armour Master and CON 16. Use heavy armor.",
+      "choices": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-INT2",
+        "HAM-CON",
+        "MM-INT",
+        "ASI-CON1INT1"
+      ],
+      "end": [
+        20,
+        10,
+        16,
+        20,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Arcane utility",
+      "summary": "Fey Touched or War Caster in an INT half-feat slot, with CON 16. No Alert. Careful arrives at Wizard 4.",
+      "choices": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-INT2",
+        "FEY-INT",
+        "MM-INT",
+        "ASI-CON2"
+      ],
+      "end": [
+        20,
+        10,
+        16,
+        20,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "int-first",
+      "label": "Intelligence sooner",
+      "summary": "Put INT development before the STR ASI to strengthen psionic effects earlier. Preserve the default final stats.",
+      "choices": [
+        "GWM-STR",
+        "ASI-INT2",
+        "ASI-STR2",
+        "AL-DEX",
+        "MM-INT",
+        "ASI-DEX1INT1"
+      ],
+      "end": [
+        20,
+        12,
+        14,
+        20,
+        8,
+        8
+      ]
+    }
+  ],
+  "featOptions": [
+    "GWM-STR",
+    "SA-STR",
+    "SA-DEX",
+    "HAM-STR",
+    "HAM-CON",
+    "SENT-STR",
+    "SENT-DEX",
+    "SLASH-STR",
+    "SLASH-DEX",
+    "MAGE-STR",
+    "MAGE-DEX",
+    "AL-DEX",
+    "AL-CON",
+    "TO-CON",
+    "SPEED-DEX",
+    "SPEED-CON",
+    "MM-INT",
+    "MM-WIS",
+    "MM-CHA",
+    "WC-INT",
+    "WC-WIS",
+    "WC-CHA",
+    "FEY-INT",
+    "FEY-WIS",
+    "FEY-CHA",
+    "ABJ-INT",
+    "ABJ-WIS",
+    "ABJ-CHA",
+    "LUCK-STR",
+    "LUCK-DEX",
+    "LUCK-CON",
+    "LUCK-INT",
+    "LUCK-WIS",
+    "LUCK-CHA",
+    "SPELLRES-DEX",
+    "SPELLRES-CON",
+    "ASI-STR2",
+    "ASI-INT2",
+    "ASI-DEX1INT1",
+    "ASI-CON1INT1",
+    "ASI-CON2"
+  ],
+  "featMetaRequired": true,
+  "featBaseline": [
+    "GWM-STR",
+    "ASI-STR2",
+    "ASI-INT2",
+    "AL-DEX",
+    "MM-INT",
+    "ASI-DEX1INT1"
+  ],
+  "featLevelExtras": {},
+  "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+  "shortName": "Psi Warrior",
+  "pitch": "Protect an ally with psionics and later add Wizard wards.",
+  "slug": "psi-warrior"
+}

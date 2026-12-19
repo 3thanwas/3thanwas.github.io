@@ -1,0 +1,906 @@
+{
+  "id": "ashlyn",
+  "name": "Ashlyn",
+  "variantLabel": "12/4/4 · Spores option",
+  "subtitle": "Twin daggers • Lightning and Necrotic hits • opening Flurry",
+  "build": "Kensei Monk 12 / Wildheart Barbarian 4 / Spores Druid 4",
+  "role": "Keep the dagger-and-Flurry routine, prepare Symbiotic Entity, and use Shaman’s Garb to preserve the opening bonus action.",
+  "accent": "var(--character-ashlyn)",
+  "summary": "The 12/4/4 option keeps Ashlyn humanoid for her main attack routine. Rage and the Rare Shaman’s Garb add Lightning, while Symbiotic Entity adds conditional Necrotic damage. Primal Rite spends a Wild Shape charge to remove Rage’s bonus-action cost. The no-respec level order brings Extra Attack at 6, Primal Rite at 8, Spores at 9, three-hit Flurry at 18, and d10 Martial Arts at 19. The original 12/8 build remains selectable as the respec fallback.",
+  "stats": {
+    "start": [
+      8,
+      17,
+      14,
+      8,
+      16,
+      10
+    ],
+    "end": [
+      8,
+      20,
+      14,
+      8,
+      20,
+      10
+    ]
+  },
+  "why": [
+    "Monk 12 keeps the d10 Martial Arts die, three-hit Flurry, and three Monk feats. Barbarian 4 and Druid 4 add one feat each, preserving the five-feat budget.",
+    "Rare Shaman’s Garb is clothing. Its 1d8 Lightning applies to qualifying melee weapon and unarmed hits while Ashlyn rages.",
+    "Primal Rite can spend one Rage charge and one Wild Shape charge without spending the bonus action. This lets Ashlyn enter Rage and still Flurry on the same turn.",
+    "Spores adds 1d6 Necrotic to weapon and unarmed hits while Symbiotic Entity remains active. She keeps her daggers, Nick, and normal Monk actions.",
+    "Dexterity supports her attacks; Wisdom supports Monk defence and Druid spellcasting. The plan reaches DEX 20 and WIS 20 without assumed quest bonuses or elixirs.",
+    "The tradeoff is losing Wolverine, Barbarian movement, one Rage charge, and Barbarian 7’s initiative and surprise protection. The 12/8 fallback preserves those features."
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "take": "Barbarian 1",
+      "split": "Barbarian 1",
+      "gain": "Start Barbarian for Constitution-save proficiency, Rage, and Nick mastery for the dagger setup. The garb’s Lightning can work immediately; normal Rage uses the bonus action."
+    },
+    {
+      "level": 2,
+      "take": "Monk 1",
+      "split": "Barbarian 1 / Monk 1",
+      "gain": "Monk 1: Martial Arts d6, Dexterity-based Monk attacks, and the Monk unarmoured-defense option. Constitution and Wisdom AC formulas do not add together."
+    },
+    {
+      "level": 3,
+      "take": "Monk 2",
+      "split": "Barbarian 1 / Monk 2",
+      "gain": "Monk 2: two-hit Flurry, monk movement, Patient Defense, Step of the Wind, and Uncanny Metabolism. Rage and Flurry still compete for the bonus action."
+    },
+    {
+      "level": 4,
+      "take": "Monk 3",
+      "split": "Barbarian 1 / Kensei 3",
+      "gain": "Choose Kensei at Monk 3. Gain Agile Parry and Deflect Attacks. Keep the twin-dagger routine."
+    },
+    {
+      "level": 5,
+      "take": "Monk 4",
+      "split": "Barbarian 1 / Kensei 4",
+      "gain": "Monk 4 feat: Fighting Initiate — Two-Weapon Fighting; +1 Dexterity to 18. Add the ability modifier to off-hand damage."
+    },
+    {
+      "level": 6,
+      "take": "Monk 5",
+      "split": "Barbarian 1 / Kensei 5",
+      "gain": "Monk 5: Extra Attack, Martial Arts d8, and Stunning Strike. Two main-hand attacks plus Nick and a two-hit Flurry can give five attacks when resources and the bonus action are available."
+    },
+    {
+      "level": 7,
+      "take": "Druid 1",
+      "split": "Barbarian 1 / Kensei 5 / Druid 1",
+      "gain": "Druid 1: Wisdom-based spells. Prepare useful buffs and utility such as Longstrider, Enhance Leap, and healing. Cast outside Rage."
+    },
+    {
+      "level": 8,
+      "take": "Druid 2",
+      "split": "Barbarian 1 / Kensei 5 / Druid 2",
+      "gain": "Druid 2: gain two Wild Shape charges. Shaman’s Garb Primal Rite can spend one charge alongside a Rage charge to preserve the bonus action for Flurry. Short rests restore one Wild Shape charge."
+    },
+    {
+      "level": 9,
+      "take": "Druid 3",
+      "split": "Barbarian 1 / Kensei 5 / Spores 3",
+      "gain": "Choose Circle of the Spores at Druid 3. Symbiotic Entity grants 12 temporary HP at this level and adds 1d6 Necrotic to weapon and unarmed hits while active. Second-level Druid spells become available."
+    },
+    {
+      "level": 10,
+      "take": "Barbarian 2",
+      "split": "Barbarian 2 / Kensei 5 / Spores 3",
+      "gain": "Barbarian 2: Danger Sense and Reckless Attack. The Dexterity build does not rely on Strength-only Reckless benefits."
+    },
+    {
+      "level": 11,
+      "take": "Barbarian 3",
+      "split": "Wildheart 3 / Kensei 5 / Spores 3",
+      "gain": "Choose Wildheart at Barbarian 3. Gain the five Heart Rage choices and a third Rage charge. Bear or Wolf are useful defaults; this route does not reach Wolverine."
+    },
+    {
+      "level": 12,
+      "take": "Barbarian 4",
+      "split": "Wildheart 4 / Kensei 5 / Spores 3",
+      "gain": "Nimbleness · +1 DEX. DEX 19. Gain +1 AC while able to act without a shield."
+    },
+    {
+      "level": 13,
+      "take": "Druid 4",
+      "split": "Wildheart 4 / Kensei 5 / Spores 4",
+      "gain": "Metamagic Adept · +1 WIS. WIS 17. Symbiotic Entity reaches 16 temporary HP. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 14,
+      "take": "Monk 6",
+      "split": "Wildheart 4 / Kensei 6 / Spores 4",
+      "gain": "Monk 6: Deft Strike, Kensei’s piercing/slashing resistance bypass, improved movement, and Empowered Strikes. Lightning and Necrotic damage do not inherit the weapon-resistance bypass."
+    },
+    {
+      "level": 15,
+      "take": "Monk 7",
+      "split": "Wildheart 4 / Kensei 7 / Spores 4",
+      "gain": "Monk 7: Evasion."
+    },
+    {
+      "level": 16,
+      "take": "Monk 8",
+      "split": "Wildheart 4 / Kensei 8 / Spores 4",
+      "gain": "Ability Improvement · +1 DEX and +1 WIS. Reach 20 DEX and 18 WIS together."
+    },
+    {
+      "level": 17,
+      "take": "Monk 9",
+      "split": "Wildheart 4 / Kensei 9 / Spores 4",
+      "gain": "Monk 9: Acrobatic Movement. Difficult terrain no longer slows the unarmoured Monk."
+    },
+    {
+      "level": 18,
+      "take": "Monk 10",
+      "split": "Wildheart 4 / Kensei 10 / Spores 4",
+      "gain": "Monk 10: Heightened Focus raises Flurry to three unarmed attacks. Two main-hand attacks plus Nick and Flurry can now give six attacks; Patient Defense and Step of the Wind also improve."
+    },
+    {
+      "level": 19,
+      "take": "Monk 11",
+      "split": "Wildheart 4 / Kensei 11 / Spores 4",
+      "gain": "Monk 11: Martial Arts reaches d10 and Kensei gains Sharpen the Blade. Activating Sharpen during combat spends the bonus action, so prepare it before a nearby fight when practical."
+    },
+    {
+      "level": 20,
+      "take": "Monk 12",
+      "split": "Wildheart 4 / Kensei 12 / Spores 4",
+      "gain": "Monk 12 feat: +2 Wisdom to 20. Final split: Kensei 12 / Wildheart 4 / Spores 4. Five feats, DEX 20 and WIS 20."
+    }
+  ],
+  "feats": [
+    {
+      "level": 5,
+      "choice": "Fighting Initiate: Two-Weapon Fighting; +1 DEX",
+      "result": "DEX 18; add the ability modifier to off-hand damage."
+    },
+    {
+      "level": 12,
+      "choice": "Nimbleness · +1 DEX",
+      "result": "DEX 19. Gain +1 AC while able to act without a shield."
+    },
+    {
+      "level": 13,
+      "choice": "Metamagic Adept · +1 WIS",
+      "result": "WIS 17. Symbiotic Entity reaches 16 temporary HP. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 16,
+      "choice": "Ability Improvement · +1 DEX and +1 WIS",
+      "result": "Reach 20 DEX and 18 WIS together."
+    },
+    {
+      "level": 20,
+      "choice": "Ability improvement: +2 WIS",
+      "result": "WIS 20. Final abilities: STR 8 / DEX 20 / CON 14 / INT 8 / WIS 20 / CHA 10."
+    }
+  ],
+  "gear": [
+    {
+      "name": "Shaman’s Garb — Rare",
+      "text": "Clothing that preserves the unarmoured Monk setup. While raging, qualifying dagger and unarmed hits gain 1d8 Lightning. Keep the Primal Rite toggle available to choose how to spend Wild Shape charges."
+    },
+    {
+      "name": "Primal Rite and its costs",
+      "text": "With the toggle enabled and a Wild Shape charge available, starting a supported Rage spends one Rage charge and one Wild Shape charge instead of a bonus action. Current BEYOND Heart Rage buttons are supported. At zero Wild Shape charges, Rage returns to its normal bonus-action cost."
+    },
+    {
+      "name": "Twin daggers with Nick",
+      "text": "Keep the AMP daggers. Look for Nick on the off hand so Flurry can take the bonus action."
+    },
+    {
+      "name": "Unarmoured accessories",
+      "text": "Avoid armour-tagged boots, gloves, helmets, and shields that disable Monk features. At final DEX 20 / WIS 20 with Nimbleness, the base calculation is 21 AC, rising to 23 with Agile Parry before other bonuses."
+    },
+    {
+      "name": "Temporary HP interaction to check once",
+      "text": "Symbiotic Entity grants 16 temporary HP at Druid 4; the garb separately grants 10 on entering Rage. Do not add them into 26. Activate Entity, then Rage, and confirm that Entity remains active and its Necrotic damage still appears."
+    },
+    {
+      "name": "Critical-threshold benefit",
+      "text": "The normal-form critical passive still checks legacy Bestial Heart passives. The Druid dip does not by itself establish that this condition works with BEYOND. Keep that bonus out of damage assumptions unless your installed game confirms it."
+    },
+    {
+      "name": "Actual animal-form effects",
+      "text": "AMP has a special beast-form bridge: the published Rare effect uses 2d6 Lightning and AMP Plus changes its shape critical reduction to 3. These effects do not apply merely because Symbiotic Entity or Primal Rite spends a Wild Shape charge; they are not included in this humanoid build’s damage."
+    }
+  ],
+  "spells": [
+    {
+      "title": "Symbiotic Entity",
+      "text": "Spend an action and one Wild Shape charge, preferably before combat. It grants 12 temporary HP when first acquired at Druid 3, increasing to 16 at Druid 4. Weapon and unarmed hits gain 1d6 Necrotic while the effect remains active. It is not a concentration spell."
+    },
+    {
+      "title": "Primary attacks",
+      "text": "Use ordinary dagger attacks, Nick, and Flurry. Stunning Strike is an option when control is more valuable than preserving the Focus resource. Flurry makes two strikes until Monk 10, then three."
+    },
+    {
+      "title": "Choose a Heart Rage",
+      "text": "From character level 11, Bear offers broader protection and Wolf helps allies who lack attack advantage. Tiger still offers its Bleeding tool, but this Barbarian-4 build has no Wolverine aspect and does not apply its Maim routine."
+    },
+    {
+      "title": "Useful Druid preparation",
+      "text": "Prioritize Longstrider, Enhance Leap, Aid, healing, and Lesser Restoration as available. At Druid 4 the spell-slot pool is four first-level and three second-level slots. Prepare or cast lasting utility before Rage."
+    },
+    {
+      "title": "Spells for encounters without Rage",
+      "text": "Faerie Fire, Hold Person, Spike Growth, and Pass Without Trace are alternative tools. Rage prevents ordinary spellcasting and concentration, so these are choices for a different combat mode rather than simultaneous raging buffs."
+    },
+    {
+      "title": "Monk defence and mobility",
+      "text": "Deflect Attacks can preserve the Entity buffer. Patient Defense and Step of the Wind compete with Flurry for the bonus action. Their later temporary HP do not form an additional additive pool with Entity."
+    },
+    {
+      "title": "Halo and exploration shapes",
+      "text": "Halo of Spores spends the reaction, so weigh its damage against Monk deflection. Cat, raven, and the other acquired animal forms add exploration options; entering an animal form ends Symbiotic Entity and does not preserve the normal dagger-and-Flurry action list."
+    },
+    {
+      "title": "Blade cantrips and Rage",
+      "text": "Keep Flurry and the dagger routine as the default. Neither Kensei split grants War Magic. Check spell availability outside Rage before considering a blade, especially if you need the bonus action."
+    }
+  ],
+  "rotation": [
+    {
+      "title": "Prepare before a fight",
+      "text": "Cast useful lasting buffs outside Rage, then activate Symbiotic Entity if the charge and action are available. At Monk 11, prepare Sharpen the Blade before an imminent encounter when practical. Reserve one Wild Shape charge for Primal Rite if the opening Flurry is the priority."
+    },
+    {
+      "title": "Open with Rage and Flurry",
+      "text": "Enable Primal Rite and enter the useful Rage. This spends a Rage charge and a Wild Shape charge, leaving the bonus action. From Monk 5, use two main-hand attacks plus Nick and Flurry: five potential hits initially, increasing to six at Monk 10."
+    },
+    {
+      "title": "Sustain the two added damage types",
+      "text": "Keep Rage and Symbiotic Entity active while repeating the weapon-and-Flurry routine. At Monk 10+, six landed qualifying hits can add 6d8 Lightning and 6d6 Necrotic, averaging 48 added damage before accuracy, critical hits, resistance, or vulnerability. This is rider arithmetic, not full damage per round."
+    },
+    {
+      "title": "Protect Entity",
+      "text": "Use positioning, resistance, and Monk deflection to preserve the temporary-HP buffer. Once Entity expires, its Necrotic rider ends. Reapplying it during combat costs the action that would otherwise supply weapon attacks."
+    },
+    {
+      "title": "Budget the two Wild Shape charges",
+      "text": "Precombat Entity costs one charge; a Rite-assisted Rage costs the other. A short rest restores one charge. If Entity survives, that charge can fund another Rite. If Entity has expired, you may prefer to restore it and use ordinary bonus-action Rage."
+    },
+    {
+      "title": "When charges are low",
+      "text": "Disable Primal Rite when you want to save a remaining charge. Normal Rage is still available with its ordinary cost. If Rage consumes the bonus action, Flurry waits until a later turn; if a movement or Sharpen action uses it, make the same trade deliberately."
+    },
+    {
+      "title": "Use the fallback if preferred",
+      "text": "If the temporary-HP interaction or shared-charge upkeep is less enjoyable than Wolverine control, respec to the complete 12/8 option in this tab. The same starting and final ability scores make the comparison straightforward."
+    }
+  ],
+  "notes": [
+    "Druid option · Kensei Monk 12 / Wildheart Barbarian 4 / Circle of the Spores Druid 4. This is the humanoid weapon-and-fists version; animal transformation is an optional utility mode.",
+    "No-respec level order: Barbarian 1 → Monk 5 → Druid 3 → Barbarian 4 → Druid 4 → Monk 12. Each arrow means reach that class level, not add that many more levels.",
+    "Milestones: Kensei at character 4, Extra Attack at 6, Primal Rite at 8, Spores at 9, Wildheart at 11, Druid 4 at 13, three-hit Flurry at 18, and d10 Martial Arts at 19. The old 12/8 route reaches d10 at 17.",
+    "The Spores route trades Alert for Metamagic Adept. DEX reaches 20 at level 16. The 12/8 Wildheart fallback has no Druid casting, so its feats are unchanged.",
+    "Symbiotic Entity and Primal Rite share the two Wild Shape charges. One returns on a short rest; all return on a long rest. Primal Rite still spends a Rage charge.",
+    "Do one practical check after the required features are available: prepare Entity, enter Rage with Rite, confirm the bonus action remains, then check one dagger and one unarmed hit for the expected Lightning and Necrotic riders. Do not assume the garb’s 10 temporary HP and Entity’s buffer add together.",
+    "Symbiotic Entity is not animal Wild Shape. It does not receive the garb’s special shape Lightning or critical bonus, and entering an animal form ends Entity.",
+    "Barbarian 4 misses Wolverine, Fast Movement, Feral Instinct, Instinctive Pounce, and the fourth Rage charge. Monk still supplies Extra Attack and later handles difficult terrain.",
+    "Rage prevents casting and concentration. Druid spellcasting supplies preparation, utility, and alternatives for encounters without Rage; Entity itself is a non-concentration class ability.",
+    "Druid 3 and Monk 3 grant the same unarmed-attack-bonus passive. It is not a second additional half-proficiency accuracy bonus.",
+    "The armor’s Lightning rider has no Strength requirement. The plan still does not rely on every Heart Rage applying its separate flat Rage damage bonus to Dexterity attacks.",
+    "Kensei’s piercing/slashing resistance bypass does not automatically bypass Lightning or Necrotic resistance. The normal-form critical gate remains a separate installed-game check."
+  ],
+  "alternatives": [
+    {
+      "title": "Respec to the original 12/8 plan",
+      "text": "Use the Build option selector for the complete Kensei 12 / Wildheart 8 plan. It restores Wolverine and Barbarian 7’s features and uses the previous feat order. There is no need to rebuild the fallback from scratch."
+    },
+    {
+      "title": "Reach d10 earlier",
+      "text": "Taking Barbarian 1, Monk 5, Druid 3, Barbarian 3 and then Monk 12 unlocks three-hit Flurry at 16 and d10 at 17. Finish Barbarian 4 and Druid 4 last if you prefer earlier martial features over earlier feats."
+    },
+    {
+      "title": "If Ashlyn always rages",
+      "text": "The original combat plan took Alert at 12, Nimbleness at 13 and +2 WIS at 16 and 20. It reaches 20 DEX three levels earlier but gives up Careful Spell."
+    }
+  ],
+  "sourceIds": [
+    "classes",
+    "subclasses",
+    "feats",
+    "featselectors",
+    "passives",
+    "targets",
+    "status",
+    "progressions",
+    "levelmaps",
+    "amparmour",
+    "shamanrider",
+    "shamanfixes",
+    "wildheartrages",
+    "primalrite",
+    "shamanbridge",
+    "shamancritbridge",
+    "shaperules",
+    "symbiotic",
+    "ma",
+    "points",
+    "careful",
+    "carefulbg",
+    "slotrule"
+  ],
+  "variants": [
+    {
+      "id": "ashlyn-wildheart8",
+      "name": "Ashlyn",
+      "subtitle": "Twin daggers • lightning melee • Wildheart control",
+      "build": "Kensei Monk 12 / Wildheart Barbarian 8",
+      "role": "Deliver repeated lightning-enhanced melee hits and use Wildheart control or protection to suit the fight.",
+      "accent": "var(--character-ashlyn)",
+      "summary": "Respec fallback: restore Wildheart 6’s Wolverine aspect, extra Barbarian movement, and the later initiative and surprise-protection feature. This route takes Barbarian 6, then Kensei 12, then Barbarian 8; the d10 Martial Arts die arrives at character level 17. It has no Druid levels or Wild Shape charges for Primal Rite.",
+      "stats": {
+        "start": [
+          8,
+          17,
+          14,
+          8,
+          16,
+          10
+        ],
+        "end": [
+          8,
+          20,
+          14,
+          8,
+          20,
+          10
+        ]
+      },
+      "why": [
+        "Rare Shaman’s Garb is clothing, so it preserves the unarmoured Kensei plan. While raging, its +1d8 Lightning applies to melee weapon attacks and unarmed attacks, including Flurry.",
+        "Current BEYOND Wildheart grants all five Heart Rage actions at Barbarian 3. Choose a Rage for the encounter; the separate Animal Aspect selection arrives at Barbarian 6.",
+        "Wolverine is the default Animal Aspect: attack a Bleeding or Poisoned enemy to apply Maim. Tiger Rage supplies a way to establish Bleeding; subsequent hits exploit it.",
+        "Kensei supplies Agile Parry from melee weapon attacks in this mod, so she can earn its +2 AC while using daggers.",
+        "Monk 10 improves Flurry to three hits; Monk 11 supplies d10 Martial Arts; Monk 12 adds the final monk feat.",
+        "The garb’s Lightning rider has no Strength requirement. Keep the existing Dexterity and Wisdom investment; the plan does not depend on the separate flat Rage damage bonus working with every Heart mode."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Barbarian 1",
+          "split": "Barbarian 1",
+          "gain": "Start Barbarian for Constitution-save proficiency. Select Nick mastery for the dagger setup; use Rage."
+        },
+        {
+          "level": 2,
+          "take": "Barbarian 2",
+          "split": "Barbarian 2",
+          "gain": "Danger Sense and Reckless Attack. Reckless remains a deliberate risk against repeated enemy attacks."
+        },
+        {
+          "level": 3,
+          "take": "Barbarian 3",
+          "split": "Wildheart 3",
+          "gain": "Choose Wildheart. Current BEYOND grants Bear, Eagle, Elk, Tiger, and Wolf Rage actions; choose the useful mode for each encounter."
+        },
+        {
+          "level": 4,
+          "take": "Barbarian 4",
+          "split": "Wildheart 4",
+          "gain": "Fighting Initiate: Two-Weapon Fighting, +1 Dexterity to 18."
+        },
+        {
+          "level": 5,
+          "take": "Barbarian 5",
+          "split": "Wildheart 5",
+          "gain": "Extra Attack and Fast Movement."
+        },
+        {
+          "level": 6,
+          "take": "Barbarian 6",
+          "split": "Wildheart 6",
+          "gain": "Choose Aspect of the Beast: Wolverine. Follow-up hits against Bleeding or Poisoned enemies apply Maim."
+        },
+        {
+          "level": 7,
+          "take": "Monk 1",
+          "split": "Barbarian 6 / Monk 1",
+          "gain": "Martial Arts d6 and the Monk unarmoured-defense option."
+        },
+        {
+          "level": 8,
+          "take": "Monk 2",
+          "split": "Barbarian 6 / Monk 2",
+          "gain": "Flurry, monk movement and defensive/mobility options."
+        },
+        {
+          "level": 9,
+          "take": "Monk 3",
+          "split": "Barbarian 6 / Kensei 3",
+          "gain": "Choose Kensei; Agile Parry and Deflect Attacks."
+        },
+        {
+          "level": 10,
+          "take": "Monk 4",
+          "split": "Barbarian 6 / Monk 4",
+          "gain": "Dual Wielder, +1 Dexterity to 19."
+        },
+        {
+          "level": 11,
+          "take": "Monk 5",
+          "split": "Barbarian 6 / Monk 5",
+          "gain": "Martial Arts d8 and Stunning Strike. Extra Attack does not stack with Barbarian."
+        },
+        {
+          "level": 12,
+          "take": "Monk 6",
+          "split": "Barbarian 6 / Monk 6",
+          "gain": "Deft Strike and Kensei’s weapon resistance-bypass feature."
+        },
+        {
+          "level": 13,
+          "take": "Monk 7",
+          "split": "Barbarian 6 / Monk 7",
+          "gain": "Evasion."
+        },
+        {
+          "level": 14,
+          "take": "Monk 8",
+          "split": "Barbarian 6 / Monk 8",
+          "gain": "Nimbleness, +1 Dexterity to 20 and +1 AC without a shield."
+        },
+        {
+          "level": 15,
+          "take": "Monk 9",
+          "split": "Barbarian 6 / Monk 9",
+          "gain": "Acrobatic Movement."
+        },
+        {
+          "level": 16,
+          "take": "Monk 10",
+          "split": "Barbarian 6 / Monk 10",
+          "gain": "Flurry of Blows improves to three unarmed attacks."
+        },
+        {
+          "level": 17,
+          "take": "Monk 11",
+          "split": "Barbarian 6 / Monk 11",
+          "gain": "Martial Arts reaches d10. Gain Sharpen the Blade."
+        },
+        {
+          "level": 18,
+          "take": "Monk 12",
+          "split": "Barbarian 6 / Monk 12",
+          "gain": "+2 Wisdom to 18."
+        },
+        {
+          "level": 19,
+          "take": "Barbarian 7",
+          "split": "Barbarian 7 / Monk 12",
+          "gain": "Feral Instinct improves initiative and prevents Surprise; Instinctive Pounce adds movement when entering Rage."
+        },
+        {
+          "level": 20,
+          "take": "Barbarian 8",
+          "split": "Barbarian 8 / Monk 12",
+          "gain": "+2 Wisdom to 20; Wildheart’s Land’s Stride. Final split reached."
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Fighting Initiate: Two-Weapon Fighting; +1 DEX",
+          "result": "DEX 18; add ability modifier to off-hand damage."
+        },
+        {
+          "level": 10,
+          "choice": "Dual Wielder; +1 DEX",
+          "result": "DEX 19; an additional bonus-action off-hand option alongside Nick."
+        },
+        {
+          "level": 14,
+          "choice": "Nimbleness; +1 DEX",
+          "result": "DEX 20; +1 AC while not using a shield."
+        },
+        {
+          "level": 18,
+          "choice": "Ability improvement: +2 WIS",
+          "result": "WIS 18."
+        },
+        {
+          "level": 20,
+          "choice": "Ability improvement: +2 WIS",
+          "result": "WIS 20."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Shaman’s Garb — Rare",
+          "text": "The matching AMP item is clothing. Primal Storm grants +1d8 Lightning on melee weapon and unarmed hits while raging. The current implementation does not require a Bestial Heart for this lightning rider."
+        },
+        {
+          "name": "Two daggers",
+          "text": "Use the AMP daggers you enjoy. For the Nick routine, the off-hand weapon must be recognized as a Nick weapon by your installed mods. Both dagger hits and Flurry benefit from the garb’s lightning rider."
+        },
+        {
+          "name": "Unarmoured accessories",
+          "text": "Avoid armor-tagged boots, gloves, helmets, and shields that disable monk features. The garb itself is compatible. Monk and Barbarian Unarmoured Defence do not add Constitution and Wisdom together."
+        },
+        {
+          "name": "Defensive baseline",
+          "text": "At final DEX 20 / WIS 20 with Nimbleness, the unarmoured foundation is 21 AC, rising to 23 after Agile Parry, before other item bonuses."
+        },
+        {
+          "name": "Wrath of the Spirits: additional benefit to verify",
+          "text": "The Rare garb’s normal-form critical-threshold reduction is 2, conditional on a legacy Bestial Heart passive. Current BEYOND grants the Heart Rage actions without those legacy passives, so the extra critical benefit may not activate in this combination. Do not include it in damage assumptions until your installed game shows it working."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Primary attack tools",
+          "text": "Normal dagger attacks, Nick, Flurry of Blows, and Stunning Strike when denying the target’s turn matters. The garb rewards both weapon and unarmed hits during Rage."
+        },
+        {
+          "title": "Tiger Rage + Wolverine",
+          "text": "Use Tiger’s Bloodlust against suitable clustered enemies to establish Bleeding, then apply Maim through subsequent attacks against Bleeding or Poisoned targets. Use normal dagger attacks and Flurry when focusing one target. Bleed-immune enemies require another plan."
+        },
+        {
+          "title": "Wolf Rage when allies need advantage",
+          "text": "Current BEYOND’s Wolf aura grants allies advantage on attack rolls against enemies near Ashlyn, including ranged attacks. It is useful when Gale’s Blessed-ally advantage aura is absent or out of range. Multiple sources of advantage do not add together."
+        },
+        {
+          "title": "Bear Rage for protection",
+          "text": "Use Bear when Ashlyn needs wider damage resistance. Current BEYOND explicitly covers physical damage and Acid, Cold, Fire, Lightning, Poison, and Thunder; do not assume it covers Force, Necrotic, Radiant, or Psychic."
+        },
+        {
+          "title": "Movement and defence",
+          "text": "Patient Defense, Step of the Wind, Deflect Attacks, and the movement-oriented Heart options remain available as their levels allow. Plan movement normally; this Wildheart build does not include Shadow Gnawer’s teleport or smoke."
+        },
+        {
+          "title": "Blade cantrips and Rage",
+          "text": "Keep Flurry and the dagger routine as the default. Neither Kensei split grants War Magic. Check spell availability outside Rage before considering a blade, especially if you need the bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Choose the useful Rage",
+          "text": "Tiger supports the Bleeding-and-Maim routine; Wolf supports allies missing attack advantage; Bear supports Ashlyn’s defence. Rage normally uses the bonus action, leaving the Attack action and Nick available."
+        },
+        {
+          "title": "Sustained single-target turn",
+          "text": "Two ordinary main-hand attacks plus one Nick off-hand attack. Spend the bonus action on Flurry, or the extra Dual Wielder off-hand attack when that dagger’s effects justify it."
+        },
+        {
+          "title": "After Monk 10",
+          "text": "Three weapon attacks with Nick plus a three-hit Flurry can produce six attacks. If all six qualifying hits land while raging, the garb adds 6d8 Lightning: 27 average damage before critical hits, resistance, or vulnerability. This is conditional added damage, not a hit-chance-adjusted damage-per-round estimate."
+        },
+        {
+          "title": "Control a cluster",
+          "text": "Tiger’s Bloodlust is an alternative attack choice for groups. Follow Bleeding with further attacks to enable Wolverine’s Maim. The guide does not assume every target receives every rider at full damage or that Bleeding and Maim both apply on the very first hit."
+        },
+        {
+          "title": "Reposition deliberately",
+          "text": "Use movement, Step of the Wind, or an appropriate Heart option to reach the target. Spending the bonus action on movement means giving up that turn’s Flurry or extra Dual Wielder attack."
+        }
+      ],
+      "notes": [
+        "This is the retained 12/8 respec fallback. The selected plan is Kensei 12 / Wildheart 4 / Spores 4; choose this option if you prefer Wolverine control and the Barbarian features to the shared-charge setup.",
+        "Choose between Flurry, an extra off-hand attack, Rage, and other bonus-action options; they are not all available in the same turn.",
+        "Her Rage prevents casting and concentration. Party buffs should be supplied by someone else.",
+        "The ordinary Rage damage passive and the Heart-specific Rage passives are separate implementations. Do not assume the ordinary Rage passive’s Dexterity support guarantees the flat Rage damage bonus in every Heart mode; the armor’s Lightning rider is independent of that question.",
+        "The lightning rider itself requires Rage, not Wildheart. Wildheart is the requested subclass choice, but the garb’s basic +1d8 alone does not force that subclass.",
+        "Kensei’s current resistance bypass covers piercing and slashing resistance; it does not make the garb’s Lightning ignore resistance or immunity.",
+        "The d10 die arrives at Monk 11, not Monk 12. Monk 12 is still worthwhile here for the feat and monk resource progression.",
+        "Animal Aspect: Tiger uses Strength, making it a poor default for this STR 8 build. Tiger Rage and the Tiger Animal Aspect are different features; use Wolverine for the proposed control package.",
+        "Primal Rite needs a Wild Shape charge. This split has none, so its normal Rage activation spends the bonus action and competes with that turn’s Flurry."
+      ],
+      "alternatives": [
+        {
+          "title": "Kensei earlier",
+          "text": "Monk 5 → Barbarian 6 → Monk 12 → Barbarian 8 gives Kensei at character 3 and Extra Attack at 5. It delays Rage until character 6, Wildheart until 8, and Wolverine until 11, while reaching d10 at character 17. The default Barbarian-first route activates the garb’s Rage damage immediately."
+        },
+        {
+          "title": "Stallion instead of Wolverine",
+          "text": "For a defensive Animal Aspect, Stallion gives temporary HP when using a Dash action during combat. Check the amount in your installed game; these temporary HP do not stack with the garb’s, the Artillerist Protector’s, or other temporary HP."
+        },
+        {
+          "title": "More weapon-dice damage",
+          "text": "Savage Attacker with +1 DEX can replace Nimbleness at character 14. Keep the listed Dexterity arithmetic; exchange the +1 AC for stronger weapon damage rolls."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "passives",
+        "targets",
+        "status",
+        "progressions",
+        "spelllists",
+        "levelmaps",
+        "amparmour",
+        "shamanrider",
+        "shamanfixes",
+        "wildheartrages"
+      ],
+      "variantLabel": "12/8 · Wildheart option",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "TWF-DEX",
+            "DW-DEX",
+            "NIM-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "rage",
+          "label": "Nick + Flurry · no Dual Wielder",
+          "summary": "Swap out the bonus-action off-hand feat for initiative; the standard Light/Nick routine remains intact.",
+          "choices": [
+            "TWF-DEX",
+            "AL-DEX",
+            "NIM-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "flurry",
+          "label": "Flurry specialist",
+          "summary": "Prioritize unarmed damage and Constitution; WIS ends at 18 instead of 20. Nick is unchanged.",
+          "choices": [
+            "TWF-DEX",
+            "AL-DEX",
+            "TB-CON",
+            "ASI-DEX1CON1",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            16,
+            8,
+            18,
+            10
+          ]
+        },
+        {
+          "id": "defense",
+          "label": "Unarmoured skirmisher",
+          "summary": "Invest in passive AC, initiative and mobility instead of either dual-wielding feat.",
+          "choices": [
+            "NIM-DEX",
+            "AL-DEX",
+            "SPEED-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        }
+      ],
+      "featOptions": [
+        "TWF-STR",
+        "TWF-DEX",
+        "NIM-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "SA-STR",
+        "SA-DEX",
+        "DW-STR",
+        "DW-DEX",
+        "TB-STR",
+        "TB-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "DD-DEX",
+        "PIERCE-STR",
+        "PIERCE-DEX",
+        "ATH-STR",
+        "ATH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-WIS2",
+        "ASI-DEX1CON1"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "TWF-DEX",
+        "DW-DEX",
+        "NIM-DEX",
+        "ASI-WIS2",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {
+        "20": "Wildheart’s Land’s Stride."
+      },
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Kensei & Wildheart",
+      "pitch": "Keep the lightning melee routine and invest in Wildheart control.",
+      "slug": "kensei-wildheart"
+    }
+  ],
+  "meta": {
+    "level": 13,
+    "second": "Distant",
+    "usage": "For the Spores option only. Use Careful Faerie Fire in a crowded fight when Ashlyn is staying out of Rage. Distant Cure Wounds can reach 9 m. Rage prevents casting and ends concentration."
+  },
+  "featPlans": [
+    {
+      "id": "default",
+      "label": "Original / balanced",
+      "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+      "choices": [
+        "TWF-DEX",
+        "NIM-DEX",
+        "MM-WIS",
+        "ASI-DEX1WIS1",
+        "ASI-WIS2"
+      ],
+      "end": [
+        8,
+        20,
+        14,
+        8,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "rage",
+      "label": "Rage-first · fastest DEX",
+      "summary": "The prior martial plan: spend Druid resources on Entity and Primal Rite, not combat casting. DEX 20 at 13; no Careful Spell.",
+      "choices": [
+        "TWF-DEX",
+        "AL-DEX",
+        "NIM-DEX",
+        "ASI-WIS2",
+        "ASI-WIS2"
+      ],
+      "end": [
+        8,
+        20,
+        14,
+        8,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "flurry",
+      "label": "Flurry specialist",
+      "summary": "Tavern Brawler improves unarmed dice rather than doubling Strength. DEX 20, WIS 18 and CON 16; trade one WIS modifier and some spell DC for sturdiness. No Careful.",
+      "choices": [
+        "TWF-DEX",
+        "AL-DEX",
+        "TB-CON",
+        "ASI-DEX1CON1",
+        "ASI-WIS2"
+      ],
+      "end": [
+        8,
+        20,
+        16,
+        8,
+        18,
+        10
+      ]
+    },
+    {
+      "id": "defense",
+      "label": "Unarmoured skirmisher",
+      "summary": "Skip Two-Weapon Fighting for movement and AC. Nick still supplies an off-hand hit; Flurry remains the primary bonus action. No Careful.",
+      "choices": [
+        "NIM-DEX",
+        "AL-DEX",
+        "SPEED-DEX",
+        "ASI-WIS2",
+        "ASI-WIS2"
+      ],
+      "end": [
+        8,
+        20,
+        14,
+        8,
+        20,
+        10
+      ]
+    }
+  ],
+  "featOptions": [
+    "TWF-STR",
+    "TWF-DEX",
+    "NIM-DEX",
+    "AL-DEX",
+    "AL-CON",
+    "SA-STR",
+    "SA-DEX",
+    "DW-STR",
+    "DW-DEX",
+    "TB-STR",
+    "TB-CON",
+    "SPEED-DEX",
+    "SPEED-CON",
+    "DD-DEX",
+    "PIERCE-STR",
+    "PIERCE-DEX",
+    "ATH-STR",
+    "ATH-DEX",
+    "MAGE-STR",
+    "MAGE-DEX",
+    "LUCK-STR",
+    "LUCK-DEX",
+    "LUCK-CON",
+    "LUCK-INT",
+    "LUCK-WIS",
+    "LUCK-CHA",
+    "SPELLRES-DEX",
+    "SPELLRES-CON",
+    "MM-INT",
+    "MM-WIS",
+    "MM-CHA",
+    "WC-INT",
+    "WC-WIS",
+    "WC-CHA",
+    "HEAL-INT",
+    "HEAL-WIS",
+    "HEAL-CHA",
+    "FEY-INT",
+    "FEY-WIS",
+    "FEY-CHA",
+    "ASI-DEX1WIS1",
+    "ASI-WIS2",
+    "ASI-DEX1CON1"
+  ],
+  "featMetaRequired": false,
+  "featBaseline": [
+    "TWF-DEX",
+    "NIM-DEX",
+    "MM-WIS",
+    "ASI-DEX1WIS1",
+    "ASI-WIS2"
+  ],
+  "featLevelExtras": {
+    "13": "Symbiotic Entity reaches 16 temporary HP."
+  },
+  "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+  "shortName": "Kensei & Spores",
+  "pitch": "Prepare Symbiotic Entity before closing with daggers and Flurry.",
+  "slug": "kensei-spores"
+}

@@ -1,0 +1,3272 @@
+{
+  "id": "karlach",
+  "name": "Karlach",
+  "variantLabel": "Hellspeaker 11 / Hexblade 9 · biggest pact smite",
+  "build": "Hellspeaker Illrigger 11 / Hexblade Warlock 9",
+  "role": "Create your own opening with Place Seal, then land a two-handed critical with a pact weapon.",
+  "subtitle": "Two-handed maul · one forced critical per short rest",
+  "summary": "Start with Illrigger 5 → Warlock 5 → Illrigger 11 → Warlock 9. This is the first route to try if Karlach should deliver her own critical without needing a specific ally to act first.",
+  "accent": "var(--character-karlach)",
+  "stats": {
+    "start": [
+      13,
+      14,
+      14,
+      8,
+      9,
+      17
+    ],
+    "end": [
+      14,
+      14,
+      14,
+      8,
+      10,
+      20
+    ]
+  },
+  "why": [
+    "Lies gives Charisma attacks at Illrigger 2. Pact of the Blade sets up the later smite. Hexblade adds Hex, maneuvers and smite spells.",
+    "Manual Place Seal uses the bonus action. Eldritch Smite uses a pact slot, leaving the two effects able to fit into one turn if both prompts appear.",
+    "Warlock 9 gives two fifth-level pact slots per short rest. A 6d8 Force smite would roll 12d8 on a critical, averaging 54 before rerolls. This excludes weapon damage and seals."
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "take": "Illrigger 1",
+      "split": "Illrigger 1",
+      "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+      "facts": [
+        [
+          "Seals",
+          3
+        ],
+        [
+          "Burn per seal",
+          "1d6"
+        ],
+        [
+          "Pact slots",
+          "—"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 2,
+      "take": "Illrigger 2",
+      "split": "Illrigger 2",
+      "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+      "facts": [
+        [
+          "Seals",
+          3
+        ],
+        [
+          "Burn per seal",
+          "1d6"
+        ],
+        [
+          "Pact slots",
+          "—"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 3,
+      "take": "Illrigger 3",
+      "split": "Hellspeaker 3",
+      "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "1d6"
+        ],
+        [
+          "Pact slots",
+          "—"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 4,
+      "take": "Illrigger 4",
+      "split": "Hellspeaker 4",
+      "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "1d6"
+        ],
+        [
+          "Pact slots",
+          "—"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 5,
+      "take": "Illrigger 5",
+      "split": "Hellspeaker 5",
+      "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "—"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 6,
+      "take": "Warlock 1",
+      "split": "Hellspeaker 5 / Warlock 1",
+      "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "1 × 1st"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 7,
+      "take": "Warlock 2",
+      "split": "Hellspeaker 5 / Warlock 2",
+      "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 1st"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 8,
+      "take": "Warlock 3",
+      "split": "Hellspeaker 5 / Hexblade 3",
+      "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 2nd"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 9,
+      "take": "Warlock 4",
+      "split": "Hellspeaker 5 / Hexblade 4",
+      "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 2nd"
+        ],
+        [
+          "Eldritch Smite",
+          "Level 10"
+        ]
+      ]
+    },
+    {
+      "level": 10,
+      "take": "Warlock 5",
+      "split": "Hellspeaker 5 / Hexblade 5",
+      "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 11,
+      "take": "Illrigger 6",
+      "split": "Hellspeaker 6 / Hexblade 5",
+      "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+      "facts": [
+        [
+          "Seals",
+          4
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 12,
+      "take": "Illrigger 7",
+      "split": "Hellspeaker 7 / Hexblade 5",
+      "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 13,
+      "take": "Illrigger 8",
+      "split": "Hellspeaker 8 / Hexblade 5",
+      "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 14,
+      "take": "Illrigger 9",
+      "split": "Hellspeaker 9 / Hexblade 5",
+      "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "2d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 15,
+      "take": "Illrigger 10",
+      "split": "Hellspeaker 10 / Hexblade 5",
+      "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 16,
+      "take": "Illrigger 11",
+      "split": "Hellspeaker 11 / Hexblade 5",
+      "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 17,
+      "take": "Warlock 6",
+      "split": "Hellspeaker 11 / Hexblade 6",
+      "gain": "Life Stealer rewards using Hex. Spend the bonus action on Hex when a target cannot be charmed or the fight will last several rounds.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 3rd"
+        ],
+        [
+          "Eldritch Smite",
+          "4d8"
+        ]
+      ]
+    },
+    {
+      "level": 18,
+      "take": "Warlock 7",
+      "split": "Hellspeaker 11 / Hexblade 7",
+      "gain": "Choose Tough through Lessons of the First Ones. Fourth-level pact slots raise Eldritch Smite to 5d8. Staggering Smite adds a Psychic control option.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 4th"
+        ],
+        [
+          "Eldritch Smite",
+          "5d8"
+        ]
+      ]
+    },
+    {
+      "level": 19,
+      "take": "Warlock 8",
+      "split": "Hellspeaker 11 / Hexblade 8",
+      "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 4th"
+        ],
+        [
+          "Eldritch Smite",
+          "5d8"
+        ]
+      ]
+    },
+    {
+      "level": 20,
+      "take": "Warlock 9",
+      "split": "Hellspeaker 11 / Hexblade 9",
+      "gain": "Choose Lifedrinker for an extra 1d6 on a qualifying melee hit once per turn. Two fifth-level pact slots now give 6d8 Eldritch Smites. Steel Wind Strike offers another use for a slot.",
+      "facts": [
+        [
+          "Seals",
+          5
+        ],
+        [
+          "Burn per seal",
+          "3d6"
+        ],
+        [
+          "Pact slots",
+          "2 × 5th"
+        ],
+        [
+          "Eldritch Smite",
+          "6d8"
+        ]
+      ]
+    }
+  ],
+  "feats": [
+    {
+      "level": 4,
+      "choice": "Heroic Rush · +1 CHA",
+      "result": "CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn."
+    },
+    {
+      "level": 9,
+      "choice": "Great Weapon Master · +1 STR",
+      "result": "STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action."
+    },
+    {
+      "level": 13,
+      "choice": "Ability Improvement · +2 CHA",
+      "result": "CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered."
+    },
+    {
+      "level": 19,
+      "choice": "Resilient · +1 WIS",
+      "result": "WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity."
+    }
+  ],
+  "gear": [
+    {
+      "title": "Two-handed maul · first choice",
+      "text": "Start with a 2d6 maul for Topple. A 2d6 greatsword with Graze is a good fallback. An attack bonus or extra damage dice can justify switching. Leave the tested psychic greatsword on Lae’zel."
+    },
+    {
+      "title": "Check the main hand",
+      "text": "Bind the actual weapon with Pact of the Blade before the fight and check again after swapping gear. Lies changes the attack stat with a separate status. Eldritch Smite checks for the pact weapon status."
+    },
+    {
+      "title": "Medium armor and movement",
+      "text": "Use medium armor with up to +2 AC from DEX. Seek initiative, movement and resistance to control so the target stays within reach. Ashlyn keeps the lightning armor."
+    },
+    {
+      "title": "Critical range or more dice?",
+      "text": "If Honey-Sweet Blade is available, extra damage dice help the chosen critical. A wider critical range helps later attacks, especially with advantage. Compare the combat log before giving up accuracy or mobility."
+    }
+  ],
+  "spells": [
+    {
+      "title": "Place Seal or Baleful Interdict?",
+      "text": "Manual Place Seal spends a bonus action and a seal at up to 9 m. Charm Enemy adds Charmed without a separate save in the published action. Immunity still matters. The default on-hit toggle spends a seal and leaves the enemy Interdicted without applying that charm."
+    },
+    {
+      "title": "Honey-Sweet Blade",
+      "text": "Weapon attacks have advantage while the target is Charmed. Once per short rest the separate prompt can set a qualifying hit to a natural 20. Save it on a natural critical or a paralyzed enemy. Check the target’s status again before the next swing."
+    },
+    {
+      "title": "Eldritch Smite",
+      "text": "Set the critical version to Ask. It spends a pact slot after a qualifying hit. A surviving target of Large size or smaller can also fall Prone on a failed Constitution save. Pact of the Blade and Warlock 5 supply the smite. Any patron can take that invocation."
+    },
+    {
+      "title": "When is a slot worth spending on utility?",
+      "text": "Keep Counterspell ready for a spell that could decide the fight. If the other casters cover it, learn Fly or Dispel Magic instead. Each pact slot spent here leaves one fewer smite until you rest."
+    },
+    {
+      "title": "When to use Hexblade",
+      "text": "Hex grants maneuvers on a cursed target. Use Stymying Mark to help the next saving throw effect. Hex uses concentration and competes with Place Seal for the bonus action. The published Hexblade features give no reason to budget for a wider critical range."
+    },
+    {
+      "title": "Burning Seals",
+      "text": "Choose Fire or Necrotic and burn the seals together. Each deals 1d6 at Illrigger 1, 2d6 at 5 and 3d6 at 10. An enemy dying with unburned seals returns them. Against a Wet target, prefer Necrotic if its resistances allow."
+    },
+    {
+      "title": "Terrorizing Force and Incontrovertible",
+      "text": "Illrigger 11 adds 1d8 Cold to weapon hits. Have Shadowheart apply Wet immediately before the attacks when possible. Interdicted targets also roll Wisdom and Charisma saves with disadvantage for two turns. Astarion can follow with Hold Person against a humanoid."
+    },
+    {
+      "title": "Blade cantrips · action cost",
+      "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+    }
+  ],
+  "rotation": [
+    {
+      "title": "Before the fight",
+      "text": "Set Honey-Sweet Blade and critical smites to Ask. Turn off automatic Baleful Interdict when rationing seals. Check the maul’s binding, the target’s immunity and which ally will act next."
+    },
+    {
+      "title": "When Karlach sets up the hit",
+      "text": "Use the bonus action on Place Seal. Confirm Charmed, then take an ordinary main-hand attack before anyone damages the enemy. Accept Honey-Sweet Blade on a noncritical hit worth converting."
+    },
+    {
+      "title": "Spend a pact slot only if it matters",
+      "text": "If the enemy survives and the critical Eldritch Smite prompt appears, accept it. Finish with the second attack. Leave a seal to be refunded on death or burn it separately if the target will live."
+    },
+    {
+      "title": "When Astarion lands Hold Person",
+      "text": "Move within 3 m of the paralyzed enemy and connect with a melee attack. Take the automatic critical and keep Honey-Sweet Blade. Use a smite if the enemy survives the weapon hit."
+    },
+    {
+      "title": "When charm fails",
+      "text": "If an enemy is immune, use Hex and Stymying Mark or ordinary attacks. A natural critical still qualifies for the smite prompt. With the critical conversion spent, a later manual seal can still give advantage while Charmed lasts."
+    }
+  ],
+  "notes": [
+    "Start with 13 / 14 / 13 / 8 / 9 / 15. Add +1 CON and +2 CHA. Heavy melee weapons impose disadvantage below 13 STR even with Charisma attacks.",
+    "Heroic Rush gives advantage after a critical. Existing advantage from Charmed, Team Tactics or another source still uses two dice. Its biggest payoff is a follow-up attack against a new target. If a critical also kills, check for Victorious Inspiration to help an ally once per short rest.",
+    "The main trade is the fifth feat. Compared with 12/8, gain Lifedrinker and 1d8 per Eldritch Smite. On a critical the difference is 2d8, averaging 9 more Force damage before rerolls.",
+    "Test once on a durable, charmable enemy with no other damage queued. Check the combat log for the converted hit and then the critical smite prompt. If using Heroic Rush, also look for Triumphant Boost. The order of the smite prompts and the forced critical’s interaction with the boost are unconfirmed in this save. A killing blow can suppress the smite prompt.",
+    "Once the pact binding supplies Charisma, a respec can replace Lies with Inexorable. It adds +1 to saves per hostile within 3 m, up to +5. Keep Lies until the combat log confirms the pact weapon uses CHA.",
+    "Lessons of the First Ones selections are invocations. The plan counts no ability increases from them. Skip Thirsting Blade because Illrigger 5 already provides Extra Attack.",
+    "Readout dice show base damage before critical doubling. Treat a seal burn as a separate effect. The guide counts a single smite on each hit."
+  ],
+  "alternatives": [
+    {
+      "title": "Would Elven Accuracy help?",
+      "text": "With another mod removing the racial prerequisite, it can improve an advantaged Charisma attack before the first critical. It also helps after the forced critical is spent. Check the attack stat in the combat log. Strength attacks cannot trigger it."
+    },
+    {
+      "title": "When an ally supplies the charm",
+      "text": "Skip Place Seal. After the critical Eldritch Smite, use the free bonus action for the Great Weapon Master follow-up if available. Save the pact slot when a normal hit would finish the target."
+    },
+    {
+      "title": "Want the largest smite sooner?",
+      "text": "Take Warlock straight from 5 to 9, then finish Illrigger. The 6d8 smite comes at character 14. You delay the Cold damage and save penalties to 20."
+    },
+    {
+      "title": "Want both smite choices?",
+      "text": "Hellspeaker 12 / Hexblade 5 / Devotion 3 keeps a fourth feat and Sacred Weapon. The pact smite stays at 4d8. Pick the right smite for the turn and avoid assuming both will trigger."
+    }
+  ],
+  "sourceIds": [
+    "charm",
+    "auto",
+    "honey",
+    "crit",
+    "lies",
+    "heavy",
+    "cold",
+    "incontro",
+    "wetvuln",
+    "classes",
+    "subclasses",
+    "feats",
+    "featselectors",
+    "progressions",
+    "spells",
+    "eld",
+    "eldcrit",
+    "bind",
+    "life",
+    "mind",
+    "slotrule",
+    "hrchoice",
+    "hrcrit",
+    "hrstatus",
+    "hrinspire",
+    "eareq",
+    "eaattack",
+    "wartools"
+  ],
+  "pickerHelp": "Start with 11/9 if Karlach usually opens. Compare Devotion if allies often set up the critical. Each build has its own level 4 feat selector below the ability scores.",
+  "compare": {
+    "heading": "What should Karlach gain from the split? Select a plan to explore.",
+    "items": [
+      {
+        "target": "karlach",
+        "title": "11 / 9 · largest pact smite",
+        "text": "Charm an enemy and add a 6d8 Force smite. Two fifth-level pact slots, Lifedrinker and four feats."
+      },
+      {
+        "target": "karlach-flex",
+        "title": "12 / 8 · fifth feat",
+        "text": "Same first 19 levels as 11/9. Take another feat and keep a 5d8 Force smite."
+      },
+      {
+        "target": "karlach-both",
+        "title": "12 / 5 / 3 · both choices",
+        "text": "A 4d8 pact smite after Place Seal, or Divine Smite when the party supplies the opening. Adds Sacred Weapon."
+      },
+      {
+        "target": "karlach-oath",
+        "title": "12 / 8 · Paladin aura",
+        "text": "Divine Smite comes at 7. The save aura comes at 18. Needs a free bonus action to smite."
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "karlach-flex",
+      "name": "Karlach",
+      "variantLabel": "Hellspeaker 12 / Hexblade 8 · extra feat",
+      "build": "Hellspeaker Illrigger 12 / Hexblade Warlock 8",
+      "role": "Keep the same first 19 levels and spend the final level on another feat.",
+      "subtitle": "Five feats · fourth-level pact slots",
+      "summary": "Choose this if Karlach needs more durability. The forced critical comes just as often as on 11/9. The final trade is between a fifth feat and the Warlock 9 upgrades.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          13,
+          14,
+          14,
+          8,
+          9,
+          17
+        ],
+        "end": [
+          14,
+          14,
+          16,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "Two fourth-level pact slots support 5d8 Force each, or 10d8 if the critical doubles those dice. That averages 45 before rerolls and excludes the weapon.",
+        "The final +2 CON provides 20 additional HP at level 20. The price is Lifedrinker and one die per smite before doubling.",
+        "You can wait until the last level to decide. The first 19 levels match the 11/9 build."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Illrigger 1",
+          "split": "Illrigger 1",
+          "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Illrigger 2",
+          "split": "Illrigger 2",
+          "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Illrigger 3",
+          "split": "Hellspeaker 3",
+          "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Illrigger 4",
+          "split": "Hellspeaker 4",
+          "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Illrigger 5",
+          "split": "Hellspeaker 5",
+          "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Warlock 1",
+          "split": "Hellspeaker 5 / Warlock 1",
+          "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "1 × 1st"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Warlock 2",
+          "split": "Hellspeaker 5 / Warlock 2",
+          "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 1st"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Warlock 3",
+          "split": "Hellspeaker 5 / Hexblade 3",
+          "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 2nd"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Warlock 4",
+          "split": "Hellspeaker 5 / Hexblade 4",
+          "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 2nd"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Warlock 5",
+          "split": "Hellspeaker 5 / Hexblade 5",
+          "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Illrigger 6",
+          "split": "Hellspeaker 6 / Hexblade 5",
+          "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Illrigger 7",
+          "split": "Hellspeaker 7 / Hexblade 5",
+          "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Illrigger 8",
+          "split": "Hellspeaker 8 / Hexblade 5",
+          "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Illrigger 9",
+          "split": "Hellspeaker 9 / Hexblade 5",
+          "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Illrigger 10",
+          "split": "Hellspeaker 10 / Hexblade 5",
+          "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Illrigger 11",
+          "split": "Hellspeaker 11 / Hexblade 5",
+          "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Warlock 6",
+          "split": "Hellspeaker 11 / Hexblade 6",
+          "gain": "Life Stealer rewards using Hex. Spend the bonus action on Hex when a target cannot be charmed or the fight will last several rounds.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Warlock 7",
+          "split": "Hellspeaker 11 / Hexblade 7",
+          "gain": "Choose Tough through Lessons of the First Ones. Fourth-level pact slots raise Eldritch Smite to 5d8. Staggering Smite adds a Psychic control option.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 4th"
+            ],
+            [
+              "Eldritch Smite",
+              "5d8"
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Warlock 8",
+          "split": "Hellspeaker 11 / Hexblade 8",
+          "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 4th"
+            ],
+            [
+              "Eldritch Smite",
+              "5d8"
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Illrigger 12",
+          "split": "Hellspeaker 12 / Hexblade 8",
+          "gain": "Ability Improvement · +2 CON. CON 16. Raise HP and concentration saves.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 4th"
+            ],
+            [
+              "Eldritch Smite",
+              "5d8"
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Heroic Rush · +1 CHA",
+          "result": "CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn."
+        },
+        {
+          "level": 9,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered."
+        },
+        {
+          "level": 19,
+          "choice": "Resilient · +1 WIS",
+          "result": "WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 16. Raise HP and concentration saves."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Two-handed maul · first choice",
+          "text": "Start with a 2d6 maul for Topple. A 2d6 greatsword with Graze is a good fallback. An attack bonus or extra damage dice can justify switching. Leave the tested psychic greatsword on Lae’zel."
+        },
+        {
+          "title": "Check the main hand",
+          "text": "Bind the actual weapon with Pact of the Blade before the fight and check again after swapping gear. Lies changes the attack stat with a separate status. Eldritch Smite checks for the pact weapon status."
+        },
+        {
+          "title": "Medium armor and movement",
+          "text": "Use medium armor with up to +2 AC from DEX. Seek initiative, movement and resistance to control so the target stays within reach. Ashlyn keeps the lightning armor."
+        },
+        {
+          "title": "Critical range or more dice?",
+          "text": "If Honey-Sweet Blade is available, extra damage dice help the chosen critical. A wider critical range helps later attacks, especially with advantage. Compare the combat log before giving up accuracy or mobility."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Place Seal or Baleful Interdict?",
+          "text": "Manual Place Seal spends a bonus action and a seal at up to 9 m. Charm Enemy adds Charmed without a separate save in the published action. Immunity still matters. The default on-hit toggle spends a seal and leaves the enemy Interdicted without applying that charm."
+        },
+        {
+          "title": "Honey-Sweet Blade",
+          "text": "Weapon attacks have advantage while the target is Charmed. Once per short rest the separate prompt can set a qualifying hit to a natural 20. Save it on a natural critical or a paralyzed enemy. Check the target’s status again before the next swing."
+        },
+        {
+          "title": "Eldritch Smite",
+          "text": "Set the critical version to Ask. It spends a pact slot after a qualifying hit. A surviving target of Large size or smaller can also fall Prone on a failed Constitution save. Pact of the Blade and Warlock 5 supply the smite. Any patron can take that invocation."
+        },
+        {
+          "title": "When is a slot worth spending on utility?",
+          "text": "Keep Counterspell ready for a spell that could decide the fight. If the other casters cover it, learn Fly or Dispel Magic instead. Each pact slot spent here leaves one fewer smite until you rest."
+        },
+        {
+          "title": "When to use Hexblade",
+          "text": "Hex grants maneuvers on a cursed target. Use Stymying Mark to help the next saving throw effect. Hex uses concentration and competes with Place Seal for the bonus action. The published Hexblade features give no reason to budget for a wider critical range."
+        },
+        {
+          "title": "Burning Seals",
+          "text": "Choose Fire or Necrotic and burn the seals together. Each deals 1d6 at Illrigger 1, 2d6 at 5 and 3d6 at 10. An enemy dying with unburned seals returns them. Against a Wet target, prefer Necrotic if its resistances allow."
+        },
+        {
+          "title": "Terrorizing Force and Incontrovertible",
+          "text": "Illrigger 11 adds 1d8 Cold to weapon hits. Have Shadowheart apply Wet immediately before the attacks when possible. Interdicted targets also roll Wisdom and Charisma saves with disadvantage for two turns. Astarion can follow with Hold Person against a humanoid."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before the fight",
+          "text": "Set Honey-Sweet Blade and critical smites to Ask. Turn off automatic Baleful Interdict when rationing seals. Check the maul’s binding, the target’s immunity and which ally will act next."
+        },
+        {
+          "title": "When Karlach sets up the hit",
+          "text": "Use the bonus action on Place Seal. Confirm Charmed, then take an ordinary main-hand attack before anyone damages the enemy. Accept Honey-Sweet Blade on a noncritical hit worth converting."
+        },
+        {
+          "title": "Spend a pact slot only if it matters",
+          "text": "If the enemy survives and the critical Eldritch Smite prompt appears, accept it. Finish with the second attack. Leave a seal to be refunded on death or burn it separately if the target will live."
+        },
+        {
+          "title": "When Astarion lands Hold Person",
+          "text": "Move within 3 m of the paralyzed enemy and connect with a melee attack. Take the automatic critical and keep Honey-Sweet Blade. Use a smite if the enemy survives the weapon hit."
+        },
+        {
+          "title": "When charm fails",
+          "text": "If an enemy is immune, use Hex and Stymying Mark or ordinary attacks. A natural critical still qualifies for the smite prompt. With the critical conversion spent, a later manual seal can still give advantage while Charmed lasts."
+        }
+      ],
+      "notes": [
+        "Start with 13 / 14 / 13 / 8 / 9 / 15. Add +1 CON and +2 CHA. Heavy melee weapons impose disadvantage below 13 STR even with Charisma attacks.",
+        "Heroic Rush gives advantage after a critical. Existing advantage from Charmed, Team Tactics or another source still uses two dice. Its biggest payoff is a follow-up attack against a new target. If a critical also kills, check for Victorious Inspiration to help an ally once per short rest.",
+        "If the extra feat would only marginally help Karlach, the stronger smite and Lifedrinker make Warlock 9 an easy final choice.",
+        "Test once on a durable, charmable enemy with no other damage queued. Check the combat log for the converted hit and then the critical smite prompt. If using Heroic Rush, also look for Triumphant Boost. The order of the smite prompts and the forced critical’s interaction with the boost are unconfirmed in this save. A killing blow can suppress the smite prompt.",
+        "Once the pact binding supplies Charisma, a respec can replace Lies with Inexorable. It adds +1 to saves per hostile within 3 m, up to +5. Keep Lies until the combat log confirms the pact weapon uses CHA.",
+        "Lessons of the First Ones selections are invocations. The plan counts no ability increases from them. Skip Thirsting Blade because Illrigger 5 already provides Extra Attack.",
+        "Readout dice show base damage before critical doubling. Treat a seal burn as a separate effect. The guide counts a single smite on each hit."
+      ],
+      "alternatives": [
+        {
+          "title": "Would Elven Accuracy help?",
+          "text": "With another mod removing the racial prerequisite, it can improve an advantaged Charisma attack before the first critical. It also helps after the forced critical is spent. Check the attack stat in the combat log. Strength attacks cannot trigger it."
+        },
+        {
+          "title": "When an ally supplies the charm",
+          "text": "Skip Place Seal. After the critical Eldritch Smite, use the free bonus action for the Great Weapon Master follow-up if available. Save the pact slot when a normal hit would finish the target."
+        },
+        {
+          "title": "Switch at level 20",
+          "text": "Take Warlock 9 in place of Illrigger 12 for the main route. Keep all earlier choices."
+        }
+      ],
+      "sourceIds": [
+        "charm",
+        "auto",
+        "honey",
+        "crit",
+        "lies",
+        "heavy",
+        "cold",
+        "incontro",
+        "wetvuln",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "progressions",
+        "spells",
+        "eld",
+        "eldcrit",
+        "bind",
+        "life",
+        "mind",
+        "slotrule",
+        "hrchoice",
+        "hrcrit",
+        "hrstatus",
+        "hrinspire",
+        "eareq",
+        "eaattack",
+        "wartools"
+      ],
+      "featDefault": "rush",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "RUSH-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "RES-WIS",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "cha-first",
+          "label": "Charisma first · accuracy",
+          "summary": "Max CHA at the second feat; delay Great Weapon Master until the third. Improve accuracy on every weapon attack and save DC early.",
+          "choices": [
+            "RUSH-CHA",
+            "ASI-CHA2",
+            "GWM-STR",
+            "RES-WIS",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "crit-leader",
+          "label": "Crit-to-team support",
+          "summary": "Lords’ Alliance Agent produces Heroic Inspiration from criticals; Crusher makes bludgeoning crits enable ally attacks. Requires a bludgeoning weapon for Crusher. Rebalances point buy to avoid odd CON.",
+          "choices": [
+            "LORD-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "CRUSH-CON",
+            "ASI-CON2"
+          ],
+          "start": [
+            13,
+            14,
+            13,
+            8,
+            10,
+            17
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "utility",
+          "label": "Utility and smite slots",
+          "summary": "Fey Touched saves pact/Paladin slots with mobility and a free spell; no AoE metamagic investment. Preserve core stat plan.",
+          "choices": [
+            "FEY-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "RES-WIS",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "RUSH-CON",
+        "RUSH-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "EA-DEX",
+        "EA-INT",
+        "EA-WIS",
+        "EA-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "GWM-STR",
+        "CRUSH-STR",
+        "CRUSH-CON",
+        "HAM-STR",
+        "HAM-CON",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "AL-DEX",
+        "AL-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "INFERNAL-CON",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-CHA2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "RUSH-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "RES-WIS",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Extra Feat",
+      "pitch": "Take a fifth feat at level 20 in exchange for smaller pact slots.",
+      "slug": "extra-feat"
+    },
+    {
+      "id": "karlach-both",
+      "name": "Karlach",
+      "variantLabel": "Hellspeaker 12 / Hexblade 5 / Devotion 3 · both smites",
+      "build": "Hellspeaker Illrigger 12 / Hexblade Warlock 5 / Devotion Paladin 3",
+      "role": "Choose a smite after seeing who can set up the opening. Save pact slots for the turns Karlach needs to charm someone herself.",
+      "subtitle": "Two ways to smite · Sacred Weapon",
+      "summary": "Stay on the main route to character 10. Add three Paladin levels for Divine Smite and Sacred Weapon, then return to Illrigger. This gives Karlach more ways to spend her resources when the party changes.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          13,
+          14,
+          14,
+          8,
+          9,
+          17
+        ],
+        "end": [
+          14,
+          14,
+          14,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "At character 10, use a 4d8 Eldritch Smite after a manual seal. At 12, add Divine Smite on turns when a teammate sets up the critical.",
+        "Devotion 3 improves accuracy with Sacred Weapon. It can matter more than another damage die against high AC.",
+        "The cost is two levels of pact slot progression and later Illrigger features. The Cold damage and Incontrovertible arrive at 19."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Illrigger 1",
+          "split": "Illrigger 1",
+          "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Illrigger 2",
+          "split": "Illrigger 2",
+          "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Illrigger 3",
+          "split": "Hellspeaker 3",
+          "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Illrigger 4",
+          "split": "Hellspeaker 4",
+          "gain": "Heroic Rush · +1 CHA. CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Illrigger 5",
+          "split": "Hellspeaker 5",
+          "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "—"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Warlock 1",
+          "split": "Hellspeaker 5 / Warlock 1",
+          "gain": "Choose Pact of the Blade and bind the equipped main-hand weapon. Learn Eldritch Blast for distant enemies. One first-level pact slot.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "1 × 1st"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Warlock 2",
+          "split": "Hellspeaker 5 / Warlock 2",
+          "gain": "Take Savage Attacker through Lessons of the First Ones and Eldritch Mind for concentration. Gain a second pact slot.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 1st"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Warlock 3",
+          "split": "Hellspeaker 5 / Hexblade 3",
+          "gain": "Choose Hexblade. Use free Hex casts and Stymying Mark against a durable enemy. Wrathful Smite offers fear. Both pact slots are now second level.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 2nd"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Warlock 4",
+          "split": "Hellspeaker 5 / Hexblade 4",
+          "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 2nd"
+            ],
+            [
+              "Eldritch Smite",
+              "Level 10"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Warlock 5",
+          "split": "Hellspeaker 5 / Hexblade 5",
+          "gain": "Choose Eldritch Smite and the Alert invocation from Lessons of the First Ones. Learn Counterspell for emergencies. Each of the two third-level pact slots can fuel a 4d8 Force smite.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Paladin 1",
+          "split": "Hellspeaker 5 / Hexblade 5 / Paladin 1",
+          "gain": "Gain Lay on Hands. Choose different masteries for spare weapons. Keep using the maul or greatsword for primary attacks.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Paladin 2",
+          "split": "Hellspeaker 5 / Hexblade 5 / Paladin 2",
+          "gain": "Choose Defence for +1 AC in armor. Turn on the critical Divine Smite prompts. Reserve the bonus action for a smite on turns when a teammate supplies the opening.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Paladin 3",
+          "split": "Hellspeaker 5 / Hexblade 5 / Devotion 3",
+          "gain": "Choose Devotion. Sacred Weapon costs Channel Oath, adds Charisma to attack rolls and changes the weapon damage to Radiant. Check enemy defenses before activating it.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Illrigger 6",
+          "split": "Hellspeaker 6 / Hexblade 5 / Devotion 3",
+          "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Illrigger 7",
+          "split": "Hellspeaker 7 / Hexblade 5 / Devotion 3",
+          "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Illrigger 8",
+          "split": "Hellspeaker 8 / Hexblade 5 / Devotion 3",
+          "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Illrigger 9",
+          "split": "Hellspeaker 9 / Hexblade 5 / Devotion 3",
+          "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Illrigger 10",
+          "split": "Hellspeaker 10 / Hexblade 5 / Devotion 3",
+          "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Illrigger 11",
+          "split": "Hellspeaker 11 / Hexblade 5 / Devotion 3",
+          "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Illrigger 12",
+          "split": "Hellspeaker 12 / Hexblade 5 / Devotion 3",
+          "gain": "Resilient · +1 WIS. WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Pact slots",
+              "2 × 3rd"
+            ],
+            [
+              "Eldritch Smite",
+              "4d8"
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Heroic Rush · +1 CHA",
+          "result": "CHA 18. A critical hit grants +3 m of movement and advantage on attacks through the end of your next turn."
+        },
+        {
+          "level": 9,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered."
+        },
+        {
+          "level": 20,
+          "choice": "Resilient · +1 WIS",
+          "result": "WIS 10 and Wisdom save proficiency. Stay in the fight against control effects even after gaining charm immunity."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Two-handed maul · first choice",
+          "text": "Start with a 2d6 maul for Topple. A 2d6 greatsword with Graze is a good fallback. An attack bonus or extra damage dice can justify switching. Leave the tested psychic greatsword on Lae’zel."
+        },
+        {
+          "title": "Check the main hand",
+          "text": "Bind the actual weapon with Pact of the Blade before the fight and check again after swapping gear. Lies changes the attack stat with a separate status. Eldritch Smite checks for the pact weapon status."
+        },
+        {
+          "title": "Medium armor and movement",
+          "text": "Use medium armor with up to +2 AC from DEX. Seek initiative, movement and resistance to control so the target stays within reach. Ashlyn keeps the lightning armor."
+        },
+        {
+          "title": "Critical range or more dice?",
+          "text": "If Honey-Sweet Blade is available, extra damage dice help the chosen critical. A wider critical range helps later attacks, especially with advantage. Compare the combat log before giving up accuracy or mobility."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Place Seal or Baleful Interdict?",
+          "text": "Manual Place Seal spends a bonus action and a seal at up to 9 m. Charm Enemy adds Charmed without a separate save in the published action. Immunity still matters. The default on-hit toggle spends a seal and leaves the enemy Interdicted without applying that charm."
+        },
+        {
+          "title": "Honey-Sweet Blade",
+          "text": "Weapon attacks have advantage while the target is Charmed. Once per short rest the separate prompt can set a qualifying hit to a natural 20. Save it on a natural critical or a paralyzed enemy. Check the target’s status again before the next swing."
+        },
+        {
+          "title": "Eldritch Smite",
+          "text": "Set the critical version to Ask. It spends a pact slot after a qualifying hit. A surviving target of Large size or smaller can also fall Prone on a failed Constitution save. Pact of the Blade and Warlock 5 supply the smite. Any patron can take that invocation."
+        },
+        {
+          "title": "When is a slot worth spending on utility?",
+          "text": "Keep Counterspell ready for a spell that could decide the fight. If the other casters cover it, learn Fly or Dispel Magic instead. Each pact slot spent here leaves one fewer smite until you rest."
+        },
+        {
+          "title": "When to use Hexblade",
+          "text": "Hex grants maneuvers on a cursed target. Use Stymying Mark to help the next saving throw effect. Hex uses concentration and competes with Place Seal for the bonus action. The published Hexblade features give no reason to budget for a wider critical range."
+        },
+        {
+          "title": "Divine Smite",
+          "text": "The free Paladin’s Smite saves one spell slot per long rest. Both versions cost a bonus action. A first-level slot deals 2d8 Radiant before a critical, plus 1d8 against fiends and undead. A second-level slot raises the base to 3d8."
+        },
+        {
+          "title": "Sacred Weapon",
+          "text": "Spend Channel Oath for a long accuracy boost. It adds Charisma to the attack roll and overrides the weapon damage type with Radiant. It does not supply another Charisma damage modifier. Skip it when an enemy punishes Radiant damage."
+        },
+        {
+          "title": "Burning Seals",
+          "text": "Choose Fire or Necrotic and burn the seals together. Each deals 1d6 at Illrigger 1, 2d6 at 5 and 3d6 at 10. An enemy dying with unburned seals returns them. Against a Wet target, prefer Necrotic if its resistances allow."
+        },
+        {
+          "title": "Terrorizing Force and Incontrovertible",
+          "text": "Illrigger 11 adds 1d8 Cold to weapon hits. Have Shadowheart apply Wet immediately before the attacks when possible. Interdicted targets also roll Wisdom and Charisma saves with disadvantage for two turns. Astarion can follow with Hold Person against a humanoid."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before the fight",
+          "text": "Set Honey-Sweet Blade and critical smites to Ask. Turn off automatic Baleful Interdict when rationing seals. Check the maul’s binding, the target’s immunity and which ally will act next."
+        },
+        {
+          "title": "If Karlach must charm",
+          "text": "Spend the bonus action on Place Seal. Attack with the bound maul. Take Honey-Sweet Blade and choose the Eldritch Smite prompt if it appears."
+        },
+        {
+          "title": "When Lae’zel charms first",
+          "text": "A failed Wisdom save against Beguiling Magic can leave the target Charmed. Have Karlach swing before other damage breaks the condition. Use Honey-Sweet Blade on the hit and spend the free bonus action on Divine Smite if prompted."
+        },
+        {
+          "title": "When Astarion lands Hold Person",
+          "text": "Move within 3 m of the paralyzed enemy and connect with a melee attack. Take the automatic critical and keep Honey-Sweet Blade. Use a smite if the enemy survives the weapon hit."
+        },
+        {
+          "title": "If both options appear",
+          "text": "For burst damage, favor a third-level pact slot for 4d8 Force. To conserve it, take the free Divine Smite or a low-level Paladin slot if available. Check the resource shown in the prompt."
+        }
+      ],
+      "notes": [
+        "Start with 13 / 14 / 13 / 8 / 9 / 15. Add +1 CON and +2 CHA. Heavy melee weapons impose disadvantage below 13 STR even with Charisma attacks.",
+        "Heroic Rush gives advantage after a critical. Existing advantage from Charmed, Team Tactics or another source still uses two dice. Its biggest payoff is a follow-up attack against a new target. If a critical also kills, check for Victorious Inspiration to help an ally once per short rest.",
+        "Check that the weapon remains pact-bound after activating Sacred Weapon. Treat both smites as options for different hits. This route does not rely on stacking two smites on one attack.",
+        "Test once on a durable, charmable enemy with no other damage queued. Check the combat log for the converted hit and then the critical smite prompt. If using Heroic Rush, also look for Triumphant Boost. The order of the smite prompts and the forced critical’s interaction with the boost are unconfirmed in this save. A killing blow can suppress the smite prompt.",
+        "Once the pact binding supplies Charisma, a respec can replace Lies with Inexorable. It adds +1 to saves per hostile within 3 m, up to +5. Keep Lies until the combat log confirms the pact weapon uses CHA.",
+        "Lessons of the First Ones selections are invocations. The plan counts no ability increases from them. Skip Thirsting Blade because Illrigger 5 already provides Extra Attack.",
+        "Readout dice show base damage before critical doubling. Treat a seal burn as a separate effect. The guide counts a single smite on each hit."
+      ],
+      "alternatives": [
+        {
+          "title": "Would Elven Accuracy help?",
+          "text": "With another mod removing the racial prerequisite, it can improve an advantaged Charisma attack before the first critical. It also helps after the forced critical is spent. Check the attack stat in the combat log. Strength attacks cannot trigger it."
+        },
+        {
+          "title": "Want bigger pact smites?",
+          "text": "Hellspeaker 11 / Hexblade 7 / Paladin 2 raises the pact smite to 5d8 and keeps the Divine Smite option. It has three feats and gives up Sacred Weapon. Keep CHA 20 and Great Weapon Master, dropping Resilient."
+        },
+        {
+          "title": "Want reliable saving throws?",
+          "text": "Take Devotion to 8 without Warlock. The aura reaches nearby allies, and Lies keeps the maul on Charisma."
+        }
+      ],
+      "sourceIds": [
+        "charm",
+        "auto",
+        "honey",
+        "crit",
+        "lies",
+        "heavy",
+        "cold",
+        "incontro",
+        "wetvuln",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "progressions",
+        "spells",
+        "eld",
+        "eldcrit",
+        "bind",
+        "life",
+        "mind",
+        "slotrule",
+        "divcrit",
+        "sacred",
+        "sacredhit",
+        "hrchoice",
+        "hrcrit",
+        "hrstatus",
+        "hrinspire",
+        "eareq",
+        "eaattack",
+        "wartools"
+      ],
+      "featDefault": "rush",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "RUSH-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "RES-WIS"
+          ],
+          "end": [
+            14,
+            14,
+            14,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "cha-first",
+          "label": "Charisma first · accuracy",
+          "summary": "Max CHA at the second feat; delay Great Weapon Master until the third. Improve accuracy on every weapon attack and save DC early.",
+          "choices": [
+            "RUSH-CHA",
+            "ASI-CHA2",
+            "GWM-STR",
+            "RES-WIS"
+          ],
+          "end": [
+            14,
+            14,
+            14,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "crit-leader",
+          "label": "Crit-to-team support",
+          "summary": "Lords’ Alliance Agent produces Heroic Inspiration from criticals; Crusher makes bludgeoning crits enable ally attacks. Requires a bludgeoning weapon for Crusher. Rebalances point buy to avoid odd CON.",
+          "choices": [
+            "LORD-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "CRUSH-CON"
+          ],
+          "start": [
+            13,
+            14,
+            13,
+            8,
+            10,
+            17
+          ],
+          "end": [
+            14,
+            14,
+            14,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "utility",
+          "label": "Utility and smite slots",
+          "summary": "Fey Touched saves pact/Paladin slots with mobility and a free spell; no AoE metamagic investment. Preserve core stat plan.",
+          "choices": [
+            "FEY-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "RES-WIS"
+          ],
+          "end": [
+            14,
+            14,
+            14,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "RUSH-CON",
+        "RUSH-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "EA-DEX",
+        "EA-INT",
+        "EA-WIS",
+        "EA-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "GWM-STR",
+        "CRUSH-STR",
+        "CRUSH-CON",
+        "HAM-STR",
+        "HAM-CON",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "AL-DEX",
+        "AL-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "INFERNAL-CON",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-CHA2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "RUSH-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "RES-WIS"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Twin Smites",
+      "pitch": "Choose between pact smites and Divine Smite.",
+      "slug": "twin-smites"
+    },
+    {
+      "id": "karlach-oath",
+      "name": "Karlach",
+      "variantLabel": "Hellspeaker 12 / Devotion 8 · Divine Smite and aura",
+      "build": "Hellspeaker Illrigger 12 / Devotion Paladin 8",
+      "role": "Let a teammate supply the opening, then use the bonus action for Divine Smite and keep nearby allies safe.",
+      "subtitle": "Ally-assisted criticals · melee protection",
+      "summary": "Choose this if Lae’zel or Astarion often acts before Karlach. Start Illrigger 5 → Paladin 4 → Illrigger 12 → Paladin 8. Divine Smite arrives at character 7 and Sacred Weapon at 8.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          13,
+          13,
+          14,
+          8,
+          10,
+          17
+        ],
+        "end": [
+          14,
+          14,
+          16,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "Lies handles Charisma attacks, so Karlach can stay on just two classes. Sacred Weapon adds Charisma to accuracy while active.",
+        "A teammate’s charm leaves Karlach’s bonus action available. On a normal turn, her own Place Seal and Divine Smite compete for it.",
+        "By Paladin 6, Aura of Protection gives nearby allies +5 to saves. If Lae’zel is also taking Conquest, compare how often both auras would cover the same characters."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Illrigger 1",
+          "split": "Illrigger 1",
+          "gain": "Start Illrigger. Learn Topple for a maul and Graze for a greatsword. Baleful Interdict gives three seals and 1d6 burns. Check the automatic seal toggle.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 2,
+          "take": "Illrigger 2",
+          "split": "Illrigger 2",
+          "gain": "Choose Lies to attack with Charisma and Bedevil to weaken a saving throw after burning a seal. Equip the weapon again if the combat log still shows Strength.",
+          "facts": [
+            [
+              "Seals",
+              3
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 3,
+          "take": "Illrigger 3",
+          "split": "Hellspeaker 3",
+          "gain": "Choose Hellspeaker. Gain a fourth seal, Moloch’s Blessing, Charm Enemy and Honey-Sweet Blade. Try manual Place Seal before attacking.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 4,
+          "take": "Illrigger 4",
+          "split": "Hellspeaker 4",
+          "gain": "Fey Touched · +1 CHA. CHA 18. Gain Misty Step and a first-level Enchantment or Divination spell. Each can be cast once per long rest without a slot.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "1d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 5,
+          "take": "Illrigger 5",
+          "split": "Hellspeaker 5",
+          "gain": "Extra Attack. Burning a seal now deals 2d6 Fire or Necrotic. Save unburned seals on a dying enemy for the refund.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 6,
+          "take": "Paladin 1",
+          "split": "Hellspeaker 5 / Paladin 1",
+          "gain": "Gain Lay on Hands. Choose different masteries for spare weapons. Keep using the maul or greatsword for primary attacks.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "Level 7"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 7,
+          "take": "Paladin 2",
+          "split": "Hellspeaker 5 / Paladin 2",
+          "gain": "Choose Defence for +1 AC in armor. Turn on the critical Divine Smite prompts. Reserve the bonus action for a smite on turns when a teammate supplies the opening.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 8,
+          "take": "Paladin 3",
+          "split": "Hellspeaker 5 / Devotion 3",
+          "gain": "Choose Devotion. Sacred Weapon costs Channel Oath, adds Charisma to attack rolls and changes the weapon damage to Radiant. Check enemy defenses before activating it.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 9,
+          "take": "Paladin 4",
+          "split": "Hellspeaker 5 / Devotion 4",
+          "gain": "Great Weapon Master · +1 STR. STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 10,
+          "take": "Illrigger 6",
+          "split": "Hellspeaker 6 / Devotion 4",
+          "gain": "Infernal Conduit lets Karlach trade her own health to help a companion or drain an enemy.",
+          "facts": [
+            [
+              "Seals",
+              4
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 11,
+          "take": "Illrigger 7",
+          "split": "Hellspeaker 7 / Devotion 4",
+          "gain": "Intransigent grants charm immunity. Gain a fifth seal and take Acheron’s Chain for a chance to restrain when you place a seal manually.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 12,
+          "take": "Illrigger 8",
+          "split": "Hellspeaker 8 / Devotion 4",
+          "gain": "Ability Improvement · +2 CHA. CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 13,
+          "take": "Illrigger 9",
+          "split": "Hellspeaker 9 / Devotion 4",
+          "gain": "Keep advancing Illrigger. There is no new feat here. Practice leaving a seal unburned when the target is about to die.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "2d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 14,
+          "take": "Illrigger 10",
+          "split": "Hellspeaker 10 / Devotion 4",
+          "gain": "Blood Price can help rescue a failed save with a Hit Die. Each burned seal now deals 3d6.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 15,
+          "take": "Illrigger 11",
+          "split": "Hellspeaker 11 / Devotion 4",
+          "gain": "Choose Terrorizing Force (Cold) for +1d8 on weapon hits. Incontrovertible gives interdicted enemies disadvantage on Wisdom and Charisma saves for two turns.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 16,
+          "take": "Illrigger 12",
+          "split": "Hellspeaker 12 / Devotion 4",
+          "gain": "Savage Attacker · +1 DEX. DEX 14 for medium armor. Improve the weapon damage rolls on a hit.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "2d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 17,
+          "take": "Paladin 5",
+          "split": "Hellspeaker 12 / Devotion 5",
+          "gain": "Second-level Paladin spells include Aid and Lesser Restoration. The second Extra Attack feature adds no new swing.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "3d8"
+            ],
+            [
+              "Save aura",
+              "Level 18"
+            ]
+          ]
+        },
+        {
+          "level": 18,
+          "take": "Paladin 6",
+          "split": "Hellspeaker 12 / Devotion 6",
+          "gain": "Activate Aura of Protection. At 20 CHA the bonus to saving throws is +5 within 3 m.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "3d8"
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        },
+        {
+          "level": 19,
+          "take": "Paladin 7",
+          "split": "Hellspeaker 12 / Devotion 7",
+          "gain": "Aura of Devotion protects nearby friends against charm. Karlach already has her own protection through Intransigent.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "3d8"
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        },
+        {
+          "level": 20,
+          "take": "Paladin 8",
+          "split": "Hellspeaker 12 / Devotion 8",
+          "gain": "Ability Improvement · +2 CON. CON 16. Raise HP and concentration saves.",
+          "facts": [
+            [
+              "Seals",
+              5
+            ],
+            [
+              "Burn per seal",
+              "3d6"
+            ],
+            [
+              "Divine Smite",
+              "3d8"
+            ],
+            [
+              "Save aura",
+              "+5 · 3 m"
+            ]
+          ]
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Fey Touched · +1 CHA",
+          "result": "CHA 18. Gain Misty Step and a first-level Enchantment or Divination spell. Each can be cast once per long rest without a slot."
+        },
+        {
+          "level": 9,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 14. The proficiency bonus improves eligible Heavy hits. A bonus attack after a critical or kill needs a free bonus action."
+        },
+        {
+          "level": 12,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20 for melee attacks, damage and spell saves. Keep the Heavy weapon’s Strength requirement covered."
+        },
+        {
+          "level": 16,
+          "choice": "Savage Attacker · +1 DEX",
+          "result": "DEX 14 for medium armor. Improve the weapon damage rolls on a hit."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 16. Raise HP and concentration saves."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Two-handed maul · first choice",
+          "text": "Start with a 2d6 maul for Topple. A 2d6 greatsword with Graze is a good fallback. An attack bonus or extra damage dice can justify switching. Leave the tested psychic greatsword on Lae’zel."
+        },
+        {
+          "title": "Medium armor and movement",
+          "text": "Use medium armor with up to +2 AC from DEX. Seek initiative, movement and resistance to control so the target stays within reach. Ashlyn keeps the lightning armor."
+        },
+        {
+          "title": "Critical range or more dice?",
+          "text": "If Honey-Sweet Blade is available, extra damage dice help the chosen critical. A wider critical range helps later attacks, especially with advantage. Compare the combat log before giving up accuracy or mobility."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Place Seal or Baleful Interdict?",
+          "text": "Manual Place Seal spends a bonus action and a seal at up to 9 m. Charm Enemy adds Charmed without a separate save in the published action. Immunity still matters. The default on-hit toggle spends a seal and leaves the enemy Interdicted without applying that charm."
+        },
+        {
+          "title": "Honey-Sweet Blade",
+          "text": "Weapon attacks have advantage while the target is Charmed. Once per short rest the separate prompt can set a qualifying hit to a natural 20. Save it on a natural critical or a paralyzed enemy. Check the target’s status again before the next swing."
+        },
+        {
+          "title": "Divine Smite",
+          "text": "The free Paladin’s Smite saves one spell slot per long rest. Both versions cost a bonus action. A first-level slot deals 2d8 Radiant before a critical, plus 1d8 against fiends and undead. A second-level slot raises the base to 3d8."
+        },
+        {
+          "title": "Sacred Weapon",
+          "text": "Spend Channel Oath for a long accuracy boost. It adds Charisma to the attack roll and overrides the weapon damage type with Radiant. It does not supply another Charisma damage modifier. Skip it when an enemy punishes Radiant damage."
+        },
+        {
+          "title": "Burning Seals",
+          "text": "Choose Fire or Necrotic and burn the seals together. Each deals 1d6 at Illrigger 1, 2d6 at 5 and 3d6 at 10. An enemy dying with unburned seals returns them. Against a Wet target, prefer Necrotic if its resistances allow."
+        },
+        {
+          "title": "Terrorizing Force and Incontrovertible",
+          "text": "Illrigger 11 adds 1d8 Cold to weapon hits. Have Shadowheart apply Wet immediately before the attacks when possible. Interdicted targets also roll Wisdom and Charisma saves with disadvantage for two turns. Astarion can follow with Hold Person against a humanoid."
+        },
+        {
+          "title": "Blade cantrips · action cost",
+          "text": "This build lacks the War Magic substitution. Even if you learn a blade, budget a full action for it. Compare that cost with your normal attack chain before spending a feat on Blade Cantrip Adept. Its follow-up uses your bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before the fight",
+          "text": "Put Honey-Sweet Blade and critical Divine Smite on Ask. Check Radiant damage reactions before activating Sacred Weapon. Leave the automatic seal toggle off if seals are scarce."
+        },
+        {
+          "title": "When Lae’zel charms first",
+          "text": "A failed Wisdom save against Beguiling Magic can leave the target Charmed. Have Karlach swing before other damage breaks the condition. Use Honey-Sweet Blade on the hit and spend the free bonus action on Divine Smite if prompted."
+        },
+        {
+          "title": "When Astarion lands Hold Person",
+          "text": "Move within 3 m of the paralyzed enemy and connect with a melee attack. Take the automatic critical and keep Honey-Sweet Blade. Use a smite if the enemy survives the weapon hit."
+        },
+        {
+          "title": "When Karlach has to charm",
+          "text": "Use Place Seal, then attack. You can take the critical now without a smite. If the target will survive and an ally can set up the next turn, consider saving the conversion."
+        },
+        {
+          "title": "When the bonus action is free",
+          "text": "After an ordinary critical or kill, compare the Divine Smite prompt with another Great Weapon Master attack. Take the extra swing when the first target is already dead."
+        }
+      ],
+      "notes": [
+        "Start with 13 / 12 / 14 / 8 / 10 / 15, then add +1 DEX and +2 CHA. Keep at least 13 STR for Heavy melee weapons. Keep Lies throughout this route.",
+        "Heroic Rush gives advantage after a critical. Existing advantage from Charmed, Team Tactics or another source still uses two dice. Its biggest payoff is a follow-up attack against a new target. If a critical also kills, check for Victorious Inspiration to help an ally once per short rest.",
+        "Against an ordinary target using a second-level Paladin slot, Divine Smite adds 3d8, or an expected 6d8 on a critical. Fiends and undead take another die before doubling.",
+        "Test once on a durable, charmable enemy with no other damage queued. Check the combat log for the converted hit and then the critical smite prompt. If using Heroic Rush, also look for Triumphant Boost. The order of the smite prompts and the forced critical’s interaction with the boost are unconfirmed in this save. A killing blow can suppress the smite prompt.",
+        "Readout dice show base damage before critical doubling. Treat a seal burn as a separate effect. The guide counts a single smite on each hit."
+      ],
+      "alternatives": [
+        {
+          "title": "Would Elven Accuracy help?",
+          "text": "With another mod removing the racial prerequisite, it can improve an advantaged Charisma attack before the first critical. It also helps after the forced critical is spent. Check the attack stat in the combat log. Strength attacks cannot trigger it."
+        },
+        {
+          "title": "Want the aura earlier?",
+          "text": "After Illrigger 5, take Paladin straight to 6. The aura arrives at character 11. Finish Illrigger 12 and then Paladin 8. The table prioritizes Illrigger first."
+        },
+        {
+          "title": "Want the seal and smite together?",
+          "text": "Use the Hexblade route if Karlach is repeatedly spending her bonus action to charm and rarely getting to press Divine Smite."
+        }
+      ],
+      "sourceIds": [
+        "charm",
+        "auto",
+        "honey",
+        "crit",
+        "lies",
+        "heavy",
+        "cold",
+        "incontro",
+        "wetvuln",
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "progressions",
+        "spells",
+        "divcrit",
+        "sacred",
+        "sacredhit",
+        "slotrule",
+        "hrchoice",
+        "hrcrit",
+        "hrstatus",
+        "hrinspire",
+        "eareq",
+        "eaattack"
+      ],
+      "featDefault": "fey",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "FEY-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "SA-DEX",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "cha-first",
+          "label": "Charisma first · accuracy",
+          "summary": "Max CHA at the second feat; delay Great Weapon Master until the third. Improve accuracy on every weapon attack and save DC early.",
+          "choices": [
+            "RUSH-CHA",
+            "ASI-CHA2",
+            "GWM-STR",
+            "SA-DEX",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "crit-leader",
+          "label": "Crit-to-team support",
+          "summary": "Lords’ Alliance Agent produces Heroic Inspiration from criticals; Crusher makes bludgeoning crits enable ally attacks. Requires a bludgeoning weapon for Crusher. Rebalances point buy to avoid odd CON.",
+          "choices": [
+            "LORD-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "CRUSH-CON",
+            "ASI-CON2"
+          ],
+          "start": [
+            13,
+            14,
+            13,
+            8,
+            10,
+            17
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "utility",
+          "label": "Critical momentum",
+          "summary": "Heroic Rush turns a manufactured critical into advantage and mobility against the next enemy.",
+          "choices": [
+            "RUSH-CHA",
+            "GWM-STR",
+            "ASI-CHA2",
+            "SA-DEX",
+            "ASI-CON2"
+          ],
+          "end": [
+            14,
+            14,
+            16,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "RUSH-CON",
+        "RUSH-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "EA-DEX",
+        "EA-INT",
+        "EA-WIS",
+        "EA-CHA",
+        "LORD-STR",
+        "LORD-CHA",
+        "FAIRY-DEX",
+        "FAIRY-CHA",
+        "GWM-STR",
+        "CRUSH-STR",
+        "CRUSH-CON",
+        "HAM-STR",
+        "HAM-CON",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "AL-DEX",
+        "AL-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "INFERNAL-CON",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "SA-STR",
+        "SA-DEX",
+        "GENIE-INT",
+        "GENIE-WIS",
+        "GENIE-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "ASI-CHA2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FEY-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "SA-DEX",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "shortName": "Devotion Aura",
+      "pitch": "Gain Divine Smite at level 7 and a saving throw aura at 18.",
+      "slug": "devotion-aura"
+    }
+  ],
+  "featDefault": "rush",
+  "featPlans": [
+    {
+      "id": "default",
+      "label": "Original / balanced",
+      "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+      "choices": [
+        "RUSH-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "RES-WIS"
+      ],
+      "end": [
+        14,
+        14,
+        14,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "cha-first",
+      "label": "Charisma first · accuracy",
+      "summary": "Max CHA at the second feat; delay Great Weapon Master until the third. Improve accuracy on every weapon attack and save DC early.",
+      "choices": [
+        "RUSH-CHA",
+        "ASI-CHA2",
+        "GWM-STR",
+        "RES-WIS"
+      ],
+      "end": [
+        14,
+        14,
+        14,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "crit-leader",
+      "label": "Crit-to-team support",
+      "summary": "Lords’ Alliance Agent produces Heroic Inspiration from criticals; Crusher makes bludgeoning crits enable ally attacks. Requires a bludgeoning weapon for Crusher. Rebalances point buy to avoid odd CON.",
+      "choices": [
+        "LORD-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "CRUSH-CON"
+      ],
+      "start": [
+        13,
+        14,
+        13,
+        8,
+        10,
+        17
+      ],
+      "end": [
+        14,
+        14,
+        14,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "utility",
+      "label": "Utility and smite slots",
+      "summary": "Fey Touched saves pact/Paladin slots with mobility and a free spell; no AoE metamagic investment. Preserve core stat plan.",
+      "choices": [
+        "FEY-CHA",
+        "GWM-STR",
+        "ASI-CHA2",
+        "RES-WIS"
+      ],
+      "end": [
+        14,
+        14,
+        14,
+        8,
+        10,
+        20
+      ]
+    }
+  ],
+  "featOptions": [
+    "RUSH-CON",
+    "RUSH-CHA",
+    "FEY-INT",
+    "FEY-WIS",
+    "FEY-CHA",
+    "EA-DEX",
+    "EA-INT",
+    "EA-WIS",
+    "EA-CHA",
+    "LORD-STR",
+    "LORD-CHA",
+    "FAIRY-DEX",
+    "FAIRY-CHA",
+    "GWM-STR",
+    "CRUSH-STR",
+    "CRUSH-CON",
+    "HAM-STR",
+    "HAM-CON",
+    "RES-STR",
+    "RES-DEX",
+    "RES-CON",
+    "RES-INT",
+    "RES-WIS",
+    "RES-CHA",
+    "AL-DEX",
+    "AL-CON",
+    "SPEED-DEX",
+    "SPEED-CON",
+    "LUCK-STR",
+    "LUCK-DEX",
+    "LUCK-CON",
+    "LUCK-INT",
+    "LUCK-WIS",
+    "LUCK-CHA",
+    "INFERNAL-CON",
+    "SPELLRES-DEX",
+    "SPELLRES-CON",
+    "ASI-CHA2"
+  ],
+  "featMetaRequired": false,
+  "featBaseline": [
+    "RUSH-CHA",
+    "GWM-STR",
+    "ASI-CHA2",
+    "RES-WIS"
+  ],
+  "featLevelExtras": {},
+  "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+  "shortName": "Pact Smite",
+  "pitch": "Two fifth-level pact slots for large smites.",
+  "slug": "pact-smite"
+}

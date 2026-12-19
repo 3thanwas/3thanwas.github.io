@@ -1,0 +1,4228 @@
+{
+  "id": "gnome",
+  "name": "Artificer gnome",
+  "variantLabel": "Original Battle Smith · 9 Artificer / 11 High Roller",
+  "subtitle": "Intelligence firearms • Liar's Dice • Steel Defender",
+  "build": "Battle Smith Artificer 9 / High Roller Gunslinger 11",
+  "role": "Use Intelligence for actual firearm attacks, choose when to gamble with Liar's Dice, and control the Steel Defender as a separate ally.",
+  "accent": "var(--character-gnome)",
+  "summary": "The Battle Smith and High Roller pairing uses Intelligence for firearm attacks and keeps the Steel Defender. Compare Storm Sharpshooter if you want to build around the Spellsparkler, pendant and slippers.",
+  "stats": {
+    "start": [
+      8,
+      14,
+      16,
+      17,
+      10,
+      8
+    ],
+    "end": [
+      8,
+      14,
+      18,
+      20,
+      10,
+      8
+    ]
+  },
+  "why": [
+    "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+    "Battle Ready makes physical firearms compatible with the Intelligence used for Artificer spells and Flash of Genius.",
+    "The current Battle Ready status supplies Magical itself; a separate Magic Weapon spell is not needed merely to qualify for INT weapon use.",
+    "Battle Smith 5 grants Extra Attack at character level 5, five levels earlier than the proposed Artillerist/Gunslinger route.",
+    "Liar's Dice applies to actual ranged weapons and explicitly excludes Finger Guns. This fits a physical-firearm-centered plan.",
+    "Steel Defender uses its own resources instead of the gnome's bonus action for an Artillerist cannon attack.",
+    "Battle Smith 9 adds a shared Arcane Jolt resource for force damage or healing. Its interaction with the boots remains a separate in-game check."
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "take": "Artificer 1",
+      "split": "Artificer 1",
+      "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep the original INT-focused starting stats."
+    },
+    {
+      "level": 2,
+      "take": "Artificer 2",
+      "split": "Artificer 2",
+      "gain": "Replicate Magic Item and first-level Artificer spells. Choose support replications for their actual effects."
+    },
+    {
+      "level": 3,
+      "take": "Artificer 3",
+      "split": "Battle Smith 3",
+      "gain": "Choose Battle Smith. Battle Ready enables Intelligence-based weapon use; gain martial-weapon proficiency, Firearm Expert, Steel Defender, Heroism and Shield."
+    },
+    {
+      "level": 4,
+      "take": "Artificer 4",
+      "split": "Battle Smith 4",
+      "gain": "War Caster; +1 Intelligence to 18."
+    },
+    {
+      "level": 5,
+      "take": "Artificer 5",
+      "split": "Battle Smith 5",
+      "gain": "Battle Smith 5: Extra Attack already gives two weapon attacks. Gain second-level Artificer spells, Branding Smite and Warding Bond; the Artificer-5 defender also gains Extra Attack."
+    },
+    {
+      "level": 6,
+      "take": "Gunslinger 1",
+      "split": "Battle Smith 5 / Gunslinger 1",
+      "gain": "Gunslinger 1: Quick Draw; current source grants +5 initiative. Gain the checked firearm proficiencies; Firearm Expert overlaps Battle Smith."
+    },
+    {
+      "level": 7,
+      "take": "Gunslinger 2",
+      "split": "Battle Smith 5 / Gunslinger 2",
+      "gain": "Gunslinger 2: choose Archery. Gain four d8 Risk dice, Critical Shot and two Weapon Mastery choices matched to actual ranged weapons."
+    },
+    {
+      "level": 8,
+      "take": "Gunslinger 3",
+      "split": "Battle Smith 5 / High Roller 3",
+      "gain": "Choose High Roller. Gain Poker Face and Liar's Dice; its weapon-damage benefit explicitly excludes Finger Guns."
+    },
+    {
+      "level": 9,
+      "take": "Gunslinger 4",
+      "split": "Battle Smith 5 / High Roller 4",
+      "gain": "Gunslinger 4: +2 Intelligence to 20."
+    },
+    {
+      "level": 10,
+      "take": "Gunslinger 5",
+      "split": "Battle Smith 5 / High Roller 5",
+      "gain": "Gunslinger 5: Gut Shot. Its Extra Attack duplicates Battle Smith's feature and does not add another attack."
+    },
+    {
+      "level": 11,
+      "take": "Gunslinger 6",
+      "split": "Battle Smith 5 / High Roller 6",
+      "gain": "Gunslinger 6: Risky Business; the Risk pool increases to five dice."
+    },
+    {
+      "level": 12,
+      "take": "Artificer 6",
+      "split": "Battle Smith 6 / High Roller 6",
+      "gain": "Artificer 6: three replications and stronger replication choices."
+    },
+    {
+      "level": 13,
+      "take": "Artificer 7",
+      "split": "Battle Smith 7 / High Roller 6",
+      "gain": "Artificer 7: Flash of Genius; the defender also reaches its Artificer-7 version."
+    },
+    {
+      "level": 14,
+      "take": "Artificer 8",
+      "split": "Battle Smith 8 / High Roller 6",
+      "gain": "Artificer 8: Alert; +1 Constitution to 17."
+    },
+    {
+      "level": 15,
+      "take": "Artificer 9",
+      "split": "Battle Smith 9 / High Roller 6",
+      "gain": "Battle Smith 9: Arcane Jolt adds 2d6 force damage or healing using its shared resource. Gain Aura of Vitality, Conjure Barrage and the Artificer-9 defender."
+    },
+    {
+      "level": 16,
+      "take": "Gunslinger 7",
+      "split": "Battle Smith 9 / High Roller 7",
+      "gain": "Gunslinger 7: Evasion."
+    },
+    {
+      "level": 17,
+      "take": "Gunslinger 8",
+      "split": "Battle Smith 9 / High Roller 8",
+      "gain": "Gunslinger 8: Tough; +1 Constitution to 18."
+    },
+    {
+      "level": 18,
+      "take": "Gunslinger 9",
+      "split": "Battle Smith 9 / High Roller 9",
+      "gain": "Gunslinger 9: Improved Critical Shot, normally reaching a critical threshold of 18–20 before other equipment."
+    },
+    {
+      "level": 19,
+      "take": "Gunslinger 10",
+      "split": "Battle Smith 9 / High Roller 10",
+      "gain": "Gunslinger 10: d10 Risk dice and Risk Taker's defensive d6 options without a Risk-die cost."
+    },
+    {
+      "level": 20,
+      "take": "Gunslinger 11",
+      "split": "Battle Smith 9 / High Roller 11",
+      "gain": "Gunslinger 11: Overkill improves physical ranged-weapon damage. Final split is Battle Smith 9 / High Roller 11 with INT 20."
+    }
+  ],
+  "feats": [
+    {
+      "level": 4,
+      "choice": "War Caster; +1 INT",
+      "result": "INT 18; advantage on concentration saving throws."
+    },
+    {
+      "level": 9,
+      "choice": "Ability improvement: +2 INT",
+      "result": "INT 20 for Battle Ready firearm attacks, spells and Flash of Genius."
+    },
+    {
+      "level": 14,
+      "choice": "Alert; +1 CON",
+      "result": "CON 17; proficiency bonus to initiative. Quick Draw already supplies substantial initiative, so Alert is useful but less urgent."
+    },
+    {
+      "level": 17,
+      "choice": "Tough; +1 CON",
+      "result": "CON 18; +2 maximum HP per character level, reaching +40 at level 20."
+    }
+  ],
+  "gear": [
+    {
+      "name": "Very Rare Spellsparkler · acquired",
+      "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+    },
+    {
+      "name": "Amethyst Wizard’s Pendant · likely match",
+      "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+    },
+    {
+      "name": "Very Rare Adept “Scholars” Slippers · acquired",
+      "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+    },
+    {
+      "name": "Boot slot and mitigation",
+      "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+    },
+    {
+      "name": "Intelligence-based firearm",
+      "text": "Battle Ready applies to the ranged weapon slots, grants the weapon Magical and uses Intelligence when its modifier is at least as high as Strength and Dexterity. Current BEYOND does not require a pre-existing +1 enchantment or Magic Weapon spell merely to enable INT weapon use."
+    },
+    {
+      "name": "Proficiency and Dexterity 14",
+      "text": "Battle Smith grants martial-weapon proficiency. Multiclass Gunslinger 1 also explicitly grants hand- and heavy-crossbow proficiency used by the checked firearms. Keep DEX 14: Heavy Ranged penalties can still impose disadvantage below DEX 13 even when an attack uses Intelligence. Verify tags on firearms from other mods."
+    },
+    {
+      "name": "Graviton Pulse · alternate boots",
+      "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns remains the tested force trigger. Ordinary physical gunfire needs a verified force rider. The wearer's Arcane Jolt force damage has not yet been confirmed to trigger these boots, and the Steel Defender's attacks are its own damage rather than an owner's-boots trigger."
+    },
+    {
+      "name": "Force resistance",
+      "text": "Have verified force resistance or immunity active before relying on the full boots routine. Battle Smith's Warding Bond protects its recipient; casting it on another character does not automatically give the gnome resistance."
+    },
+    {
+      "name": "Medium armor and shield",
+      "text": "Artificer first provides medium armor and shields. DEX 14 fits the usual medium-armor contribution while Intelligence drives the weapon. Choose useful defensive AMP passives from the items actually available."
+    },
+    {
+      "name": "Replication choices",
+      "text": "Wand of the War Mage grants a recipient status with spell-attack and spell-save bonuses. An INT-based physical firearm attack is still a weapon attack. Armor of Resistance requires Artificer 10, beyond this split, and gives physical resistance rather than the force resistance needed for the boots."
+    },
+    {
+      "name": "Steel Defender",
+      "text": "Summon the defender with an action and a first-level spell slot, preferably before combat. It has its own action, bonus action and reaction; its Artificer-5 version gains Extra Attack. No owner bonus-action command cost appears in the checked implementation."
+    }
+  ],
+  "spells": [
+    {
+      "title": "Lightning engine / Sculpt Spells",
+      "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+    },
+    {
+      "title": "Artificer support",
+      "text": "Shield, Absorb Elements, Longstrider, Aid, Grease and other utility choices support the firearm routine. Battle Smith also supplies Heroism, followed by Branding Smite and Warding Bond at Artificer 5."
+    },
+    {
+      "title": "Battle Ready",
+      "text": "Intelligence drives the checked firearm attacks while its modifier is at least as high as Strength and Dexterity. This remains weapon use, so a spell-attack bonus is not assumed to improve an ordinary gun attack."
+    },
+    {
+      "title": "Liar's Dice",
+      "text": "Spend one Risk die without an action or bonus-action cost and roll a plain d20 against 10. A roll of 10 or higher enables an additional normal main-hand ranged-weapon damage packet on the next qualifying attack if it hits; a lower roll applies the weapon-damage penalty for the turn. It does not automatically double every rider or the entire turn."
+    },
+    {
+      "title": "Risky Business and Risk Taker",
+      "text": "Risky Business can restore a spent Risk die once per turn by imposing disadvantage on a qualifying successful ranged attack roll. At Gunslinger 10, Risk Taker adds defensive d6 options without a Risk-die cost; their individual per-turn limits remain."
+    },
+    {
+      "title": "Arcane Jolt",
+      "text": "At Artificer 9, a qualifying hit can add 2d6 force damage, or the healing option can restore 2d6 HP to an eligible creature within 9 m. Damage and healing share five uses per long rest at INT 20 and a once-per-turn limit. The checked costs do not consume the gnome's action, bonus action or reaction point."
+    },
+    {
+      "title": "Battle Smith 9 and Finger Guns",
+      "text": "Aura of Vitality, Conjure Barrage and third-level Artificer options such as Haste and Fly add support. Finger Guns remains a confirmed force fallback; High Roller does not gain Arcane Shot or Spellshot, and Liar's Dice does not boost it."
+    }
+  ],
+  "rotation": [
+    {
+      "title": "Optional storm gear opening",
+      "text": "With the slippers and pendant, verify Force Resonance on the first uncharged combat turn. Use Arc Discharge or a normal damaging spell as a full action when useful, then resume weapon attacks. Without Spellshot you cannot substitute Ray of Frost for just one attack."
+    },
+    {
+      "title": "Prepare the defender and weapon",
+      "text": "Summon Steel Defender before combat when practical and equip the intended firearm. Check Battle Ready's INT support and proficiency on that weapon; keep DEX 14 for heavy-ranged eligibility."
+    },
+    {
+      "title": "Choose whether to gamble",
+      "text": "Use Liar's Dice before a physical firearm attack when the upside is worth the downside. Its fixed d20 threshold does not scale with Intelligence. Plan around an extra normal weapon-damage packet, without doubling unrelated riders."
+    },
+    {
+      "title": "Fire twice from level 5",
+      "text": "Use the action for two weapon attacks from Battle Smith 5. Gunslinger's later Extra Attack does not add another attack. Use the bonus action for an available item, movement or weapon option; this branch has no Artillerist cannon or Protector."
+    },
+    {
+      "title": "Use the defender's own turn",
+      "text": "Position and attack with Steel Defender using its own resources. Its Deflect Attack reaction can protect a nearby ally. The checked implementation does not charge the gnome a bonus action to command it."
+    },
+    {
+      "title": "Choose the Arcane Jolt use",
+      "text": "At Artificer 9, spend the shared Jolt resource on extra force damage when it secures a result, or on healing when recovery matters more. Only one Jolt use is available per turn."
+    },
+    {
+      "title": "Handle the boots separately",
+      "text": "Treat the wearer's Arcane Jolt as a force-trigger candidate until it has been tested with Graviton Pulse. The defender's force damage is not an assumed owner-boots trigger. Maintain force resistance before relying on the full two-attack turn after a verified trigger."
+    },
+    {
+      "title": "Defend and support",
+      "text": "Shield and Flash of Genius spend the ordinary reaction; Risk prompts have their own listed costs. Use a support or concentration spell when it changes the fight more than two attacks. Finger Guns remains a tested force option, with its self-Slow tradeoff."
+    }
+  ],
+  "notes": [
+    "High Roller is the original choice. Storm Sharpshooter and Arcane Engineer show how Spellshot fits a cantrip into the attack sequence.",
+    "Level order: Artificer 1–5 → Gunslinger 1–6 → Artificer 6–9 → Gunslinger 7–11. Battle Ready starts at character level 3, Extra Attack at 5, High Roller at 8 and Arcane Jolt at 15.",
+    "The mod checks Intelligence against Strength and Dexterity. With a firearm equipped, inspect the ability modifier on an ordinary attack in the combat log. Treat the displayed roll as the verdict for this weapon and mod combination.",
+    "Keep DEX 14. Heavy Ranged weapon penalties can still impose disadvantage below DEX 13 even when the attack ability is Intelligence.",
+    "Battle Smith 5 and Gunslinger 5 Extra Attack do not stack. The normal action remains two attacks.",
+    "Steel Defender replaces the Artillerist cannon package. It has its own action, bonus action and reaction, without an owner bonus-action command cost in the checked implementation. This branch has no Arcane Firearm or Protector.",
+    "The defender scales with Artificer level. Its checked Artificer-9 baseline is AC 16 and 50 HP before other bonuses; it does not become a level-20 summon.",
+    "Arcane Jolt damage and healing share five uses per long rest at INT 20 and a once-per-turn limit. Their checked costs consume no action, bonus action or reaction point.",
+    "The wearer's Arcane Jolt has not been verified to trigger Graviton Pulse. The defender's ordinary force damage belongs to the defender and is not assumed to trigger the owner's boots.",
+    "Liar's Dice explicitly excludes Finger Guns. Its success adds one normal ranged-weapon damage packet rather than automatically doubling every rider or both attacks.",
+    "Quick Draw's current source supplies +5 initiative despite its tooltip describing advantage. Alert is a later preference; Sharpshooter is an optional alternative only with a deliberate feat and ability-score rebalance.",
+    "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
+    "Armor of Resistance requires Artificer 10 and grants physical resistance in this mod. This Artificer-9 split cannot use it as a force-resistance solution.",
+    "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+    "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+    "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+  ],
+  "alternatives": [
+    {
+      "title": "Storm Sharpshooter",
+      "text": "Battle Smith 3 / Devourer 6 / Spellslinger 11 adds Expert Strike, Spellshot and 17+ base ranged critical range. See the selectable build for the full route."
+    },
+    {
+      "title": "Guild flexibility",
+      "text": "Devourer is the elemental-ammunition choice; Occultist trades mutations for spells and caster reactions. The selected routes use their recommended guilds."
+    },
+    {
+      "title": "Fourth-feat alternative",
+      "text": "For the 3/6/11 triple-class routes, shifting Hunter 6 into Gunslinger 12 trades the Hunter critical reduction for a fourth feat. This is a possible manual respec, not a separate listed build."
+    }
+  ],
+  "sourceIds": [
+    "classes",
+    "subclasses",
+    "progressions",
+    "classdefinitions",
+    "passives",
+    "status",
+    "interrupts",
+    "projectiles",
+    "attackhelpers",
+    "extraattackhelpers",
+    "levelmaps",
+    "feats",
+    "featselectors",
+    "spelllists",
+    "targets",
+    "spells",
+    "graviton",
+    "characters",
+    "artificerhelpers",
+    "bond",
+    "storm-staff",
+    "storm-arc",
+    "storm-neck",
+    "storm-shoes",
+    "storm-shoes-plus",
+    "storm-crit"
+  ],
+  "variants": [
+    {
+      "id": "gnome-mh-spell",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 3 / Devourer Monster Hunter 6 / Spellslinger Gunslinger 11",
+      "variantLabel": "Storm Sharpshooter · 3 Battle Smith / 6 Devourer / 11 Spellslinger",
+      "subtitle": "Storm sharpshooter · Devourer 6 / Spellslinger 11 (recommended gear fit)",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Preferred new equipment experiment: double INT firearms, Spellshot charge generation, Infused elemental weapon conversion, Overkill and 17+ base ranged crit. 3 feats.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Spellshot at GS6 lets one eligible action cantrip replace an attack: Ray of Frost first to generate charges, then shoot the firearm with the remaining attack. It is not two shots plus a spell.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 17+ before gear; 36.0% per advantaged shot. With two attacks plus one eligible reaction shot, 73.79% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "Finger Guns is a ranged spell attack classified as a weapon attack by BEYOND helpers. Expert Strike adds INT to its roll and a separate Force packet; Overkill at 11 adds spellcasting ability to the native damage.",
+        "Infused converts equipped weapons to Lightning or Cold for Wet synergy. It does not convert Finger Guns or guarantee that separate force or other riders convert."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Point-blank option · Static Blade",
+          "text": "Try it with the equipped melee weapon if it is available as a Wizard cantrip. Verify the attack ability. Do not apply gun-only critical bonuses to this strike."
+        },
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Finger Guns / Spellshot",
+          "text": "Finger Guns + optional Arcane Shot; use Ray of Frost, Mind Sliver or a blade cantrip where useful. One cantrip substitution at GS6, not another attack. Overkill adds INT to Finger Guns at GS11."
+        },
+        {
+          "title": "Infused",
+          "text": "Select Lightning or Cold on the equipped weapon before combat and coordinate Wet. Mutation costs one bonus action and charge; duration of gear effects should be verified."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Open with Force Resonance if empty",
+          "text": "Enter combat with no Acuity, Lightning Charges or self-Reverberation for a controlled test of the pendant’s start-turn Force penalty. Check the slippers’ status and actual duration. Do not deliberately take repeat damage once fueled."
+        },
+        {
+          "title": "Infuse the firearm",
+          "text": "Use Devourer Infused (Lightning or Cold) before the fight if possible; verify weapon conversion and Wet damage. A regular elemental weapon attack is not automatically a spell hit."
+        },
+        {
+          "title": "Charge then shoot",
+          "text": "At GS6 use Ray of Frost (especially against Wet) or Fire Bolt as the cantrip substitution; use the remaining attack on the gun. Below GS6 choose a whole action spell or two shots when Extra Attack is available. Use Vex or allied advantage to reduce critical-miss risk."
+        },
+        {
+          "title": "Use the staff for groups",
+          "text": "If a line catches several Wet enemies, use Arc Discharge as a full action (4d6 per target, doubled by Wet before saves). Confirm Sculpt Spells protects allies; avoid electrified surfaces."
+        },
+        {
+          "title": "Use reaction attacks / defense",
+          "text": "Use Studied Response or Arcane Interference if available; otherwise preserve Shield or another defensive reaction. Check charges after discharge and at next turn start."
+        },
+        {
+          "title": "Sustain without needless HP loss",
+          "text": "Replenish Lightning Charges with genuine spells. Leveled spell damage can also feed the pendant with Acuity. If both are depleted, the pendant may refresh Force Resonance; verify before relying on this."
+        },
+        {
+          "title": "Alternative control loadout",
+          "text": "Only when wearing Graviton Pulse instead, use the established force-damage / force-resistance routine. Finger Guns remains the tested Graviton trigger, not a confirmed Spellsparkler trigger."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 3 / Devourer Monster Hunter 6 / Spellslinger Gunslinger 11. 3 conventional feats. Critical threshold 17+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "This route gives up Artificer 9 Jolt and Artificer 7 Flash of Genius.",
+        "No INT-to-all-saves bonus from Monster Hunter 9.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Storm specialization",
+          "text": "Compare Devourer 6 / Spellslinger 11 (Infused and Overkill), Occultist 6 / Spellslinger 11 (additional spells and reaction trigger), Occultist 7 / Spellslinger 10 (Mage Hunter), and Artificer 9 / Monster Hunter 5 / Spellslinger 6 (Jolt and utility). All three-class options retain Battle Ready."
+        },
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Gunslinger 1",
+          "split": "Artificer 3 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Gunslinger 2",
+          "split": "Artificer 3 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 3",
+          "split": "Artificer 3 / Gunslinger 3",
+          "gain": "INT Wizard spellcasting; Finger Guns, Ballistic Smite, Arcane Shot (Risk on hit).",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 4",
+          "split": "Artificer 3 / Gunslinger 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 5",
+          "split": "Artificer 3 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 6",
+          "split": "Artificer 3 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Spellshot: replace one attack with an action cantrip; 5d8 Risk. Check Combat for the Homebrew Blade Cantrips options.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 10,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 15,
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 5",
+          "gain": "Evasion.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 7,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 16,
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 5",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 8,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 17,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 5",
+          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 18,
+          "take": "Gunslinger 10",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 5",
+          "gain": "Risk dice increase to d10. Counter-Mage: ranged concentration disruption, critical Antimagic Shot, and Inured to Magic save reaction. 5d10 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 10,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 19,
+          "take": "Gunslinger 11",
+          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 5",
+          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 11,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 20,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 11,
+            "Monster Hunter": 6
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 7,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit",
+        "homebrew-blades"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · durable",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + durability",
+          "summary": "Cold Caster adds +1 INT and a save penalty on qualifying cold hits; cap INT and preserve 18 CON.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-rush",
+          "label": "Critical momentum · Heroic Rush",
+          "summary": "Reallocate one starting CON point into WIS. Criticals provide advantage and movement; reach 20 INT and 16 CON.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            20,
+            12,
+            8
+          ],
+          "start": [
+            8,
+            14,
+            15,
+            17,
+            12,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2",
+        "LUCK-INT",
+        "ASI-DEX2",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-CON",
+        "AL-DEX",
+        "TO-CON",
+        "SPEED-CON",
+        "SPEED-DEX",
+        "SHARP-DEX",
+        "PIERCE-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "7": "Continue Gunslinger progression; review available class choices.",
+        "13": "Continue Monster Hunter progression; review available class choices.",
+        "16": "Continue Gunslinger progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "Spellslinger",
+      "mhGuild": "Devourer",
+      "stormLoadout": true,
+      "uiBuildIndex": 4,
+      "shortName": "Storm Sharpshooter",
+      "pitch": "Pair a cantrip with a gunshot and exploit elemental ammunition.",
+      "blade": {
+        "at": 9,
+        "feature": "Spellshot",
+        "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
+      },
+      "slug": "storm-sharpshooter"
+    },
+    {
+      "id": "gnome-mh-hr",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 3 / Devourer Monster Hunter 6 / High Roller Gunslinger 11",
+      "variantLabel": "Critical Gambler · 3 Battle Smith / 6 Devourer / 11 High Roller",
+      "subtitle": "Crit gambler · recommended damage",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Crit gambler · recommended damage. 3 feats; 17+ expected critical threshold before gear. Favored physical-firearm direction.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 17+ before gear; 36.0% per advantaged shot. With two attacks plus one eligible reaction shot, 73.79% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "Liar’s Dice rewards a high base weapon packet; adding INT and potentially converting the weapon to Lightning/Cold makes successful gambles more valuable. Extra separate damage riders are not necessarily doubled.",
+        "Risky Business (if Gunslinger 6+) is easier to risk at high accuracy, but disadvantage reduces critical frequency.",
+        "Infused converts equipped weapons to Lightning or Cold for Wet synergy. It does not convert Finger Guns or guarantee that separate force or other riders convert."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Liar’s Dice",
+          "text": "Use before a physical gunshot. On d20 ≥10, next qualifying hit deals an extra normal weapon packet; failure halves qualifying weapon damage for the turn. No Finger Guns."
+        },
+        {
+          "title": "Risky Business",
+          "text": "Restore a Risk die by accepting disadvantage on qualifying successful ranged attacks."
+        },
+        {
+          "title": "Infused",
+          "text": "Select Lightning or Cold on the equipped weapon before combat and coordinate Wet. Mutation costs one bonus action and charge; duration of gear effects should be verified."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Optional storm gear opening",
+          "text": "With the slippers and pendant, verify Force Resonance on the first uncharged combat turn. Use Arc Discharge or a normal damaging spell as a full action when useful, then resume weapon attacks. Without Spellshot you cannot substitute Ray of Frost for just one attack."
+        },
+        {
+          "title": "Prepare",
+          "text": "Verify attack ability and weapon tags; infuse an elemental weapon if useful."
+        },
+        {
+          "title": "Take the attack action",
+          "text": "Use two attacks when Extra Attack arrives. Gamble before an ordinary shot."
+        },
+        {
+          "title": "Keep the reaction",
+          "text": "Choose one useful reactive attack or defense each round. Do not auto-spend it on a low-value target."
+        },
+        {
+          "title": "Coordinate with the party",
+          "text": "Wet improves elemental shots; fear enables Astarion’s advantage; use reaction pressure to help the frontline."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 3 / Devourer Monster Hunter 6 / High Roller Gunslinger 11. 3 conventional feats. Critical threshold 17+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "This route gives up Artificer 9 Jolt and Artificer 7 Flash of Genius.",
+        "No INT-to-all-saves bonus from Monster Hunter 9.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Gunslinger 1",
+          "split": "Artificer 3 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Gunslinger 2",
+          "split": "Artificer 3 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 3",
+          "split": "Artificer 3 / Gunslinger 3",
+          "gain": "Liar’s Dice: gamble one Risk die; successful roll adds a weapon damage packet, not all riders. Finger Guns excluded.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 4",
+          "split": "Artificer 3 / Gunslinger 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 5",
+          "split": "Artificer 3 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 6",
+          "split": "Artificer 3 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Risky Business: choose disadvantage on a qualifying successful ranged attack to restore one Risk die once per turn.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 10,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 15,
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 5",
+          "gain": "Evasion.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 7,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 16,
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 5",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 8,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 17,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 5",
+          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 18,
+          "take": "Gunslinger 10",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 5",
+          "gain": "Risk dice increase to d10. Risk Taker: free d6 Maverick Spirit and Skin of Your Teeth options; 5d10 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 10,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 19,
+          "take": "Gunslinger 11",
+          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 5",
+          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 11,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 20,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 11,
+            "Monster Hunter": 6
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 7,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · durable",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + durability",
+          "summary": "Cold Caster adds +1 INT and a save penalty on qualifying cold hits; cap INT and preserve 18 CON.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-rush",
+          "label": "Critical momentum · Heroic Rush",
+          "summary": "Reallocate one starting CON point into WIS. Criticals provide advantage and movement; reach 20 INT and 16 CON.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            20,
+            12,
+            8
+          ],
+          "start": [
+            8,
+            14,
+            15,
+            17,
+            12,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2",
+        "LUCK-INT",
+        "ASI-DEX2",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-CON",
+        "AL-DEX",
+        "TO-CON",
+        "SPEED-CON",
+        "SPEED-DEX",
+        "SHARP-DEX",
+        "PIERCE-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "7": "Continue Gunslinger progression; review available class choices.",
+        "13": "Continue Monster Hunter progression; review available class choices.",
+        "16": "Continue Gunslinger progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "High Roller",
+      "mhGuild": "Devourer",
+      "stormLoadout": true,
+      "uiBuildIndex": 1,
+      "shortName": "Critical Gambler",
+      "pitch": "Physical firearm damage with Liar’s Dice and Overkill.",
+      "slug": "critical-gambler"
+    },
+    {
+      "id": "gnome-mh-wh",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 3 / Devourer Monster Hunter 6 / White Hat Gunslinger 11",
+      "variantLabel": "Critical Lawman · 3 Battle Smith / 6 Devourer / 11 White Hat",
+      "subtitle": "Critical lawman · recommended control",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Critical lawman · recommended control. 3 feats; 17+ expected critical threshold before gear. Favored physical-firearm direction.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 17+ before gear; 36.0% per advantaged shot. With two attacks plus one eligible reaction shot, 73.79% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "White Hat 6: Gut Shot directly applies Frightened for 10 turns in the checked trigger, with no explicit save there. Immunity, duration handling and crit conversion must be tested. Frightened enables Astarion’s Strike Fear.",
+        "Lay Down the Law is not a second reaction. It spends one Risk die and one ordinary reaction after an ally is hit. Prefer free Studied Response when the same threat qualifies; Lay Down covers different timing and gives temporary HP.",
+        "Infused converts equipped weapons to Lightning or Cold for Wet synergy. It does not convert Finger Guns or guarantee that separate force or other riders convert."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Lay Down the Law",
+          "text": "Normal reaction + 1 Risk after an ally within 18 m is hit; adds Risk-die temporary HP to the ally and makes a ranged attack. Test whether the selected firearm action and damage are correct."
+        },
+        {
+          "title": "Reach for the Skies and Long Arm",
+          "text": "At GS6, critical damage triggers Gut Shot plus Frightened. At GS10 (if taken), ranged hits can restrain on failed STR save once per turn. Manoeuvre DC is not assumed to scale with INT."
+        },
+        {
+          "title": "Infused",
+          "text": "Select Lightning or Cold on the equipped weapon before combat and coordinate Wet. Mutation costs one bonus action and charge; duration of gear effects should be verified."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Optional storm gear opening",
+          "text": "With the slippers and pendant, verify Force Resonance on the first uncharged combat turn. Use Arc Discharge or a normal damaging spell as a full action when useful, then resume weapon attacks. Without Spellshot you cannot substitute Ray of Frost for just one attack."
+        },
+        {
+          "title": "Prepare",
+          "text": "Verify attack ability and weapon tags; infuse an elemental weapon if useful."
+        },
+        {
+          "title": "Take the attack action",
+          "text": "Use two attacks when Extra Attack arrives. Aim at the priority target; apply Gut Shot and fear on a crit."
+        },
+        {
+          "title": "Keep the reaction",
+          "text": "Choose one useful reactive attack or defense each round. Use Lay Down the Law when free Studied Response is unavailable or temporary HP is worth the die."
+        },
+        {
+          "title": "Coordinate with the party",
+          "text": "Wet improves elemental shots; fear enables Astarion’s advantage; use reaction pressure to help the frontline."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 3 / Devourer Monster Hunter 6 / White Hat Gunslinger 11. 3 conventional feats. Critical threshold 17+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "This route gives up Artificer 9 Jolt and Artificer 7 Flash of Genius.",
+        "No INT-to-all-saves bonus from Monster Hunter 9.",
+        "Frightened and Gut Shot both impose attack disadvantage, so their overlapping disadvantage does not stack. Fear still adds movement/control and gives Astarion advantage via Strike Fear. Long Arm is a STR save, so Mental Fatigue does not directly improve it.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Gunslinger 1",
+          "split": "Artificer 3 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Gunslinger 2",
+          "split": "Artificer 3 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 3",
+          "split": "Artificer 3 / Gunslinger 3",
+          "gain": "Lay Down the Law: spend a reaction and Risk die to shoot an attacker when an ally within 18 m is hit; ally gets Risk-die temporary HP. Fear immunity.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 4",
+          "split": "Artificer 3 / Gunslinger 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 5",
+          "split": "Artificer 3 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 6",
+          "split": "Artificer 3 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Reach for the Skies: critical damage via Gut Shot applies Frightened in code; no explicit save in that trigger. 5d8 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 10,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 16,
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 6",
+          "gain": "Evasion.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 7,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 17,
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 6",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 8,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 18,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 6",
+          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 19,
+          "take": "Gunslinger 10",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 6",
+          "gain": "Risk dice increase to d10. Long Arm of the Law: once per turn a qualifying ranged hit can impose Restrained for 2 turns on a failed STR save. 5d10 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 10,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 20,
+          "take": "Gunslinger 11",
+          "split": "Artificer 3 / Gunslinger 11 / Monster Hunter 6",
+          "gain": "Overkill adds 1d8 qualifying ranged weapon damage; Finger Guns has its own casting-modifier clause.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 11,
+            "Monster Hunter": 6
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 7,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 17,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · durable",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + durability",
+          "summary": "Cold Caster adds +1 INT and a save penalty on qualifying cold hits; cap INT and preserve 18 CON.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-rush",
+          "label": "Critical momentum · Heroic Rush",
+          "summary": "Reallocate one starting CON point into WIS. Criticals provide advantage and movement; reach 20 INT and 16 CON.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            20,
+            12,
+            8
+          ],
+          "start": [
+            8,
+            14,
+            15,
+            17,
+            12,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2",
+        "LUCK-INT",
+        "ASI-DEX2",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-CON",
+        "AL-DEX",
+        "TO-CON",
+        "SPEED-CON",
+        "SPEED-DEX",
+        "SHARP-DEX",
+        "PIERCE-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "7": "Continue Gunslinger progression; review available class choices.",
+        "13": "Continue Monster Hunter progression; review available class choices.",
+        "17": "Continue Gunslinger progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "White Hat",
+      "mhGuild": "Devourer",
+      "stormLoadout": true,
+      "uiBuildIndex": 2,
+      "shortName": "Critical Lawman",
+      "pitch": "Protect an ally with a reaction and use critical hits for control.",
+      "slug": "critical-lawman"
+    },
+    {
+      "id": "gnome-mh-wh-occ",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 3 / Occultist Monster Hunter 7 / White Hat Gunslinger 10",
+      "variantLabel": "Witch Hunter · 3 Battle Smith / 7 Occultist / 10 White Hat",
+      "subtitle": "Witch hunter lawman · anti-mage reactions",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Witch hunter lawman · anti-mage reactions. 3 feats; 17+ expected critical threshold before gear. Favored physical-firearm direction.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 17+ before gear; 36.0% per advantaged shot. With two attacks plus one eligible reaction shot, 73.79% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "White Hat 6: Gut Shot directly applies Frightened for 10 turns in the checked trigger, with no explicit save there. Immunity, duration handling and crit conversion must be tested. Frightened enables Astarion’s Strike Fear.",
+        "Lay Down the Law is not a second reaction. It spends one Risk die and one ordinary reaction after an ally is hit. Prefer free Studied Response when the same threat qualifies; Lay Down covers different timing and gives temporary HP.",
+        "Arcane Interference provides a reaction attack against qualifying spellcasting. At MH7 Mage Hunter can disrupt concentration; a reaction shot is not a guaranteed Counterspell."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Lay Down the Law",
+          "text": "Normal reaction + 1 Risk after an ally within 18 m is hit; adds Risk-die temporary HP to the ally and makes a ranged attack. Test whether the selected firearm action and damage are correct."
+        },
+        {
+          "title": "Reach for the Skies and Long Arm",
+          "text": "At GS6, critical damage triggers Gut Shot plus Frightened. At GS10 (if taken), ranged hits can restrain on failed STR save once per turn. Manoeuvre DC is not assumed to scale with INT."
+        },
+        {
+          "title": "Arcane Interference",
+          "text": "Qualifying enemy spell casts can trigger a normal reaction shot. Use INT utility spells; avoid competing reaction prompts."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Optional storm gear opening",
+          "text": "With the slippers and pendant, verify Force Resonance on the first uncharged combat turn. Use Arc Discharge or a normal damaging spell as a full action when useful, then resume weapon attacks. Without Spellshot you cannot substitute Ray of Frost for just one attack."
+        },
+        {
+          "title": "Prepare",
+          "text": "Verify attack ability and weapon tags; prepare low-cost INT utility spells."
+        },
+        {
+          "title": "Take the attack action",
+          "text": "Use two attacks when Extra Attack arrives. Aim at the priority target; apply Gut Shot and fear on a crit."
+        },
+        {
+          "title": "Keep the reaction",
+          "text": "Choose one useful reactive attack or defense each round. Use Lay Down the Law when free Studied Response is unavailable or temporary HP is worth the die."
+        },
+        {
+          "title": "Coordinate with the party",
+          "text": "Wet improves elemental shots; fear enables Astarion’s advantage; use reaction pressure to help the frontline."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 3 / Occultist Monster Hunter 7 / White Hat Gunslinger 10. 3 conventional feats. Critical threshold 17+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "This route gives up Artificer 9 Jolt and Artificer 7 Flash of Genius.",
+        "No Overkill 1d8 from Gunslinger 11.",
+        "No INT-to-all-saves bonus from Monster Hunter 9.",
+        "Frightened and Gut Shot both impose attack disadvantage, so their overlapping disadvantage does not stack. Fear still adds movement/control and gives Astarion advantage via Strike Fear. Long Arm is a STR save, so Mental Fatigue does not directly improve it.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Gunslinger 1",
+          "split": "Artificer 3 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Gunslinger 2",
+          "split": "Artificer 3 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 3",
+          "split": "Artificer 3 / Gunslinger 3",
+          "gain": "Lay Down the Law: spend a reaction and Risk die to shoot an attacker when an ally within 18 m is hit; ally gets Risk-die temporary HP. Fear immunity.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 4",
+          "split": "Artificer 3 / Gunslinger 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 5",
+          "split": "Artificer 3 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 6",
+          "split": "Artificer 3 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Reach for the Skies: critical damage via Gut Shot applies Frightened in code; no explicit save in that trigger. 5d8 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 10,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Occultist: INT one-third spellcasting and Arcane Interference against qualifying enemy spells within 18 m (ranged).",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 7",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 7",
+          "gain": "Mage Hunter: spell-save advantage; source uses BreakConcentration on damage to concentrating targets.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 7
+          }
+        },
+        {
+          "level": 17,
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 7",
+          "gain": "Evasion.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 7,
+            "Monster Hunter": 7
+          }
+        },
+        {
+          "level": 18,
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 7",
+          "gain": "Ability Improvement · +2 CON. CON 18. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 8,
+            "Monster Hunter": 7
+          }
+        },
+        {
+          "level": 19,
+          "take": "Gunslinger 9",
+          "split": "Artificer 3 / Gunslinger 9 / Monster Hunter 7",
+          "gain": "Improved Critical Shot: another −1 ranged critical threshold.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 9,
+            "Monster Hunter": 7
+          }
+        },
+        {
+          "level": 20,
+          "take": "Gunslinger 10",
+          "split": "Artificer 3 / Gunslinger 10 / Monster Hunter 7",
+          "gain": "Risk dice increase to d10. Long Arm of the Law: once per turn a qualifying ranged hit can impose Restrained for 2 turns on a failed STR save. 5d10 Risk.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 10,
+            "Monster Hunter": 7
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 7,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 18,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · durable",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + durability",
+          "summary": "Cold Caster adds +1 INT and a save penalty on qualifying cold hits; cap INT and preserve 18 CON.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-rush",
+          "label": "Critical momentum · Heroic Rush",
+          "summary": "Reallocate one starting CON point into WIS. Criticals provide advantage and movement; reach 20 INT and 16 CON.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            20,
+            12,
+            8
+          ],
+          "start": [
+            8,
+            14,
+            15,
+            17,
+            12,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2",
+        "LUCK-INT",
+        "ASI-DEX2",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-CON",
+        "AL-DEX",
+        "TO-CON",
+        "SPEED-CON",
+        "SPEED-DEX",
+        "SHARP-DEX",
+        "PIERCE-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "7": "Continue Gunslinger progression; review available class choices.",
+        "13": "Continue Monster Hunter progression; review available class choices.",
+        "18": "Continue Gunslinger progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "White Hat",
+      "mhGuild": "Occultist",
+      "stormLoadout": true,
+      "uiBuildIndex": 3,
+      "shortName": "Witch Hunter",
+      "pitch": "Trade Overkill for Mage Hunter and spell defense.",
+      "slug": "witch-hunter"
+    },
+    {
+      "id": "gnome-mh-engineer",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 9 / Devourer Monster Hunter 5 / Spellslinger Gunslinger 6",
+      "variantLabel": "Arcane Engineer · 9 Battle Smith / 5 Devourer / 6 Spellslinger",
+      "subtitle": "Arcane Engineer · preserve Artificer 9",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Storm engineer: retain Jolt, Flash of Genius and Artificer 9 support; use Spellshot to replenish charges. Four feats; lower base crit frequency.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          16,
+          16,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Spellshot at GS6 lets one eligible action cantrip replace an attack: Ray of Frost first to generate charges, then shoot the firearm with the remaining attack. It is not two shots plus a spell.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 19+ before gear; 19.0% per advantaged shot. With two attacks plus one eligible reaction shot, 46.86% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "Finger Guns is a ranged spell attack classified as a weapon attack by BEYOND helpers. Expert Strike adds INT to its roll and a separate Force packet; Overkill at 11 adds spellcasting ability to the native damage.",
+        "Infused converts equipped weapons to Lightning or Cold for Wet synergy. It does not convert Finger Guns or guarantee that separate force or other riders convert."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Point-blank option · Static Blade",
+          "text": "Try it with the equipped melee weapon if it is available as a Wizard cantrip. Verify the attack ability. Do not apply gun-only critical bonuses to this strike."
+        },
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Finger Guns / Spellshot",
+          "text": "Finger Guns + optional Arcane Shot; use Ray of Frost, Mind Sliver or a blade cantrip where useful. One cantrip substitution at GS6, not another attack. Overkill adds INT to Finger Guns at GS11."
+        },
+        {
+          "title": "Infused",
+          "text": "Select Lightning or Cold on the equipped weapon before combat and coordinate Wet. Mutation costs one bonus action and charge; duration of gear effects should be verified."
+        },
+        {
+          "title": "Arcane Jolt / Flash of Genius",
+          "text": "2d6 Force or heal once per turn; Flash spends ordinary reaction on a failed save. Protect reaction economy."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Open with Force Resonance if empty",
+          "text": "Enter combat with no Acuity, Lightning Charges or self-Reverberation for a controlled test of the pendant’s start-turn Force penalty. Check the slippers’ status and actual duration. Do not deliberately take repeat damage once fueled."
+        },
+        {
+          "title": "Infuse the firearm",
+          "text": "Use Devourer Infused (Lightning or Cold) before the fight if possible; verify weapon conversion and Wet damage. A regular elemental weapon attack is not automatically a spell hit."
+        },
+        {
+          "title": "Charge then shoot",
+          "text": "At GS6 use Ray of Frost (especially against Wet) or Fire Bolt as the cantrip substitution; use the remaining attack on the gun. Below GS6 choose a whole action spell or two shots when Extra Attack is available. Use Vex or allied advantage to reduce critical-miss risk."
+        },
+        {
+          "title": "Use the staff for groups",
+          "text": "If a line catches several Wet enemies, use Arc Discharge as a full action (4d6 per target, doubled by Wet before saves). Confirm Sculpt Spells protects allies; avoid electrified surfaces."
+        },
+        {
+          "title": "Use reaction attacks / defense",
+          "text": "Use Studied Response or Arcane Interference if available; otherwise preserve Shield or another defensive reaction. Check charges after discharge and at next turn start."
+        },
+        {
+          "title": "Sustain without needless HP loss",
+          "text": "Replenish Lightning Charges with genuine spells. Leveled spell damage can also feed the pendant with Acuity. If both are depleted, the pendant may refresh Force Resonance; verify before relying on this."
+        },
+        {
+          "title": "Alternative control loadout",
+          "text": "Only when wearing Graviton Pulse instead, use the established force-damage / force-resistance routine. Finger Guns remains the tested Graviton trigger, not a confirmed Spellsparkler trigger."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 9 / Devourer Monster Hunter 5 / Spellslinger Gunslinger 6. 4 conventional feats. Critical threshold 19+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "No Overkill 1d8 from Gunslinger 11.",
+        "No INT-to-all-saves bonus from Monster Hunter 9.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Storm specialization",
+          "text": "Compare Devourer 6 / Spellslinger 11 (Infused and Overkill), Occultist 6 / Spellslinger 11 (additional spells and reaction trigger), Occultist 7 / Spellslinger 10 (Mage Hunter), and Artificer 9 / Monster Hunter 5 / Spellslinger 6 (Jolt and utility). All three-class options retain Battle Ready."
+        },
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Artificer 4",
+          "split": "Artificer 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Artificer progression; review available class choices.",
+          "counts": {
+            "Artificer": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Artificer 5",
+          "split": "Artificer 5",
+          "gain": "Extra Attack, Branding Smite and Warding Bond. Extra Attack does not stack with Gunslinger.",
+          "counts": {
+            "Artificer": 5
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 1",
+          "split": "Artificer 5 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 2",
+          "split": "Artificer 5 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 3",
+          "split": "Artificer 5 / Gunslinger 3",
+          "gain": "INT Wizard spellcasting; Finger Guns, Ballistic Smite, Arcane Shot (Risk on hit).",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 4",
+          "split": "Artificer 5 / Gunslinger 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 10,
+          "take": "Gunslinger 5",
+          "split": "Artificer 5 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 11,
+          "take": "Gunslinger 6",
+          "split": "Artificer 5 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Spellshot: replace one attack with an action cantrip; 5d8 Risk. Check Combat for the Homebrew Blade Cantrips options.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Devourer: mutations (Infused elemental weapon conversion, Flight, Resistance, etc.). At INT 20 six charges per long rest.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 5 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 17,
+          "take": "Artificer 6",
+          "split": "Artificer 6 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Third replication; stronger Magic Item Tinker options.",
+          "counts": {
+            "Artificer": 6,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 18,
+          "take": "Artificer 7",
+          "split": "Artificer 7 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Flash of Genius: INT bonus to a failed save, normal reaction, INT uses per long rest.",
+          "counts": {
+            "Artificer": 7,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 19,
+          "take": "Artificer 8",
+          "split": "Artificer 8 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Artificer progression; review available class choices.",
+          "counts": {
+            "Artificer": 8,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 20,
+          "take": "Artificer 9",
+          "split": "Artificer 9 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Arcane Jolt: 2d6 Force or healing, once/turn; third-level slots and Artificer spells.",
+          "counts": {
+            "Artificer": 9,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 9,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 15,
+          "choice": "Piercer · +1 DEX",
+          "result": "DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported."
+        },
+        {
+          "level": 19,
+          "choice": "Sharpshooter · +1 DEX",
+          "result": "DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit",
+        "homebrew-blades"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · marksman",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "PIERCE-DEX",
+            "SHARP-DEX"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "AL-CON",
+            "SPEED-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + crit momentum",
+          "summary": "Cold Caster and Heroic Rush enhance the cantrip/crit loop; Tough helps absorb damage.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "RUSH-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-lucky",
+          "label": "Reliable crit fishing · Lucky + Heroic Rush",
+          "summary": "Use Lucky selectively when a natural miss or defensive roll matters. Heroic Rush spreads advantage after a crit; Tough buffers damage.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "PIERCE-DEX",
+        "SHARP-DEX",
+        "LUCK-INT",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-CON",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-DEX",
+        "SPEED-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-CON2",
+        "ASI-DEX2",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "PIERCE-DEX",
+        "SHARP-DEX"
+      ],
+      "featLevelExtras": {
+        "4": "Continue Artificer progression; review available class choices.",
+        "9": "Continue Gunslinger progression; review available class choices.",
+        "15": "Continue Monster Hunter progression; review available class choices.",
+        "19": "Continue Artificer progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "Spellslinger",
+      "mhGuild": "Devourer",
+      "stormLoadout": true,
+      "uiBuildIndex": 11,
+      "shortName": "Arcane Engineer",
+      "pitch": "Keep Arcane Jolt and Flash of Genius alongside Spellshot.",
+      "blade": {
+        "at": 11,
+        "feature": "Spellshot",
+        "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
+      },
+      "slug": "arcane-engineer"
+    },
+    {
+      "id": "gnome-mh-spellsave",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 3 / Occultist Monster Hunter 9 / Spellslinger Gunslinger 8",
+      "variantLabel": "Defensive Spellshot · 3 Battle Smith / 9 Occultist / 8 Spellslinger",
+      "subtitle": "Spellshot · INT to saves",
+      "role": "Ranged damage and reaction pressure.",
+      "summary": "Spellshot · INT to saves. 4 feats; 18+ expected critical threshold before gear. Retained for comparison.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          16,
+          16,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Spellshot at GS6 lets one eligible action cantrip replace an attack: Ray of Frost first to generate charges, then shoot the firearm with the remaining attack. It is not two shots plus a spell.",
+        "Expert Strike adds INT to normal attack and damage. Battle Ready overrides the base attack ability to INT on equipped weapons when eligible; double INT is predicted, not tested.",
+        "Critical threshold 18+ before gear; 27.75% per advantaged shot. With two attacks plus one eligible reaction shot, 62.29% chance of at least one crit if all three rolls have advantage.",
+        "Studied Response costs the normal reaction. More available triggers improve reliability, not the reaction count. Set prompts to Ask.",
+        "Finger Guns is a ranged spell attack classified as a weapon attack by BEYOND helpers. Expert Strike adds INT to its roll and a separate Force packet; Overkill at 11 adds spellcasting ability to the native damage.",
+        "Arcane Interference provides a reaction attack against qualifying spellcasting. At MH7 Mage Hunter can disrupt concentration; a reaction shot is not a guaranteed Counterspell."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Archery plus Defence, if wearing armor. Pistol Vex creates advantage on the next attack; musket Slow controls movement. Avoid duplicate fighting styles."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "Summon before combat. It uses its own turn; defender scaling is limited to the chosen Artificer level."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Point-blank option · Static Blade",
+          "text": "Try it with the equipped melee weapon if it is available as a Wizard cantrip. Verify the attack ability. Do not apply gun-only critical bonuses to this strike."
+        },
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Expert Strike",
+          "text": "Adds INT to ordinary weapon roll and weapon damage. For Finger Guns, +INT attack and separate INT Force packet. Do not assume every native rider is duplicated."
+        },
+        {
+          "title": "Studied Response",
+          "text": "Normal reaction attack against an enemy attacking an ally, not a new resource. The code checks the triggering actor’s firearm passive when choosing its attack branch, so inspect the actual reaction with your equipped gun."
+        },
+        {
+          "title": "Finger Guns / Spellshot",
+          "text": "Finger Guns + optional Arcane Shot; use Ray of Frost, Mind Sliver or a blade cantrip where useful. One cantrip substitution at GS6, not another attack. Overkill adds INT to Finger Guns at GS11."
+        },
+        {
+          "title": "Arcane Interference",
+          "text": "Qualifying enemy spell casts can trigger a normal reaction shot. Use INT utility spells; avoid competing reaction prompts."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Open with Force Resonance if empty",
+          "text": "Enter combat with no Acuity, Lightning Charges or self-Reverberation for a controlled test of the pendant’s start-turn Force penalty. Check the slippers’ status and actual duration. Do not deliberately take repeat damage once fueled."
+        },
+        {
+          "title": "Charge then shoot",
+          "text": "At GS6 use Ray of Frost (especially against Wet) or Fire Bolt as the cantrip substitution; use the remaining attack on the gun. Below GS6 choose a whole action spell or two shots when Extra Attack is available. Use Vex or allied advantage to reduce critical-miss risk."
+        },
+        {
+          "title": "Use the staff for groups",
+          "text": "If a line catches several Wet enemies, use Arc Discharge as a full action (4d6 per target, doubled by Wet before saves). Confirm Sculpt Spells protects allies; avoid electrified surfaces."
+        },
+        {
+          "title": "Use reaction attacks / defense",
+          "text": "Use Studied Response or Arcane Interference if available; otherwise preserve Shield or another defensive reaction. Check charges after discharge and at next turn start."
+        },
+        {
+          "title": "Sustain without needless HP loss",
+          "text": "Replenish Lightning Charges with genuine spells. Leveled spell damage can also feed the pendant with Acuity. If both are depleted, the pendant may refresh Force Resonance; verify before relying on this."
+        },
+        {
+          "title": "Alternative control loadout",
+          "text": "Only when wearing Graviton Pulse instead, use the established force-damage / force-resistance routine. Finger Guns remains the tested Graviton trigger, not a confirmed Spellsparkler trigger."
+        }
+      ],
+      "notes": [
+        "Endgame split: Battle Smith Artificer 3 / Occultist Monster Hunter 9 / Spellslinger Gunslinger 8. 4 conventional feats. Critical threshold 18+ assumes additive BEYOND reductions; damage/critical eligibility for special attacks needs verification.",
+        "With INT 20 and Battle Ready, a +3 firearm, Archery and PB +6 predict +21 to hit and +13 flat weapon damage, before Overkill (if present). Without Battle Ready, DEX 14 gives +18 attack and +10 flat damage with those same assumptions.",
+        "Keep physical gun attacks separate from Finger Guns; the latter uses spellcasting ability and explicitly separate Expert Strike Force damage. Do not count generic weapon modifiers twice on the cantrip.",
+        "The gun and mutation code was checked, but actual installed mod interactions, level-20 progression, reaction animation and damage packets remain untested.",
+        "This route gives up Artificer 9 Jolt and Artificer 7 Flash of Genius.",
+        "No Overkill 1d8 from Gunslinger 11.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Storm specialization",
+          "text": "Compare Devourer 6 / Spellslinger 11 (Infused and Overkill), Occultist 6 / Spellslinger 11 (additional spells and reaction trigger), Occultist 7 / Spellslinger 10 (Mage Hunter), and Artificer 9 / Monster Hunter 5 / Spellslinger 6 (Jolt and utility). All three-class options retain Battle Ready."
+        },
+        {
+          "title": "Compare",
+          "text": "Use the class-build picker to compare the other High Roller, White Hat, and Spellslinger options; no respec is required in the guide."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Battle Smith: Battle Ready (INT override when INT >= STR/DEX modifiers), Steel Defender, Heroism, Shield and Firearm Expert.",
+          "counts": {
+            "Artificer": 3
+          }
+        },
+        {
+          "level": 4,
+          "take": "Gunslinger 1",
+          "split": "Artificer 3 / Gunslinger 1",
+          "gain": "Quick Draw: advantage on initiative. Firearm Expert restores ability-modifier damage on eligible firearms.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 5,
+          "take": "Gunslinger 2",
+          "split": "Artificer 3 / Gunslinger 2",
+          "gain": "Critical Shot: −1 ranged critical threshold; 4d8 Risk, Archery fighting style, mastery choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 2
+          }
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 3",
+          "split": "Artificer 3 / Gunslinger 3",
+          "gain": "INT Wizard spellcasting; Finger Guns, Ballistic Smite, Arcane Shot (Risk on hit).",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 3
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 4",
+          "split": "Artificer 3 / Gunslinger 4",
+          "gain": "Fade Away · +1 INT. INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 4
+          }
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 5",
+          "split": "Artificer 3 / Gunslinger 5",
+          "gain": "Extra Attack and Gut Shot: critical damage applies reduced movement and attack disadvantage for 3 turns.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 5
+          }
+        },
+        {
+          "level": 9,
+          "take": "Gunslinger 6",
+          "split": "Artificer 3 / Gunslinger 6",
+          "gain": "Risk pool grows to 5d8. Spellshot: replace one attack with an action cantrip; 5d8 Risk. Check Combat for the Homebrew Blade Cantrips options.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6
+          }
+        },
+        {
+          "level": 10,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 1",
+          "gain": "Monster Hunter: master Vex for pistol or Slow for musket; choose other mastery to suit gear.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 2",
+          "gain": "Studied Response: an ordinary reaction weapon attack against an enemy targeting an ally; ranged branch 18 m. Take Defence if Archery already selected.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 3",
+          "gain": "Occultist: INT one-third spellcasting and Arcane Interference against qualifying enemy spells within 18 m (ranged).",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20. Direct ability investment; no additional feat passive. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 5",
+          "gain": "Expert Strike: adds INT to ordinary weapon attack and damage, independent of Battle Ready. Finger Guns has separate Force handling.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 5
+          }
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting: critical threshold −1, expected to stack with Critical Shot.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 7",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 7",
+          "gain": "Mage Hunter: spell-save advantage; source uses BreakConcentration on damage to concentrating targets.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 7
+          }
+        },
+        {
+          "level": 17,
+          "take": "Monster Hunter 8",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 8",
+          "gain": "Piercer · +1 DEX. DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported. Continue Monster Hunter progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 8
+          }
+        },
+        {
+          "level": 18,
+          "take": "Monster Hunter 9",
+          "split": "Artificer 3 / Gunslinger 6 / Monster Hunter 9",
+          "gain": "Knowledgeable Defense: add INT to all saves.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 6,
+            "Monster Hunter": 9
+          }
+        },
+        {
+          "level": 19,
+          "take": "Gunslinger 7",
+          "split": "Artificer 3 / Gunslinger 7 / Monster Hunter 9",
+          "gain": "Evasion.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 7,
+            "Monster Hunter": 9
+          }
+        },
+        {
+          "level": 20,
+          "take": "Gunslinger 8",
+          "split": "Artificer 3 / Gunslinger 8 / Monster Hunter 9",
+          "gain": "Sharpshooter · +1 DEX. DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat. Continue Gunslinger progression; review available class choices.",
+          "counts": {
+            "Artificer": 3,
+            "Gunslinger": 8,
+            "Monster Hunter": 9
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 7,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Gnome-only reactive invisibility after taking damage, once per short rest; can help disengage or reposition."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 17,
+          "choice": "Piercer · +1 DEX",
+          "result": "DEX 15. Piercing damage reroll and an extra piercing die on a critical. Useful with shortswords, daggers or a piercing firearm when supported."
+        },
+        {
+          "level": 20,
+          "choice": "Sharpshooter · +1 DEX",
+          "result": "DEX 16. Longer ranged weapon reach, close-range firing and high-ground penalty relief. Not the vanilla −5/+10 feat."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "whitehat",
+        "law",
+        "law-thp",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit",
+        "homebrew-blades"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · marksman",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "PIERCE-DEX",
+            "SHARP-DEX"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "AL-CON",
+            "SPEED-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + crit momentum",
+          "summary": "Cold Caster and Heroic Rush enhance the cantrip/crit loop; Tough helps absorb damage.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "RUSH-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-lucky",
+          "label": "Reliable crit fishing · Lucky + Heroic Rush",
+          "summary": "Use Lucky selectively when a natural miss or defensive roll matters. Heroic Rush spreads advantage after a crit; Tough buffers damage.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "PIERCE-DEX",
+        "SHARP-DEX",
+        "LUCK-INT",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-CON",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-DEX",
+        "SPEED-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-CON2",
+        "ASI-DEX2",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "PIERCE-DEX",
+        "SHARP-DEX"
+      ],
+      "featLevelExtras": {
+        "7": "Continue Gunslinger progression; review available class choices.",
+        "13": "Continue Monster Hunter progression; review available class choices.",
+        "17": "Continue Monster Hunter progression; review available class choices.",
+        "20": "Continue Gunslinger progression; review available class choices."
+      },
+      "featContext": "Default notes describe the original path; the selected feat plan and current level readout take precedence. All gear bonuses and mod interactions require in-game confirmation. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+      "hunterMetrics": true,
+      "gsSubclass": "Spellslinger",
+      "mhGuild": "Occultist",
+      "stormLoadout": true,
+      "uiBuildIndex": 10,
+      "shortName": "Defensive Spellshot",
+      "pitch": "Add Intelligence to saves and keep four feats.",
+      "blade": {
+        "at": 9,
+        "feature": "Spellshot",
+        "tip": "Keep the firearm and a ranged Wizard cantrip as the default. A blade cantrip needs a melee weapon and a target in reach. Only test it if an enemy closes in and Spellshot accepts the spell."
+      },
+      "slug": "defensive-spellshot"
+    },
+    {
+      "id": "gnome-abjurer",
+      "name": "Artificer gnome",
+      "variantLabel": "Artillerist Ward Mage · 9 Artillerist / 11 Abjurer",
+      "subtitle": "Finite ward • cannon support • full Wizard spell progression",
+      "build": "Artillerist Artificer 9 / Abjuration Wizard 11",
+      "role": "Protect the party with a finite Arcane Ward and control spells while retaining the Artillerist cannon and the tested Finger Guns option.",
+      "accent": "var(--character-gnome)",
+      "summary": "Artificer 5 establishes the cannon and second-level spells; Wizard 3 then brings Arcane Ward online at character level 8. Return to Artificer 9 for stronger artillery at level 12, then finish Wizard 11 for earned sixth-level spells. The ward spends a finite reserve through prompts; it is not vanilla's per-hit ward intensity.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "New acquired gear changes the plan: keep the staff and gun together, use real damaging spells to charge the staff, and test the pendant’s Force penalty as an automatic trigger for the critical slippers.",
+        "Artificer first provides Constitution-save proficiency, medium armor and shields; Wizard uses the same Intelligence score.",
+        "Taking Wizard 1–3 after Artificer 5 gives an early protective identity without delaying the initial cannon and second-level Artificer spells.",
+        "Arcane Ward reaches a maximum of 27 points at Wizard 11 and Intelligence 20. It is a resource to spend and replenish, rather than a permanent flat reduction on every hit.",
+        "Artillerist 9 retains stronger cannon damage, better Protector temporary HP and Flash of Genius.",
+        "Wizard 11 learns sixth-level spells through actual class progression, including Disintegrate and Globe of Invulnerability.",
+        "Protector temporary HP and the ward are separate protective resources. The boots still require their own force-resistance solution."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Intelligence cantrips, Constitution-save proficiency, medium armor and shields. Keep Finger Guns available for the tested boots interaction."
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item and first-level Artificer spells. Wand of the War Mage is a useful caster replication."
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artillerist 3",
+          "gain": "Choose Artillerist. Gain the force cannon, Flamethrower and Protector options, plus Shield and Thunderwave."
+        },
+        {
+          "level": 4,
+          "take": "Artificer 4",
+          "split": "Artillerist 4",
+          "gain": "Metamagic Adept · +1 INT. INT 18. Artificer already grants Constitution save proficiency. Choose Careful Spell and Distant Spell."
+        },
+        {
+          "level": 5,
+          "take": "Artificer 5",
+          "split": "Artillerist 5",
+          "gain": "Arcane Firearm and second-level Artificer spells, including the subclass's Scorching Ray and Shatter."
+        },
+        {
+          "level": 6,
+          "take": "Wizard 1",
+          "split": "Artillerist 5 / Wizard 1",
+          "gain": "Wizard spellbook and Arcane Recovery. Add Magic Missile and useful first-level Wizard spells."
+        },
+        {
+          "level": 7,
+          "take": "Wizard 2",
+          "split": "Artillerist 5 / Wizard 2",
+          "gain": "Ritual Adept and Scholar. Choose a useful ritual and an expertise option."
+        },
+        {
+          "level": 8,
+          "take": "Wizard 3",
+          "split": "Artillerist 5 / Abjurer 3",
+          "gain": "Choose Abjurer. Arcane Ward arrives with a maximum of 10 points at Wizard 3 and Intelligence 18; second-level Wizard spells also become available."
+        },
+        {
+          "level": 9,
+          "take": "Artificer 6",
+          "split": "Artillerist 6 / Abjurer 3",
+          "gain": "Artificer 6: three replications and stronger replication choices."
+        },
+        {
+          "level": 10,
+          "take": "Artificer 7",
+          "split": "Artillerist 7 / Abjurer 3",
+          "gain": "Flash of Genius: use Intelligence to help an important failed saving throw."
+        },
+        {
+          "level": 11,
+          "take": "Artificer 8",
+          "split": "Artillerist 8 / Abjurer 3",
+          "gain": "+2 Intelligence to 20. The ward's maximum increases with the improved Intelligence modifier."
+        },
+        {
+          "level": 12,
+          "take": "Artificer 9",
+          "split": "Artillerist 9 / Abjurer 3",
+          "gain": "Artillerist 9: cannon damage and Protector improve by 1d8; gain third-level Artificer spells and Explosive Cannon."
+        },
+        {
+          "level": 13,
+          "take": "Wizard 4",
+          "split": "Artillerist 9 / Abjurer 4",
+          "gain": "Wizard 4: Alert; +1 Constitution to 17. Continue enlarging the ward reserve."
+        },
+        {
+          "level": 14,
+          "take": "Wizard 5",
+          "split": "Artillerist 9 / Abjurer 5",
+          "gain": "Wizard 5: third-level Wizard spells, including Counterspell and broader control."
+        },
+        {
+          "level": 15,
+          "take": "Wizard 6",
+          "split": "Artillerist 9 / Abjurer 6",
+          "gain": "Wizard 6: Projected Ward can protect an ally within 9 m, spending ward points and the reaction."
+        },
+        {
+          "level": 16,
+          "take": "Wizard 7",
+          "split": "Artillerist 9 / Abjurer 7",
+          "gain": "Wizard 7: fourth-level Wizard spells and another Ritual Adept choice."
+        },
+        {
+          "level": 17,
+          "take": "Wizard 8",
+          "split": "Artillerist 9 / Abjurer 8",
+          "gain": "Wizard 8: Tough; +1 Constitution to 18."
+        },
+        {
+          "level": 18,
+          "take": "Wizard 9",
+          "split": "Artillerist 9 / Abjurer 9",
+          "gain": "Wizard 9: fifth-level Wizard spells, including Hold Monster and other strong control options."
+        },
+        {
+          "level": 19,
+          "take": "Wizard 10",
+          "split": "Artillerist 9 / Abjurer 10",
+          "gain": "Wizard 10: Spell Breaker grants protection against spells, always-prepared Counterspell and Dispel Magic, and a bonus-action Dispel Magic option."
+        },
+        {
+          "level": 20,
+          "take": "Wizard 11",
+          "split": "Artillerist 9 / Abjurer 11",
+          "gain": "Wizard 11: sixth-level Wizard spells. Final split is Artillerist 9 / Abjurer 11; the ward maximum is 27 points at Intelligence 20."
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Metamagic Adept · +1 INT",
+          "result": "INT 18. Artificer already grants Constitution save proficiency. Choose Careful Spell and Distant Spell."
+        },
+        {
+          "level": 11,
+          "choice": "Ability improvement: +2 INT",
+          "result": "INT 20; stronger spell attacks, spell save DC, Flash of Genius and ward capacity."
+        },
+        {
+          "level": 13,
+          "choice": "Alert; +1 CON",
+          "result": "CON 17; add proficiency bonus to initiative."
+        },
+        {
+          "level": 17,
+          "choice": "Tough; +1 CON",
+          "result": "CON 18; +2 maximum HP per character level, reaching +40 at level 20."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "name": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "name": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "name": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "name": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns is the confirmed trigger for the enemy and self effects; the Artillerist cannon attack does not trigger them in your game. Force resistance or immunity bypasses the self-Slow check. The boots' saving-throw DC is not assumed to scale with Intelligence."
+        },
+        {
+          "name": "Medium armor and shield",
+          "text": "Keep a protective caster setup. Dexterity 14 supplies the usual +2 contribution to medium-armor AC. Choose useful AMP passives from the items actually available."
+        },
+        {
+          "name": "Wand of the War Mage replication",
+          "text": "Apply this replication to the intended recipient: it grants a persistent status rather than a physical wand to hand around. At Artificer 9 it supplies +1 spell attack rolls and spell save DC; the +2 version requires Artificer 10. It is not a general bonus to physical firearm attacks."
+        },
+        {
+          "name": "Other replications and force resistance",
+          "text": "Use additional replications for concentration, awareness or party utility. Armor of Resistance requires Artificer 10, beyond this branch, and is physical resistance in this mod rather than the force resistance needed for Graviton Pulse."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Lightning engine / Sculpt Spells",
+          "text": "Ray of Frost and Fire Bolt are conventional damaging cantrips; test three charges per hit. Arc Discharge spends a whole action, not a Spellshot substitution. Magic Missile can seed charges and Acuity when learned. Do not rely on Finger Guns: damaging projectiles have no IsSpell flag despite their ranged spell attack roll. Test Arc Discharge’s Acuity trigger and actual ally protection."
+        },
+        {
+          "title": "Early Artificer choices",
+          "text": "Shield, Absorb Elements, Longstrider, Faerie Fire, Grease, Cure Wounds, Aid and Lesser Restoration cover defense, setup and recovery. Prepare for the encounter rather than carrying every option."
+        },
+        {
+          "title": "Wizard 1–3",
+          "text": "Magic Missile, useful rituals, Misty Step, Mirror Image and Hold Person add options alongside the cannon. Finger Guns remains the only boot trigger treated as confirmed; multi-dart Magic Missile behavior has not been verified in your game."
+        },
+        {
+          "title": "Ward replenishment",
+          "text": "Casting an Abjuration spell with a spell slot replenishes ward points based on twice the slot level. The dedicated ward action can also spend a spell slot and a bonus action to replenish the reserve, competing with that turn's cannon use."
+        },
+        {
+          "title": "Artificer 9",
+          "text": "Haste, Fly and Dispel Magic complement the stronger cannon. Haste requires concentration; its extra action allows only one attack in current BEYOND."
+        },
+        {
+          "title": "Wizard 5–7",
+          "text": "Counterspell, Hypnotic Pattern, Slow and fourth-level control or area damage offer useful action choices. Projected Ward becomes available at character level 15 on this route."
+        },
+        {
+          "title": "Wizard 9–11",
+          "text": "Hold Monster, Disintegrate and Globe of Invulnerability are earned through Wizard levels. Spell Breaker's bonus-action Dispel Magic is another option when removing an effect matters more than firing the cannon."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Optional storm gear opening",
+          "text": "With the slippers and pendant, verify Force Resonance on the first uncharged combat turn. Use Arc Discharge or a normal damaging spell as a full action when useful, then resume weapon attacks. Without Spellshot you cannot substitute Ray of Frost for just one attack."
+        },
+        {
+          "title": "Opening decision",
+          "text": "Choose one concentration spell that changes the encounter, such as control or Haste. Use the cannon for bonus-action damage and push, or Protector for temporary HP. Maintain positions that let the ward and support spells reach the melee characters."
+        },
+        {
+          "title": "Finger Guns turn",
+          "text": "With force resistance active, activate Finger Guns shortly before combat when practical. Its activation costs a bonus action and lasts 10 turns; subsequent shots use the action. This branch has no Extra Attack, so budget one ordinary Finger Guns shot with the action and then the cannon with the bonus action."
+        },
+        {
+          "title": "Spend the ward deliberately",
+          "text": "The reaction menu offers ward expenditure choices. Self-protection spends ward points without a ReactionActionPoint cost, but its prompt still requires the character to be able to react. Keep that condition in mind when choosing other responses."
+        },
+        {
+          "title": "Protect an ally",
+          "text": "Projected Ward spends both ward points and the actual reaction to protect an ally within 9 m. Compare its value with Shield, Counterspell and Flash of Genius; those actual reaction uses compete with one another."
+        },
+        {
+          "title": "Without force resistance",
+          "text": "Use the confirmed cannon option without triggering the boots, and spend the action on an appropriate support or control spell. Do not assume an action-plus-bonus-action firing routine remains available after self-Slow."
+        }
+      ],
+      "notes": [
+        "This Wizard 11 comparison trades War Caster for Careful Spell. The High Roller and Spellslinger gun builds keep their original feats.",
+        "This branch and the three Gunslinger comparisons remain under consideration. High Roller is the active choice.",
+        "Level order: Artificer 1–5 → Wizard 1–3 → Artificer 6–9 → Wizard 4–11. Ward arrives at character level 8; stronger artillery at level 12; Projected Ward at level 15.",
+        "Arcane Ward has a finite maximum of 2 × Wizard level + Intelligence modifier: 27 at Wizard 11 and INT 20. The implemented prompts spend this reserve; do not use vanilla ward-intensity calculations.",
+        "Self-ward prompts do not spend a reaction point, but require the character to be able to react. Projected Ward explicitly spends a reaction and has a 9 m range.",
+        "Spell Breaker grants resistance to damage from spells. This is not assumed to satisfy the boots' check for general force resistance.",
+        "Protector grants temporary HP as a separate layer from the ward. A second temporary-HP source does not add another full pool on top.",
+        "Arcane Firearm's extra d8 is not automatically budgeted onto Finger Guns or the cannon because their implementation flags differ from ordinary spells.",
+        "Shadowheart can cast Warding Bond on the gnome from Cleric 3. When Gale substitutes, his build gains it at character 11. Stay within 18 m and watch the caster’s HP and concentration as damage is shared. The gnome cannot self-target Warding Bond.",
+        "Wizard 11 grants access to sixth-level Wizard spells; spell-slot availability alone is not treated as permission to learn higher-level spells. Total-level and multiclass-slot behavior still depends on the installed level-unlock setup.",
+        "Equipment test checklist: (1) enter combat uncharged and observe pendant Force damage / Force Resonance; (2) repeat with resistance or temporary HP; (3) cast Ray of Frost with staff and inspect charges; (4) compare Finger Guns; (5) check Arc Discharge and Acuity; (6) verify crit damage dice and threshold in combat log. Save before testing.",
+        "Lightning Charges normally decay and can discharge after the five-charge threshold; the pendant consumes an additional resource at start of turn. Do not assume three charges per round guarantee permanent uptime.",
+        "Ordinary ranged weapon attacks benefit from Gunslinger 2/9 and MH6 crit reductions when present; conventional spell attacks do not get the ranged-weapon-specific GS reductions. The slippers’ additional dice and Force Resonance may apply across attack types; inspect actual damage log."
+      ],
+      "alternatives": [
+        {
+          "title": "Artillerist / Spellslinger — force gunner",
+          "text": "Keep the cannon and Protector and use Spellslinger 11 for repeated Finger Guns, Arcane Shot and caster disruption, instead of a ward and high-level Wizard spells."
+        },
+        {
+          "title": "Battle Smith / High Roller — INT firearms",
+          "text": "Switch to Battle Smith for actual firearms using Intelligence, Extra Attack at level 5 and Steel Defender. High Roller adds the physical-weapon Liar's Dice gamble."
+        },
+        {
+          "title": "Battle Smith / Spellslinger — INT firearms + magic",
+          "text": "Combine Battle Ready and Steel Defender with Arcane Shot and Spellshot. The same INT allocation supports actual guns, Finger Guns and a cantrip in the attack sequence."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "progressions",
+        "passives",
+        "status",
+        "interrupts",
+        "projectiles",
+        "feats",
+        "featselectors",
+        "spelllists",
+        "targets",
+        "spells",
+        "graviton",
+        "bond",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "slotrule",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit"
+      ],
+      "meta": {
+        "level": 4,
+        "second": "Distant",
+        "usage": "Only the Artillerist / Abjurer comparison takes this feat. Use Careful with Faerie Fire or later with Hypnotic Pattern. Reserve Distant for a ranged rescue."
+      },
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Original / balanced",
+          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "choices": [
+            "MM-INT",
+            "ASI-INT2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "ward",
+          "label": "Ward and concentration",
+          "summary": "Combine Careful with War Caster; finish INT 20 and CON 18, trading Tough for concentration advantage.",
+          "choices": [
+            "MM-INT",
+            "WC-INT",
+            "ASI-CON1INT1",
+            "AL-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile force caster",
+          "summary": "Keep Careful and INT 20, then use DEX half-feats for initiative and movement instead of the CON pair.",
+          "choices": [
+            "MM-INT",
+            "ASI-INT2",
+            "AL-DEX",
+            "SPEED-DEX"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "MM-INT",
+        "MM-WIS",
+        "MM-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "FADE-DEX",
+        "FADE-INT",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SNIP-INT",
+        "SNIP-WIS",
+        "SNIP-CHA",
+        "CLEAR-INT",
+        "ABJ-INT",
+        "ABJ-WIS",
+        "ABJ-CHA",
+        "ENCH-INT",
+        "ENCH-WIS",
+        "ENCH-CHA",
+        "COLD-INT",
+        "COLD-WIS",
+        "COLD-CHA",
+        "ASI-INT2",
+        "ASI-CON1INT1"
+      ],
+      "featMetaRequired": true,
+      "featBaseline": [
+        "MM-INT",
+        "ASI-INT2",
+        "AL-CON",
+        "TO-CON"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+      "stormLoadout": true,
+      "uiBuildIndex": 19,
+      "shortName": "Artillerist Ward Mage",
+      "pitch": "Protect allies with wards and a cannon. No Gunslinger levels.",
+      "slug": "artillerist-ward-mage"
+    }
+  ],
+  "featPlans": [
+    {
+      "id": "default",
+      "label": "Original / balanced",
+      "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+      "choices": [
+        "WC-INT",
+        "ASI-INT2",
+        "AL-CON",
+        "TO-CON"
+      ],
+      "end": [
+        8,
+        14,
+        18,
+        20,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "gunner",
+      "label": "Mobile marksman",
+      "summary": "Trade some HP and concentration advantage for firearm range, close-range firing and better initiative. DEX 16 helps initiative; INT stays capped.",
+      "choices": [
+        "FADE-INT",
+        "ASI-INT2",
+        "SHARP-DEX",
+        "AL-DEX"
+      ],
+      "end": [
+        8,
+        16,
+        16,
+        20,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "spellshot",
+      "label": "Concentration-light utility",
+      "summary": "Lead with Fade Away for survivability and finish with more HP/movement. Ordinary firearm attacks do not use Spell Sniper.",
+      "choices": [
+        "FADE-INT",
+        "ASI-INT2",
+        "TO-CON",
+        "SPEED-CON"
+      ],
+      "end": [
+        8,
+        14,
+        18,
+        20,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "damage",
+      "label": "Piercing firearm specialist",
+      "summary": "Use Piercer with a piercing firearm and Sharpshooter for firing position and reach. Quick Draw already helps initiative; trade Alert and Tough for weapon utility.",
+      "choices": [
+        "FADE-INT",
+        "ASI-INT2",
+        "PIERCE-DEX",
+        "SHARP-DEX"
+      ],
+      "end": [
+        8,
+        16,
+        16,
+        20,
+        10,
+        8
+      ]
+    }
+  ],
+  "featOptions": [
+    "WC-INT",
+    "WC-WIS",
+    "WC-CHA",
+    "FADE-DEX",
+    "FADE-INT",
+    "SHARP-DEX",
+    "AL-DEX",
+    "AL-CON",
+    "TO-CON",
+    "SPEED-DEX",
+    "SPEED-CON",
+    "SPELLRES-DEX",
+    "SPELLRES-CON",
+    "LUCK-STR",
+    "LUCK-DEX",
+    "LUCK-CON",
+    "LUCK-INT",
+    "LUCK-WIS",
+    "LUCK-CHA",
+    "SKILL-STR",
+    "SKILL-DEX",
+    "SKILL-CON",
+    "SKILL-INT",
+    "SKILL-WIS",
+    "SKILL-CHA",
+    "SNIP-INT",
+    "SNIP-WIS",
+    "SNIP-CHA",
+    "CLEAR-INT",
+    "PIERCE-STR",
+    "PIERCE-DEX",
+    "ASI-INT2"
+  ],
+  "featMetaRequired": false,
+  "featBaseline": [
+    "WC-INT",
+    "ASI-INT2",
+    "AL-CON",
+    "TO-CON"
+  ],
+  "featLevelExtras": {},
+  "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
+  "compare": {
+    "heading": "Choose one of eight gnome builds",
+    "items": [
+      {
+        "target": "gnome",
+        "title": "Original Battle Smith",
+        "text": "Original INT firearm, Steel Defender, Arcane Jolt and Risk recovery.",
+        "split": "9 Artificer / 11 High Roller"
+      },
+      {
+        "target": "gnome-mh-spell",
+        "title": "Storm Sharpshooter",
+        "text": "Recommended storm gear: Spellshot, elemental ammunition, Overkill and 17+ base ranged crit.",
+        "split": "3 Battle Smith / 6 Devourer / 11 Spellslinger"
+      },
+      {
+        "target": "gnome-mh-hr",
+        "title": "Critical Gambler",
+        "text": "Physical firearms, Liar’s Dice, Risky Business and Overkill.",
+        "split": "3 Battle Smith / 6 Devourer / 11 High Roller"
+      },
+      {
+        "target": "gnome-mh-wh",
+        "title": "Critical Lawman",
+        "text": "Elemental firearms, crit-triggered fear, restraint and reactive ally protection.",
+        "split": "3 Battle Smith / 6 Devourer / 11 White Hat"
+      },
+      {
+        "target": "gnome-mh-wh-occ",
+        "title": "Witch Hunter",
+        "text": "Mage Hunter, anti-caster reactions and fear/restraint; trades Overkill for spell defense.",
+        "split": "3 Battle Smith / 7 Occultist / 10 White Hat"
+      },
+      {
+        "target": "gnome-mh-engineer",
+        "title": "Arcane Engineer",
+        "text": "Keeps Arcane Jolt, Flash of Genius, Warding Bond access and Spellshot.",
+        "split": "9 Battle Smith / 5 Devourer / 6 Spellslinger"
+      },
+      {
+        "target": "gnome-mh-spellsave",
+        "title": "Defensive Spellshot",
+        "text": "INT to saves, Mage Hunter and Spellshot; trades advanced Gunslinger features for defense and four feats.",
+        "split": "3 Battle Smith / 9 Occultist / 8 Spellslinger"
+      },
+      {
+        "target": "gnome-abjurer",
+        "title": "Artillerist Ward Mage",
+        "text": "Protective caster with cannon support, Projected Ward and sixth-level Wizard spells. No Gunslinger.",
+        "split": "9 Artillerist / 11 Abjurer"
+      }
+    ]
+  },
+  "stormLoadout": true,
+  "uiBuildIndex": 0,
+  "shortName": "Original Battle Smith",
+  "pitch": "Steel Defender, Arcane Jolt and High Roller firearms.",
+  "slug": "original-battle-smith"
+}

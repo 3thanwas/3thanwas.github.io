@@ -1,0 +1,343 @@
+/* The reading guide is ordinary HTML. No JavaScript or palette initialization required. */
+#reader {
+  overflow-wrap: anywhere;
+}
+#reader .readWidth {
+  max-width: 1020px;
+  width: calc(100% - 64px);
+  margin: auto;
+}
+#reader main.readWidth:has(.readNav) {
+  max-width: 850px;
+}
+#reader a {
+  color: var(--gold);
+  text-underline-offset: 4px;
+}
+#reader a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+#reader .readLogo,
+.readBack,
+.readNav a,
+.readLink {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  text-decoration: none;
+}
+#reader .readLogo {
+  font: 500 24px/1.15 var(--serif);
+  color: var(--text);
+}
+.readLogo small {
+  display: block;
+  color: var(--gold);
+  font:
+    600 10px/1.4 Inter,
+    sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.readLogo svg {
+  width: 40px;
+  color: var(--gold);
+}
+#reader .readBack {
+  font-size: 14px;
+  font-weight: 550;
+}
+.readBack svg,
+.readLink svg {
+  width: 18px;
+  flex: none;
+}
+#reader .paper > .readBack {
+  padding: 10px 22px;
+  border-top: 1px solid var(--line);
+}
+#reader .hero {
+  margin: 24px 0 14px;
+}
+#reader .scenery {
+  object-fit: cover;
+  object-position: right center;
+}
+#reader .classes {
+  max-width: 68%;
+}
+#reader h2 {
+  margin: 30px 0 15px;
+}
+#reader .readGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.readGroup h3 {
+  padding: 17px 21px;
+  gap: 12px;
+  color: var(--tint);
+}
+#reader .readLink {
+  justify-content: space-between;
+  padding: 15px 21px;
+  color: var(--text);
+}
+#reader .readLink small {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.readLink svg {
+  color: var(--tint, var(--accent));
+}
+#reader .readLink:hover,
+#reader .readNav a:hover {
+  background: var(--high);
+  color: var(--gold);
+}
+#reader .readNav {
+  position: sticky;
+  z-index: 4;
+  top: var(--header);
+  display: flex;
+  justify-content: space-between;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 18px;
+  gap: 4px;
+}
+#reader .readNav a {
+  font-size: 15px;
+  padding: 0 12px;
+  min-height: 52px;
+  font-weight: 550;
+}
+#reader .readIntro,
+#reader .readingRow {
+  padding: 20px 24px;
+}
+#reader .readingRow + article,
+#reader .readLink:not(:first-child) {
+  border-top: 1px solid var(--line);
+}
+#reader .readingRow h3 {
+  margin: 0 0 7px;
+}
+#reader .readingRow p,
+#reader .readIntro p {
+  color: var(--copy);
+  max-width: 78ch;
+  line-height: 1.65;
+}
+#reader .readingRow .sub {
+  color: var(--muted);
+  font-size: 14px;
+}
+#reader .levelTag {
+  color: var(--accent);
+  font:
+    600 14px/1.4 Inter,
+    sans-serif;
+  margin-right: 14px;
+}
+#reader p + p,
+#reader .readStats {
+  margin-top: 9px;
+}
+#reader .readStats {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+#reader .readStats b {
+  color: var(--accent);
+  margin-right: 10px;
+}
+#reader .readingRow details {
+  margin: 8px 0 -6px;
+  border: 0;
+}
+#reader .readingRow summary {
+  padding: 0;
+  font-size: 14px;
+  min-height: 44px;
+  color: var(--gold);
+}
+#reader dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--soft-line);
+}
+#reader dd {
+  text-align: right;
+  margin: 0;
+}
+#reader ol {
+  padding: 0;
+  list-style: none;
+}
+#reader li {
+  margin: 14px 0;
+  font-weight: 560;
+}
+#reader li a {
+  display: inline-block;
+  min-width: 55px;
+  line-height: 1.8;
+}
+#reader li p {
+  font-weight: 400;
+  font-size: 14px;
+}
+#reader .readBlock:target h2,
+#reader .readingRow:target h3 {
+  color: var(--accent);
+}
+#reader .readingRow:target {
+  box-shadow: inset 3px 0 var(--gold);
+}
+#reader .footnote {
+  padding-bottom: 28px;
+}
+@media (max-width: 750px) {
+  #reader .readWidth {
+    width: calc(100% - 30px);
+  }
+  #reader .readGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  #reader .readLogo {
+    font-size: 19px;
+  }
+  #reader .readLogo svg {
+    width: 29px;
+  }
+  #reader .readLogo small {
+    font-size: 9px;
+  }
+  #reader .readBack {
+    font-size: 13px;
+    gap: 6px;
+  }
+  #reader .readNav a {
+    font-size: clamp(12px, 3.6vw, 15px);
+    padding: 0 2px;
+    min-height: 46px;
+  }
+  #reader .hero {
+    margin: 14px 0 8px;
+  }
+  #reader .hero h1 {
+    font-size: 27px;
+  }
+  #reader .classes {
+    max-width: 88%;
+    font-size: 13px;
+  }
+  #reader h2 {
+    margin: 22px 0 12px;
+    font-size: 23px;
+  }
+  #reader .readIntro,
+  #reader .readingRow,
+  #reader .readLink,
+  .readGroup h3 {
+    padding: 15px;
+  }
+  #reader .readingRow h3 {
+    font-size: 20px;
+  }
+  #reader .footnote {
+    font-size: 12px;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+}
+#reader .readLink {
+  border-radius: 0;
+}
+#reader .readGroup h3 {
+  margin: 0;
+}
+#reader .readGroup {
+  margin: 0;
+}
+#reader .readIntro .readStats,
+#reader .readingRow .readStats {
+  font-variant-numeric: tabular-nums;
+}
+#reader .readStats span {
+  display: inline-block;
+  white-space: nowrap;
+  margin-right: 10px;
+}
+#reader .readingRow li a {
+  padding-block: 4px;
+}
+#reader .readNav a {
+  border-radius: 0;
+}
+.readShortcuts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+#reader .readShortcuts a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  min-height: 44px;
+  color: var(--text);
+  background: var(--base);
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+.readShortcuts svg {
+  width: 19px;
+  color: var(--tint);
+}
+#reader .readShortcuts a:hover,
+#reader .readGroup:target {
+  border-color: var(--tint);
+}
+#reader .readStats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+}
+#reader .readStats b {
+  grid-column: 1/-1;
+}
+@media (max-width: 700px) {
+  #reader .readStats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .readShortcuts {
+    gap: 5px;
+  }
+  #reader .readShortcuts a {
+    font-size: 13px;
+    min-height: 50px;
+    flex-direction: column;
+    line-height: 1.1;
+    gap: 4px;
+  }
+  .readShortcuts svg {
+    width: 16px;
+  }
+  #reader .readShortcuts a[href='#shadowheart'] {
+    font-size: clamp(10.5px, 2.95vw, 13px);
+    letter-spacing: -0.03em;
+  }
+}

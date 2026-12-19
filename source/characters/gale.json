@@ -1,0 +1,455 @@
+{
+  "id": "gale",
+  "name": "Gale",
+  "subtitle": "Valor melee • healing and Inspiration",
+  "build": "Valor Bard 12 / Celestial Warlock 8",
+  "role": "Turn healing and Inspiration into offensive support while fighting with a Charisma-bound flail.",
+  "accent": "var(--character-gale)",
+  "summary": "When Gale replaces Shadowheart, transfer the Very Rare Flail of Holy Fervor to him and bind the actual weapon. His Emissary’s Attire rewards Inspiration. Valor lets him keep attacking between heals.",
+  "stats": {
+    "start": [
+      8,
+      16,
+      14,
+      8,
+      10,
+      17
+    ],
+    "end": [
+      8,
+      18,
+      16,
+      8,
+      10,
+      20
+    ]
+  },
+  "why": [
+    "Pact of the Blade is available at Warlock 1 in this mod and grants the bound weapon’s proficiency and Charisma attacks.",
+    "Valor supplies the weapon-plus-cantrip routine; the early dip delays it to character level 7.",
+    "Human Gale receives Emissary’s self-Bless when he Inspires an ally, giving him a direct benefit while supporting someone else.",
+    "Magical Secrets can supply Warding Bond at Bard 10, character level 11, for the gnome.",
+    "Celestial’s spell healing and short-rest pact slots support the same Charisma-based role. The subclass itself arrives much later, at Warlock 3."
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "take": "Bard 1",
+      "split": "Bard 1",
+      "gain": "Take Healing Word, Cure Wounds and Inspiration. Shadowheart carries Holy Fervor until Gale takes over healing."
+    },
+    {
+      "level": 2,
+      "take": "Warlock 1",
+      "split": "Bard 1 / Warlock 1",
+      "gain": "Choose Pact of the Blade; bind the actual Holy Fervor flail for Charisma attacks and proficiency."
+    },
+    {
+      "level": 3,
+      "take": "Bard 2",
+      "split": "Bard 2 / Warlock 1",
+      "gain": "Song of Rest and expertise."
+    },
+    {
+      "level": 4,
+      "take": "Bard 3",
+      "split": "Valor 3 / Warlock 1",
+      "gain": "Choose Valor; shield and martial weapon proficiency."
+    },
+    {
+      "level": 5,
+      "take": "Bard 4",
+      "split": "Valor 4 / Warlock 1",
+      "gain": "Metamagic Adept · +1 CHA. CHA 18. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 6,
+      "take": "Bard 5",
+      "split": "Valor 5 / Warlock 1",
+      "gain": "Learn Hypnotic Pattern. Careful now lets Gale use it in a crowded fight. Inspiration recharges on short rests."
+    },
+    {
+      "level": 7,
+      "take": "Bard 6",
+      "split": "Valor 6 / Warlock 1",
+      "gain": "Extra Attack and one cantrip in place of an attack. Check Combat for the Homebrew Blade Cantrips options."
+    },
+    {
+      "level": 8,
+      "take": "Bard 7",
+      "split": "Valor 7 / Warlock 1",
+      "gain": "Fourth-level Bard spells."
+    },
+    {
+      "level": 9,
+      "take": "Bard 8",
+      "split": "Valor 8 / Warlock 1",
+      "gain": "+2 Charisma to 20."
+    },
+    {
+      "level": 10,
+      "take": "Bard 9",
+      "split": "Valor 9 / Warlock 1",
+      "gain": "Fifth-level Bard spells."
+    },
+    {
+      "level": 11,
+      "take": "Bard 10",
+      "split": "Valor 10 / Warlock 1",
+      "gain": "Magical Secrets priority: Warding Bond."
+    },
+    {
+      "level": 12,
+      "take": "Bard 11",
+      "split": "Valor 11 / Warlock 1",
+      "gain": "Sixth-level spells; new Secrets pick priority: Counterspell."
+    },
+    {
+      "level": 13,
+      "take": "Bard 12",
+      "split": "Valor 12 / Warlock 1",
+      "gain": "+2 Dexterity to 18; new Secrets pick priority: Heal."
+    },
+    {
+      "level": 14,
+      "take": "Warlock 2",
+      "split": "Bard 12 / Warlock 2",
+      "gain": "Choose Agonising Blast and Eldritch Mind. Eldritch Mind grants advantage on concentration saves."
+    },
+    {
+      "level": 15,
+      "take": "Warlock 3",
+      "split": "Bard 12 / Celestial 3",
+      "gain": "Choose Celestial; Healing Light and Celestial healing/support spells."
+    },
+    {
+      "level": 16,
+      "take": "Warlock 4",
+      "split": "Bard 12 / Celestial 4",
+      "gain": "Resilient: Constitution, +1 Constitution to 15."
+    },
+    {
+      "level": 17,
+      "take": "Warlock 5",
+      "split": "Bard 12 / Celestial 5",
+      "gain": "Third-level pact slots; Eldritch Smite and another Lessons invocation."
+    },
+    {
+      "level": 18,
+      "take": "Warlock 6",
+      "split": "Bard 12 / Celestial 6",
+      "gain": "Radiant Soul supports radiant/fire spells, including radiant True Strike."
+    },
+    {
+      "level": 19,
+      "take": "Warlock 7",
+      "split": "Bard 12 / Celestial 7",
+      "gain": "Fourth-level pact slots and another invocation."
+    },
+    {
+      "level": 20,
+      "take": "Warlock 8",
+      "split": "Bard 12 / Celestial 8",
+      "gain": "Tough, +1 Constitution to 16. Final split reached."
+    }
+  ],
+  "feats": [
+    {
+      "level": 5,
+      "choice": "Metamagic Adept · +1 CHA",
+      "result": "CHA 18. Choose Careful Spell and Distant Spell."
+    },
+    {
+      "level": 9,
+      "choice": "Ability improvement: +2 CHA",
+      "result": "CHA 20."
+    },
+    {
+      "level": 13,
+      "choice": "Ability improvement: +2 DEX",
+      "result": "DEX 18; better light-armor AC and initiative."
+    },
+    {
+      "level": 16,
+      "choice": "Resilient: Constitution; +1 CON",
+      "result": "CON 15; Constitution-save proficiency."
+    },
+    {
+      "level": 20,
+      "choice": "Tough; +1 CON",
+      "result": "CON 16; +40 maximum HP from Tough at level 20."
+    }
+  ],
+  "gear": [
+    {
+      "name": "Very Rare Flail of Holy Fervor",
+      "text": "One copy, currently on Shadowheart. Equip and bind it when Gale comes in. Unbind it before handing it back. Once per turn in combat, healing yourself or an ally with a leveled spell gives the recipient +2d4 to attack rolls until combat ends. No weapon hit is required. A mass heal may only grant one bonus, so check the recipients."
+    },
+    {
+      "name": "Uncommon Emissary’s Attire",
+      "text": "Light armor, AC 12 + Dexterity. Inspiration gives the ally Bless for two turns and also Blesses human Gale. Blessed allies within 4 m have attack advantage."
+    },
+    {
+      "name": "Shield",
+      "text": "Use a shield once proficient. With the attire and an ordinary +2 shield, base AC is 17 at DEX 16 and 18 at DEX 18, before other bonuses."
+    },
+    {
+      "name": "Remaining equipment priorities",
+      "text": "Concentration protection, saving throws, initiative, spell DC, and healing effects are all relevant. The known flail/attire combination is the core; no additional named drop is required."
+    }
+  ],
+  "spells": [
+    {
+      "title": "Cerebral Blade · Bard or Warlock",
+      "text": "Look for it in either class list. Its psychic rider pressures casters. Check that the bound flail uses Charisma in the combat log. A homebrew spell may be missing from an invocation’s list."
+    },
+    {
+      "title": "Cantrips",
+      "text": "True Strike is the early melee cantrip. Add Eldritch Blast for a ranged option and a blade cantrip such as Booming Blade when available through the chosen list. Vicious Mockery remains a useful support option."
+    },
+    {
+      "title": "Early Bard priorities",
+      "text": "Cure Wounds, Healing Word, Dissonant Whispers, and a utility/control spell. Then prioritize Aid and Hold Person, with Lesser Restoration as needed."
+    },
+    {
+      "title": "Middle Bard priorities",
+      "text": "Hypnotic Pattern, Mass Healing Word, Freedom of Movement, Dimension Door, Hold Monster, and Greater Restoration. These are priorities to choose and replace as you level, not all mandatory simultaneous selections."
+    },
+    {
+      "title": "Magical Secrets",
+      "text": "Use the new picks at Bard 10, 11, and 12 for Warding Bond, Counterspell, and Heal. Current BEYOND offers one new pick plus one replacement at each of these levels; use replacements for further choices such as Shield when the interface allows."
+    },
+    {
+      "title": "Invocations",
+      "text": "Take Pact of the Blade at Warlock 1. At Warlock 2 take Agonising Blast and Eldritch Mind. At Warlock 5 add Eldritch Smite and Lessons of the First Ones for Healer. At Warlock 7 consider Shield access or Savage Attacker."
+    },
+    {
+      "title": "Celestial support",
+      "text": "Use its Charisma-based healing spells with short-rest pact slots when appropriate. Healing Light is an emergency class-ability heal; it is not a levelled spell and is not assumed to trigger Holy Fervor."
+    }
+  ],
+  "rotation": [
+    {
+      "title": "Start the support routine",
+      "text": "Cast Cure Wounds on an injured attacker and spend the bonus action on Bardic Inspiration. The flail improves accuracy for the fight, and the attire adds its short Bless effect."
+    },
+    {
+      "title": "Fight while supporting",
+      "text": "At Valor 6, make a cantrip attack and one ordinary bound-flail attack through War Magic. Use the bonus action for Healing Word or Inspiration, according to the turn’s need."
+    },
+    {
+      "title": "Maintain the gnome’s enabling buff",
+      "text": "Once learned, put Warding Bond on the gnome when you can sustain the shared damage. Keep the gnome within 18 m."
+    },
+    {
+      "title": "Preserve useful positioning",
+      "text": "Stand near Lae’zel or the current melee engagement to provide the 4 m advantage aura. Ashlyn keeps Clarity of Mind even when she leaves that aura."
+    },
+    {
+      "title": "Late melee upgrades",
+      "text": "Check Agonising Blast against each individual cantrip. Do not include extra damage for a homebrew blade unless you see it in the log. Celestial Radiant Soul is an option with radiant True Strike."
+    }
+  ],
+  "notes": [
+    "Healing Word and Inspiration both cost the bonus action with the uncommon attire; they cannot both be part of the same ordinary turn.",
+    "Bind the actual flail for Charisma attacks. Remove the pact binding before returning the flail to Shadowheart. If necessary, bind a different weapon first.",
+    "Metamagic Adept takes the former War Caster slot. Eldritch Mind replaces the Alert invocation at character 14. Before then, stay out of reach when concentrating.",
+    "If the gnome needs Force resistance early, Shadowheart can provide Warding Bond at Cleric 3. Have Gale recast it after a swap once he has learned it.",
+    "Warding Bond redirects damage to Gale. His high accuracy and supportive gear do not remove the need to protect his health and concentration."
+  ],
+  "alternatives": [
+    {
+      "title": "Valor on schedule",
+      "text": "Take Bard 1–6 before Warlock 1 if level-6 Extra Attack and earlier Bard spells matter more than ordinary flail attacks in the early game. True Strike helps a proficient Bard use Charisma, but does not fix the ordinary second attack."
+    },
+    {
+      "title": "A later support adjustment",
+      "text": "If you dislike pact magic after playing the core, reassess the final eight levels. The important early piece is the one-level bound-weapon solution; the rest of this plan keeps casting and weapon attacks on Charisma."
+    }
+  ],
+  "sourceIds": [
+    "classes",
+    "subclasses",
+    "feats",
+    "featselectors",
+    "progressions",
+    "spelllists",
+    "spells",
+    "passives",
+    "warlockhelper",
+    "status",
+    "ampweapon",
+    "amparmour",
+    "blesspatch",
+    "ma",
+    "points",
+    "careful",
+    "carefulbg",
+    "slotrule",
+    "pattern",
+    "holy",
+    "mind",
+    "bond",
+    "homebrew-blades"
+  ],
+  "variantLabel": "Reserve healer · swaps with Shadowheart",
+  "meta": {
+    "level": 5,
+    "second": "Distant",
+    "usage": "At Bard 5, use Careful on Hypnotic Pattern if melee allies are mixed in. Distant can turn a touch heal like Cure Wounds into a 9 m rescue."
+  },
+  "featPlans": [
+    {
+      "id": "default",
+      "label": "Original / balanced",
+      "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+      "choices": [
+        "MM-CHA",
+        "ASI-CHA2",
+        "ASI-DEX2",
+        "RES-CON",
+        "TO-CON"
+      ],
+      "end": [
+        8,
+        18,
+        16,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "healer",
+      "label": "Dedicated healer / commander",
+      "summary": "Careful stays early; Healer and Inspiring Leader cap CHA by 13, then CON proficiency and Alert. Trade DEX 18 for more party support. If taking Healer here, replace its Lessons invocation.",
+      "choices": [
+        "MM-CHA",
+        "HEAL-CHA",
+        "LEAD-CHA",
+        "RES-CON",
+        "AL-CON"
+      ],
+      "end": [
+        8,
+        16,
+        16,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "battle",
+      "label": "Battle support",
+      "summary": "Retain CHA 20 and DEX 18. Savage Attacker and Alert improve weapon turns and opening buffs; finish CON 16. Trade Resilient and Tough for these benefits; Eldritch Mind comes at 14.",
+      "choices": [
+        "MM-CHA",
+        "ASI-CHA2",
+        "SA-DEX",
+        "AL-DEX",
+        "ASI-CON2"
+      ],
+      "end": [
+        8,
+        18,
+        16,
+        8,
+        10,
+        20
+      ]
+    },
+    {
+      "id": "defense",
+      "label": "Concentration first",
+      "summary": "War Caster early, Careful at 9 and CHA 20 at 13 using a third half-feat. Choose a defensive spell or healing feature; trade DEX investment for support. Replace Eldritch Mind with a useful invocation.",
+      "choices": [
+        "WC-CHA",
+        "MM-CHA",
+        "ABJ-CHA",
+        "RES-CON",
+        "TO-CON"
+      ],
+      "end": [
+        8,
+        16,
+        16,
+        8,
+        10,
+        20
+      ]
+    }
+  ],
+  "featOptions": [
+    "MM-INT",
+    "MM-WIS",
+    "MM-CHA",
+    "WC-INT",
+    "WC-WIS",
+    "WC-CHA",
+    "HEAL-INT",
+    "HEAL-WIS",
+    "HEAL-CHA",
+    "LEAD-INT",
+    "LEAD-WIS",
+    "LEAD-CHA",
+    "ABJ-INT",
+    "ABJ-WIS",
+    "ABJ-CHA",
+    "FEY-INT",
+    "FEY-WIS",
+    "FEY-CHA",
+    "RUSH-CON",
+    "RUSH-CHA",
+    "LORD-STR",
+    "LORD-CHA",
+    "FAIRY-DEX",
+    "FAIRY-CHA",
+    "SA-STR",
+    "SA-DEX",
+    "AL-DEX",
+    "AL-CON",
+    "TO-CON",
+    "RES-STR",
+    "RES-DEX",
+    "RES-CON",
+    "RES-INT",
+    "RES-WIS",
+    "RES-CHA",
+    "SPEED-DEX",
+    "SPEED-CON",
+    "CRUSH-STR",
+    "CRUSH-CON",
+    "LUCK-STR",
+    "LUCK-DEX",
+    "LUCK-CON",
+    "LUCK-INT",
+    "LUCK-WIS",
+    "LUCK-CHA",
+    "SPELLRES-DEX",
+    "SPELLRES-CON",
+    "ASI-CHA2",
+    "ASI-DEX2",
+    "ASI-CON2"
+  ],
+  "featMetaRequired": true,
+  "featBaseline": [
+    "MM-CHA",
+    "ASI-CHA2",
+    "ASI-DEX2",
+    "RES-CON",
+    "TO-CON"
+  ],
+  "featLevelExtras": {
+    "13": "New Magical Secrets pick priority: Heal."
+  },
+  "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths.",
+  "shortName": "Valor & Celestial",
+  "pitch": "Combine Inspiration with healing and a bound flail.",
+  "blade": {
+    "at": 7,
+    "feature": "War Magic",
+    "tip": "Use a bound flail attack and Cerebral Blade against an enemy caster. Leave the bonus action available for Inspiration or Healing Word."
+  },
+  "slug": "valor-celestial"
+}
