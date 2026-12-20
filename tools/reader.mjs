@@ -66,7 +66,7 @@ function frame(content, accent = 'var(--mint)') {
     ic('party') +
     ' All builds</a></div></header><main id="view" data-section="levels" tabindex="-1" class="readWidth">' +
     content +
-    '<footer class="footnote"><span>BG3 · V24 · Static guide</span><a href="#view">Back to top</a></footer></main></div>'
+    '<footer class="footnote"><span>BG3 · V25 · Static guide</span><a href="#view">Back to top</a></footer></main></div>'
   );
 }
 export function overview(chars, data) {

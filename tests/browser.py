@@ -80,6 +80,8 @@ def discovery(browser, width):
     p.locator('.member[data-act="char:gnome"]').click()
     click('builds')
     click('build:gnome-mh-wh-occ')
+    assert p.locator('.previewBar').is_visible()
+    click('adoptBuild')
     p.reload()
     p.locator('#mast').wait_for()
     click('builds')
@@ -145,6 +147,8 @@ def party_flow(browser, width):
     p.locator('.member[data-act="char:gnome"]').click()
     click('builds')
     click('build:gnome-mh-hr')
+    assert saved()['build']['gnome']=='gnome'
+    click('adoptBuild')
     click('tab:feats')
     p.locator('#pick-0').select_option(index=1)
     pick=p.locator('#pick-0').input_value()
@@ -199,7 +203,163 @@ def party_flow(browser, width):
     p.close()
     print('Lineup, progress, sharing, validation, explicit adoption and Undo passed at',width,'px',flush=True)
 
+def session_flow(browser, width):
+    p = browser.new_page(viewport={'width':width,'height':844},is_mobile=width<600,reduced_motion='reduce')
+    p.set_default_timeout(3600)
+    errors = []
+    p.on('pageerror',lambda err: errors.append(str(err)))
+
+    def saved():
+        return p.evaluate("JSON.parse(localStorage.getItem('bg3-field-guide:party-v17'))")
+    def tap(action):
+        root = p.locator('dialog') if p.locator('dialog').is_visible() else p
+        root.locator(f'[data-act="{action}"]:visible').first.click()
+    def close():
+        tap('close')
+        p.locator('dialog').wait_for(state='hidden')
+    def level(n):
+        p.locator('#view [data-choose=level]').select_option(str(n))
+    def home():
+        if width<941: tap('party')
+        tap('home')
+    def check(n):
+        assert saved()['n']==11, (p.url, saved()['n'])
+        assert p.locator('#view [data-choose=level]').input_value()==str(n)
+        assert p.locator('.previewBar').is_visible()
+    def lookup(q):
+        tap('search')
+        p.locator('#query').fill(q)
+
+    open_app(p)
+    level(11)
+    if width==390:
+        assert p.locator('.member').nth(5).evaluate('e=>e.getBoundingClientRect().bottom <= innerHeight')
+    p.locator('.member[data-act="char:gnome"]').click()
+    p.locator('#roadmap summary').click()
+    tap('previewLevel:13')
+    check(13)
+    tap('exitLook')
+    assert p.locator('#roadmap[open]').count()==1
+    p.locator('#roadmap summary').click()
+    tap('timeline')
+    tap('lv:13')
+    check(13)
+    p.go_back()
+    p.locator('.previewBar').wait_for(state='hidden')
+    assert saved()['n']==11
+    if width>940:
+        tap('lv:13')
+        check(13)
+        assert p.locator('.savedRow').inner_text().lower().endswith('party')
+        tap('exitLook')
+    tap('tab:feats')
+    tap('levelopen:17')
+    check(17)
+    tap('exitLook')
+    assert p.url.endswith('#feats')
+    tap('tab:levels')
+    tap('plus')
+    check(12)
+    level(13)
+    check(13)
+    tap('adoptLevel')
+    assert saved()['n']==13
+    tap('undoParty')
+    p.reload()
+    p.locator('#mast').wait_for()
+    assert saved()['n']==11 and p.locator('.take').inner_text()=='Artificer 7'
+    tap('builds')
+    tap('compareWith:gnome-loaded-dice')
+    assert p.locator('#alt').input_value()=='gnome-loaded-dice'
+    tap('close')
+    p.locator('dialog[data-type=builds]').wait_for()
+    assert p.locator('[data-act="compareWith:gnome-loaded-dice"]:focus').count()
+    tap('build:gnome-loaded-dice')
+    assert saved()['build']['gnome']=='gnome'
+    tap('tab:combat')
+    assert p.locator('.nowSteps h3').first.inner_text()=='Liar’s Dice'
+    tap('exitLook')
+    assert 'original-battle-smith' in p.url and p.url.endswith('#levels')
+    lookup('crit')
+    assert 'Crit calculator' in p.locator('.hitName').first.inner_text()
+    p.locator('#calculatorBuild').select_option('gnome-loaded-dice')
+    p.locator('.hit').first.click()
+    p.locator('#storm[open]').wait_for()
+    assert 'loaded-dice' in p.url
+    p.go_back()
+    assert p.locator('#calculatorBuild').input_value()=='gnome-loaded-dice'
+    p.locator('#query').fill('Ashlyn 16')
+    p.keyboard.press('Enter')
+    check(16)
+    assert p.locator('.take').inner_text()=='Monk 8'
+    tap('exitLook')
+    assert 'original-battle-smith' in p.url
+    home()
+    p.locator('.member[data-act="char:ashlyn"]').click()
+    tap('compare')
+    assert p.locator('.divergence button').first.inner_text().endswith('Level 9')
+    tap('diff:9')
+    assert 'Nimbleness' in p.locator('dialog').inner_text() and 'Dual Wielder' in p.locator('dialog').inner_text()
+    p.locator('#alt').select_option('ashlyn-kensei-first')
+    assert 'Three-hit Flurry' in p.locator('dialog').text_content()
+    close()
+    home()
+    level(13)
+    tap('checklist')
+    tap('char:astarion')
+    tap('plus')
+    assert p.locator('.taskActions').count()==0
+    tap('exitLook')
+    for _ in range(5): tap('doneNext')
+    assert p.locator('h1').inner_text()=='Tempest Cleric'
+    tap('backTasks')
+    assert p.locator('#taskCount').inner_text()=='5 complete · 1 needs a path'
+    tap('char:shadowheart')
+    tap('builds')
+    tap('build:shadowheart-stars')
+    tap('adoptBuild')
+    tap('doneNext')
+    assert p.locator('#taskCount').inner_text()=='All six complete'
+    close()
+    level(11)
+    open_app(p,'builds/astarion/dreadblade/?level=10&plan=default#levels')
+    check(10)
+    tap('changes')
+    assert not p.locator('input[value=adoptLevel]').is_checked()
+    tap('commitPreview')
+    check(10)
+    assert saved()['build']['astarion']=='astarion-mh-965'
+    tap('exitLook')
+    assert saved()['n']==11
+    tap('undoParty')
+    assert saved()['build']['astarion']=='astarion'
+    assert not errors,errors
+    p.close()
+    print('Session previews, history, adoption, search and checklist passed at',width,'px',flush=True)
+
+def delayed_start(browser):
+    p = browser.new_page(viewport={'width':390,'height':844},is_mobile=True)
+    pending=[]
+    p.route('**/assets/guide.json*', lambda r: pending.append(r))
+    p.goto(base+'builds/astarion/dreadblade/?level=10&plan=default#levels',wait_until='domcontentloaded')
+    p.locator('#reader h1').wait_for()
+    p.evaluate('document.fonts.ready')
+    p.evaluate('window.scrollTo(0,1200)')
+    y=p.evaluate('scrollY')
+    for request in pending: request.continue_()
+    p.locator('.openPlanner').wait_for(timeout=4000)
+    assert p.evaluate('scrollY')==y
+    p.locator('.openPlanner').click()
+    p.locator('#mast').wait_for()
+    assert p.locator('.take').inner_text()=='Rogue 4'
+    p.close()
+    print('Delayed reader handoff passed',flush=True)
+
+
 def run(browser):
+    delayed_start(browser)
+    for width in (320,390,1440):
+        session_flow(browser,width)
     for width in (320,1440):
         party_flow(browser,width)
         discovery(browser,width)
@@ -319,7 +479,7 @@ def run(browser):
     assert p.locator('.previewBar').is_visible()
     p.locator('[data-act="search"]:visible').first.click()
     p.locator('#query').fill('crit calculator')
-    assert p.locator('.hit').count()==7
+    assert p.locator('.hit').count()==1 and p.locator('#calculatorBuild option').count()==7
     p.locator('.hit').first.click()
     p.locator('#storm[open]').wait_for()
     p.go_back()

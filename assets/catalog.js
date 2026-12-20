@@ -64,3 +64,13 @@ export function tacticGroups(data) {
     items: tactics.filter((t) => t.group === id),
   }));
 }
+
+// Match actual picks, including a customized path, up to the shorter build's cap.
+export function firstFeatDifference(left, right) {
+  const picks = (path) => new Map(path.feats.map((f) => [f.level, f.key]));
+  const a = picks(left),
+    b = picks(right);
+  const cap = Math.min(left.levels.length, right.levels.length);
+  for (let n = 1; n <= cap; n++) if (a.get(n) !== b.get(n)) return n;
+  return null;
+}

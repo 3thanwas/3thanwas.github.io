@@ -7,9 +7,9 @@ import {
   restoreTasks,
   slots,
 } from './lineup.js?v=23';
-import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=22';
-import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js?v=24';
-import { indexGuide, queryGuide } from './search.js?v=22';
+import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=25';
+import { firstFeatDifference, heading, tagsFor, badges, tacticGroups } from './catalog.js?v=25';
+import { indexGuide, queryGuide } from './search.js?v=25';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
 import { createRules, array, critThresholds } from './rules.js?v=24';
@@ -42,7 +42,6 @@ export function mount(data) {
               ic(c.id) +
               '</span><span class="grow"><strong>' +
               esc(c.name) +
-              countFor(c) +
               '</strong><small>' +
               esc(chosen(c).name) +
               '</small></span>' +
@@ -55,7 +54,7 @@ export function mount(data) {
     }
     return group('Active party', playing()) + group('In reserve', resting());
   }
-  function stepper(n = N(), label = preview ? 'Preview level' : 'Party level') {
+  function stepper(n = N(), label = preview || !state.home ? 'Preview level' : 'Party level') {
     return (
       '<div class="stepper" role="group" aria-label="' +
       label +
@@ -104,7 +103,21 @@ export function mount(data) {
   }
 
   const members = chars.flatMap((c) => c.builds);
-  let preview = null;
+  let preview = null,
+    origin = null,
+    taskMember = null;
+  // Store a return location, never a second copy of saved selections.
+  function rememberOrigin() {
+    if (!preview)
+      origin = { place: place(), scene: pop.open ? history.state?.scene : capture(), taskMember };
+  }
+  function viewLevel(n, focus = '', toLevels = false) {
+    const wasPreview = !!preview;
+    rememberOrigin();
+    if (toLevels) state.tab = 'levels';
+    startPreview(state.home ? null : B(), n, true);
+    navigate(wasPreview && !toLevels, focus);
+  }
   const N = () => preview?.n ?? state.n,
     C = () => chars.find((c) => c.id === state.c) || chars[1];
   const chosen = (c) => c.builds.find((b) => b.id === state.build[c.id]) || c.builds[0];
@@ -338,9 +351,9 @@ export function mount(data) {
       ic('search') +
       '<span>Search</span><kbd>/</kbd></button>';
     $('mast').innerHTML =
-      '<button class="brand" data-act="home" aria-label="Party overview">' +
+      '<button class="brand" data-act="home" aria-description="Party overview">' +
       ic('die') +
-      '<span><small>Baldur’s Gate 3</small>Tao’s party</span></button>' +
+      '<span><small>Baldur’s Gate 3</small> Tao’s party</span></button>' +
       '<button class="btn mobile mobileMenu" data-act="party" aria-label="Party">' +
       ic('party') +
       '<span>Party</span></button>' +
@@ -408,9 +421,13 @@ export function mount(data) {
   }
   const completed = () => tasks().filter((t) => t.done).length;
   function syncTasks() {
-    const count = completed();
-    $('taskCount').textContent =
-      count === slots ? 'All six complete' : count + ' of ' + slots + ' complete';
+    const count = completed(),
+      missing = tasks().filter((t) => !t.task).length;
+    $('taskCount').textContent = missing
+      ? count + ' complete · ' + missing + (missing === 1 ? ' needs a path' : ' need paths')
+      : count === slots
+        ? 'All six complete'
+        : count + ' of ' + slots + ' complete';
     $('taskProgress').value = count;
     const badge = $('view').querySelector('.countDone');
     if (badge) badge.textContent = count + '/' + slots;
@@ -434,6 +451,7 @@ export function mount(data) {
     state.active = activeIds(chars, snapshot ? snapshot.members.map((m) => m.c.id) : draftIds);
     if (snapshot) {
       clearPreview();
+      taskMember = null;
       state.home = true;
       state.n = snapshot.level;
       expandedParty = showGains();
@@ -450,10 +468,14 @@ export function mount(data) {
     if (before === after) toast('Party already matches');
   }
   function undoPartyView() {
-    if (!undoParty || preview) return '';
+    if (!undoParty || (preview && !undoParty.partial)) return '';
     return (
       '<div class="undoBar row between" role="status"><span>' +
-      (undoParty.imported ? 'Shared party applied' : 'Active party updated') +
+      (undoParty.label
+        ? esc(undoParty.label)
+        : undoParty.imported
+          ? 'Shared party applied'
+          : 'Active party updated') +
       '</span>' +
       btn('undoParty', 'Undo', 'undo') +
       '</div>'
@@ -521,6 +543,7 @@ export function mount(data) {
     }
   }
   function clearPreview() {
+    origin = null;
     preview = null;
     incoming = null;
   }
@@ -531,7 +554,9 @@ export function mount(data) {
   function readRoute(inside = false) {
     const { character: c, build: b, section: t, level: n, plan: f, picks } = readLocation(location, chars);
     clearPreview();
+    taskMember = history.state?.taskMember || null;
     if (!c) return;
+    origin = history.state?.origin || { place: lastPlace };
     if (c === 'party' || c === 'overview') {
       state.home = true;
       startPreview(null, inside && !history.state?.look ? state.n : n || state.n, !!history.state?.look);
@@ -555,68 +580,140 @@ export function mount(data) {
   }
   function route(replace = false, save = true) {
     const url = destination();
-    const record = { guide: true, look: !!preview };
+    const record = { guide: true, look: !!preview, origin: preview ? origin : null, taskMember };
     try {
       if (replace || url !== currentPath(location) || history.state?.dialog)
         history[replace ? 'replaceState' : 'pushState'](record, '', url);
     } catch {}
     if (save) persist();
   }
+  function previewChanges() {
+    const changes = [];
+    if (!state.home && chosen(C()) !== B())
+      changes.push({
+        id: 'adoptBuild',
+        action: 'Use this build',
+        title: C().name + '’s build',
+        detail: chosen(C()).name + ' → ' + B().name,
+      });
+    if (incoming) {
+      const b = B();
+      const planned = P(b);
+      const current = preset(b);
+      const chosenKeys = picksFor(b, current);
+      const changed = planned.r.feats.filter(
+        (f, i) => f.key !== chosenKeys[i] || f.level !== b.base.feats[i]?.level,
+      );
+      changes.push({
+        id: 'adopt',
+        action: 'Save feat picks',
+        title: 'Feats for ' + b.name,
+        detail: [planned.name, ...changed.map((f) => 'Lv. ' + f.level + ' · ' + f.choice)].join(' / '),
+      });
+    }
+    if (N() !== state.n)
+      changes.push({
+        id: 'adoptLevel',
+        action: 'Set party to ' + N(),
+        title: 'Party level',
+        detail: 'Level ' + state.n + ' → ' + N() + ' for all six characters',
+      });
+    return changes;
+  }
   function previewBar() {
     if (!preview) return '';
-    const alt = !state.home && chosen(C()) !== B(),
-      other = N() !== state.n;
-    const origin = (alt ? chosen(C()).name + ' · ' : '') + 'Level ' + state.n;
-    let buttons = '';
-    if (alt) buttons += btn('adoptBuild', 'Use ' + B().name, 'check', 'primary');
-    if (other) buttons += btn('adoptLevel', 'Set party to level ' + N(), 'levels', alt ? '' : 'primary');
-    if (incoming)
-      buttons +=
-        btn('adopt', 'Save feat picks', 'check', alt || other ? '' : 'primary') +
-        btn('mine', 'Use my picks');
-    if (!buttons) buttons = btn('exitLook', 'Back to party', 'prev');
-    else buttons += btn('exitLook', 'Exit preview', 'prev');
+    const changes = previewChanges();
+    const primary =
+      changes.length > 1
+        ? btn('changes', 'Review changes', '', 'primary')
+        : changes.length === 1
+          ? btn(changes[0].id, changes[0].action, '', 'primary')
+          : '';
     return (
-      '<aside class="previewBar" aria-label="Preview"><div class="row wrap"><b class="label">Preview · Level ' +
+      '<aside class="previewBar" aria-label="Preview"><div class="previewCaption"><b class="label">Preview · Level ' +
       N() +
-      '</b><span class="sub">Saved · ' +
-      esc(origin) +
-      '</span></div>' +
-      (incoming ? '<p class="sub">Feat changes stay in this preview until you save them.</p>' : '') +
-      '<div class="row wrap previewActions">' +
-      buttons +
+      '</b><span class="sub">Party level ' +
+      state.n +
+      '</span></div><div class="row previewActions">' +
+      primary +
+      btn('exitLook', primary ? 'Exit' : 'Exit preview') +
       '</div></aside>'
     );
   }
+  function changeReview() {
+    return (
+      '<p class="sub">Choose what to save. Unchecked changes stay in preview.</p><div class="reviewChoices">' +
+      previewChanges()
+        .map(
+          (x) =>
+            '<label><input type="checkbox" value="' +
+            x.id +
+            '" ' +
+            (x.id === 'adoptLevel' ? '' : 'checked') +
+            '><span><strong>' +
+            esc(x.title) +
+            '</strong><span class="sub">' +
+            esc(x.detail) +
+            '</span></span></label>',
+        )
+        .join('') +
+      '</div>' +
+      (incoming ? btn('mine', 'Preview with my feat picks', '', 'flat') : '') +
+      '<div class="modalFoot row wrap">' +
+      btn('close', 'Cancel') +
+      btn('commitPreview', 'Save choices', 'check', 'primary') +
+      '</div>'
+    );
+  }
+  function rememberSelection(before, label) {
+    const after = selection();
+    if (before !== after) {
+      undoParty = { before, after, label };
+      undoEdit = null;
+    }
+  }
   function finishPreview(action) {
+    if (!preview) return;
     const b = B(),
-      n = N(),
-      home = state.home;
+      n = N();
     if (action === 'exitLook') {
+      const back = origin || { place: lastPlace };
       clearPreview();
-      state.home = true;
+      Object.assign(state, back.place);
+      taskMember = back.taskMember || null;
       showStorm = false;
-      expandedParty = showGains();
+      expandedParty = back.scene?.gains ?? showGains();
+      pathOpen = false;
       navigate(true);
+      restoreScene(back.scene);
       return;
     }
-    if (action === 'adoptLevel') state.n = n;
-    if (action === 'adoptBuild') state.build[C().id] = b.id;
-    if (action === 'mine') incoming = null;
-    if (action === 'adopt' && incoming) {
-      rememberPicks(b, incoming.p);
-      applyPicks(b, incoming.p, incoming.choices);
+    const apply =
+      action === 'commitPreview'
+        ? [...pop.querySelectorAll('.reviewChoices input:checked')].map((el) => el.value)
+        : [action];
+    if (!apply.length) return;
+    const before = selection();
+    const saved = [];
+    if (apply.includes('adoptLevel')) {
+      state.n = n;
+      saved.push('Party level ' + n);
     }
-    startPreview(home ? null : b, n);
+    if (apply.includes('adoptBuild')) {
+      state.build[C().id] = b.id;
+      saved.push(b.name + ' selected');
+    }
+    if (apply.includes('adopt') && incoming) {
+      applyPicks(b, incoming.p, incoming.choices);
+      saved.push('Feat picks saved');
+    }
+    if (action === 'mine') incoming = null;
+    rememberSelection(before, saved.join(' · '));
+    startPreview(state.home ? null : b, n);
+    if (undoParty && saved.length) undoParty.partial = !!preview;
+    if (!preview) origin = null;
     navigate(true);
-    toast(
-      {
-        adoptLevel: 'Party level set to ' + n,
-        adoptBuild: b.name + ' selected',
-        adopt: 'Feat picks saved',
-        mine: 'Your picks restored',
-      }[action],
-    );
+    if (!saved.length) toast('Showing your picks');
   }
   function rememberPicks(b, plan) {
     undoEdit = { id: b.id, plan, previous: picksFor(b, plan).slice(), previousPlan: preset(b).id };
@@ -651,6 +748,7 @@ export function mount(data) {
   function choosePath(id) {
     const p = B().plans.find((x) => x.id === id);
     if (!p) return;
+    if (!preview && p !== preset(B())) rememberPicks(B(), p);
     if (!incoming || p !== incoming.p) updatePicks(B(), p, picksFor(B(), p));
     navigate(true, '#preset', false);
   }
@@ -704,6 +802,7 @@ export function mount(data) {
     replaceEntry({
       dialog: 'search',
       search: {
+        calc: calculatorBuild,
         q: $('query').value,
         scope: $('searchScope').value,
         groups: [...openGroups],
@@ -716,11 +815,18 @@ export function mount(data) {
   }
   function openDialogEntry(type) {
     if (historyBusy || type === 'received') return;
-    if (type === 'search' || !pop.open) {
+    if (type === 'search' || !pop.open || (type === 'compare' && pop.dataset.type === 'builds')) {
       holdPlace();
       try {
         history.pushState(
-          { guide: true, dialog: type, look: !!preview, scene: history.state?.scene },
+          {
+            guide: true,
+            dialog: type,
+            look: !!preview,
+            taskMember,
+            origin: preview ? origin : null,
+            scene: history.state?.scene,
+          },
           '',
           location.href,
         );
@@ -745,6 +851,7 @@ export function mount(data) {
         dialogView('search');
         const s = entry.search;
         if (s) {
+          calculatorBuild = s.calc;
           $('query').value = s.q;
           $('searchScope').value = s.scope;
           openGroups = new Set(s.groups);
@@ -762,6 +869,11 @@ export function mount(data) {
           (el) => el.dataset.act === 'char:' + entry.taskId,
         );
         target?.focus();
+      } else if (entry.dialog === 'builds') {
+        dialogView('builds');
+        byToken(entry.pickerFocus)?.focus({ preventScroll: true });
+        pop.scrollTop = entry.pickerScroll || 0;
+        pop.querySelector('.dialogBody').scrollTop = entry.pickerBody || 0;
       } else if (entry.dialog) dialogView(entry.dialog);
     } finally {
       historyBusy = false;
@@ -809,7 +921,6 @@ export function mount(data) {
             ic(c.id) +
             '</span><span class="grow"><strong>' +
             esc(c.name) +
-            countFor(c) +
             '</strong><span class="memberBuild">' +
             esc(b.name) +
             (b.base.baseline ? ' · Lv. 12 baseline' : '') +
@@ -841,7 +952,9 @@ export function mount(data) {
       stepper() +
       '</div>' +
       (preview ? '' : partyTools(completed()) + undoPartyView()) +
-      '<div class="row between homeGroup"><h3>Active party</h3><button class="row toggle" data-act="expand" aria-pressed="' +
+      '<div class="row between homeGroup"><h3>Active party <span class="takeCue">Take at ' +
+      N() +
+      '</span></h3><button class="row toggle" data-act="expand" aria-pressed="' +
       expandedParty +
       '">' +
       (expandedParty ? 'Hide' : 'Show') +
@@ -903,7 +1016,8 @@ export function mount(data) {
         )
         .join('') +
       '</nav>' +
-      previewBar()
+      previewBar() +
+      undoPartyView()
     );
   }
   function track() {
@@ -914,7 +1028,9 @@ export function mount(data) {
           ([take], i) =>
             '<button data-act="lv:' +
             (i + 1) +
-            '" class="levelrow" ' +
+            '" class="levelrow' +
+            (preview && state.n === i + 1 ? ' savedRow' : '') +
+            '" ' +
             (i + 1 === N() ? 'aria-current="step"' : '') +
             '><span class="num">' +
             String(i + 1).padStart(2, '0') +
@@ -924,7 +1040,11 @@ export function mount(data) {
             (P(B()).feats.some((f) => f[0] === i + 1)
               ? '<span class="featDot" role="img" aria-label="Feat">' + ic('feats') + '</span>'
               : '') +
-            (i + 1 === N() ? '<span class="now">Now</span>' : '') +
+            (i + 1 === N()
+              ? '<span class="now">' + (preview ? 'Viewing' : 'Now') + '</span>'
+              : preview && state.n === i + 1
+                ? '<span class="now">Party</span>'
+                : '') +
             '</button>',
         )
         .join('') +
@@ -983,6 +1103,26 @@ export function mount(data) {
       '</ol></details>'
     );
   }
+  function taskActions() {
+    if (preview || state.home || taskMember !== state.c) return '';
+    const list = tasks(),
+      current = list.find((t) => t.c === C());
+    if (!current) return '';
+    const more = list.some((t) => t !== current && !t.done);
+    return (
+      '<div class="taskActions row wrap">' +
+      btn('backTasks', 'Checklist · ' + completed() + '/6', 'audit') +
+      (current.task
+        ? btn(
+            'doneNext',
+            current.done ? (more ? 'Next character' : 'Finish') : more ? 'Done · next' : 'Mark done',
+            'check',
+            'primary',
+          )
+        : '') +
+      '</div>'
+    );
+  }
   function levels() {
     const b = B(),
       l = b.levels[N() - 1],
@@ -1012,10 +1152,13 @@ export function mount(data) {
         '</p></div></div><p class="gain" id="gain">' +
         gainAt(b, N()) +
         '</p></div>' +
+        taskActions() +
         roadmap(b) +
-        '<div class="statsBlock"><div class="labelrow"><span class="label">Ability scores</span><span class="sub">Level ' +
+        '<div class="statsBlock"><div class="labelrow"><span class="label">Scores · Lv. ' +
         N() +
-        '</span></div>' +
+        '</span><button class="scoreLink" data-act="scores">Final scores ' +
+        ic('next') +
+        '</button></div>' +
         stats(score(b, N())) +
         '</div><button class="follow" data-act="tab:feats">' +
         ic('feats') +
@@ -1028,6 +1171,14 @@ export function mount(data) {
         '</button>';
     const facts = p.r.levels[N() - 1]?.facts;
     let extra = '';
+    extra +=
+      '<details class="paper compactPlan"><summary>Full build &amp; mod setup' +
+      ic('down') +
+      '</summary><div class="detailBody"><b>' +
+      esc(b.build) +
+      '</b><p>' +
+      esc(data.setup.text) +
+      '</p></div></details>';
     if (facts?.length)
       extra +=
         '<details id="levelFacts" class="paper" ' +
@@ -1045,6 +1196,7 @@ export function mount(data) {
       stepper() +
       '</div>' +
       core +
+      (!l ? taskActions() : '') +
       '</section><section class="paper track"><div class="row between headbar"><h2>Level plan</h2><span class="row sub">' +
       ic('feats') +
       ' Feat</span></div>' +
@@ -1165,6 +1317,22 @@ export function mount(data) {
     return factsTable(values);
   }
 
+  function gearView(list) {
+    const all = array(list).map((item, index) => ({ ...item, index }));
+    const held = all.filter((item) => /· acquired$/i.test(item.title || item.name));
+    if (!held.length) return '<div class="paper">' + entries(all, true, 'gear') + '</div>';
+    const other = all.filter((item) => !held.includes(item));
+    return (
+      '<h3 class="gearHeading">Acquired</h3><div class="paper">' +
+      entries(held, true, 'gear') +
+      '</div>' +
+      (other.length
+        ? '<h3 class="gearHeading">Other gear &amp; interactions</h3><div class="paper">' +
+          entries(other, false, 'gear') +
+          '</div>'
+        : '')
+    );
+  }
   function entries(list, expand = false, prefix = 'item') {
     return array(list)
       .map(
@@ -1172,7 +1340,7 @@ export function mount(data) {
           '<details id="' +
           prefix +
           '-' +
-          i +
+          (prefix === 'gear' ? it.index : i) +
           '" ' +
           (expand && !i ? 'open' : '') +
           '><summary>' +
@@ -1243,7 +1411,11 @@ export function mount(data) {
       (p.custom || p.name.length > 26
         ? '<h3 class="pathChosen">' + esc(p.name) + (p.custom ? ' · Custom' : '') + '</h3>'
         : '') +
-      '<p class="sub">' +
+      '<p class="sub presetHint">' +
+      (preview
+        ? 'Changes stay in this preview until saved.'
+        : 'Switching paths replaces the active feats and scores. Each path keeps your picks.') +
+      '</p><p class="sub">' +
       esc(p.summary.replace('Choose another path or adjust compatible picks below.', '').trim()) +
       '</p>' +
       '<div class="row wrap featBtns">' +
@@ -1301,9 +1473,9 @@ export function mount(data) {
         n +
         '"><button class="pillnum" data-act="levelopen:' +
         n +
-        '" aria-label="Open level ' +
+        '" aria-label="Lv. ' +
         n +
-        '">Lv. ' +
+        ' · Preview level">Lv. ' +
         n +
         '</button><div class="grow">' +
         (here || upcoming || custom
@@ -1370,7 +1542,7 @@ export function mount(data) {
       esc(r.summary) +
       '</p></div><div class="paper inset"><div class="label">Starting scores</div>' +
       stats(p.start) +
-      '<div class="label tabs-gap">Final scores · Level ' +
+      '<div id="finalScores" class="label tabs-gap">Final scores · Level ' +
       b.levels.length +
       '</div>' +
       stats(p.end) +
@@ -1390,6 +1562,29 @@ export function mount(data) {
         : '')
     );
   }
+  function tacticWarning(item) {
+    const text = (item.title + ' ' + item.text).toLowerCase().replaceAll("'", '’');
+    const changes = chars
+      .slice(0, slots)
+      .filter(
+        (c) =>
+          text.includes(c.id === 'gnome' ? 'gnome' : c.name.toLowerCase()) &&
+          (!state.active.includes(c.id) || !chosen(c).isDefault),
+      );
+    return changes
+      .map(
+        (c) =>
+          '<p class="tacticWarning">' +
+          esc(
+            c.name +
+              (!state.active.includes(c.id)
+                ? ' is in reserve.'
+                : ' is using ' + chosen(c).name + '. Check that this tactic still applies.'),
+          ) +
+          '</p>',
+      )
+      .join('');
+  }
   function tactics() {
     const groups = tacticGroups(data);
     const refs = [
@@ -1404,7 +1599,20 @@ export function mount(data) {
       '<div class="topicTools"><select class="drop" id="topicJump" aria-label="Jump to a topic"><option value="">Jump to topic</option>' +
       nav.map(([id, name]) => '<option value="' + id + '">' + esc(name) + '</option>').join('') +
       '</select><button class="btn" data-act="allTactics">Expand all</button></div>' +
-      '<p class="sub topicIntro">These tactics assume the original six and their default builds. Check your active lineup for changes.</p>' +
+      '<p class="sub topicIntro">Tactics assume the original six and their default builds.' +
+      esc(
+        chars
+          .slice(0, slots)
+          .map((c) =>
+            !state.active.includes(c.id)
+              ? ' ' + c.name + ' is in reserve.'
+              : !chosen(c).isDefault
+                ? ' ' + c.name + ' now uses ' + chosen(c).name + '.'
+                : '',
+          )
+          .join(''),
+      ) +
+      '</p>' +
       groups
         .map(
           (g) =>
@@ -1419,6 +1627,7 @@ export function mount(data) {
                   esc(item.title) +
                   ic('down') +
                   '</summary><div class="detailBody">' +
+                  tacticWarning(item) +
                   esc(item.text) +
                   '</div></details>',
               )
@@ -1475,7 +1684,10 @@ export function mount(data) {
     const first = slots.get('opener');
     slots.delete('opener');
     const queued = steps.filter((s) => s.at > n);
-    const guidance = [first, ...slots.values()].filter(Boolean);
+    const setup = slots.get('setup');
+    const gamble = setup?.title === 'Liar’s Dice';
+    if (gamble) slots.delete('setup');
+    const guidance = [gamble && setup, first, ...slots.values()].filter(Boolean);
     const feat = p.r.feats.filter((f) => f.level <= n && featCatalog[f.key].group !== 'ASI');
     const meta = p.r.meta;
     if (meta && meta.level <= n)
@@ -1617,12 +1829,7 @@ export function mount(data) {
       : '';
     if (tab === 'feats') return body + featSection(b, p);
     if (tab === 'gear')
-      body +=
-        '<p class="reference sub">Full build · Equipment by slot</p>' +
-        caveat +
-        '<div class="paper">' +
-        entries(r.gear, true, 'gear') +
-        '</div>';
+      body += '<p class="reference sub">Full build · Equipment by slot</p>' + caveat + gearView(r.gear);
     if (tab === 'combat') {
       if (N() > b.levels.length)
         body +=
@@ -1698,14 +1905,15 @@ export function mount(data) {
   function buildsList(c, b) {
     return (
       '<p class="sub">' +
-      (preview
-        ? 'Choose another build to preview at level ' + N() + '.'
-        : 'Choose a build to use at level ' + N() + '.') +
-      ' Each build keeps its own feat picks.</p><div class="buildList">' +
+      'Preview a build at level ' +
+      N() +
+      ' or compare it with ' +
+      esc(b.name) +
+      '. Each build keeps its own feat picks.</p><div class="buildList">' +
       c.builds
         .map(
           (x) =>
-            '<button class="buildTile" data-act="build:' +
+            '<div class="buildOption"><button class="buildTile" data-act="build:' +
             x.id +
             '" aria-pressed="' +
             (b === x) +
@@ -1721,7 +1929,19 @@ export function mount(data) {
             esc(x.pitch) +
             '</span>' +
             tagsFor(x) +
-            '</button>',
+            '</button>' +
+            (x === b
+              ? ''
+              : '<button class="compareWith" data-act="compareWith:' +
+                x.id +
+                '">' +
+                ic('compare') +
+                'Compare<span class="sr"> ' +
+                esc(x.name) +
+                ' with ' +
+                esc(b.name) +
+                '</span></button>') +
+            '</div>',
         )
         .join('') +
       '</div>'
@@ -1742,7 +1962,9 @@ export function mount(data) {
       if (l === r) common.push('<div><div class="label">' + label + '</div>' + l + '</div>');
       else
         groups.push(
-          '<div class="pairLabel label">' +
+          '<div class="pairLabel label' +
+            (label === 'At level ' + n ? ' focusDecision' : '') +
+            '" tabindex="-1">' +
             label +
             '</div><div class="pairText"><div>' +
             l +
@@ -1757,6 +1979,7 @@ export function mount(data) {
           ? x.base.blade.feature + ' available'
           : x.base.blade.feature + ' at level ' + x.base.blade.at
         : 'No substitution';
+    const featDiff = firstFeatDifference(P(b).r, P(alt).r);
     const firstClass = b.levels.findIndex((a, i) => alt.levels[i] && a[0] !== alt.levels[i][0]);
     const fa = progression(b),
       fb = progression(alt);
@@ -1776,6 +1999,9 @@ export function mount(data) {
     );
     const diff = firstClass < 0 ? featureAt : Math.min(featureAt || 99, firstClass + 1);
     row('Playstyle · full plan', (x) => esc(x.pitch));
+    const flurry = pair.map((x) => progression(x).find((s) => s.title === 'Three-hit Flurry')?.at);
+    if (flurry.every(Boolean) && flurry[0] !== flurry[1])
+      row('Three-hit Flurry', (_, i) => 'Level ' + flurry[i]);
     if (pair.some((x) => x.base.blade)) row('Cantrip substitution', blade);
     row(
       'At level ' + n,
@@ -1837,7 +2063,13 @@ export function mount(data) {
     const jumps = diff
       ? btn(
           'diff:' + diff,
-          (firstClass === diff - 1 ? 'First different class' : 'First different feature') +
+          (firstClass === diff - 1
+            ? featDiff === diff
+              ? 'Class and feat differ'
+              : 'First different class'
+            : featDiff === diff
+              ? 'Feature and feat differ'
+              : 'First different feature') +
             ' · Level ' +
             diff,
           'levels',
@@ -1845,8 +2077,27 @@ export function mount(data) {
       : '';
     const jump2 =
       firstClass >= 0 && diff !== firstClass + 1
-        ? btn('diff:' + (firstClass + 1), 'First different class · Level ' + (firstClass + 1), 'levels')
+        ? btn(
+            'diff:' + (firstClass + 1),
+            (featDiff === firstClass + 1 ? 'Class and feat differ' : 'First different class') +
+              ' · Level ' +
+              (firstClass + 1),
+            'levels',
+          )
         : '';
+    const featJump =
+      featDiff && featDiff !== diff && featDiff !== firstClass + 1
+        ? btn('diff:' + featDiff, 'First different feat · Level ' + featDiff, 'feats')
+        : '';
+    const links = [
+      [diff, jumps],
+      [firstClass + 1, jump2],
+      [featDiff, featJump],
+    ]
+      .filter((x) => x[1])
+      .sort((x, y) => x[0] - y[0])
+      .map((x) => x[1])
+      .join('');
     const heading =
       '<div class="comparePin"><div class="modalLv"><span class="sub">Preview level</span>' +
       stepper(n, 'Preview level') +
@@ -1868,8 +2119,7 @@ export function mount(data) {
       '</select>' +
       heading +
       '<div class="divergence row wrap">' +
-      jumps +
-      jump2 +
+      links +
       endOfPlan +
       '</div>' +
       groups.join('') +
@@ -1887,7 +2137,8 @@ export function mount(data) {
       '</div>'
     );
   }
-  let hitLimit = 25,
+  let calculatorBuild = null,
+    hitLimit = 25,
     openGroups = new Set();
   function searchView() {
     return (
@@ -1905,7 +2156,7 @@ export function mount(data) {
       list.scrollTop = 0;
     }
     if (!searchRows) searchRows = indexGuide(chars, P, data);
-    const { q, groups, category, matchCount } = queryGuide(searchRows, value, {
+    const { q, groups, category } = queryGuide(searchRows, value, {
       scope,
       chosen,
       chars: lineup(),
@@ -1919,10 +2170,7 @@ export function mount(data) {
         ? 'Selected builds'
         : !labels
           ? 'No matches'
-          : labels +
-            ' result' +
-            (labels === 1 ? '' : 's') +
-            (matchCount > labels ? ' · ' + matchCount + ' matches' : '');
+          : labels + ' result' + (labels === 1 ? '' : 's');
     const draw = (r, nested = false) => {
       const i = results.push(r) - 1,
         isBuild = r.cat === 'Build',
@@ -1988,6 +2236,26 @@ export function mount(data) {
       if (last !== cat) {
         html += '<h3 class="hitGroupTitle">' + esc(cat) + '</h3>';
         last = cat;
+      }
+      if (r.action === 'storm' && g.length > 1) {
+        const pick = g.find((x) => x.b.id === calculatorBuild) || r;
+        const row = draw({
+          ...pick,
+          title: 'Crit calculator · ' + g.length + ' builds',
+          detail: 'Open for ' + pick.b.name,
+        });
+        html +=
+          '<div class="groupHit toolHit" data-group-index="' +
+          i +
+          '">' +
+          row +
+          '<select class="drop" id="calculatorBuild" aria-label="Calculator build">' +
+          selectOpts(
+            g.map((x) => x.b),
+            pick.b.id,
+          ) +
+          '</select></div>';
+        continue;
       }
       let row = draw(r);
       const childLinks = r.cat === 'Build' && q;
@@ -2063,7 +2331,14 @@ export function mount(data) {
     if (r.tab === 'tactics') {
       try {
         history.pushState(
-          { guide: true, dialog: 'tactics', look: !!preview, scene: history.state?.scene },
+          {
+            guide: true,
+            dialog: 'tactics',
+            look: !!preview,
+            taskMember,
+            origin: preview ? origin : null,
+            scene: history.state?.scene,
+          },
           '',
           location.href,
         );
@@ -2073,13 +2348,15 @@ export function mount(data) {
       return;
     }
     if (r.party) {
-      clearPreview();
+      rememberOrigin();
+      incoming = null;
       state.home = true;
       startPreview(null, n, true);
       expandedParty = true;
       navigate();
       return;
     }
+    rememberOrigin();
     if (r.b !== B()) incoming = null;
     state.c = r.c.id;
     state.home = false;
@@ -2111,6 +2388,12 @@ export function mount(data) {
     let label = c.name,
       title = fields[type],
       body = '';
+    if (type === 'changes') {
+      if (!preview) return;
+      label = 'Preview · ' + b.name;
+      title = 'Review changes';
+      body = changeReview();
+    }
     if (type === 'themes') {
       title = 'Choose a theme';
       label = 'Appearance';
@@ -2171,6 +2454,7 @@ export function mount(data) {
       body = searchView();
       focus = '#query';
       searchRows = null;
+      calculatorBuild = null;
     }
     if (type === 'share') {
       label = 'Share';
@@ -2261,7 +2545,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V24 · ' +
+      '<footer class="footnote"><span>BG3 · V25 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),
@@ -2289,7 +2573,7 @@ export function mount(data) {
   }
   function navigate(replace = false, focus = '', top = true) {
     const fromDialog = pop.open,
-      keepDialog = fromDialog && ['search', 'checklist'].includes(pop.dataset.type);
+      keepDialog = fromDialog && ['search', 'checklist', 'builds'].includes(pop.dataset.type);
     if (!fromDialog && !replace) holdPlace();
     if (fromDialog) pop.close();
     if (incoming && (state.home || incoming.b !== B())) incoming = null;
@@ -2329,10 +2613,23 @@ export function mount(data) {
     if (pop.open) {
       compareLevel = next;
       dialogView('compare', focus);
+      if (source === 'diff') {
+        const marker = pop.querySelector('.focusDecision');
+        if (marker) {
+          const pin = pop.querySelector('.comparePin');
+          const y = pin.getBoundingClientRect().bottom;
+          const r = marker.getBoundingClientRect();
+          if (r.top > y + 8) pop.scrollTop += r.top - y - 8;
+          marker.focus({ preventScroll: true });
+        }
+      }
       return;
     }
-    if (preview) preview.n = next;
-    else state.n = next;
+    if (!state.home || preview) {
+      viewLevel(next, focus);
+      return;
+    }
+    state.n = next;
     navigate(true, focus);
   }
   function updateUp() {
@@ -2383,6 +2680,7 @@ export function mount(data) {
         'paths',
         'search',
         'timeline',
+        'changes',
         'themes',
       ].includes(k)
     ) {
@@ -2390,6 +2688,19 @@ export function mount(data) {
       compareLevel = N();
       dialogView(k);
       return;
+    }
+    if ((k === 'compareWith' || k === 'build') && pop.open && pop.dataset.type === 'builds') {
+      replaceEntry({
+        pickerFocus: focusToken(el),
+        pickerScroll: pop.scrollTop,
+        pickerBody: pop.querySelector('.dialogBody').scrollTop,
+      });
+      if (k === 'compareWith') {
+        alternative = v;
+        compareLevel = N();
+        dialogView('compare');
+        return;
+      }
     }
     if (k === 'close') {
       dismiss();
@@ -2423,11 +2734,40 @@ export function mount(data) {
       if (sharedParty) setParty(sharedParty);
       return;
     }
+    if (k === 'backTasks' || k === 'doneNext') {
+      const list = tasks(),
+        index = list.findIndex((t) => t.c.id === state.c);
+      if (preview || state.home || taskMember !== state.c || index < 0) return;
+      const current = list[index];
+      if (k === 'doneNext' && current.task) {
+        state.done[current.task.key] = current.task.value;
+        const next = [...list.slice(index + 1), ...list.slice(0, index)].find((t) => !t.done);
+        if (next) {
+          state.c = taskMember = next.c.id;
+          state.tab = 'levels';
+          state.spells = false;
+          showStorm = false;
+          pathOpen = false;
+          navigate(true);
+          return;
+        }
+      }
+      const id = taskMember;
+      taskMember = null;
+      state.home = true;
+      expandedParty = showGains();
+      navigate(true);
+      dialogView('checklist', '[data-act="char:' + id + '"]');
+      pop.querySelector('[data-act="char:' + id + '"]')?.scrollIntoView({ block: 'nearest' });
+      return;
+    }
     if (k === 'undoParty') {
       if (!undoParty || undoParty.after !== selection()) return;
+      if (preview) clearPreview();
       Object.assign(state, JSON.parse(undoParty.before));
       undoParty = null;
-      navigate(true, '[data-act="lineup"]');
+      undoEdit = null;
+      navigate(true, state.home ? '[data-act="lineup"]' : '#view [data-choose=level]');
       toast('Previous party restored');
       return;
     }
@@ -2466,23 +2806,15 @@ export function mount(data) {
       adjust(k === 'diff' ? Number(v) : (pop.open ? compareLevel : N()) + (k === 'plus' ? 1 : -1), k);
       return;
     }
-    if (k === 'previewLevel') {
-      startPreview(B(), Number(v), true);
-      navigate();
-      return;
-    }
-    if (k === 'lv' || k === 'levelopen') {
-      if (preview) preview.n = Number(v);
-      else state.n = Number(v);
-      state.tab = 'levels';
-      navigate(k === 'lv', '[data-choose="level"]');
+    if (['previewLevel', 'lv', 'levelopen'].includes(k)) {
+      viewLevel(Number(v), '#view [data-choose="level"]', true);
       return;
     }
     if (k === 'path') {
       choosePath(v);
       return;
     }
-    if (['adoptBuild', 'adoptLevel', 'adopt', 'mine', 'exitLook'].includes(k)) {
+    if (['adoptBuild', 'adoptLevel', 'adopt', 'mine', 'exitLook', 'commitPreview'].includes(k)) {
       finishPreview(k);
       return;
     }
@@ -2490,7 +2822,7 @@ export function mount(data) {
       restorePicks();
       return;
     }
-    if (k === 'reset') {
+    if (k === 'reset' && !preview) {
       const b = B(),
         p = P(b);
       rememberPicks(b, p.plan);
@@ -2499,15 +2831,17 @@ export function mount(data) {
       toast('Preset restored · Undo available');
       return;
     }
-    if (k === 'char' && pop.open && pop.dataset.type === 'checklist') replaceEntry({ taskId: v });
     if (k === 'char') {
+      taskMember = pop.open && pop.dataset.type === 'checklist' ? v : null;
+      if (taskMember) replaceEntry({ taskId: v });
       const isPartyLevel = state.home && preview,
         requested = N();
       if (state.home) {
         state.tab = 'levels';
         state.spells = false;
       }
-      clearPreview();
+      if (isPartyLevel) incoming = null;
+      else clearPreview();
       state.c = v;
       state.home = false;
       if (isPartyLevel) startPreview(chosen(C()), requested, true);
@@ -2515,9 +2849,16 @@ export function mount(data) {
       showStorm = false;
     }
     if (k === 'home') {
+      taskMember = null;
       clearPreview();
       state.home = true;
       expandedParty = showGains();
+    }
+    if (k === 'scores') {
+      state.tab = 'notes';
+      navigate();
+      jump('finalScores');
+      return;
     }
     if (k === 'tab') {
       state.tab = v;
@@ -2538,12 +2879,15 @@ export function mount(data) {
       const next = C().builds.find((x) => x.id === v);
       if (!next) return;
       if (pop.dataset.type === 'compare') {
+        const before = selection();
         clearPreview();
         state.build[C().id] = v;
-      } else if (preview) {
+        rememberSelection(before, next.name + ' selected');
+      } else {
+        rememberOrigin();
         if (incoming?.b !== next) incoming = null;
-        startPreview(next, N(), true);
-      } else state.build[C().id] = v;
+        startPreview(next, N());
+      }
       showStorm = false;
       pathOpen = false;
     }
@@ -2557,7 +2901,10 @@ export function mount(data) {
     );
   });
   document.addEventListener('input', (e) => {
-    if (e.target.id === 'query') searchFor(e.target.value);
+    if (e.target.id === 'query') {
+      calculatorBuild = null;
+      searchFor(e.target.value);
+    }
   });
   pop.addEventListener(
     'toggle',
@@ -2567,6 +2914,12 @@ export function mount(data) {
     true,
   );
   document.addEventListener('change', (e) => {
+    if (e.target.closest('.reviewChoices')) {
+      pop.querySelector('[data-act=commitPreview]').disabled = !pop.querySelector(
+        '.reviewChoices input:checked',
+      );
+      return;
+    }
     if (e.target.dataset.task) {
       const task = tasks().find((x) => x.c.id === e.target.dataset.task)?.task;
       if (task) {
@@ -2585,7 +2938,17 @@ export function mount(data) {
     }
     const mode = e.target.dataset.choose,
       v = e.target.value;
-    if (e.target.id === 'searchScope') searchFor($('query').value);
+    if (e.target.id === 'calculatorBuild') {
+      calculatorBuild = e.target.value;
+      const y = $('hits').scrollTop;
+      searchFor($('query').value, true);
+      $('hits').scrollTop = y;
+      $('calculatorBuild')?.focus({ preventScroll: true });
+    }
+    if (e.target.id === 'searchScope') {
+      calculatorBuild = null;
+      searchFor($('query').value);
+    }
     if (mode === 'level') adjust(Number(v), 'level');
     if (mode === 'alt') {
       alternative = v;
@@ -2622,7 +2985,11 @@ export function mount(data) {
       else pop.querySelector('.hit').focus();
       return;
     }
-    if (e.target.closest('#hits') && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+    if (
+      e.target.closest('#hits') &&
+      !e.target.matches('select') &&
+      (e.key === 'ArrowDown' || e.key === 'ArrowUp')
+    ) {
       const buttons = [...$('hits').querySelectorAll('button')],
         i = buttons.indexOf(e.target);
       e.preventDefault();

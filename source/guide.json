@@ -1039,7 +1039,7 @@
       "note": "The current Metamagic_Quickened passive uses two sorcery points and a bonus action."
     }
   ],
-  "revision": "v24",
+  "revision": "v25",
   "careful": [
     {
       "title": "One point buys a successful save",
@@ -2152,7 +2152,7 @@
     "wyll"
   ],
   "setup": {
-    "summary": "BEYOND · Lv. 20",
+    "summary": "Beyond · Cap 20",
     "title": "Mod setup",
     "text": "This six-member party uses D&D 5.5e All-in-One BEYOND, Unlock Level Curve, Ancient Mega Pack (AMP) and Homebrew Blade Cantrips. Levels 13–20 depend on mod compatibility. Check cantrip substitutions and feats against your installed version."
   },

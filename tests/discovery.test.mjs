@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createRules } from '../assets/rules.js';
 import { party } from '../assets/model.js';
-import { tacticGroups, badges } from '../assets/catalog.js';
+import { tacticGroups, badges, firstFeatDifference } from '../assets/catalog.js';
 import { indexGuide, queryGuide } from '../assets/search.js';
 
 const read = (path) => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -89,4 +90,42 @@ test('the custom 404 page can recover from deeply nested missing links', () => {
   for (const c of chars) assert(html.includes('href="' + c.builds[0].path + '"'));
   for (const [, path] of html.matchAll(/(?:href|src)="([^"]+)"/g)) assert.match(path, /^[#\/]/);
   assert(!read('sitemap.xml').includes('404.html'));
+});
+
+test('short searches surface session actions without losing ordinary matches or filters', () => {
+  const crit = search('crit');
+  assert.equal(crit.groups[0].length, 7);
+  assert(crit.groups[0].every((r) => r.action === 'storm'));
+  assert.equal(crit.groups[1][0].cat, 'Build');
+  const loaded = chars.find((c) => c.id === 'gnome').builds.at(-1);
+  assert.equal(search('crit', { active: loaded }).groups[0][0].b, loaded);
+  assert(
+    !search('crit', { scope: 'ashlyn' })
+      .groups.flat()
+      .some((r) => r.action === 'storm'),
+  );
+  assert(
+    !search('crit', { scope: 'active' })
+      .groups.flat()
+      .some((r) => r.action === 'storm'),
+  );
+  const ash = search('Ashlyn 16');
+  assert.equal(ash.groups[0][0].title, 'Monk 8');
+  assert.equal(ash.groups[0][0].level, 16);
+  assert(ash.groups.some(([r]) => r.cat === 'Gear'));
+  assert.equal(search('Wet').groups[0][0].title, 'Apply Wet just before a burst');
+});
+
+test('first feat decision follows edited choices and the shorter cap', () => {
+  const { deriveBuild } = createRules(data.featCatalog);
+  const [spores, wildheart, first] = chars
+    .find((c) => c.id === 'ashlyn')
+    .builds.map((b) => deriveBuild(b.base, b.plans[0], b.plans[0].choices));
+  assert.equal(firstFeatDifference(spores, wildheart), 9);
+  assert.equal(firstFeatDifference(spores, first), 13);
+  const edited = structuredClone(spores);
+  edited.feats[0].key = 'changed';
+  assert.equal(firstFeatDifference(edited, spores), 5);
+  assert.equal(firstFeatDifference({ ...spores, levels: spores.levels.slice(0, 8) }, wildheart), null);
+  assert.equal(firstFeatDifference(spores, spores), null);
 });

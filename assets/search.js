@@ -150,6 +150,8 @@ export function queryGuide(rows, value, { scope = 'all', chosen, chars, active, 
   // Treat a role as a request for builds, including related roles like ranged support.
   const byRole = q && rows.some((r) => r.cat === 'Build' && norm(r.b.tags[0]) === q);
   const qualified = q.match(/(?:^| )(?:level|lv|lvl) (\d{1,2})(?: |$)/);
+  const short = q.match(/^(.+?) (?:lv ?|level ?|lvl ?)?([0-9]{1,2})$/);
+  const target = short && chars.find((c) => norm(c.name) === short[1] || c.id === short[1]);
   const candidates = rows.filter((r) => {
     if (!allowed(r)) return false;
     if (!q) return r.cat === 'Build' && (scope !== 'all' || isSelected(r));
@@ -177,7 +179,14 @@ export function queryGuide(rows, value, { scope = 'all', chosen, chars, active, 
       (isSelected(r) ? 22 : 0) +
       (r.b === active ? 9 : 0) +
       (r.level === level ? 3 : 0) +
-      (r.action === 'storm' && q.includes('calc') ? 300 : 0) +
+      (target && r.c === target && r.level === Number(short[2]) && r.tab === 'levels' ? 800 : 0) +
+      (r.action === 'storm' &&
+      (q.includes('calc') || ['crit', 'critical', 'critical hit', 'crit chance', 'crit odds'].includes(q))
+        ? 700 + (r.b === active ? 50 : 0)
+        : 0) +
+      (q === 'wet' && r.tab === 'tactics' && r.head.includes('wet')
+        ? 600 + (r.head.startsWith('apply') ? 100 : 0)
+        : 0) +
       (r.tab === 'tactics' && r.aliases.includes(q) ? 400 : 0)
     );
   }
@@ -188,7 +197,7 @@ export function queryGuide(rows, value, { scope = 'all', chosen, chars, active, 
     const combine =
       r.c &&
       r.cat !== 'Build' &&
-      (levelOnly || ['spells', 'gear', 'feats'].includes(r.tab) || r.cat === 'Combat');
+      (levelOnly || ['spells', 'gear', 'feats'].includes(r.tab) || r.cat === 'Combat' || r.cat === 'Tool');
     const key = combine ? [r.c.id, r.cat, levelOnly ? 'level' : r.head].join('|') : r;
     if (seen.has(key)) {
       seen.get(key).push(r);

@@ -53,7 +53,7 @@ body {
   margin: 0;
   color: var(--text);
   font:
-    15px/1.58 Inter,
+    1rem/1.58 Inter,
     Arial,
     sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -4058,5 +4058,359 @@ dialog[data-type='lineup'] {
 @media (max-width: 760px) {
   .roadmap {
     margin-inline: 16px;
+  }
+}
+
+/* The planner keeps one level control. Build controls preview, the overview saves. */
+.openPlanner {
+  position: fixed;
+  z-index: 12;
+  inset: auto 16px max(16px, env(safe-area-inset-bottom)) auto;
+  box-shadow: 0 4px 20px var(--shadow);
+}
+.takeCue {
+  font:
+    550 0.8125rem/1.4 Inter,
+    sans-serif;
+  color: var(--muted);
+  margin-inline-start: 0.45rem;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.previewBar,
+.previewCaption,
+.reviewChoices label,
+.compareWith,
+.scoreLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.previewBar {
+  justify-content: space-between;
+  padding: 9px 12px;
+  margin-block: 12px;
+  flex-wrap: wrap;
+}
+.previewCaption {
+  flex-wrap: wrap;
+  gap: 3px 12px;
+}
+.previewBar .previewActions {
+  margin: 0;
+  flex-wrap: wrap;
+}
+.previewBar .label {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+.previewBar .sub {
+  font-size: 0.875rem;
+}
+.reviewChoices {
+  margin-block: 16px;
+}
+.reviewChoices label {
+  cursor: pointer;
+  padding: 14px 5px;
+  gap: 14px;
+  border-top: 1px solid var(--line);
+}
+.reviewChoices input {
+  width: 21px;
+  height: 21px;
+  accent-color: var(--gold);
+  flex: none;
+}
+.reviewChoices .sub {
+  display: block;
+  margin-top: 4px;
+}
+dialog[data-type='changes'] .modalFoot {
+  justify-content: flex-end;
+}
+.scoreLink,
+.compareWith {
+  color: var(--gold);
+  font-size: 0.875rem;
+  font-weight: 570;
+  justify-content: center;
+}
+.scoreLink {
+  margin: -9px 0;
+  padding-inline: 4px;
+}
+.scoreLink svg,
+.compareWith svg {
+  width: 17px;
+  height: 17px;
+}
+.taskActions {
+  border-top: 1px solid var(--soft-line);
+  padding: 10px 14px;
+  justify-content: space-between;
+  gap: 6px;
+}
+.taskActions .btn {
+  font-size: 0.875rem;
+  flex: 1 1 auto;
+  padding: 8px 10px;
+  justify-content: center;
+}
+.taskActions .btn svg {
+  width: 17px;
+  height: 17px;
+}
+.presetHint,
+.gearHeading {
+  margin-block: 12px;
+}
+.gearHeading {
+  font-size: 1.2rem;
+}
+.tacticWarning {
+  color: var(--gold);
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+.buildOption {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--soft-line);
+  background: var(--control);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.buildOption:has([aria-pressed='true']) {
+  border-color: var(--accent);
+}
+.buildOption .buildTile {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  flex: 1;
+  min-height: 0;
+}
+.buildOption .compareWith {
+  border-top: 1px solid var(--soft-line);
+  border-radius: 0;
+}
+.buildOption button:focus-visible {
+  outline-offset: -4px;
+}
+.toolHit {
+  padding-bottom: 10px;
+}
+.toolHit select {
+  max-width: 100%;
+  font-size: 1rem;
+}
+.focusDecision:focus {
+  outline-offset: -3px;
+}
+.tracklist .levelrow.savedRow {
+  border-left: 3px solid var(--accent);
+}
+#view .gain,
+.detailBody,
+.nowSteps .sub {
+  font-size: 1rem;
+}
+#view .statsBlock .label,
+#view .nowTitle,
+#view .featEntry .label,
+.levelbar .label,
+.heroContent .label,
+.takeWrap .label,
+.taskOpen .sub,
+.comparePin .label {
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+}
+#view .heroTop .modSetup summary {
+  font-size: 0.8125rem;
+}
+#view .heroTop .label {
+  max-width: calc(100% - 144px);
+  font-size: 0.75rem;
+}
+@media (max-width: 780px) {
+  #view .previewBar {
+    padding: 8px 10px;
+    margin-block: 8px;
+    gap: 7px;
+  }
+  .previewBar .previewActions {
+    gap: 6px;
+  }
+  .previewActions .btn {
+    padding: 6px 10px;
+  }
+  .previewCaption .label {
+    font-size: 0.75rem;
+  }
+  .previewCaption .sub {
+    font-size: 0.8125rem;
+  }
+  #view:has(.previewBar) .hero .classes,
+  #view:has(.previewBar) .hero .baselineNote {
+    display: none;
+  }
+  #view .homeGroup h3 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 8px;
+  }
+  .takeCue {
+    font-size: 0.75rem;
+    margin-inline: 0;
+  }
+  .taskActions {
+    padding: 8px;
+  }
+  .taskActions .btn {
+    font-size: 0.8125rem;
+  }
+  .buildOption .buildTile {
+    padding: 12px;
+  }
+  .buildOption .buildTile .sub {
+    font-size: 0.8125rem;
+    margin-block: 5px;
+  }
+  .buildOption .buildTile .traits {
+    margin-top: 6px;
+  }
+  .previewBar .previewActions {
+    margin-top: 0;
+  }
+}
+@media (max-width: 365px) {
+  .taskActions .btn svg {
+    display: none;
+  }
+  #view .homeGroup h3 {
+    font-size: 1.125rem;
+  }
+  .homeGroup .toggle {
+    flex: none;
+  }
+  #view .heroTop .label {
+    font-size: 0.6875rem;
+  }
+}
+@media (max-height: 540px) and (min-width: 550px) {
+  #view:not([data-section='party']) .hero {
+    margin: 5px 0 0;
+  }
+  #view:not([data-section='party']) .hero .heroContent {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    padding: 5px 12px;
+    gap: 0 12px;
+  }
+  #view:not([data-section='party']) .hero .heroTop {
+    height: 22px;
+    min-height: 0;
+  }
+  #view:not([data-section='party']) .hero .heroTop .label {
+    min-height: 20px;
+    line-height: 20px;
+    position: static;
+    max-width: 100%;
+  }
+  #view:not([data-section='party']) .heroTop .modSetup {
+    display: none;
+  }
+  #view:not([data-section='party']) .hero h1 {
+    font-size: 1.36rem;
+    margin: 1px 0 2px;
+  }
+  #view:not([data-section='party']) .hero .classes,
+  #view:not([data-section='party']) .hero .baselineNote {
+    display: none;
+  }
+  #view:not([data-section='party']) .hero .actions {
+    margin: 0;
+    grid-area: 1/2/3/3;
+    gap: 6px;
+  }
+  #view .hero .actions .btn {
+    padding: 6px 10px;
+    font-size: 0.8125rem;
+  }
+  #view .sections {
+    margin: 0 0 6px;
+    min-height: 44px;
+  }
+  #view .sections button {
+    min-height: 44px;
+    padding-block: 5px;
+  }
+  #view .previewBar {
+    margin: 4px 0;
+    padding: 3px 9px;
+  }
+  #view .previewBar .previewActions .btn {
+    min-height: 40px;
+  }
+  #view .headbar.levelbar {
+    padding-block: 4px;
+  }
+  #view .takeWrap {
+    padding-block: 8px;
+  }
+  #view .take {
+    font-size: 1.4rem;
+  }
+  #view .levelSeal {
+    width: 38px;
+  }
+}
+.compactPlan {
+  display: none;
+}
+@media (max-height: 540px) and (min-width: 550px), (max-width: 780px) {
+  #view:has(.previewBar) .compactPlan {
+    display: block;
+  }
+}
+@media (max-height: 540px) and (min-width: 550px) {
+  #view .compactPlan {
+    display: block;
+  }
+}
+/* Let enlarged labels wrap above the ruleset instead of obscuring one another. */
+#view .heroTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 8px;
+}
+#view .heroTop .label {
+  position: static;
+  max-width: 100%;
+}
+#view .heroTop .modSetup {
+  min-width: 0;
+  max-width: 100%;
+  margin-left: auto;
+}
+#view .modSetup summary::before {
+  inset-inline: 0;
+}
+#view .modSetup summary {
+  padding-inline: 6px;
+}
+@media (max-width: 365px) {
+  #view .heroTop .modSetup summary {
+    font-size: 0.75rem;
+  }
+  #view .heroTop {
+    column-gap: 4px;
   }
 }

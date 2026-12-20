@@ -66,7 +66,7 @@ export function taskList(tasks, level) {
     '<div class="taskList">' +
     tasks
       .map(({ c, b, step, feat, task, done }) => {
-        const text = step ? step.take : 'Choose a longer build';
+        const text = step ? step.take : 'Choose a path';
         return (
           '<div class="taskRow" style="--tint:' +
           c.accent +
@@ -107,7 +107,7 @@ export function taskList(tasks, level) {
       })
       .join('') +
     '</div>' +
-    '<p class="sub taskHint">Open a character for level details. Checkmarks stay on this device and follow the build and level.</p>'
+    '<p class="sub taskHint">Open a character to review the pick and continue to the next. Checkmarks stay on this device.</p>'
   );
 }
 

@@ -16,7 +16,11 @@ Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root s
 
 ## Level plans
 
-Open **Next unlock** on a build to preview milestones without changing your party level. The static guide links each milestone to its full level entry.
+Set the party level on **Party overview**. Inside a build, the arrows, level plan, full progression, roadmap and feat links all preview levels. **Exit** returns to the original tab and reading position. **Set party to…** saves a level explicitly. When a link carries several changes, **Review changes** lets the recipient choose which to save. The party level starts unchecked. Undo is available until the next selection change or reload.
+
+**All builds** previews a route before switching. Compare an option directly from its card, or follow the first differing class, feature or feat in the comparison. The feat comparison uses the current picks. Search for a character and number such as `Ashlyn 16`, or type `crit` to open the calculator for an eligible build.
+
+The static guide links each milestone to its full entry. If a reader starts interacting before the planner loads, the page stays in place and offers **Open planner**.
 
 Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The checklist uses `routeRevision` (defaults to v22) from `revisedFrom` onward. Only change this version and boundary when the actual class order changes. The first feat preset is the suggested leveling path. Existing preset IDs stay valid for saved picks and links.
 
@@ -29,7 +33,7 @@ The ranged critical calculator estimates class reductions before adding gear. Pa
 ## Party tools
 
 * **Edit party** selects six active characters. Switching between active and reserve keeps each character’s build and feat picks. Search respects the active lineup. The static guide and tactics describe the default party.
-* **Checklist** stores progress locally by build, level, feat path and feats taken so far. Changing future picks leaves past levels intact.
+* **Checklist** stores progress locally by build, level, feat path and feats taken so far. Changing future picks leaves past levels intact. Open a row to mark it done and continue to the next unfinished character. Plans ending before the current level are shown separately until a longer path is selected.
 * **Share party** offers a link for the active six or a level-only link. The full version includes the level, build IDs, feat paths and feat IDs in the URL fragment. It excludes reserves, theme, checkmarks and calculator settings. Shared choices appear in a preview until explicitly applied. Undo is available in the current session until another lineup, level or build selection changes. Interactive party tools require JavaScript.
 
 ## Where to make changes
