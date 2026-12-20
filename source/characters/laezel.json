@@ -2076,7 +2076,7 @@
           "level": 8,
           "take": "Fighter 8",
           "split": "Fighter 8",
-          "gain": "Metamagic Adept · +1 INT. INT 17. Fighter already grants Constitution save proficiency. Choose Careful Spell and Extended Spell.",
+          "gain": "Metamagic Adept · +1 INT. INT 17. Choose Careful Spell and Quickened Spell. One Quickened cast uses both sorcery points in current BEYOND.",
           "counts": {
             "Fighter": 8
           }
@@ -2095,7 +2095,7 @@
           "level": 10,
           "take": "Fighter 10",
           "split": "Fighter 10",
-          "gain": "Eldritch Strike gives a creature you hit with a weapon disadvantage on its next save against a spell you cast before the end of your next turn. Use the weapon hit before your cantrip.",
+          "gain": "Eldritch Strike gives a target you hit disadvantage on its next save against your spell through the end of your next turn. Follow the weapon hit with Quickened Hold Person on a humanoid. Skip intervening save cantrips.",
           "counts": {
             "Fighter": 10
           },
@@ -2105,7 +2105,7 @@
           "level": 11,
           "take": "Fighter 11",
           "split": "Fighter 11",
-          "gain": "Three attacks. Use all three for greatsword strikes or replace one with a cantrip such as Booming Blade.",
+          "gain": "Three attacks. Weave in a blade cantrip on a normal turn. For a burst, finish the weapon attacks, Quicken Hold Person, then Action Surge if the hold lands.",
           "counts": {
             "Fighter": 11
           },
@@ -2220,7 +2220,7 @@
         {
           "level": 8,
           "choice": "Metamagic Adept · +1 INT",
-          "result": "INT 17. Fighter already grants Constitution save proficiency. Choose Careful Spell and Extended Spell."
+          "result": "INT 17. Choose Careful Spell and Quickened Spell. One Quickened cast uses both sorcery points in current BEYOND."
         },
         {
           "level": 12,
@@ -2284,6 +2284,10 @@
       ],
       "rotation": [
         {
+          "title": "The six-swing turn · Fighter 11",
+          "text": "Attack a humanoid three times. A weapon hit sets up Eldritch Strike and psychic damage can trigger the gloves. Spend both sorcery points and your bonus action on Hold Person. If it lands, Action Surge and make three attacks from within 3 m for critical hits. On a save, keep Surge for another target or turn."
+        },
+        {
           "title": "If Lae’zel will cast the control spell",
           "text": "Land a weapon hit first. Cast Hold Person on a humanoid by the end of her next turn. A saving-throw cantrip in between can consume the Eldritch Strike setup."
         },
@@ -2301,6 +2305,7 @@
         }
       ],
       "notes": [
+        "Quickened Spell competes with Misty Step and the Great Weapon Master follow-up. It needs both feat points, a spell slot and concentration. If you already spent a point on Careful, cast Hold Person on your next turn instead.",
         "This path keeps 20 STR and 20 INT. Metamagic comes before the INT improvement because Eldritch Knight already casts at Fighter 3.",
         "War Magic replaces an attack. Hold Person costs a spellcasting action and cannot take the cantrip slot.",
         "Only one spell slot can be spent per turn in BEYOND. Action Surge does not bypass that restriction.",
@@ -2346,12 +2351,14 @@
         "project",
         "fatigue",
         "pattern",
-        "homebrew-blades"
+        "homebrew-blades",
+        "quicken",
+        "hold-person"
       ],
       "meta": {
         "level": 8,
-        "second": "Extended",
-        "usage": "Use Careful for a crowded Thunderwave now or Hypnotic Pattern later. Extended is an alternative when the party is clear of a qualifying control effect."
+        "second": "Quickened",
+        "usage": "Spend both points to cast Hold Person as a bonus action, or save them for Careful Spell on a crowded area. Check for a two-point cost on console. If it costs more, keep Extended and cast Hold Person with your next action."
       },
       "featPlans": [
         {
@@ -2509,7 +2516,7 @@
         "War Magic"
       ],
       "revisedFrom": 8,
-      "routeNote": "War Magic gives you an attack and a cantrip at 7. At 10, hit with the sword before casting a spell that asks for a save. From 11, take two swings and a cantrip or three swings. Add Wizard utility after the Fighter 12 feat.",
+      "routeNote": "At 7 learn War Magic and Hold Person. Pick Quickened at 8, then use Eldritch Strike at 10 to set up the save. The third attack at 11 makes a successful hold worth an Action Surge. Add Wizard after Fighter 12.",
       "routeRevision": "v23"
     },
     {
@@ -3083,6 +3090,467 @@
       "routeNote": "Stay Fighter through the third attack. Switching at 11 keeps five feats and two fifth-level pact slots at 20. Use Fighter first for a strong sword arm until the pact arrives at 12. The other feat paths are best for a later respec.",
       "revisedFrom": 2,
       "routeRevision": "v23"
+    },
+    {
+      "id": "laezel-witch-hunter",
+      "name": "Lae’zel",
+      "variantLabel": "Psionic Witch Hunter · Psi Warrior Fighter 12 / Occultist Monster Hunter 8",
+      "subtitle": "Psionic Witch Hunter",
+      "build": "Psi Warrior Fighter 12 / Occultist Monster Hunter 8",
+      "role": "Hunt enemy casters, break concentration and guard the front line.",
+      "accent": "var(--character-laezel)",
+      "summary": "Stay close to the most dangerous caster. A psychic hit can weaken mental saves for the party, and Occultist gives you a chance to strike during an enemy spell. You keep the full Fighter opening and trade Wizard wards for offensive reactions.",
+      "stats": {
+        "start": [
+          17,
+          10,
+          14,
+          16,
+          8,
+          8
+        ],
+        "end": [
+          20,
+          12,
+          14,
+          20,
+          8,
+          8
+        ]
+      },
+      "why": [
+        "Intelligence powers Psionic Strike, Protective Field and eventually Expert Strike. At INT 20 the latter adds +5 to hit and damage per qualifying hit.",
+        "Three hits can add 15 damage, or 30 across six hits with Action Surge. Those are flat bonuses before resistance and assume every attack lands.",
+        "Mage Hunter pressures enemy concentration. Use the greatsword to break an ongoing effect while allies take care of the other enemies."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Defence fighting style; Graze mastery for the greatsword; heavy armor and Second Wind.",
+          "counts": {
+            "Fighter": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Action Surge and Tactical Mind. Keep ordinary greatsword attacks as the default.",
+          "counts": {
+            "Fighter": 2
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Fighter 3",
+          "gain": "Choose Psi Warrior: Psionic Strike, Protective Field, and Telekinetic Movement. Start with four d6 Psionic Energy Dice.",
+          "counts": {
+            "Fighter": 3
+          },
+          "milestone": "Psionic Strike"
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Fighter 4",
+          "gain": "Great Weapon Master · +1 STR. STR 18. Heavy weapon hits gain damage. A melee critical or kill can open a bonus-action attack.",
+          "counts": {
+            "Fighter": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Fighter 5",
+          "gain": "Extra Attack and Tactical Shift; the psionic pool becomes six d8s.",
+          "counts": {
+            "Fighter": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Fighter 6",
+          "gain": "Ability Improvement · +2 STR. STR 20 for greatsword accuracy and damage.",
+          "counts": {
+            "Fighter": 6
+          }
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Fighter 7",
+          "gain": "Psi-Powered Leap and Telekinetic Thrust: choose prone or push after a qualifying Psionic Strike. Thrust uses a Strength save.",
+          "counts": {
+            "Fighter": 7
+          },
+          "milestone": "Telekinetic Thrust"
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Fighter 8",
+          "gain": "Ability Improvement · +2 INT. INT 18 for Psionic Strike, Protective Field and Telekinetic Thrust.",
+          "counts": {
+            "Fighter": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Fighter 9",
+          "split": "Fighter 9",
+          "gain": "Indomitable and Tactical Master: add Push, Sap, or Slow to weapon attacks. The psionic pool increases to eight dice.",
+          "counts": {
+            "Fighter": 9
+          },
+          "milestone": "Indomitable"
+        },
+        {
+          "level": 10,
+          "take": "Fighter 10",
+          "split": "Fighter 10",
+          "gain": "Guarded Mind: psychic resistance and immunity to Charmed and Frightened.",
+          "counts": {
+            "Fighter": 10
+          },
+          "milestone": "Guarded Mind"
+        },
+        {
+          "level": 11,
+          "take": "Fighter 11",
+          "split": "Fighter 11",
+          "gain": "Improved Extra Attack: three main-hand attacks per Attack action. Psionic Energy Dice improve to d10s.",
+          "counts": {
+            "Fighter": 11
+          },
+          "milestone": "Third attack"
+        },
+        {
+          "level": 12,
+          "take": "Fighter 12",
+          "split": "Fighter 12",
+          "gain": "Alert · +1 DEX. DEX 11. Improve initiative to close on a caster before its turn.",
+          "counts": {
+            "Fighter": 12
+          },
+          "milestone": "Fourth Fighter feat"
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 1",
+          "split": "Fighter 12 / Monster Hunter 1",
+          "gain": "Start Monster Hunter. Keep Graze for your greatsword. Pick a mastery for a backup weapon that covers a different situation.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 2",
+          "split": "Fighter 12 / Monster Hunter 2",
+          "gain": "Studied Response can strike back when an enemy attacks. Pick a second fighting style such as Great Weapon Fighting if available. Keep Defence.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 2
+          },
+          "milestone": "Studied Response"
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 3",
+          "split": "Fighter 12 / Monster Hunter 3",
+          "gain": "Join the Occultist Guild. Gain Arcana and Arcane Interference. A visible creature casting a spell or making a spell attack within 18 m can trigger Studied Response. Check weapon reach.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 3
+          },
+          "milestone": "Arcane Interference"
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 4",
+          "split": "Fighter 12 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20 for psionics and the next level’s Expert Strike.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 17,
+          "take": "Monster Hunter 5",
+          "split": "Fighter 12 / Monster Hunter 5",
+          "gain": "Expert Strike adds your INT modifier to weapon attack and damage rolls. Check the bonus on each greatsword hit before using Action Surge.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
+        },
+        {
+          "level": 18,
+          "take": "Monster Hunter 6",
+          "split": "Fighter 12 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting brings the weapon crit threshold to 19+ before gear. Keep the bonus action free for Great Weapon Master when possible.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 6
+          },
+          "milestone": "19+ weapon crits"
+        },
+        {
+          "level": 19,
+          "take": "Monster Hunter 7",
+          "split": "Fighter 12 / Monster Hunter 7",
+          "gain": "Mage Hunter gives advantage on saves against spells. Enemies you damage have disadvantage on the save to maintain concentration.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 7
+          },
+          "milestone": "Mage Hunter"
+        },
+        {
+          "level": 20,
+          "take": "Monster Hunter 8",
+          "split": "Fighter 12 / Monster Hunter 8",
+          "gain": "Mage Slayer · +1 DEX. DEX 12. Take the mental save protection. The concentration disadvantage overlaps with Mage Hunter and only applies once.",
+          "counts": {
+            "Fighter": 12,
+            "Monster Hunter": 8
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Great Weapon Master · +1 STR",
+          "result": "STR 18. Heavy weapon hits gain damage. A melee critical or kill can open a bonus-action attack."
+        },
+        {
+          "level": 6,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 20 for greatsword accuracy and damage."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 18 for Psionic Strike, Protective Field and Telekinetic Thrust."
+        },
+        {
+          "level": 12,
+          "choice": "Alert · +1 DEX",
+          "result": "DEX 11. Improve initiative to close on a caster before its turn."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20 for psionics and the next level’s Expert Strike."
+        },
+        {
+          "level": 20,
+          "choice": "Mage Slayer · +1 DEX",
+          "result": "DEX 12. Take the mental save protection. The concentration disadvantage overlaps with Mage Hunter and only applies once."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Uncommon Crown of Vengeful Spirits",
+          "text": "Keep the crown in the established condition/psychic combination. Lae’zel is githyanki, so she avoids the crown’s non-githyanki drawback. Current AMP limits its extra damage by turn and enemy; this guide does not multiply the chain without bound."
+        },
+        {
+          "name": "Uncommon Githyanki Greatsword",
+          "text": "Keep the psychic-damage sword you have already tested. Its ordinary attacks supply the psychic damage that starts the gloves/crown interaction."
+        },
+        {
+          "name": "Braindrain Gloves",
+          "text": "Psychic damage applies Mental Fatigue in this save. Use that opening for Wisdom, Intelligence or Charisma saves. The plan assumes no fixed stack multiplier."
+        },
+        {
+          "name": "Armor and remaining equipment",
+          "text": "Use protective heavy armor and keep the greatsword in both hands. Prioritize useful saves, initiative, mobility, and defense in open slots. These ability scores reach their listed values without Strength elixirs or assumed permanent bonuses."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Psionic Strike and Protective Field",
+          "text": "Choose Psionic Strike for a worthwhile hit on your own turn. Keep some dice for Protective Field when preventing damage matters more than adding it. Both use the same Psionic Energy Dice, but only Protective Field spends a reaction."
+        },
+        {
+          "title": "Arcane Interference",
+          "text": "This is a weapon attack. A qualifying spell gives you an opportunity to hit the caster. The hit alone does not cancel a spell."
+        },
+        {
+          "title": "Mage Hunter",
+          "text": "From level 19, focus attacks on an enemy maintaining a dangerous spell. Each damaging hit gives that enemy another chance to lose concentration."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Reach the caster",
+          "text": "Pick a route that leaves the caster in greatsword reach. Use Telekinetic Thrust to knock it prone when nearby allies can follow up. Avoid pushing it beyond melee reach."
+        },
+        {
+          "title": "Choose one reaction",
+          "text": "Protective Field can save a vulnerable ally. If the group is safe, reserve the reaction for Studied Response or Arcane Interference. Set the prompts to ask."
+        },
+        {
+          "title": "Break concentration",
+          "text": "Strike the concentrating mage first. Check whether the spell has dropped before spending Action Surge. If the threat is gone, switch to the next caster."
+        }
+      ],
+      "notes": [
+        "The crown, sword and gloves can apply Mental Fatigue to help a later Wisdom, Intelligence or Charisma save. Concentration normally uses Constitution, so check that roll separately.",
+        "The 18 m trigger distance does not extend the greatsword. Verify which weapon the reaction uses at range."
+      ],
+      "alternatives": [
+        {
+          "title": "Need more protection?",
+          "text": "Psi Warrior / Abjurer keeps the same Fighter opening and adds Shield, Arcane Ward and Projected Ward after 12."
+        },
+        {
+          "title": "Want to cast the control spell yourself?",
+          "text": "Eldritch Knight can follow a weapon hit with a Quickened Hold Person against a humanoid."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "passives",
+        "progressions",
+        "interrupts",
+        "amparmour",
+        "ampweapon",
+        "crownpatch",
+        "fatigue",
+        "mh-response",
+        "mh-expert"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Hunt the caster",
+          "summary": "Maximize STR at 6. Take Alert at 12, reach INT 20 before Expert Strike and round off DEX with Mage Slayer.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-INT2",
+            "AL-DEX",
+            "ASI-INT2",
+            "MAGE-DEX"
+          ],
+          "end": [
+            20,
+            12,
+            14,
+            20,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "psionics",
+          "label": "Psionics first",
+          "summary": "Reach INT 20 at 12 for stronger psionic abilities. Add heavy armor protection and Tough for 16 CON.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-INT2",
+            "ASI-INT2",
+            "HAM-CON",
+            "TO-CON"
+          ],
+          "end": [
+            20,
+            10,
+            16,
+            20,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "guard",
+          "label": "Guard the front line",
+          "summary": "Take Sentinel for another way to stop enemies. All reaction attacks compete with Protective Field.",
+          "choices": [
+            "GWM-STR",
+            "ASI-STR2",
+            "ASI-INT2",
+            "SENT-DEX",
+            "ASI-INT2",
+            "AL-DEX"
+          ],
+          "end": [
+            20,
+            12,
+            14,
+            20,
+            8,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "GWM-STR",
+        "SA-STR",
+        "SA-DEX",
+        "HAM-STR",
+        "HAM-CON",
+        "SENT-STR",
+        "SENT-DEX",
+        "SLASH-STR",
+        "SLASH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-STR2",
+        "ASI-INT2",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "GWM-STR",
+        "ASI-STR2",
+        "ASI-INT2",
+        "AL-DEX",
+        "ASI-INT2",
+        "MAGE-DEX"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The level guide follows your selected feat plan. Check the feature costs and combat log in your installed version.",
+      "shortName": "Psionic Witch Hunter",
+      "pitch": "Keep three greatsword attacks and punish casters with a reaction from level 15.",
+      "slug": "witch-hunter",
+      "tags": [
+        "Mage hunter",
+        "Psionics"
+      ],
+      "routeNote": "Fighter 10 gives Guarded Mind. Take the third attack at 11 and the fourth Fighter feat at 12. Occultist adds a spell reaction at 15, Expert Strike at 17 and a lower crit threshold at 18.",
+      "aliases": [
+        "Witch Hunter"
+      ]
     }
   ],
   "pickerHelp": "Every path gets its Fighter subclass upgrade at 10 and a third attack at 11. Take the Fighter 12 feat before adding utility. Astral Giant switches at 11 to keep nine Warlock levels.",
@@ -3118,6 +3586,11 @@
         "target": "laezel-astral-giant",
         "title": "Rune Knight + Archfey · astral giant",
         "text": "A giant-sized pact greatsword fighter with runic control, free teleports, psychic bursts and fifth-level pact slots."
+      },
+      {
+        "target": "laezel-witch-hunter",
+        "title": "Psionic Witch Hunter · pressure casters",
+        "text": "Keep Psi Warrior through 12. Add an attack against spellcasters and use INT for every weapon hit."
       }
     ]
   },

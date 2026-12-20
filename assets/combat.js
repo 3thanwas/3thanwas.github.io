@@ -176,6 +176,26 @@ export function progression(b) {
           'Risky Business trades accuracy for a Risk die. Use it on a low-priority shot and keep your best shot for Liar’s Dice.',
           'risk',
         );
+      if (has('Champion Fighter')) {
+        step(
+          'Fighter 2',
+          'Four-shot turn',
+          'Take your two shots first. If the target is still dangerous, spend Action Surge for two more. Consider using Liar’s Dice just before the last shot to limit the downside.',
+          'burst',
+        );
+        step(
+          'Fighter 3',
+          'Check the Champion reduction',
+          'Look for an 18+ ranged crit before gear, then 17+ once you have Hunter 6. Compare ordinary firearm attacks in the log.',
+          'crit',
+        );
+        step(
+          'Monster Hunter 7',
+          'Synchronized Response',
+          'Consume a monster portion before a fight with likely reaction attacks. For the next minute, check for the extra 1d6 on those hits.',
+          'hunter',
+        );
+      }
       if (has('White Hat'))
         guard(
           'Gunslinger 3',
@@ -284,7 +304,7 @@ export function progression(b) {
     );
     step('Fighter 5', 'Extra Attack', 'Make two attacks on an Attack action.', 'swings');
     step('Fighter 11', 'Three attacks', 'Use three attacks on the Attack action.', 'swings');
-    if (id === 'laezel') {
+    if (has('Psi Warrior')) {
       step(
         'Fighter 10',
         'Guarded Mind',
@@ -310,6 +330,20 @@ export function progression(b) {
         'Fighter 3',
         'Reserve Protective Field',
         'Prevent a dangerous hit on an ally before spending the last psionic die on damage.',
+      );
+    }
+    if (id === 'laezel-witch-hunter') {
+      step(
+        'Monster Hunter 3',
+        'Pick the reaction',
+        'Stay within weapon reach of enemy casters. Let a low-impact attack pass if you need your reaction for Arcane Interference or Protective Field.',
+        'response',
+      );
+      step(
+        'Monster Hunter 7',
+        'Attack a concentrating caster',
+        'Mage Hunter gives advantage against spells. Your damage forces concentration saves at disadvantage. Watch for the spell to drop before spending Action Surge.',
+        'pressure',
       );
     }
     if (has('Banneret')) {
@@ -396,8 +430,20 @@ export function progression(b) {
       step(
         'Fighter 10',
         'Eldritch Strike',
-        'Hit the target before asking it to save against your own spell.',
+        'Hit the target before asking it to save against your own spell. Avoid a saving-throw cantrip before Hold Person.',
         'setup',
+      );
+      step(
+        'Fighter 10',
+        'Quickened Hold Person',
+        'After a weapon hit on a humanoid, spend a spell slot, both feat points and the bonus action on Hold Person. If the cost is higher on console, use your next action instead.',
+        'burst',
+      );
+      step(
+        'Fighter 11',
+        'Surge against a held target',
+        'Finish three attacks first. Quicken Hold Person on a humanoid you hit if you still have both points and the bonus action. If it lands, Action Surge for three attacks from within 3 m. Save Surge if the target resists.',
+        'burst',
       );
     }
     if (id === 'laezel-astral-giant') {
@@ -505,7 +551,20 @@ export function progression(b) {
       'Use Destructive Wave and consider maximizing the thunder damage.',
       'control',
     );
-    if (id === 'shadowheart-sea') {
+    if (id === 'shadowheart-storm-thief') {
+      open(
+        'Rogue 3',
+        'Throw, then Call Lightning',
+        'Use bonus-action Throw on a water bottle beside the enemy. Confirm Wet and an available action. Cast or recast Call Lightning. Keep allies outside the splash and use an ally for Wet if Throw costs an action.',
+      );
+      step(
+        'Rogue 3',
+        'Budget the bonus action',
+        'Throw, Cunning Action and Healing Word compete. Ask an ally to apply Wet if a party member needs a heal.',
+        'bonus',
+      );
+    }
+    if (has('Circle of the Sea')) {
       step(
         'Druid 3',
         'Wrath of the Sea',
@@ -515,7 +574,9 @@ export function progression(b) {
       open(
         'Druid 5',
         'Line up Lightning Bolt',
-        'Ask an ally to apply Wet, then aim through the enemy line. Keep Call Lightning for a longer fight.',
+        id === 'shadowheart-storm-thief'
+          ? 'Use a bonus-action water bottle if Fast Hands works in your version, or have an ally apply Wet. Aim through enemies only. Keep Call Lightning for sustained damage.'
+          : 'Ask an ally to apply Wet, then aim through the enemy line. Keep Call Lightning for a longer fight.',
       );
     }
     if (id === 'shadowheart-stars')
@@ -686,7 +747,7 @@ export function progression(b) {
     guard(
       'Monster Hunter 3',
       'Arcane Interference',
-      'Stay in reach of enemy casters and keep the reaction for a qualifying spell.',
+      'Stay in weapon reach of enemy casters. A qualifying spell can trigger a weapon attack. It does not automatically cancel the spell.',
     );
   if (has('Carver'))
     guard(

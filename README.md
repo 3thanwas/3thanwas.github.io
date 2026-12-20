@@ -1,6 +1,6 @@
 # 3thanwas.github.io
 
-[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 38 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
+[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 42 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
 
 ## Run locally
 
@@ -19,6 +19,12 @@ Open [the local guide](http://127.0.0.1:8080/). Serve from the repository root s
 Open **Next unlock** on a build to preview milestones without changing your party level. The static guide links each milestone to its full level entry.
 
 Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The checklist uses `routeRevision` (defaults to v22) from `revisedFrom` onward. Only change this version and boundary when the actual class order changes. The first feat preset is the suggested leveling path. Existing preset IDs stay valid for saved picks and links.
+
+## Alternate routes
+
+Loaded Dice, Psionic Witch Hunter, Storm Thief and Kensei First have independent build IDs, level plans and checklists. Kensei First and Kensei & Spores finish with the same class split but take different routes from level 12. Dreadblade retains its original `default` feat preset for existing links. New selections favor `accuracy`.
+
+The ranged critical calculator estimates class reductions before adding gear. Pass the actual build to `critThresholds` so only Champion gets the Fighter 3 reduction. The Storm Thief bottle interaction and Quickened Spell costs need checking in the installed mod version.
 
 ## Party tools
 

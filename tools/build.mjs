@@ -86,7 +86,7 @@ function add(path, title, description, content, c, b) {
     card = 'cards/' + (b?.id || 'party') + '.jpg';
   const alt = b
     ? c.name + ' · ' + b.name + ' · ' + b.build
-    : 'Tao’s party · 38 builds for eight characters in Baldur’s Gate 3';
+    : 'Tao’s party · ' + builds.length + ' builds for eight characters in Baldur’s Gate 3';
   const image = origin + '/' + card;
   const doc = [
     '<!doctype html>',

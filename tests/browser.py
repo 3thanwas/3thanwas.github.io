@@ -53,7 +53,7 @@ def discovery(browser, width):
     close()
     p.keyboard.press('/')
     p.locator('#query').fill('witch hunter')
-    assert p.locator('.hitName').all_inner_texts()==['Witch Hunter Lawman','Witch Hunter Archer']
+    assert p.locator('.hitName').all_inner_texts()==['Witch Hunter Lawman','Witch Hunter Archer','Psionic Witch Hunter']
     for key in ('ArrowDown','ArrowDown','Enter'):
         p.keyboard.press(key)
     gear=p.locator('#matches-0').get_by_text('Gear',exact=True)
@@ -282,6 +282,32 @@ def run(browser):
     open_app(p,'builds/laezel/astral-giant/?level=4&plan=default#levels')
     assert 'Metamagic Adept' in p.locator('#gain').text_content()
     print('Fighter-first milestones, Banneret ally counts and legacy Astral Giant path passed')
+    for level, limit in [(5,20), (7,19), (10,19), (11,18), (17,17)]:
+        open_app(p,f'builds/gnome/loaded-dice/?level={level}#levels')
+        assert f'{limit}+' in p.locator('#levelFacts').text_content()
+        assert f'Weapon crit threshold{limit}+' in p.locator('#odds').text_content()
+        assert ('4 shots' in p.locator('#odds').text_content()) == (level >= 10)
+        if level == 11:
+            p.locator('#storm summary').click()
+            p.locator('#storm input').check()
+            assert '72.8%' in p.locator('#odds').inner_text()
+            assert p.evaluate('document.body.scrollWidth<=innerWidth')
+    for path,level,first,second in [
+        ('laezel/witch-hunter',15,'Arcane Interference','Protective Field'),
+        ('shadowheart/storm-thief',8,'Throw, then Call Lightning','Wet'),
+        ('ashlyn/kensei-first',16,'Three-hit Flurry','Primal Rite'),
+        ('laezel/eldritch-knight',11,'Surge against a held target','Quicken Hold Person')
+    ]:
+        open_app(p,f'builds/{path}/?level={level}#combat')
+        routine=p.locator('.nowSteps').inner_text()
+        assert first in routine and second in routine, (path, routine)
+    open_app(p,'builds/shadowheart/storm-thief/?level=8#levels')
+    assert 'Experimental' in p.locator('.planTag').inner_text()
+    assert not p.locator('.baselineNote').count()
+    for preset,feat in [('accuracy','Elven Accuracy'), ('default','War Caster')]:
+        open_app(p,f'builds/astarion/dreadblade/?level=10&plan={preset}#levels')
+        assert feat in p.locator('#gain').text_content()
+    print('Alternate routes, Quickened Hold Person, Dreadblade presets and four-shot odds passed')
     open_app(p,'#gnome/gnome-mh-hr/feats/7/default')
     assert '/builds/gnome/critical-gambler/' in p.url
     p.locator('#pick-0').select_option(index=1)
@@ -293,7 +319,7 @@ def run(browser):
     assert p.locator('.previewBar').is_visible()
     p.locator('[data-act="search"]:visible').first.click()
     p.locator('#query').fill('crit calculator')
-    assert p.locator('.hit').count()==6
+    assert p.locator('.hit').count()==7
     p.locator('.hit').first.click()
     p.locator('#storm[open]').wait_for()
     p.go_back()

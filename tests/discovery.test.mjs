@@ -34,26 +34,29 @@ test('each named build has two tags and one unambiguous result', () => {
 });
 test('Witch Hunter keeps the two old URLs and respects saved choices and filters', () => {
   const hits = search('Witch Hunter');
-  assert.equal(hits.matchCount, 2);
-  assert.deepEqual(ids(hits), ['gnome-mh-wh-occ', 'wyll-witch']);
+  assert.equal(hits.matchCount, 3);
+  assert.deepEqual(ids(hits), ['gnome-mh-wh-occ', 'wyll-witch', 'laezel-witch-hunter']);
   assert.deepEqual(
     hits.groups.flat().map((r) => r.b.path),
-    ['/builds/gnome/witch-hunter/', '/builds/wyll/witch-hunter/'],
+    ['/builds/gnome/witch-hunter/', '/builds/wyll/witch-hunter/', '/builds/laezel/witch-hunter/'],
   );
   assert.deepEqual(ids(search('witch hunter', { scope: 'wyll' })), ['wyll-witch']);
   assert.deepEqual(ids(search('witch hunter', { scope: 'selected' })), []);
   const chosen = (c) => c.builds.find((b) => b.base.aliases?.includes('Witch Hunter')) || c.builds[0];
-  assert.deepEqual(ids(search('WITCH HUNTER', { scope: 'active', chosen })), ['gnome-mh-wh-occ']);
+  assert.deepEqual(ids(search('WITCH HUNTER', { scope: 'active', chosen })), [
+    'gnome-mh-wh-occ',
+    'laezel-witch-hunter',
+  ]);
   assert.equal(search('gnome witch hunter').matchCount, 1);
 });
 test('role, character, level and spell searches keep meaningful groups', () => {
-  assert.equal(search('mage hunter').matchCount, 4);
+  assert.equal(search('mage hunter').matchCount, 5);
   assert(
     search('mage hunter')
       .groups.flat()
       .every((r) => r.cat === 'Build' && r.b.tags[0] === 'Mage hunter'),
   );
-  assert.equal(search("Lae'zel").matchCount, 6);
+  assert.equal(search("Lae'zel").matchCount, 7);
   assert.equal(search('level 7').groups.length, chars.length + 1);
   assert(search('level 7').groups[0][0].party);
   const seven = search('wyll lvl 7').groups.flat();
@@ -61,7 +64,10 @@ test('role, character, level and spell searches keep meaningful groups', () => {
   const blades = search('Cerebral Blade');
   assert(blades.matchCount > blades.groups.length);
   assert.equal(search('decaying blade').groups[0][0].b.id, 'wyll-mystic');
-  assert.equal(search('crit calculator').groups[0][0].action, 'storm');
+  const calculators = search('crit calculator').groups.flat();
+  assert.equal(calculators.length, 7);
+  assert.ok(calculators.every((item) => item.action === 'storm'));
+  assert.ok(calculators.some((item) => item.b.id === 'gnome-loaded-dice'));
 });
 test('grouped tactics retain their original targets in both views', () => {
   const topics = tacticGroups(data);

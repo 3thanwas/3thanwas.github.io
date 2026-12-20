@@ -20,7 +20,7 @@ const at = (id, take) => find(id).base.levels.find((l) => l.take === take)?.leve
 const step = (id, title) => progression(find(id)).find((s) => s.title === title)?.at;
 
 test('every class rank is earned in order and all feats occupy a real class slot', () => {
-  assert.equal(builds.length, 38);
+  assert.equal(builds.length, 42);
   for (const { id, base: b } of builds) {
     const ranks = {},
       slots = [];
@@ -82,8 +82,8 @@ test('all Astarion builds start Scion, then earn Bladesong and War Magic', () =>
   assert.equal(facts('astarion', 17)['Sneak Attack'], '5d6');
   assert.equal(facts('astarion-mh-686', 15)['Weapon crit · before gear'], '19+');
 });
-test('both Ashlyn paths level Kensei and Rage together before the split', () => {
-  for (const id of ['ashlyn', 'ashlyn-wildheart8']) {
+test('all Ashlyn paths level Kensei and Rage together before the split', () => {
+  for (const id of ['ashlyn', 'ashlyn-wildheart8', 'ashlyn-kensei-first']) {
     assert.deepEqual(
       find(id)
         .levels.slice(0, 9)
@@ -165,9 +165,9 @@ test('old checkmarks apply only before a changed class sequence', () => {
   }
 });
 
-test('all six Lae’zel paths stay Fighter through the subclass upgrade and third attack', () => {
+test('all seven Lae’zel paths stay Fighter through the subclass upgrade and third attack', () => {
   const paths = builds.filter((b) => b.id.startsWith('laezel'));
-  assert.equal(paths.length, 6);
+  assert.equal(paths.length, 7);
   for (const b of paths) {
     const { id, base } = b;
     const giant = id === 'laezel-astral-giant';
@@ -194,6 +194,7 @@ test('all six Lae’zel paths stay Fighter through the subclass upgrade and thir
       ])
         assert.equal(facts(id, level, i)[giant ? 'Attacks / action' : 'Attacks'], count, p.id);
     }
+    if (id === 'laezel-witch-hunter') continue;
     assert.equal(base.routeRevision, 'v23');
     const from = base.revisedFrom;
     assert.ok(taskFor(b, b.plans[0], from).value.startsWith('v23~'));
@@ -228,4 +229,70 @@ test('Astral Giant has a Strength opening and retains earlier Charisma presets',
   assert.equal(find(id).plans[1].id, 'default');
   assert.deepEqual(plan(id, 1).stats.end, [14, 12, 18, 8, 10, 20]);
   assert.match(plan(id, 1).levels[0].gain, /STR 13/);
+});
+
+test('Loaded Dice tracks each of the three independent crit reductions and the first four-shot turn', () => {
+  const id = 'gnome-loaded-dice';
+  assert.equal(facts(id, 4)['Attacks / action'], 1);
+  assert.equal(facts(id, 5)['Attacks / action'], 2);
+  assert.equal(step(id, 'Four-shot turn'), 10);
+  for (const [level, weapon, spell] of [
+    [6, 20, 20],
+    [7, 19, 20],
+    [10, 19, 20],
+    [11, 18, 19],
+    [16, 18, 19],
+    [17, 17, 18],
+    [20, 17, 18],
+  ]) {
+    const b = plan(id),
+      counts = b.levels[level - 1].counts;
+    assert.deepEqual(critThresholds(counts, 0, b.build), { weapon, spell });
+    assert.deepEqual(critThresholds(counts, 1, b.build), { weapon: weapon - 1, spell: spell - 1 });
+    assert.equal(facts(id, level)['Expected ranged crit'], weapon + '+');
+  }
+  assert.deepEqual(critThresholds({ Fighter: 12 }, 0, find('laezel').build), { weapon: 20, spell: 20 });
+  assert.equal(facts(id, 20)['INT to saves vs creatures'], '+5');
+  assert.equal(at(id, 'Monster Hunter 6'), at(id, 'Monster Hunter 5') + 1);
+});
+
+test('each alternate turns on at its own class ranks', () => {
+  const psi = 'laezel-witch-hunter',
+    storm = 'shadowheart-storm-thief',
+    monk = 'ashlyn-kensei-first';
+  assert.equal(at(psi, 'Monster Hunter 1'), 13);
+  assert.equal(step(psi, 'Arcane Interference'), 15);
+  assert.equal(step(psi, 'Guarded Mind'), 10);
+  assert.equal(facts(psi, 17)['Expert Strike'], '+5 hit & damage');
+  assert.equal(facts(psi, 18)['Weapon crit · before gear'], '19+');
+  assert.equal(facts(psi, 19)['Mage Hunter'], 'Spell save advantage');
+  assert.equal(facts(psi, 20)['Ward capacity'], undefined);
+  assert.equal(step(storm, 'Throw, then Call Lightning'), 8);
+  assert.equal(facts(storm, 7)['Fast Hands · Throw'], 'Level 8');
+  assert.equal(facts(storm, 8)['Channel Divinity'], 2);
+  assert.equal(facts(storm, 9)['Channel Divinity'], 3);
+  assert.equal(step(storm, 'Line up Lightning Bolt'), 14);
+  assert.equal(facts(storm, 18)['Heal'], 'Level 19');
+  assert.equal(facts(monk, 11)['Primal Rite · garb'], 'Available');
+  assert.equal(facts(monk, 15)['Flurry hits'], 2);
+  assert.equal(facts(monk, 16)['Flurry hits'], 3);
+  assert.equal(facts(monk, 17)['Martial Arts'], 'd10');
+  assert.equal(facts(monk, 17)['Symbiotic Entity'], 'Level 18');
+  assert.equal(facts(monk, 18)['Symbiotic Entity'], '12 temp HP');
+  assert.equal(facts(monk, 19)['Symbiotic Entity'], '16 temp HP');
+  assert.deepEqual(plan(monk).levels[19].counts, plan('ashlyn').levels[19].counts);
+});
+test('Quickened replaces Extended for Eldritch Knight and Dreadblade keeps legacy concentration order', () => {
+  const ek = 'laezel-ek',
+    ast = 'astarion-mh-965';
+  for (const [i] of find(ek).plans.entries()) assert.equal(plan(ek, i).meta.second, 'Quickened');
+  assert.equal(step(ek, 'Quickened Hold Person'), 10);
+  assert.equal(step(ek, 'Surge against a held target'), 11);
+  assert.equal(find(ast).plans[0].id, 'accuracy');
+  assert.equal(find(ast).plans[1].id, 'default');
+  assert.equal(plan(ast).feats[1].key, 'EA-INT');
+  assert.equal(plan(ast).feats[1].level, 10);
+  assert.equal(plan(ast).feats[2].key, 'WC-INT');
+  assert.equal(plan(ast, 1).feats[1].key, 'WC-INT');
+  assert.deepEqual(plan(ast).stats.end, plan(ast, 1).stats.end);
 });

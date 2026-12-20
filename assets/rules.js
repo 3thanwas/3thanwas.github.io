@@ -1,10 +1,11 @@
 // Shared by the build-time reader and the interactive planner.
 export const array = (value) => (Array.isArray(value) ? value : []);
 // Critical Shot applies to ranged weapons. Hunter 6 also changes the
-// predicted spell threshold. Keep the calculator and level details in sync.
-export function critThresholds(counts, gear = 0) {
+// predicted spell threshold, as does Champion 3. Keep the calculator and level details in sync.
+export function critThresholds(counts, gear = 0, build = '') {
   const g = counts.Gunslinger || 0;
-  const shared = 20 - (counts['Monster Hunter'] >= 6 ? 1 : 0) - gear;
+  const champion = build.includes('Champion Fighter') && counts.Fighter >= 3;
+  const shared = 20 - (counts['Monster Hunter'] >= 6 ? 1 : 0) - (champion ? 1 : 0) - gear;
   return { weapon: Math.max(2, shared - (g >= 2 ? 1 : 0) - (g >= 9 ? 1 : 0)), spell: Math.max(2, shared) };
 }
 export function createRules(featCatalog) {
@@ -65,7 +66,7 @@ export function createRules(featCatalog) {
         description =
           'Choose Careful Spell and ' +
           (base.meta?.second || 'Distant') +
-          ' Spell; two points per long rest.';
+          ' Spell. Two points per long rest.';
       if (option.group === 'EA' && base.id.startsWith('karlach'))
         description += ' Requires a racial prerequisite override for Karlach.';
       if (defaultPath) return { ...f, key: choices[i] };
@@ -159,7 +160,7 @@ export function createRules(featCatalog) {
           ['Flurry hits', monk >= 10 ? 3 : monk >= 2 ? 2 : unlock('Monk 2')],
           ['Rage', barb >= 3 ? 'Heart Rages' : barb ? 'Available' : unlock('Barbarian 1')],
         );
-        if (base.id === 'ashlyn')
+        if (base.levels.at(-1).counts.Druid)
           facts.push(
             ['Primal Rite · garb', druid >= 2 ? 'Available' : unlock('Druid 2')],
             ['Symbiotic Entity', druid >= 3 ? 4 * druid + ' temp HP' : unlock('Druid 3')],
@@ -168,6 +169,19 @@ export function createRules(featCatalog) {
       }
       if (base.id.startsWith('shadowheart'))
         facts.push(['Wisdom', scores[4]], ['Channel Divinity', c >= 6 ? 3 : c >= 2 ? 2 : '—']);
+      if (base.id === 'shadowheart-storm-thief')
+        facts.push(
+          ['Fast Hands · Throw', r >= 3 ? 'Bonus action · test bottle' : unlock('Rogue 3')],
+          ['Lightning Bolt', druid >= 5 ? 'Available' : unlock('Druid 5')],
+          ['Heal', c >= 11 ? 'Available' : unlock('Cleric 11')],
+        );
+      if (base.id === 'laezel-witch-hunter')
+        facts.push(
+          ['Arcane Interference', h >= 3 ? 'Reaction' : unlock('Monster Hunter 3')],
+          ['Expert Strike', h >= 5 ? '+' + int + ' hit & damage' : unlock('Monster Hunter 5')],
+          ['Weapon crit · before gear', h >= 6 ? '19+' : '20+'],
+          ['Mage Hunter', h >= 7 ? 'Spell save advantage' : unlock('Monster Hunter 7')],
+        );
       if (base.build.includes('Banneret')) {
         const limit = Math.min(5, Math.max(1, cha));
         facts.push(
@@ -223,7 +237,7 @@ export function createRules(featCatalog) {
           str = mod(scores[0]),
           pb = 2 + Math.floor((level - 1) / 4);
         const weaponMod = a >= 3 && int >= Math.max(str, dex) ? int : dex;
-        const crit = critThresholds(c).weapon;
+        const crit = critThresholds(c, 0, base.build).weapon;
         const bonus = weaponMod + (m >= 5 ? int : 0),
           archery = g >= 2 || m >= 2 ? 2 : 0;
         facts = [
@@ -237,7 +251,9 @@ export function createRules(featCatalog) {
           ['Risk dice', g < 2 ? '—' : (g >= 6 ? '5' : '4') + 'd' + (g >= 10 ? '10' : '8')],
           ['Ordinary reactions', '1 / round'],
         ];
-        if (m >= 9) facts.push(['INT save bonus', '+' + int]);
+        if (base.build.includes('Champion Fighter'))
+          facts.push(['Action Surge', f >= 2 ? '4 shots with both actions' : unlock('Fighter 2')]);
+        if (m >= 9) facts.push(['INT to saves vs creatures', '+' + int]);
         if (base.gsSubclass === 'White Hat')
           facts.push(
             ['Reach for the Skies', g >= 6 ? 'Available' : 'GS 6'],

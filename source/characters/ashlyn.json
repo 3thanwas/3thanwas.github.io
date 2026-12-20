@@ -6,7 +6,7 @@
   "build": "Kensei Monk 12 / Wildheart Barbarian 4 / Spores Druid 4",
   "role": "Keep the dagger-and-Flurry routine, prepare Symbiotic Entity, and use Shaman’s Garb to preserve the opening bonus action.",
   "accent": "var(--character-ashlyn)",
-  "summary": "Start with three Monk levels for Kensei, then add Rage to power the garb. Both paths give you two attacks at 6 and Wildheart at 8. Spores spends the next four levels after Barbarian 4 on freeing your bonus action and adding Necrotic damage to melee hits.",
+  "summary": "Start with three Monk levels for Kensei, then add Rage to power the garb. All three paths give you two attacks at 6 and Wildheart at 8. Spores spends the next four levels after Barbarian 4 on freeing your bonus action and adding Necrotic damage to melee hits.",
   "stats": {
     "start": [
       8,
@@ -377,8 +377,8 @@
   ],
   "notes": [
     "Druid option · Kensei Monk 12 / Wildheart Barbarian 4 / Circle of the Spores Druid 4. This is the humanoid weapon-and-fists version; animal transformation is an optional utility mode.",
-    "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. Both routes meet at Monk 5 / Barbarian 4 at character level 9.",
-    "Both routes start Monk 3 → Barbarian 1 → Monk 5 → Barbarian 4. Each number is the rank to reach. Choose the level 9 feat with the next four levels in mind.",
+    "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. All three routes meet at Monk 5 / Barbarian 4 at character level 9.",
+    "All three routes start Monk 3 → Barbarian 1 → Monk 5 → Barbarian 4. Each number is the rank to reach. Choose the level 9 feat with the next four levels in mind.",
     "At 9 you have five Monk and four Barbarian levels. Add four Druid levels now for Primal Rite at 11, Symbiotic Entity at 12 and Careful at 13. Then take the remaining seven Monk levels.",
     "The default Spores plan reaches DEX 20 at 16, three-hit Flurry at 18 and d10 at 19. Wildheart gets those martial upgrades at 14 and 15.",
     "Symbiotic Entity and Primal Rite share the two Wild Shape charges. One returns on a short rest; all return on a long rest. Primal Rite still spends a Rage charge.",
@@ -393,7 +393,7 @@
   "alternatives": [
     {
       "title": "Still deciding at level 8?",
-      "text": "Both paths have Kensei 5 and Wildheart 3. Take Barbarian 4 next. The listed Spores plan picks Nimbleness, while the 12/8 plan picks Dual Wielder. Both raise DEX to 19."
+      "text": "All three paths have Kensei 5 and Wildheart 3. Take Barbarian 4 next. The listed Spores plan picks Nimbleness, while the 12/8 plan picks Dual Wielder. Both raise DEX to 19."
     },
     {
       "title": "Want three-hit Flurry before Spores?",
@@ -402,6 +402,10 @@
     {
       "title": "Prefer a d10 before Druid?",
       "text": "Take Monk to 12 by level 16, then add Druid 1–4. The d10 arrives at 15. Use the two ability improvements on the Monk feats, saving Metamagic Adept for Druid 4. Primal Rite and Symbiotic Entity wait until 18 and 19."
+    },
+    {
+      "title": "Want the extra Flurry strike sooner?",
+      "text": "Kensei First shares the first 11 levels. It reaches three-hit Flurry at 16 and Symbiotic Entity at 18."
     }
   ],
   "sourceIds": [
@@ -771,8 +775,8 @@
         }
       ],
       "notes": [
-        "Monk 12 and Barbarian 4 are common to both paths. The four flexible levels here go to Barbarian. You can move them earlier for control, or stay on Monk for faster Flurry and die upgrades.",
-        "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. Both routes meet at Monk 5 / Barbarian 4 at character level 9.",
+        "Monk 12 and Barbarian 4 are common to all three paths. The four flexible levels here go to Barbarian. You can move them earlier for control, or stay on Monk for faster Flurry and die upgrades.",
+        "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. All three routes meet at Monk 5 / Barbarian 4 at character level 9.",
         "Choose between Flurry, an extra off-hand attack, Rage, and other bonus-action options; they are not all available in the same turn.",
         "Her Rage prevents casting and concentration. Party buffs should be supplied by someone else.",
         "The ordinary Rage damage passive and the Heart-specific Rage passives are separate implementations. Do not assume the ordinary Rage passive’s Dexterity support guarantees the flat Rage damage bonus in every Heart mode; the armor’s Lightning rider is independent of that question.",
@@ -948,6 +952,576 @@
       ],
       "revisedFrom": 1,
       "routeNote": "Get Rage and two attacks working, then take Wildheart through its feat. Go straight to Monk 12 for three-hit Flurry at 14 and d10 punches at 15. Barbarian 5 would repeat Extra Attack, so Wolverine waits until 18."
+    },
+    {
+      "id": "ashlyn-kensei-first",
+      "name": "Ashlyn",
+      "variantLabel": "Kensei First · Kensei Monk 12 / Wildheart Barbarian 4 / Spores Druid 4",
+      "subtitle": "Kensei First",
+      "build": "Kensei Monk 12 / Wildheart Barbarian 4 / Spores Druid 4",
+      "role": "Stay on the attack with daggers and Flurry, then add Spores for the last few levels.",
+      "accent": "var(--character-ashlyn)",
+      "summary": "Choose this order if Symbiotic Entity tends to disappear after the first hit. Shaman’s Garb can still free the opening bonus action at 11. Three-hit Flurry and the d10 arrive two levels earlier than on Kensei & Spores.",
+      "stats": {
+        "start": [
+          8,
+          17,
+          14,
+          8,
+          16,
+          10
+        ],
+        "end": [
+          8,
+          20,
+          14,
+          8,
+          20,
+          10
+        ]
+      },
+      "why": [
+        "Keep the actual Monk 3 opening. Barbarian 1 activates the garb at 4, then Monk 5 gets Extra Attack at 6.",
+        "Druid 2 gives Wild Shape charges for Primal Rite. Stop there while Monk catches up. The default feat plan reaches DEX 20 at 14.",
+        "A six-hit turn can include two main-hand attacks, one eligible Nick attack and three Flurry strikes. The bonus action must be free and you need Focus."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Monk 1",
+          "split": "Monk 1",
+          "gain": "Start Monk. Use Dexterity with daggers and spend the bonus action on a Martial Arts strike. Stay unarmoured for Wisdom-based AC. Starting saves are Strength and Dexterity.",
+          "counts": {
+            "Monk": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Monk 2",
+          "split": "Monk 2",
+          "gain": "Use Flurry for two bonus-action strikes. Keep Focus for Patient Defense or Step of the Wind when you need to disengage.",
+          "counts": {
+            "Monk": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Monk 3",
+          "split": "Monk 3",
+          "gain": "Choose Kensei for the dagger pair. Use the Attack action with a Kensei weapon for Agile Parry. Keep your reaction for Deflect Attacks.",
+          "counts": {
+            "Monk": 3
+          },
+          "milestone": "Kensei"
+        },
+        {
+          "level": 4,
+          "take": "Barbarian 1",
+          "split": "Monk 3 / Barbarian 1",
+          "gain": "Take Rage and select Nick for the daggers if offered. Activate Rage before attacking in Shaman’s Garb, then Flurry next turn. Keep Monk’s Wisdom-based AC. Adding Barbarian here does not grant Constitution save proficiency.",
+          "counts": {
+            "Monk": 3,
+            "Barbarian": 1
+          },
+          "milestone": "Rage"
+        },
+        {
+          "level": 5,
+          "take": "Monk 4",
+          "split": "Monk 4 / Barbarian 1",
+          "gain": "Fighting Initiate: Two-Weapon Fighting · +1 DEX. DEX 18. Add the ability modifier to the off-hand hit.",
+          "counts": {
+            "Monk": 4,
+            "Barbarian": 1
+          }
+        },
+        {
+          "level": 6,
+          "take": "Monk 5",
+          "split": "Monk 5 / Barbarian 1",
+          "gain": "Extra Attack, Stunning Strike and a d8 Martial Arts die. Use two main-hand attacks. With Nick and a free bonus action for Flurry, you can reach five hits.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 1
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 7,
+          "take": "Barbarian 2",
+          "split": "Monk 5 / Barbarian 2",
+          "gain": "Gain Danger Sense and Reckless Attack. Check that your Dexterity attack qualifies before accepting the defensive cost.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 2
+          }
+        },
+        {
+          "level": 8,
+          "take": "Barbarian 3",
+          "split": "Monk 5 / Barbarian 3",
+          "gain": "Choose Wildheart. Bear helps survive a crowd, Wolf helps nearby attackers, and Tiger sets up Bleeding. Use a Heart Rage and check the garb’s Lightning rider in the log.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 3
+          },
+          "milestone": "Wildheart"
+        },
+        {
+          "level": 9,
+          "take": "Barbarian 4",
+          "split": "Monk 5 / Barbarian 4",
+          "gain": "Nimbleness · +1 DEX. DEX 19. Gain 1 AC while able to act without a shield.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 4
+          }
+        },
+        {
+          "level": 10,
+          "take": "Druid 1",
+          "split": "Monk 5 / Barbarian 4 / Druid 1",
+          "gain": "Druid 1: Wisdom-based spells. Prepare useful buffs and utility such as Longstrider, Enhance Leap, and healing. Cast outside Rage.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 4,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Druid 2",
+          "split": "Monk 5 / Barbarian 4 / Druid 2",
+          "gain": "Druid 2: gain two Wild Shape charges. Shaman’s Garb Primal Rite can spend one charge alongside a Rage charge to preserve the bonus action for Flurry. Short rests restore one Wild Shape charge.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 4,
+            "Druid": 2
+          },
+          "milestone": "Primal Rite with the garb"
+        },
+        {
+          "level": 12,
+          "take": "Monk 6",
+          "split": "Monk 6 / Barbarian 4 / Druid 2",
+          "gain": "Gain Deft Strike and Magic Kensei Weapons. Spend Focus for extra damage when a stun would not help.",
+          "counts": {
+            "Monk": 6,
+            "Barbarian": 4,
+            "Druid": 2
+          },
+          "milestone": "Deft Strike"
+        },
+        {
+          "level": 13,
+          "take": "Monk 7",
+          "split": "Monk 7 / Barbarian 4 / Druid 2",
+          "gain": "Evasion helps against area damage that allows a Dexterity save for half damage. You take no damage on a success and half on a failure.",
+          "counts": {
+            "Monk": 7,
+            "Barbarian": 4,
+            "Druid": 2
+          },
+          "milestone": "Evasion"
+        },
+        {
+          "level": 14,
+          "take": "Monk 8",
+          "split": "Monk 8 / Barbarian 4 / Druid 2",
+          "gain": "Ability Improvement · +1 DEX / +1 WIS. DEX 20 and WIS 17. Improve dagger attacks and unarmoured defense.",
+          "counts": {
+            "Monk": 8,
+            "Barbarian": 4,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 15,
+          "take": "Monk 9",
+          "split": "Monk 9 / Barbarian 4 / Druid 2",
+          "gain": "Acrobatic Movement helps you cross difficult ground. Look for a route into melee that saves your bonus action for Flurry.",
+          "counts": {
+            "Monk": 9,
+            "Barbarian": 4,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monk 10",
+          "split": "Monk 10 / Barbarian 4 / Druid 2",
+          "gain": "Heightened Focus upgrades Flurry to three strikes. With two main-hand attacks and Nick, a free bonus action can now bring you to six hits.",
+          "counts": {
+            "Monk": 10,
+            "Barbarian": 4,
+            "Druid": 2
+          },
+          "milestone": "Three-hit Flurry"
+        },
+        {
+          "level": 17,
+          "take": "Monk 11",
+          "split": "Monk 11 / Barbarian 4 / Druid 2",
+          "gain": "Martial Arts becomes a d10. Sharpen the Blade costs a bonus action, so prepare it before combat when practical.",
+          "counts": {
+            "Monk": 11,
+            "Barbarian": 4,
+            "Druid": 2
+          },
+          "milestone": "d10 Martial Arts"
+        },
+        {
+          "level": 18,
+          "take": "Druid 3",
+          "split": "Monk 11 / Barbarian 4 / Druid 3",
+          "gain": "Choose Circle of the Spores at Druid 3. Symbiotic Entity grants 12 temporary HP at this level and adds 1d6 Necrotic to weapon and unarmed hits while active. Second-level Druid spells become available.",
+          "counts": {
+            "Monk": 11,
+            "Barbarian": 4,
+            "Druid": 3
+          },
+          "milestone": "Symbiotic Entity"
+        },
+        {
+          "level": 19,
+          "take": "Druid 4",
+          "split": "Monk 11 / Barbarian 4 / Druid 4",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Take Careful Spell and Distant Spell. Symbiotic Entity reaches 16 temporary HP.",
+          "counts": {
+            "Monk": 11,
+            "Barbarian": 4,
+            "Druid": 4
+          },
+          "milestone": "16 temporary HP"
+        },
+        {
+          "level": 20,
+          "take": "Monk 12",
+          "split": "Monk 12 / Barbarian 4 / Druid 4",
+          "gain": "Ability Improvement · +2 WIS. WIS 20 for unarmoured defense and Monk save DCs.",
+          "counts": {
+            "Monk": 12,
+            "Barbarian": 4,
+            "Druid": 4
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 5,
+          "choice": "Fighting Initiate: Two-Weapon Fighting · +1 DEX",
+          "result": "DEX 18. Add the ability modifier to the off-hand hit."
+        },
+        {
+          "level": 9,
+          "choice": "Nimbleness · +1 DEX",
+          "result": "DEX 19. Gain 1 AC while able to act without a shield."
+        },
+        {
+          "level": 14,
+          "choice": "Ability Improvement · +1 DEX / +1 WIS",
+          "result": "DEX 20 and WIS 17. Improve dagger attacks and unarmoured defense."
+        },
+        {
+          "level": 19,
+          "choice": "Metamagic Adept · +1 WIS",
+          "result": "WIS 18. Take Careful Spell and Distant Spell. Symbiotic Entity reaches 16 temporary HP."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20 for unarmoured defense and Monk save DCs."
+        }
+      ],
+      "gear": [
+        {
+          "name": "Shaman’s Garb — Rare",
+          "text": "Clothing that preserves the unarmoured Monk setup. While raging, qualifying dagger and unarmed hits gain 1d8 Lightning. Keep the Primal Rite toggle available to choose how to spend Wild Shape charges."
+        },
+        {
+          "name": "Primal Rite and its costs",
+          "text": "With the toggle enabled and a Wild Shape charge available, starting a supported Rage spends one Rage charge and one Wild Shape charge instead of a bonus action. Current BEYOND Heart Rage buttons are supported. At zero Wild Shape charges, Rage returns to its normal bonus-action cost."
+        },
+        {
+          "name": "Twin daggers with Nick",
+          "text": "Keep the AMP daggers. Look for Nick on the off hand so Flurry can take the bonus action."
+        },
+        {
+          "name": "Unarmoured accessories",
+          "text": "Keep armor and shields off. At 20 DEX and 20 WIS, Nimbleness brings unarmoured AC to 21, or 23 with Agile Parry, before other bonuses."
+        },
+        {
+          "name": "Temporary HP interaction to check once",
+          "text": "Symbiotic Entity grants 16 temporary HP at Druid 4; the garb separately grants 10 on entering Rage. Do not add them into 26. Activate Entity, then Rage, and confirm that Entity remains active and its Necrotic damage still appears."
+        },
+        {
+          "name": "Critical-threshold benefit",
+          "text": "The normal-form critical passive still checks legacy Bestial Heart passives. The Druid dip does not by itself establish that this condition works with BEYOND. Keep that bonus out of damage assumptions unless your installed game confirms it."
+        },
+        {
+          "name": "Actual animal-form effects",
+          "text": "AMP has a special beast-form bridge: the published Rare effect uses 2d6 Lightning and AMP Plus changes its shape critical reduction to 3. These effects do not apply merely because Symbiotic Entity or Primal Rite spends a Wild Shape charge; they are not included in this humanoid build’s damage."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Symbiotic Entity",
+          "text": "Spend an action and one Wild Shape charge, preferably before combat. It grants 12 temporary HP when first acquired at Druid 3, increasing to 16 at Druid 4. Weapon and unarmed hits gain 1d6 Necrotic while the effect remains active. It is not a concentration spell."
+        },
+        {
+          "title": "Primary attacks",
+          "text": "Use ordinary dagger attacks, Nick, and Flurry. Stunning Strike is an option when control is more valuable than preserving the Focus resource. Flurry makes two strikes until Monk 10, then three."
+        },
+        {
+          "title": "Choose a Heart Rage",
+          "text": "From character level 8, Bear offers broader protection and Wolf helps allies who lack attack advantage. Tiger still offers its Bleeding tool, but this Barbarian-4 build has no Wolverine aspect and does not apply its Maim routine."
+        },
+        {
+          "title": "Useful Druid preparation",
+          "text": "Prioritize Longstrider, Enhance Leap, Aid, healing, and Lesser Restoration as available. At Druid 4 the spell-slot pool is four first-level and three second-level slots. Prepare or cast lasting utility before Rage."
+        },
+        {
+          "title": "Spells for encounters without Rage",
+          "text": "Faerie Fire, Hold Person, Spike Growth, and Pass Without Trace are alternative tools. Rage prevents ordinary spellcasting and concentration, so these are choices for a different combat mode rather than simultaneous raging buffs."
+        },
+        {
+          "title": "Monk defence and mobility",
+          "text": "Deflect Attacks can preserve the Entity buffer. Patient Defense and Step of the Wind compete with Flurry for the bonus action. Their later temporary HP do not form an additional additive pool with Entity."
+        },
+        {
+          "title": "Halo and exploration shapes",
+          "text": "Halo of Spores spends the reaction, so weigh its damage against Monk deflection. Cat, raven, and the other acquired animal forms add exploration options; entering an animal form ends Symbiotic Entity and does not preserve the normal dagger-and-Flurry action list."
+        },
+        {
+          "title": "Blade cantrips and Rage",
+          "text": "Keep Flurry and the dagger routine as the default. Neither Kensei split grants War Magic. Check spell availability outside Rage before considering a blade, especially if you need the bonus action."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Levels 11–17 · reserve the bonus action",
+          "text": "Use a Wild Shape charge with Primal Rite to start Heart Rage. Attack twice and add Nick if eligible. Use Flurry for two strikes until level 16, then three. Symbiotic Entity joins at 18."
+        },
+        {
+          "title": "Prepare before a fight",
+          "text": "Cast useful lasting buffs outside Rage, then activate Symbiotic Entity if the charge and action are available. At Monk 11, prepare Sharpen the Blade before an imminent encounter when practical. Reserve one Wild Shape charge for Primal Rite if the opening Flurry is the priority."
+        },
+        {
+          "title": "Open with Rage and Flurry",
+          "text": "Enable Primal Rite and enter the useful Rage. This spends a Rage charge and a Wild Shape charge, leaving the bonus action. From Monk 5, use two main-hand attacks plus Nick and Flurry: five potential hits initially, increasing to six at Monk 10."
+        },
+        {
+          "title": "Sustain the two added damage types",
+          "text": "Keep Rage and Symbiotic Entity active while repeating the weapon-and-Flurry routine. At Monk 10+, six landed qualifying hits can add 6d8 Lightning and 6d6 Necrotic, averaging 48 added damage before accuracy, critical hits, resistance, or vulnerability. This is rider arithmetic, not full damage per round."
+        },
+        {
+          "title": "Protect Entity",
+          "text": "Use positioning, resistance, and Monk deflection to preserve the temporary-HP buffer. Once Entity expires, its Necrotic rider ends. Reapplying it during combat costs the action that would otherwise supply weapon attacks."
+        },
+        {
+          "title": "Budget the two Wild Shape charges",
+          "text": "Precombat Entity costs one charge; a Rite-assisted Rage costs the other. A short rest restores one charge. If Entity survives, that charge can fund another Rite. If Entity has expired, you may prefer to restore it and use ordinary bonus-action Rage."
+        },
+        {
+          "title": "When charges are low",
+          "text": "Disable Primal Rite when you want to save a remaining charge. Normal Rage is still available with its ordinary cost. If Rage consumes the bonus action, Flurry waits until a later turn; if a movement or Sharpen action uses it, make the same trade deliberately."
+        },
+        {
+          "title": "Choosing between Spores and Wolverine",
+          "text": "The first eight levels match on both plans. At level 9, choose the feat that suits your route. Take Spores if you want more opening hits. Take the 12/8 route for earlier Flurry upgrades and eventual Maim."
+        }
+      ],
+      "notes": [
+        "Already took three Monk levels? Keep them. If you also took more Barbarian levels than shown, reach Monk 5 / Barbarian 4 by 9 and follow the next row.",
+        "At 18, check whether Symbiotic Entity survives the temporary HP from the garb. Look for Necrotic damage on the next hit. Keep a Wild Shape charge for Primal Rite."
+      ],
+      "alternatives": [
+        {
+          "title": "Do the temporary HP usually last?",
+          "text": "Choose Kensei & Spores for Entity at 12 and the extra Necrotic damage on each qualifying hit."
+        },
+        {
+          "title": "Want Flurry even sooner?",
+          "text": "Kensei & Wildheart gets three-hit Flurry at 14 and the d10 at 15. That build has no Druid charges for Primal Rite."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "featselectors",
+        "passives",
+        "targets",
+        "status",
+        "progressions",
+        "levelmaps",
+        "amparmour",
+        "shamanrider",
+        "shamanfixes",
+        "wildheartrages",
+        "primalrite",
+        "shamanbridge",
+        "shamancritbridge",
+        "shaperules",
+        "symbiotic",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "slotrule"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Daggers and utility",
+          "summary": "Reach DEX 20 at 14. Add Careful and Distant at 19 for turns outside Rage. Finish with WIS 20.",
+          "choices": [
+            "TWF-DEX",
+            "NIM-DEX",
+            "ASI-DEX1WIS1",
+            "MM-WIS",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "rage",
+          "label": "Rage first",
+          "summary": "Take Alert at 9 and Nimbleness at 14. Keep using Druid resources for Primal Rite and the later Symbiotic Entity.",
+          "choices": [
+            "TWF-DEX",
+            "AL-DEX",
+            "NIM-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "flurry",
+          "label": "Flurry specialist",
+          "summary": "Tavern Brawler improves unarmed dice rather than doubling Strength. DEX 20, WIS 18 and CON 16; trade one WIS modifier and some spell DC for sturdiness. No Careful.",
+          "choices": [
+            "TWF-DEX",
+            "AL-DEX",
+            "TB-CON",
+            "ASI-DEX1CON1",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            16,
+            8,
+            18,
+            10
+          ]
+        },
+        {
+          "id": "defense",
+          "label": "Unarmoured skirmisher",
+          "summary": "Skip Two-Weapon Fighting for movement and AC. Nick still supplies an off-hand hit; Flurry remains the primary bonus action. No Careful.",
+          "choices": [
+            "NIM-DEX",
+            "AL-DEX",
+            "SPEED-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            20,
+            10
+          ]
+        }
+      ],
+      "featOptions": [
+        "TWF-STR",
+        "TWF-DEX",
+        "NIM-DEX",
+        "AL-DEX",
+        "AL-CON",
+        "SA-STR",
+        "SA-DEX",
+        "DW-STR",
+        "DW-DEX",
+        "TB-STR",
+        "TB-CON",
+        "SPEED-DEX",
+        "SPEED-CON",
+        "DD-DEX",
+        "PIERCE-STR",
+        "PIERCE-DEX",
+        "ATH-STR",
+        "ATH-DEX",
+        "MAGE-STR",
+        "MAGE-DEX",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "MM-INT",
+        "MM-WIS",
+        "MM-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "HEAL-INT",
+        "HEAL-WIS",
+        "HEAL-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "ASI-DEX1WIS1",
+        "ASI-WIS2",
+        "ASI-DEX1CON1"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "TWF-DEX",
+        "NIM-DEX",
+        "ASI-DEX1WIS1",
+        "MM-WIS",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {
+        "19": "Symbiotic Entity reaches 16 temporary HP."
+      },
+      "featContext": "The level guide follows your selected feat plan. Check the feature costs and combat log in your installed version.",
+      "shortName": "Kensei First",
+      "pitch": "Free the opening bonus action at 11. Get three-hit Flurry at 16 and d10 Martial Arts at 17.",
+      "slug": "kensei-first",
+      "tags": [
+        "Melee striker",
+        "Early Flurry"
+      ],
+      "routeNote": "Follow the Spores route through level 11. Pause at Druid 2 for six Monk levels. Take Spores at 18 and Druid 4 at 19, then finish Monk. You give up six levels of early Symbiotic Entity to get Flurry and the d10 sooner.",
+      "meta": {
+        "level": 19,
+        "second": "Distant",
+        "usage": "Use Careful with Faerie Fire or Distant with Cure Wounds while out of Rage. Entering Rage stops concentration and prevents spellcasting."
+      }
     }
   ],
   "meta": {
@@ -1103,5 +1677,5 @@
   ],
   "revisedFrom": 1,
   "routeNote": "One Rage level after Kensei lets the garb contribute immediately. Go back for Extra Attack, then finish Wildheart 4. Take Druid next to free the opening bonus action with Primal Rite and add Necrotic damage. Three-hit Flurry waits until 18.",
-  "pickerHelp": "Both paths start Monk 3, take Barbarian 1, then reach Monk 5 / Barbarian 4 by level 9. Choose four Druid levels for Spores or four more Barbarian levels for Wolverine."
+  "pickerHelp": "All routes reach Monk 5 / Barbarian 4 by 9. Take Spores for Entity at 12, Kensei First for three-hit Flurry at 16 with the garb, or Wildheart for Flurry at 14 without Druid."
 }

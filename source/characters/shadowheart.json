@@ -49,7 +49,7 @@
   "why": [
     "Protector grants martial weapon and heavy armor proficiency. The flail can stay equipped for its healing effect even with 10 STR.",
     "Cleric 5 brings Call Lightning. Once active, a free recast can share a turn with Healing Word because only the heal spends a slot.",
-    "Wisdom powers Cleric spells. The two Druid routes also use Wisdom, and keep your sixth-level Cleric spells."
+    "Wisdom powers Cleric spells. All three Druid routes share Wisdom and keep sixth-level Cleric spells."
   ],
   "levels": [
     {
@@ -261,7 +261,7 @@
       "text": "Sorcerer 2 grants a native Metamagic pool and Font of Magic. A later Storm Sorcery split favors mobility and additional uses. Keep offensive spells on the Cleric side because Sorcerer spells use CHA. Check the ability used on granted recast actions in the combat log."
     }
   ],
-  "pickerHelp": "The two level 20 plans branch after Cleric 5. Already at Cleric 12? Take your circle’s Druid levels in order from 13 to 20. The subclass then arrives at 15.",
+  "pickerHelp": "Start with Cleric 5. Choose Sea for earlier Lightning Bolt, Stars for support or Storm Thief to try a bonus-action water bottle. If you already have Cleric 12, you can add eight Druid levels without a respec.",
   "variants": [
     {
       "id": "shadowheart-sea",
@@ -315,7 +315,7 @@
       "why": [
         "Protector grants martial weapon and heavy armor proficiency. The flail can stay equipped for its healing effect even with 10 STR.",
         "Cleric 5 brings Call Lightning. Once active, a free recast can share a turn with Healing Word because only the heal spends a slot.",
-        "Wisdom powers Cleric spells. The two Druid routes also use Wisdom, and keep your sixth-level Cleric spells."
+        "Wisdom powers Cleric spells. All three Druid routes share Wisdom and keep sixth-level Cleric spells."
       ],
       "levels": [
         {
@@ -836,7 +836,7 @@
       "why": [
         "Protector grants martial weapon and heavy armor proficiency. The flail can stay equipped for its healing effect even with 10 STR.",
         "Cleric 5 brings Call Lightning. Once active, a free recast can share a turn with Healing Word because only the heal spends a slot.",
-        "Wisdom powers Cleric spells. The two Druid routes also use Wisdom, and keep your sixth-level Cleric spells."
+        "Wisdom powers Cleric spells. All three Druid routes share Wisdom and keep sixth-level Cleric spells."
       ],
       "levels": [
         {
@@ -1304,6 +1304,497 @@
       ],
       "revisedFrom": 6,
       "routeNote": "Get Call Lightning, then add Starry Form to protect concentration or improve healing. Pick up the Tempest push before Druid 4. Cosmic Omen arrives at 14, with Heal delayed to 17."
+    },
+    {
+      "id": "shadowheart-storm-thief",
+      "name": "Shadowheart",
+      "variantLabel": "Storm Thief · Tempest Cleric 12 / Thief Rogue 3 / Circle of the Sea Druid 5",
+      "build": "Tempest Cleric 12 / Thief Rogue 3 / Circle of the Sea Druid 5",
+      "subtitle": "Storm Thief",
+      "role": "Apply Wet, maximize a lightning hit and leave other party members free to attack.",
+      "accent": "var(--character-shadowheart)",
+      "summary": "Can Shadowheart make enemies Wet and strike before they move? Test a bonus-action Throw with a water bottle, then use your action on Call Lightning. Keep a clear splash zone so Ashlyn can close in safely afterward.",
+      "stats": {
+        "start": [
+          10,
+          14,
+          15,
+          8,
+          17,
+          10
+        ],
+        "end": [
+          10,
+          14,
+          18,
+          8,
+          20,
+          10
+        ]
+      },
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "spells",
+        "cleric",
+        "tempest",
+        "holy",
+        "wet",
+        "wettick",
+        "wetvuln",
+        "lightning",
+        "wave",
+        "bond",
+        "feats",
+        "supportscope",
+        "ma",
+        "points",
+        "careful",
+        "carefulbg",
+        "slotrule",
+        "sea",
+        "passives",
+        "throw-ba",
+        "water-bottle",
+        "quicken"
+      ],
+      "why": [
+        "One bonus action can set up the whole party. A Wet target takes more lightning and cold damage while the condition lasts.",
+        "Compared with the Sea route, Lightning Bolt moves from 10 to 14, Heal from 16 to 19 and you lose one feat. The three Rogue levels also delay spell slots.",
+        "On a turn when someone else can apply Wet, keep your bonus action for Healing Word, Cunning Action or Wrath of the Sea."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Cleric 1",
+          "split": "Cleric 1",
+          "gain": "Choose Divine Order • Protector. Take Guidance, Sacred Flame and Toll the Dead. Prepare Healing Word, Bless and Create or Destroy Water. Equip the flail and shield.",
+          "counts": {
+            "Cleric": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Cleric 2",
+          "split": "Cleric 2",
+          "gain": "Gain two Channel Divinity uses. Recover one on a short rest and the full pool on a long rest.",
+          "counts": {
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Cleric 3",
+          "split": "Cleric 3",
+          "gain": "Choose Tempest. Gain Wrath of the Storm and Destructive Wrath. Prepare Warding Bond and Aid. Thunderwave and Shatter become domain spells.",
+          "counts": {
+            "Cleric": 3
+          },
+          "milestone": "Tempest"
+        },
+        {
+          "level": 4,
+          "take": "Cleric 4",
+          "split": "Cleric 4",
+          "gain": "Metamagic Adept · +1 WIS. WIS 18. Choose Careful Spell and Distant Spell.",
+          "counts": {
+            "Cleric": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Cleric 5",
+          "split": "Cleric 5",
+          "gain": "Gain Call Lightning and Sleet Storm. Prepare Mass Healing Word and Spirit Guardians. Choose one concentration spell for the encounter.",
+          "counts": {
+            "Cleric": 5
+          },
+          "milestone": "Call Lightning"
+        },
+        {
+          "level": 6,
+          "take": "Rogue 1",
+          "split": "Cleric 5 / Rogue 1",
+          "gain": "Take Rogue. Choose Perception and another frequently used proficient skill for Expertise. Keep casting from a safe position.",
+          "counts": {
+            "Cleric": 5,
+            "Rogue": 1
+          }
+        },
+        {
+          "level": 7,
+          "take": "Rogue 2",
+          "split": "Cleric 5 / Rogue 2",
+          "gain": "Use Cunning Action to Dash into a better casting position or Disengage before aiming through a group.",
+          "counts": {
+            "Cleric": 5,
+            "Rogue": 2
+          },
+          "milestone": "Cunning Action"
+        },
+        {
+          "level": 8,
+          "take": "Rogue 3",
+          "split": "Cleric 5 / Rogue 3",
+          "gain": "Choose Thief. Test Fast Hands with a water bottle on clear ground. Confirm you still have an action and the splash applied Wet before relying on it in combat.",
+          "counts": {
+            "Cleric": 5,
+            "Rogue": 3
+          },
+          "milestone": "Fast Hands"
+        },
+        {
+          "level": 9,
+          "take": "Cleric 6",
+          "split": "Cleric 6 / Rogue 3",
+          "gain": "Thunderbolt Strike can push a Large or smaller enemy when you deal lightning or thunder damage. Gain a third Channel Divinity use.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3
+          },
+          "milestone": "Thunderbolt Strike"
+        },
+        {
+          "level": 10,
+          "take": "Druid 1",
+          "split": "Cleric 6 / Rogue 3 / Druid 1",
+          "gain": "Take two Druid cantrips such as Thorn Whip and Starry Wisp. Choose the Frostbite Primal Order option. Prepare utility magic.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Druid 2",
+          "split": "Cleric 6 / Rogue 3 / Druid 2",
+          "gain": "Gain Wild Shape charges. Save them for your circle feature at Druid 3.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3,
+            "Druid": 2
+          },
+          "milestone": "Wild Shape"
+        },
+        {
+          "level": 12,
+          "take": "Druid 3",
+          "split": "Cleric 6 / Rogue 3 / Druid 3",
+          "gain": "Choose Circle of the Sea. Wrath of the Sea uses a Wild Shape charge and a bonus action. Use it when an ally already applied Wet. Learn Ray of Frost.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3,
+            "Druid": 3
+          },
+          "milestone": "Wrath of the Sea"
+        },
+        {
+          "level": 13,
+          "take": "Druid 4",
+          "split": "Cleric 6 / Rogue 3 / Druid 4",
+          "gain": "Ability Improvement · +2 WIS. WIS 20 for Cleric and Druid spells. Gain another Druid cantrip.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 14,
+          "take": "Druid 5",
+          "split": "Cleric 6 / Rogue 3 / Druid 5",
+          "gain": "Gain Lightning Bolt through your circle. Throw first if needed, check Wet on the targets and aim the line away from allies.",
+          "counts": {
+            "Cleric": 6,
+            "Rogue": 3,
+            "Druid": 5
+          },
+          "milestone": "Lightning Bolt"
+        },
+        {
+          "level": 15,
+          "take": "Cleric 7",
+          "split": "Cleric 7 / Rogue 3 / Druid 5",
+          "gain": "Choose Potent Spellcasting to add WIS to Cleric cantrip damage. Ice Storm and Freedom of Movement join the domain list. Prepare Death Ward.",
+          "counts": {
+            "Cleric": 7,
+            "Rogue": 3,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 16,
+          "take": "Cleric 8",
+          "split": "Cleric 8 / Rogue 3 / Druid 5",
+          "gain": "Resilient · +1 CON. CON 16 with Constitution save proficiency to help maintain Call Lightning.",
+          "counts": {
+            "Cleric": 8,
+            "Rogue": 3,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 17,
+          "take": "Cleric 9",
+          "split": "Cleric 9 / Rogue 3 / Druid 5",
+          "gain": "Destructive Wave is excellent when surrounded. Maximize its thunder portion with Destructive Wrath. Add Mass Cure Wounds and Greater Restoration.",
+          "counts": {
+            "Cleric": 9,
+            "Rogue": 3,
+            "Druid": 5
+          },
+          "milestone": "Destructive Wave"
+        },
+        {
+          "level": 18,
+          "take": "Cleric 10",
+          "split": "Cleric 10 / Rogue 3 / Druid 5",
+          "gain": "Divine Intervention can restore a fifth-level slot in BEYOND. Keep a strong fifth-level spell prepared to use it.",
+          "counts": {
+            "Cleric": 10,
+            "Rogue": 3,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 19,
+          "take": "Cleric 11",
+          "split": "Cleric 11 / Rogue 3 / Druid 5",
+          "gain": "Choose when to spend the sixth-level slot. Heroes’ Feast prepares the party for the day. Heal rescues an ally in a difficult encounter.",
+          "counts": {
+            "Cleric": 11,
+            "Rogue": 3,
+            "Druid": 5
+          },
+          "milestone": "Heal"
+        },
+        {
+          "level": 20,
+          "take": "Cleric 12",
+          "split": "Cleric 12 / Rogue 3 / Druid 5",
+          "gain": "Ability Improvement · +2 CON. CON 18 for more HP and stronger Constitution saves.",
+          "counts": {
+            "Cleric": 12,
+            "Rogue": 3,
+            "Druid": 5
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Metamagic Adept · +1 WIS",
+          "result": "WIS 18. Choose Careful Spell and Distant Spell."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20 for Cleric and Druid spells. Gain another Druid cantrip."
+        },
+        {
+          "level": 16,
+          "choice": "Resilient · +1 CON",
+          "result": "CON 16 with Constitution save proficiency to help maintain Call Lightning."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18 for more HP and stronger Constitution saves."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Water bottles",
+          "text": "Carry a few on Shadowheart. Aim at the ground beside the target. Leave allies clear of both the initial splash and the water surface, which can become electrified."
+        },
+        {
+          "title": "Equipped · Very Rare Flail of Holy Fervor",
+          "text": "Once per turn in combat, healing yourself or an ally with a leveled spell gives the recipient +2d4 to attack rolls until combat ends. No weapon hit is required. A mass heal may only grant one bonus, so check the recipients."
+        },
+        {
+          "title": "Healer swap",
+          "text": "Shadowheart carries the flail now. When Gale replaces her, give him the same flail and have him bind it with Pact of the Blade. Release the binding before returning it. Emissary’s Attire remains Gale’s Inspiration piece."
+        },
+        {
+          "title": "Shield and armor",
+          "text": "Use a shield with protective armor. Look for better initiative, concentration saves or spell DC. The flail helps attack rolls, so give its first buff to a high-volume attacker."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Call Lightning · level 5",
+          "text": "Keep concentration for repeat strikes. At 8, use Fast Hands to refresh Wet before a recast if the condition has expired."
+        },
+        {
+          "title": "Lightning Bolt · level 14",
+          "text": "Choose a clear line through Wet enemies. Use Destructive Wrath to maximize a strong lightning roll. Careful can still leave an ally taking damage."
+        },
+        {
+          "title": "Heal · level 19",
+          "text": "Keep Heal available to rescue an ally. If the party needs a bonus-action heal instead, skip the bottle and ask a teammate to handle Wet."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "First, check Fast Hands at level 8",
+          "text": "Select the bonus-action Throw in combat. Aim a water bottle beside an isolated enemy. Look for Wet on the target and make sure your action is still available. A puddle alone proves neither."
+        },
+        {
+          "title": "Cast before the target moves",
+          "text": "If the test passes, use Call Lightning or its recast while Wet lasts. Spend Destructive Wrath on a worthwhile damage roll. Leave a Wet enemy in place for Ashlyn or the gnome if a push would spoil their turn."
+        },
+        {
+          "title": "When a teammate already applied Wet",
+          "text": "Save the bottle. Use the bonus action for positioning, a heal or Wrath of the Sea when available. From 14, favor Lightning Bolt for a clear line through several enemies."
+        }
+      ],
+      "notes": [
+        "This interaction needs a console check. Fast Hands in current BEYOND offers specific bonus actions. It does not grant another unrestricted bonus action.",
+        "Replace the bottle with an ally’s Create Water if your version uses a full action for Throw. If that happens often, choose the regular Circle of the Sea route."
+      ],
+      "alternatives": [
+        {
+          "title": "Test the idea before dipping Rogue",
+          "text": "If Quickened costs two points in your version, try it in place of Distant. At Cleric 5, throw with your action and Quicken Call Lightning. That spends both feat points for the day."
+        },
+        {
+          "title": "Prefer earlier spells?",
+          "text": "Tempest 12 / Sea 8 gives Lightning Bolt at 10 and Heal at 16. Choose Stars for a more defensive healer."
+        }
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Storm and support",
+          "summary": "Keep Careful, reach WIS 20 at 13, then improve concentration and HP.",
+          "choices": [
+            "MM-WIS",
+            "ASI-WIS2",
+            "RES-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            10,
+            14,
+            18,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "concentration",
+          "label": "Earlier concentration",
+          "summary": "Take Constitution save proficiency at 13. Finish Wisdom at 16.",
+          "choices": [
+            "MM-WIS",
+            "RES-CON",
+            "ASI-WIS2",
+            "ASI-CON2"
+          ],
+          "end": [
+            10,
+            14,
+            18,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "lightning",
+          "label": "Lightning specialist",
+          "summary": "Bypass lightning resistance at 13, then take War Caster for WIS 20. Finish with Constitution save proficiency.",
+          "choices": [
+            "MM-WIS",
+            "ELEC-WIS",
+            "WC-WIS",
+            "RES-CON"
+          ],
+          "end": [
+            10,
+            14,
+            16,
+            8,
+            20,
+            10
+          ]
+        }
+      ],
+      "featOptions": [
+        "MM-INT",
+        "MM-WIS",
+        "MM-CHA",
+        "WC-INT",
+        "WC-WIS",
+        "WC-CHA",
+        "ELEC-INT",
+        "ELEC-WIS",
+        "ELEC-CHA",
+        "ICE-INT",
+        "ICE-WIS",
+        "ICE-CHA",
+        "HEAL-INT",
+        "HEAL-WIS",
+        "HEAL-CHA",
+        "LEAD-INT",
+        "LEAD-WIS",
+        "LEAD-CHA",
+        "ABJ-INT",
+        "ABJ-WIS",
+        "ABJ-CHA",
+        "EVOC-INT",
+        "EVOC-WIS",
+        "EVOC-CHA",
+        "FEY-INT",
+        "FEY-WIS",
+        "FEY-CHA",
+        "AL-DEX",
+        "AL-CON",
+        "TO-CON",
+        "RES-STR",
+        "RES-DEX",
+        "RES-CON",
+        "RES-INT",
+        "RES-WIS",
+        "RES-CHA",
+        "LUCK-STR",
+        "LUCK-DEX",
+        "LUCK-CON",
+        "LUCK-INT",
+        "LUCK-WIS",
+        "LUCK-CHA",
+        "SPELLRES-DEX",
+        "SPELLRES-CON",
+        "ASI-WIS2",
+        "ASI-CON2"
+      ],
+      "featMetaRequired": true,
+      "featBaseline": [
+        "MM-WIS",
+        "ASI-WIS2",
+        "RES-CON",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "13": "Gain another Druid cantrip."
+      },
+      "featContext": "The level guide follows your selected feat plan. Check the feature costs and combat log in your installed version.",
+      "shortName": "Storm Thief",
+      "pitch": "Try a water bottle and Call Lightning in one turn at level 8. Check Fast Hands on console.",
+      "slug": "storm-thief",
+      "tags": [
+        "Storm caster",
+        "Bonus-action Throw"
+      ],
+      "routeNote": "Take Tempest to 5 before Rogue. Test Fast Hands at 8. Cleric 6 adds another Channel Divinity use at 9. Sea brings Lightning Bolt at 14. Finish Cleric for Heal at 19. Skip Rogue if the bottle test fails.",
+      "flag": "Experimental",
+      "meta": {
+        "level": 4,
+        "second": "Distant",
+        "usage": "Use Careful on a crowded Thunderwave to prevent its own push. Allies still take half damage. Distant gives Cure Wounds 9 m of reach. Leave Wet allies outside lightning areas."
+      }
     }
   ],
   "featPlans": [

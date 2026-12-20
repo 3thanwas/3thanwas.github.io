@@ -7,7 +7,7 @@ export function badges(b, selected = false, preview = false) {
     b.isDefault && 'Default',
     selected && 'Selected',
     preview && 'Preview',
-    b.base.baseline,
+    b.base.baseline || b.base.flag,
   ].filter(Boolean);
   return names.length
     ? '<span class="markers">' +

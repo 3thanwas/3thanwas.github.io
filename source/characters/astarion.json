@@ -1796,7 +1796,7 @@
           "level": 10,
           "take": "Rogue 4",
           "split": "Rogue 4 / Wizard 6",
-          "gain": "War Caster · +1 INT. INT 19. Advantage on concentration saves and an optional spell opportunity reaction.",
+          "gain": "Elven Accuracy · +1 INT. INT 19. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Astarion qualifies as an elf.",
           "counts": {
             "Rogue": 4,
             "Wizard": 6
@@ -1841,7 +1841,7 @@
           "level": 14,
           "take": "Monster Hunter 4",
           "split": "Rogue 4 / Wizard 6 / Monster Hunter 4",
-          "gain": "Elven Accuracy · +1 INT. INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden.",
+          "gain": "War Caster · +1 INT. INT 20. Gain advantage on concentration saves and an optional spell opportunity attack.",
           "counts": {
             "Rogue": 4,
             "Wizard": 6,
@@ -1927,13 +1927,13 @@
         },
         {
           "level": 10,
-          "choice": "War Caster · +1 INT",
-          "result": "INT 19. Advantage on concentration saves and an optional spell opportunity reaction."
+          "choice": "Elven Accuracy · +1 INT",
+          "result": "INT 19. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Astarion qualifies as an elf."
         },
         {
           "level": 14,
-          "choice": "Elven Accuracy · +1 INT",
-          "result": "INT 20. Reroll one die on eligible advantaged attacks using DEX, INT, WIS or CHA. Elf/half-elf/drow only unless overridden."
+          "choice": "War Caster · +1 INT",
+          "result": "INT 20. Gain advantage on concentration saves and an optional spell opportunity attack."
         },
         {
           "level": 19,
@@ -1991,6 +1991,10 @@
       ],
       "rotation": [
         {
+          "title": "Get advantage for Stellar Dance",
+          "text": "Attack a prone target from close range after Lae’zel’s Telekinetic Thrust, or fight beside Ashlyn during Wolf Rage. An adjacent ally can allow Sneak Attack without granting advantage. Check the roll before counting on Elven Accuracy."
+        },
+        {
           "title": "Pick the opener",
           "text": "Spend the bonus action on Bladesong. Cast a control spell with your action if needed. Otherwise, go straight to the weapon sequence."
         },
@@ -2032,6 +2036,10 @@
         {
           "title": "Compare the cost of the dip",
           "text": "The original 9/11 retains native sixth-level Wizard spells and Song of Defence. Choose 7/8/5 for Rogue 7 utility, 6/8/6 for crit frequency, 9/6/5 for Strike Fear, or 3/8/9 for INT saving throws."
+        },
+        {
+          "title": "Try Quickened instead of Extended",
+          "text": "If the console tooltip says two points, keep Careful and try Quickened Hold Person on a later turn with Bladesong already active. It uses the bonus action you would spend on Cunning Action and both feat points."
         }
       ],
       "sourceIds": [
@@ -2062,7 +2070,9 @@
         "slots",
         "wet",
         "wetvuln",
-        "homebrew-blades"
+        "homebrew-blades",
+        "quicken",
+        "hold-person"
       ],
       "meta": {
         "level": 7,
@@ -2071,9 +2081,28 @@
       },
       "featPlans": [
         {
+          "id": "accuracy",
+          "label": "Early Elven Accuracy",
+          "summary": "Take Elven Accuracy at 10 to exploit advantage with Stellar Dance. War Caster follows at 14. Switch to War Caster first if you often lose concentration.",
+          "choices": [
+            "MM-INT",
+            "EA-INT",
+            "WC-INT",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            18,
+            14,
+            20,
+            10,
+            8
+          ]
+        },
+        {
           "id": "default",
-          "label": "Original / balanced",
-          "summary": "The original saved feat progression. Choose another path or adjust compatible picks below.",
+          "label": "War Caster first",
+          "summary": "Keep the original order for concentration advantage from 10. Elven Accuracy follows at 14.",
           "choices": [
             "MM-INT",
             "WC-INT",
@@ -2219,8 +2248,8 @@
       "featMetaRequired": true,
       "featBaseline": [
         "MM-INT",
-        "WC-INT",
         "EA-INT",
+        "WC-INT",
         "ASI-DEX2"
       ],
       "featLevelExtras": {},
@@ -2239,7 +2268,7 @@
         "Bloodthirst"
       ],
       "revisedFrom": 2,
-      "routeNote": "Secure the second feat right after War Magic. Occultist then gives you a way to interrupt enemy casters and adds INT to weapon hits. Spend the final stretch building Sneak Attack, with fear as the finisher."
+      "routeNote": "Start Scion 3, then get Bladesinger 6 for War Magic. Return to Rogue for the level 10 feat. Favor Elven Accuracy if allies can supply advantage. Take War Caster at 14, Expert Strike at 15 and finish Scion for fear and 5d6 Sneak Attack."
     },
     {
       "id": "astarion-mh-389",

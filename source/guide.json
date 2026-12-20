@@ -1,7 +1,7 @@
 {
   "title": "Tao’s new party",
   "subtitle": "Party progression, build comparisons and combat plans",
-  "updated": "19 December 2026",
+  "updated": "20 December 2026",
   "assumptions": [
     "Psi Warrior is Lae’zel’s current subclass. Karlach keeps Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
     "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
@@ -138,7 +138,7 @@
       },
       {
         "title": "Prepare Ashlyn’s opening",
-        "text": "Start with Kensei daggers. At 4 activate Rage for the garb, saving Flurry for the next round. On the Spores path, Primal Rite can free that bonus action at 11. From 12, spend the other Wild Shape charge on Symbiotic Entity before combat.",
+        "text": "Enter Rage from level 4. Both Druid routes get Primal Rite at 11 to free a bonus action for Flurry. Kensei & Spores gets Entity at 12 and three-hit Flurry at 18. Kensei First gets them at 18 and 16 respectively.",
         "group": "combat"
       },
       {
@@ -176,6 +176,26 @@
         "text": "Take Rune Knight to 11 for three attacks, then bind the psychic greatsword at 12. Apply Mental Fatigue before Stone Rune or, from level 17, Dreadful Step. Test the teleport burst in your installed version.",
         "alias": "Lae’zel’s astral giant alternative",
         "group": "planning"
+      },
+      {
+        "group": "synergy",
+        "title": "Follow Lae’zel’s hold with melee attacks",
+        "text": "On Eldritch Knight, hit a humanoid at level 10 or later, then Quicken Hold Person. Keep the next save for that spell. If it lands, Action Surge and send melee allies within 3 m while the hold lasts. Keep Lae’zel concentrating."
+      },
+      {
+        "group": "testing",
+        "title": "Test the Storm Thief opening",
+        "text": "At level 8, try a bonus-action Throw with a water bottle beside an enemy. Check for Wet and an unspent action, then cast Call Lightning. Keep the party clear of the splash. If Throw costs an action, use an ally to apply Wet."
+      },
+      {
+        "group": "combat",
+        "title": "Spend Action Surge after the first two shots",
+        "text": "Loaded Dice gets two shots at 5 and Action Surge at 10. Check the enemy’s HP before spending Surge. If you use Liar’s Dice, gambling on the final shot limits the cost of a poor roll."
+      },
+      {
+        "group": "planning",
+        "title": "Choose who protects concentration",
+        "text": "Dreadblade can take Elven Accuracy at 10 when Wolf Rage or prone enemies often give advantage. If Haste keeps dropping, use War Caster first. Psionic Witch Hunter can punish enemy casters from 15 while Astarion keeps his reaction for Shield or Counterspell."
       }
     ],
     "milestones": [
@@ -272,7 +292,7 @@
       "id": "subclasses",
       "title": "BEYOND subclass progression",
       "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/.docs/data/subclasses.json",
-      "note": "Kensei, Wildheart, Spores, Psi Warrior, Banneret, Artillerist, Battle Smith, Abjurer, High Roller, Spellslinger, Valor, Celestial, and Watchers."
+      "note": "Kensei, Wildheart, Spores, Psi Warrior, Banneret, Artillerist, Battle Smith, Abjurer, High Roller, Spellslinger, Valor, Celestial, and Watchers. Includes Champion, Thief, Devourer and Occultist."
     },
     {
       "id": "feats",
@@ -523,7 +543,7 @@
     {
       "id": "points",
       "title": "Metamagic Adept · resource",
-      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L9566-L9569",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L9740-L9743",
       "note": "Two sorcery points. The feat description lists a long-rest refresh."
     },
     {
@@ -993,9 +1013,33 @@
       "title": "Homebrew Blade Cantrips · zx10rx",
       "url": "https://www.nexusmods.com/baldursgate3/mods/20418",
       "note": "Author description and revision history through 1.2.2. Verify the installed console release."
+    },
+    {
+      "id": "throw-ba",
+      "title": "BEYOND · bonus-action Throw",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Throw.txt",
+      "note": "Throw_Throw_BonusAction uses one bonus action. Check bottle targeting in your version."
+    },
+    {
+      "id": "water-bottle",
+      "title": "Water bottle and splash zone",
+      "url": "https://bg3.wiki/wiki/Water",
+      "note": "Thrown water applies Wet in the splash zone. Check the condition on each creature."
+    },
+    {
+      "id": "hold-person",
+      "title": "Hold Person and critical hits",
+      "url": "https://bg3.wiki/wiki/Hold_Person",
+      "note": "Eligible humanoids make a Wisdom save. Attacks from within 3 m crit while the target is held."
+    },
+    {
+      "id": "quicken",
+      "title": "BEYOND · Quickened Spell",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6553-L6561",
+      "note": "The current Metamagic_Quickened passive uses two sorcery points and a bonus action."
     }
   ],
-  "revision": "v23",
+  "revision": "v24",
   "careful": [
     {
       "title": "One point buys a successful save",
@@ -1033,11 +1077,15 @@
     },
     {
       "title": "Eldritch Knight · control",
-      "text": "War Magic at 7 and Eldritch Strike at 10 let you combine a weapon hit with your own save spell. At 11 use two weapon attacks and one cantrip. Add Wizard at 13."
+      "text": "Learn War Magic at 7. Hit a humanoid at 10, then try Quickened Hold Person with Eldritch Strike. From 11, Action Surge can give three attacks against a held target. Add Wizard at 13."
     },
     {
       "title": "Rune Knight + Archfey · astral giant",
       "text": "Grow Large at 3 and improve Giant’s Might at 10. Switch after the third attack at 11. Bind at 12, teleport from 14 and add Dreadful Step at 17."
+    },
+    {
+      "title": "Psionic Witch Hunter · break concentration",
+      "text": "Finish Psi Warrior 12. Occultist enables Arcane Interference at 15. Expert Strike at 17 adds Intelligence to each hit. Mage Hunter at 19 gives spell save advantage."
     }
   ],
   "karlachFeats": [

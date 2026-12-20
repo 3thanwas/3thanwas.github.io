@@ -4284,6 +4284,531 @@
       ],
       "revisedFrom": 9,
       "routeNote": "Use the cannon for your bonus action. Get Counterspell and Projected Ward before upgrading the cannon so you can protect allies throughout the middle game. Explosive Cannon moves to 15."
+    },
+    {
+      "id": "gnome-loaded-dice",
+      "name": "Artificer gnome",
+      "accent": "var(--character-gnome)",
+      "build": "Battle Smith Artificer 5 / High Roller Gunslinger 3 / Champion Fighter 3 / Devourer Monster Hunter 9",
+      "variantLabel": "Loaded Dice · Battle Smith Artificer 5 / High Roller Gunslinger 3 / Champion Fighter 3 / Devourer Monster Hunter 9",
+      "subtitle": "Loaded Dice",
+      "role": "Burst damage with a magic firearm and a Steel Defender.",
+      "summary": "Which enemy needs to fall before its next turn? Take two shots, check the result and spend Action Surge only if two more shots will change the fight. Champion brings the second crit reduction forward four levels compared with Critical Gambler.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          17,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "Battle Ready lets a suitable magic firearm use Intelligence. The defender and its owner both gain Extra Attack at Artificer 5.",
+        "Critical Gambler gets Liar’s Dice at 6 and Expert Strike at 14. This route gets them at 8 and 16, trading Risk recovery, Evasion and Overkill for a four-shot turn and earlier criticals.",
+        "Hunter 9 rewards the same Intelligence investment with better saving throws."
+      ],
+      "gear": [
+        {
+          "title": "Very Rare Spellsparkler · acquired",
+          "text": "Equip in melee slot with firearm in ranged slot. +2 staff; three Lightning Charges per qualifying spell hit. AMP Plus Arc Discharge is a 4d6 lightning line, one action, once per turn, no listed spell-slot cost. Check staff passives remain active with ranged weapon drawn. It is not a cantrip and cannot replace an attack via Spellshot."
+        },
+        {
+          "title": "Amethyst Wizard’s Pendant · likely match",
+          "text": "Sculpt Spells protects allies from qualifying Evocation spells. At start of combat turns Ancient Runes attempts to consume Arcane Acuity, then Lightning Charges, then self-Reverberation. With none, deals Force damage: 15% / 10% / 5% max HP at uncommon / rare / very rare. Your pendant rarity is not yet confirmed. Leveled spell damage gives 1/2/3 Acuity respectively."
+        },
+        {
+          "title": "Very Rare Adept “Scholars” Slippers · acquired",
+          "text": "Extremity Surge adds three extra critical damage dice independently of Force Resonance. Force damage taken grants temporary crit-threshold reduction; exact VR reduction/duration not verified. AMP Plus critical miss penalty is 25% max HP as Force damage. Prioritize advantage and avoid intentional critical misses."
+        },
+        {
+          "title": "Boot slot and mitigation",
+          "text": "Slippers replace Graviton Pulse boots, not an additional simultaneous effect. Keep Graviton Pulse as a swap-in control loadout. Force resistance (e.g. Warding Bond on the gnome) may mitigate pendant and miss penalties; test whether reduced or fully absorbed damage activates Force Resonance. Never assume immunity triggers it."
+        },
+        {
+          "title": "Weapon",
+          "text": "Keep DEX 14 for Heavy Ranged eligibility. Equip a firearm and verify Battle Ready uses INT before counting +2×INT."
+        },
+        {
+          "title": "Graviton Pulse · alternate boots",
+          "text": "Alternate loadout only; cannot wear with Scholars Slippers. Finger Guns was confirmed to trigger the boots. Ordinary shots, separate Expert Strike Force damage and Arcane Jolt (if available) need their own tests; obtain force resistance before relying on Extra Attack."
+        },
+        {
+          "title": "Mastery and style",
+          "text": "Take Archery at Gunslinger 2 and Defence at Fighter 1. Use pistol Vex to help a follow-up shot or musket Slow to control movement."
+        },
+        {
+          "title": "Critical items",
+          "text": "Prefer critical-threshold reduction, attack bonuses and useful weapon riders. Exact item choices depend on actual loot."
+        },
+        {
+          "title": "Steel Defender",
+          "text": "The defender gets Extra Attack at Artificer 5. Position it ahead of the gnome to threaten enemies moving toward the ranged party members."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Shield or Studied Response",
+          "text": "Keep a first-level slot and your reaction for Shield if the enemy can reach you. At level 13 a return shot competes for that reaction."
+        },
+        {
+          "title": "Second-level support",
+          "text": "Use Warding Bond only when you can absorb the shared damage. The Steel Defender can cover a threatened ally while you stay at range."
+        },
+        {
+          "title": "Infused and Wet",
+          "text": "At 14, test a lightning infusion on a qualifying weapon. Check the lightning portion of a hit against a Wet target separately from the physical damage."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Four shots from level 10",
+          "text": "Find a clear lane. Fire twice. If the target is still a threat, Action Surge and fire twice more. A reaction shot needs its own trigger."
+        },
+        {
+          "title": "When to roll Liar’s Dice",
+          "text": "Use the bonus action just before the shot you want to boost. A good roll helps that shot. A poor roll can hurt the rest of the turn, so consider gambling on the last shot. Check which damage dice change."
+        },
+        {
+          "title": "What does advantage buy?",
+          "text": "At level 11, four independent 18+ rolls give about a 47.8% chance of at least one critical. With advantage on all four it rises to 72.8%. Use the Storm gear panel to adjust for equipment."
+        },
+        {
+          "title": "Who sets up the next shot?",
+          "text": "Ask Shadowheart to apply Wet before a lightning burst. If you use Arc Discharge, budget its full action. Leave your allies outside the line."
+        }
+      ],
+      "notes": [
+        "Verify each crit reduction on your console build. Critical Shot applies to ranged weapons. The estimates assume Champion and Hunter reductions also apply to spell attack rolls.",
+        "Only four Risk dice are available per rest on this route. High Roller 6 would restore dice during combat.",
+        "Use a normal firearm attack for the first test. Finger Guns has separate rules."
+      ],
+      "alternatives": [
+        {
+          "title": "Prefer sustained fire?",
+          "text": "Critical Gambler trades Action Surge for Risk recovery and eventually Overkill. The original Battle Smith keeps more Artificer support and Arcane Jolt."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Artificer 1",
+          "split": "Artificer 1",
+          "gain": "Start Artificer for CON/INT save proficiency, cantrips and medium armor.",
+          "counts": {
+            "Artificer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Artificer 2",
+          "split": "Artificer 2",
+          "gain": "Replicate Magic Item; two replications and first-level slots.",
+          "counts": {
+            "Artificer": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Artificer 3",
+          "split": "Artificer 3",
+          "gain": "Choose Battle Smith. Equip a magic firearm, check that Battle Ready uses INT, and bring out the Steel Defender. Prepare Shield.",
+          "counts": {
+            "Artificer": 3
+          },
+          "milestone": "Battle Ready"
+        },
+        {
+          "level": 4,
+          "take": "Artificer 4",
+          "split": "Artificer 4",
+          "gain": "Fade Away · +1 INT. INT 18. Use the reaction to turn invisible after taking damage, once per short rest.",
+          "counts": {
+            "Artificer": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Artificer 5",
+          "split": "Artificer 5",
+          "gain": "Extra Attack gives you two shots. Your Steel Defender also gains Extra Attack. Prepare second-level Artificer spells such as Warding Bond.",
+          "counts": {
+            "Artificer": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Gunslinger 1",
+          "split": "Artificer 5 / Gunslinger 1",
+          "gain": "Gain Quick Draw and Firearm Expert. Check initiative in your version. The published passive adds 5, while the tooltip describes advantage. Confirm the damage modifier on a regular firearm shot.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 1
+          }
+        },
+        {
+          "level": 7,
+          "take": "Gunslinger 2",
+          "split": "Artificer 5 / Gunslinger 2",
+          "gain": "Take Archery and a suitable firearm mastery. Critical Shot brings ranged crits to 19+ before gear. Gain four d8 Risk dice.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 2
+          },
+          "milestone": "19+ ranged crits"
+        },
+        {
+          "level": 8,
+          "take": "Gunslinger 3",
+          "split": "Artificer 5 / Gunslinger 3",
+          "gain": "Choose High Roller. Liar’s Dice costs your bonus action and one Risk die. Save the gamble for a valuable shot.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3
+          },
+          "milestone": "Liar’s Dice"
+        },
+        {
+          "level": 9,
+          "take": "Fighter 1",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 1",
+          "gain": "Take Defence while wearing armor. Second Wind gives you a way to recover without asking Shadowheart for a heal.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 1
+          }
+        },
+        {
+          "level": 10,
+          "take": "Fighter 2",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 2",
+          "gain": "Action Surge gives a second Attack action. With Extra Attack that makes four shots, before any reaction.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 2
+          },
+          "milestone": "Four-shot turn"
+        },
+        {
+          "level": 11,
+          "take": "Fighter 3",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3",
+          "gain": "Choose Champion. Improved Critical combines with Critical Shot for an expected 18+ on ranged attacks. Remarkable Athlete helps initiative.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3
+          },
+          "milestone": "18+ ranged crits"
+        },
+        {
+          "level": 12,
+          "take": "Monster Hunter 1",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 1",
+          "gain": "Start Monster Hunter. Check pistol Vex or musket Slow against your existing masteries and take an unused option.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 2",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 2",
+          "gain": "Studied Response can fire back when an enemy attacks. Keep your reaction for Shield if you are exposed. Choose a fighting style for your backup weapon. You already have Archery and Defence.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 2
+          },
+          "milestone": "Studied Response"
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 3",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 3",
+          "gain": "Join the Devourer Guild. Try Infused on a qualifying weapon, or choose Flight to reach a clear firing lane.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 3
+          },
+          "milestone": "Mutations"
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 4",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. INT 20 in time for Expert Strike.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 5",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 5",
+          "gain": "Expert Strike adds INT to weapon attack and damage rolls. Check a regular firearm hit for a second INT contribution alongside Battle Ready.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
+        },
+        {
+          "level": 17,
+          "take": "Monster Hunter 6",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the expected ranged crit threshold to 17+ before gear. Check a regular shot in the log.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 6
+          },
+          "milestone": "17+ ranged crits"
+        },
+        {
+          "level": 18,
+          "take": "Monster Hunter 7",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 7",
+          "gain": "Synchronized Response adds 1d6 weapon damage to reaction attacks for one minute after consuming a monster portion. Time it for a fight with frequent triggers.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 7
+          },
+          "milestone": "Synchronized Response"
+        },
+        {
+          "level": 19,
+          "take": "Monster Hunter 8",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 8",
+          "gain": "Ability Improvement · +2 CON. CON 18. Gain more HP and improve Constitution saves.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 8
+          }
+        },
+        {
+          "level": 20,
+          "take": "Monster Hunter 9",
+          "split": "Artificer 5 / Gunslinger 3 / Fighter 3 / Monster Hunter 9",
+          "gain": "Knowledgeable Defense adds your INT modifier to saving throws forced by a creature. Check the bonus against an enemy spell.",
+          "counts": {
+            "Artificer": 5,
+            "Gunslinger": 3,
+            "Fighter": 3,
+            "Monster Hunter": 9
+          },
+          "milestone": "Knowledgeable Defense"
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Fade Away · +1 INT",
+          "result": "INT 18. Use the reaction to turn invisible after taking damage, once per short rest."
+        },
+        {
+          "level": 15,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20 in time for Expert Strike."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 18. Gain more HP and improve Constitution saves."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "mh-expert",
+        "mh-response",
+        "mh-mutations",
+        "mh-infused",
+        "fg-expert",
+        "storm-staff",
+        "storm-arc",
+        "storm-neck",
+        "storm-shoes",
+        "storm-shoes-plus",
+        "storm-crit",
+        "passives"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "INT-first · durable",
+          "summary": "Reach INT 20 with a half-feat then ASI; prioritize weapon utility or health.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "early",
+          "label": "Early INT / alternate half-feat",
+          "summary": "Use +2 INT first; finish with an INT half-feat, preserving maximum INT.",
+          "choices": [
+            "ASI-INT2",
+            "LUCK-INT",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobility / utility",
+          "summary": "Fade Away then INT 20; prioritize initiative, HP or weapon reach.",
+          "choices": [
+            "FADE-INT",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            16,
+            16,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-cold",
+          "label": "Storm caster · cold + durability",
+          "summary": "Cold Caster adds +1 INT and a save penalty on qualifying cold hits; cap INT and preserve 18 CON.",
+          "choices": [
+            "COLD-INT",
+            "ASI-INT2",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "storm-rush",
+          "label": "Critical momentum · Heroic Rush",
+          "summary": "Reallocate one starting CON point into WIS. Criticals provide advantage and movement; reach 20 INT and 16 CON.",
+          "choices": [
+            "LUCK-INT",
+            "ASI-INT2",
+            "RUSH-CON"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            20,
+            12,
+            8
+          ],
+          "start": [
+            8,
+            14,
+            15,
+            17,
+            12,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2",
+        "LUCK-INT",
+        "ASI-DEX2",
+        "WC-INT",
+        "FEY-INT",
+        "SKILL-INT",
+        "COLD-INT",
+        "CLEAR-INT",
+        "AL-CON",
+        "AL-DEX",
+        "TO-CON",
+        "SPEED-CON",
+        "SPEED-DEX",
+        "SHARP-DEX",
+        "PIERCE-DEX",
+        "SPELLRES-CON",
+        "SPELLRES-DEX",
+        "LUCK-CON",
+        "LUCK-DEX",
+        "ASI-DEX1INT1",
+        "ASI-CON1INT1",
+        "RUSH-CON"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FADE-INT",
+        "ASI-INT2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The level guide follows your selected feat plan. Check the feature costs and combat log in your installed version.",
+      "hunterMetrics": true,
+      "gsSubclass": "High Roller",
+      "mhGuild": "Devourer",
+      "stormLoadout": true,
+      "shortName": "Loaded Dice",
+      "pitch": "Two shots at 5, four with Action Surge at 10 and an 18+ ranged crit at 11.",
+      "slug": "loaded-dice",
+      "tags": [
+        "Ranged striker",
+        "Action Surge"
+      ],
+      "routeNote": "Stay Battle Smith through Extra Attack at 5. Get Liar’s Dice at 8, then rush Fighter 3. Take Hunter 5 and 6 back to back at 16–17. The cost is a long gap between feats at 4 and 15.",
+      "uiBuildIndex": 20
     }
   ],
   "featPlans": [
@@ -4408,7 +4933,7 @@
   "featLevelExtras": {},
   "featContext": "The original build notes describe the saved default feat plan. The active feat table, ability scores and level readout supersede feat-specific statements when you switch paths. Storm paths are optional: Heroic Rush advantage starts after a critical, and Lucky is limited. Neither guarantees immunity to critical misses. Cold Caster is not required to generate charges.",
   "compare": {
-    "heading": "Choose one of eight gnome builds",
+    "heading": "Choose a gnome build",
     "items": [
       {
         "target": "gnome",
@@ -4457,6 +4982,12 @@
         "title": "Artillerist Ward Mage",
         "text": "Protective caster with cannon support, Projected Ward and sixth-level Wizard spells. No Gunslinger.",
         "split": "9 Artillerist / 11 Abjurer"
+      },
+      {
+        "target": "gnome-loaded-dice",
+        "title": "Loaded Dice",
+        "text": "Take Action Surge for four shots at level 10. Champion adds a crit reduction at 11.",
+        "split": "5 Battle Smith / 3 High Roller / 3 Champion / 9 Devourer"
       }
     ]
   },

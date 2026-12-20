@@ -8,13 +8,13 @@ import {
   slots,
 } from './lineup.js?v=23';
 import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=22';
-import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js';
+import { heading, tagsFor, badges, countFor, tacticGroups } from './catalog.js?v=24';
 import { indexGuide, queryGuide } from './search.js?v=22';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array, critThresholds } from './rules.js?v=23';
+import { createRules, array, critThresholds } from './rules.js?v=24';
 import { party } from './model.js?v=20';
-import { progression } from './combat.js?v=23';
+import { progression } from './combat.js?v=24';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {
@@ -871,7 +871,9 @@ export function mount(data) {
       '<h1>' +
       esc(b.name) +
       '</h1><div class="classes"><strong class="planTag">' +
-      (b.base.baseline || 'Level ' + b.levels.length + ' plan') +
+      esc(
+        b.base.baseline || (b.base.flag ? b.base.flag + ' · ' : '') + 'Level ' + b.levels.length + ' plan',
+      ) +
       '</strong> ' +
       b.build
         .split(' / ')
@@ -879,7 +881,7 @@ export function mount(data) {
         .join('<span class="midsep"> · </span><wbr>') +
       '</div>' +
       (b.base.baseline && state.tab === 'levels' && N() <= 12
-        ? '<p class="baselineNote">Sea and Stars branch after Cleric 5. If you already have Cleric 12, add Druid 1–8 in order.</p>'
+        ? '<p class="baselineNote">Branch after Cleric 5 for Sea, Stars or Storm Thief. Already at Cleric 12? Add Druid 1–8 for Sea or Stars.</p>'
         : '') +
       '<div class="row wrap actions">' +
       (c.builds.length > 1
@@ -1123,7 +1125,7 @@ export function mount(data) {
       (st.adv ? 'checked' : '') +
       '>Assume advantage on every roll</label><div id="odds" aria-live="polite">' +
       odds() +
-      '</div><p class="sub">Gunslinger reductions apply to ranged weapons. Monster Hunter 6 affects both rolls in this model. Finger Guns uses special handling. Spells that only call for saving throws cannot crit. Reaction attacks depend on a trigger.</p></div></details>'
+      '</div><p class="sub">Gunslinger reductions apply to ranged weapons. Champion 3 and Monster Hunter 6 affect both rolls in this model. Finger Guns uses special handling. Spells that only call for saving throws cannot crit. Reaction attacks depend on a trigger.</p></div></details>'
     );
   }
   function odds() {
@@ -1133,7 +1135,7 @@ export function mount(data) {
     const g = c.Gunslinger || 0,
       m = c['Monster Hunter'] || 0,
       a = c.Artificer || 0;
-    const { weapon, spell } = critThresholds(c, st.r + st.g);
+    const { weapon, spell } = critThresholds(c, st.r + st.g, b.build);
     const miss = (t) => {
         const x = (t - 1) / 20;
         return st.adv ? x * x : x;
@@ -1151,6 +1153,11 @@ export function mount(data) {
       ],
       ['Critical miss per roll', st.adv ? '0.25%' : '5%'],
     ];
+    if (c.Fighter >= 2)
+      values.push([
+        'Action Surge · at least one crit in ' + attacks * 2 + ' shots',
+        pc(1 - miss(weapon) ** (attacks * 2)),
+      ]);
     if (b.base.gsSubclass === 'Spellslinger' && g >= 6)
       values.push(['Cantrip + gun · at least one crit', pc(1 - miss(spell) * miss(weapon))]);
     if (m >= 2)
@@ -2254,7 +2261,7 @@ export function mount(data) {
     $('view').dataset.section = state.home ? 'party' : state.tab;
     $('view').innerHTML =
       (state.home ? previewBar() + partyView() : buildHero() + section()) +
-      '<footer class="footnote"><span>BG3 · V23 · ' +
+      '<footer class="footnote"><span>BG3 · V24 · ' +
       (preview ? 'Preview' : canSave ? 'Saved in this browser' : 'Session only') +
       '</span><button data-act="top">Back to top</button></footer>';
     const list = document.querySelector('.track .tracklist'),
