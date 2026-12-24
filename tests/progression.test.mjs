@@ -20,7 +20,7 @@ const at = (id, take) => find(id).base.levels.find((l) => l.take === take)?.leve
 const step = (id, title) => progression(find(id)).find((s) => s.title === title)?.at;
 
 test('every class rank is earned in order and all feats occupy a real class slot', () => {
-  assert.equal(builds.length, 45);
+  assert.equal(builds.length, 46);
   for (const { id, base: b } of builds) {
     const ranks = {},
       slots = [];
@@ -83,7 +83,7 @@ test('all Astarion builds start Scion, then earn Bladesong and War Magic', () =>
   assert.equal(facts('astarion-mh-686', 15)['Weapon crit · before gear'], '19+');
 });
 test('all Ashlyn paths level Kensei and Rage together before the split', () => {
-  for (const id of ['ashlyn', 'ashlyn-wildheart8', 'ashlyn-kensei-first']) {
+  for (const id of ['ashlyn', 'ashlyn-wildheart8', 'ashlyn-kensei-first', 'ashlyn-rune-knight']) {
     assert.deepEqual(
       find(id)
         .levels.slice(0, 9)
@@ -112,6 +112,31 @@ test('all Ashlyn paths level Kensei and Rage together before the split', () => {
   assert.equal(facts('ashlyn-wildheart8', 14)['Flurry hits'], 3);
   assert.equal(facts('ashlyn-wildheart8', 15)['Martial Arts'], 'd10');
   assert.equal(step('ashlyn-wildheart8', 'Use Wolverine'), 18);
+});
+test('Storm Titan is Rui’s default, keeps saved routes and unlocks both feat paths at 13', () => {
+  const id = 'ashlyn-rune-knight';
+  const [titan, spores] = party(data).find((c) => c.id === 'ashlyn').builds;
+  assert.equal(titan.id, id);
+  assert.equal(titan.isDefault, true);
+  assert.equal(spores.legacy, 'character-ashlyn-build-ashlyn-0');
+  assert.equal(spores.path, '/builds/ashlyn/kensei-spores/');
+  assert.equal(step(id, 'Time Action Surge'), 11);
+  assert.equal(step(id, 'Prepare Giant’s Might'), 12);
+  assert.equal(step(id, 'Three-hit Flurry'), 18);
+  assert.equal(facts(id, 11)['Rune charges'], 'Level 12');
+  assert.equal(facts(id, 12)['Rune charges'], 3);
+  assert.equal(facts(id, 19)['Martial Arts'], 'd10');
+  for (const label of ['Primal Rite · garb', 'Symbiotic Entity', 'Wolverine'])
+    assert.ok(!(label in facts(id, 20)));
+  assert.deepEqual(titan.plans.map((p) => p.id), ['alert', 'speedy']);
+  for (const [i, key] of ['AL-DEX', 'SPEED-DEX'].entries()) {
+    const b = plan(id, i);
+    assert.deepEqual(b.feats.map((f) => f.level), [5, 9, 13, 16, 20]);
+    assert.equal(b.feats[2].key, key);
+    assert.match(b.levels[12].gain, /Second Wind/);
+    assert.deepEqual(b.levels[19].counts, { Monk: 12, Barbarian: 4, Fighter: 4 });
+    assert.deepEqual(b.stats.end, [8, 20, 14, 8, 20, 10]);
+  }
 });
 test('the gnome takes Hunter 6 immediately after Expert Strike and both crit displays use the same ranks', () => {
   for (const id of ['gnome-mh-hr', 'gnome-mh-spell', 'gnome-mh-wh']) {

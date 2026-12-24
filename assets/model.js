@@ -6,7 +6,7 @@ export function party(data) {
     accent: c.accent,
     builds: [c, ...array(c.variants)].map((base, i) => ({
       id: base.id,
-      isDefault: i === 0,
+      isDefault: base.id === (c.defaultBuildId ?? c.id),
       tags: base.tags,
       path: '/builds/' + c.id + '/' + base.slug + '/',
       base,
@@ -16,7 +16,9 @@ export function party(data) {
       legacy: 'character-' + c.id + '-build-' + base.id + '-' + (base.uiBuildIndex ?? i),
       levels: base.levels.map((l) => [l.take, l.split, l.gain]),
       plans: base.featPlans.map((p) => ({ ...p, name: p.label })),
-    })),
+    }))
+      // Reorder after assigning legacy keys so saved selections keep their original IDs.
+      .sort((a, b) => Number(b.isDefault) - Number(a.isDefault)),
   }));
   return chars;
 }

@@ -262,6 +262,30 @@ export function progression(b) {
         'Activate Entity before combat if possible. Preserve the temporary HP and budget the remaining Wild Shape charge.',
         'setup',
       );
+    } else if (has('Rune Knight')) {
+      step(
+        'Fighter 2',
+        'Time Action Surge',
+        'Take two more dagger attacks to finish a threat. Nick stays at one attack per turn. Save Surge for a free Flurry turn if the target can wait.',
+        'burst',
+      );
+      open(
+        'Fighter 3',
+        'Prepare Giant’s Might',
+        'Activate Giant’s Might before a long fight. Open with Heart Rage and three dagger attacks including Nick. If caught unprepared, prioritize Rage and save the next bonus action for Flurry in a short fight.',
+      );
+      step(
+        'Fighter 3',
+        'Invoke Fire Rune',
+        'Use a dagger hit to try to restrain a dangerous enemy. Keep a rune for defense if another threat is closing in.',
+        'runes',
+      );
+      step(
+        'Monk 11',
+        'Sharpen the Blade',
+        'When you have time before combat, sharpen the main-hand dagger before activating Giant’s Might. Each costs a bonus action.',
+        'setup',
+      );
     } else
       step(
         'Barbarian 6',

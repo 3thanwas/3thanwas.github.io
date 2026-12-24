@@ -296,10 +296,11 @@ def session_flow(browser, width):
     assert 'original-battle-smith' in p.url
     home()
     p.locator('.member[data-act="char:ashlyn"]').click()
+    assert '/builds/ashlyn/storm-titan/' in p.url
     tap('compare')
-    assert p.locator('.divergence button').first.inner_text().endswith('Level 9')
-    tap('diff:9')
-    assert 'Nimbleness' in p.locator('dialog').inner_text() and 'Dual Wielder' in p.locator('dialog').inner_text()
+    assert p.locator('.divergence button').first.inner_text().endswith('Level 5')
+    tap('diff:5')
+    assert 'Savage Attacker' in p.locator('dialog').inner_text() and 'Fighting Initiate' in p.locator('dialog').inner_text()
     p.locator('#alt').select_option('ashlyn-kensei-first')
     assert 'Three-hit Flurry' in p.locator('dialog').text_content()
     close()
@@ -455,6 +456,7 @@ def run(browser):
     for path,level,first,second in [
         ('laezel/witch-hunter',15,'Arcane Interference','Protective Field'),
         ('shadowheart/storm-thief',8,'Throw, then Call Lightning','Wet'),
+        ('ashlyn/storm-titan',18,'Three-hit Flurry','Giant’s Might'),
         ('ashlyn/kensei-first',16,'Three-hit Flurry','Primal Rite'),
         ('laezel/eldritch-knight',11,'Surge against a held target','Quicken Hold Person')
     ]:
@@ -464,6 +466,9 @@ def run(browser):
     open_app(p,'builds/shadowheart/storm-thief/?level=8#levels')
     assert 'Experimental' in p.locator('.planTag').inner_text()
     assert not p.locator('.baselineNote').count()
+    for preset,feat in [('alert','Alert'), ('speedy','Speedy')]:
+        open_app(p,f'builds/ashlyn/storm-titan/?level=13&plan={preset}#levels')
+        assert feat in p.locator('#gain').text_content()
     for preset,feat in [('accuracy','Elven Accuracy'), ('default','War Caster')]:
         open_app(p,f'builds/astarion/dreadblade/?level=10&plan={preset}#levels')
         assert feat in p.locator('#gain').text_content()

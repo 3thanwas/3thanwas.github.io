@@ -165,6 +165,13 @@ export function createRules(featCatalog) {
             ['Primal Rite · garb', druid >= 2 ? 'Available' : unlock('Druid 2')],
             ['Symbiotic Entity', druid >= 3 ? 4 * druid + ' temp HP' : unlock('Druid 3')],
           );
+        else if (base.build.includes('Rune Knight'))
+          facts.push(
+            ['Two-Weapon Fighting', f >= 1 ? 'Fighting style' : unlock('Fighter 1')],
+            ['Action Surge', f >= 2 ? '+2 dagger attacks' : unlock('Fighter 2')],
+            ['Giant’s Might', f >= 3 ? '1d6 · check trigger' : unlock('Fighter 3')],
+            ['Rune charges', f >= 3 ? 3 : unlock('Fighter 3')],
+          );
         else facts.push(['Wolverine', barb >= 6 ? 'Available' : unlock('Barbarian 6')]);
       }
       if (base.id.startsWith('shadowheart'))

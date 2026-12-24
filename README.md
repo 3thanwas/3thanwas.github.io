@@ -1,6 +1,6 @@
 # 3thanwas.github.io
 
-[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 45 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
+[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 46 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
 
 ## Run locally
 
@@ -53,7 +53,7 @@ The ranged critical calculator estimates class reductions before adding gear. Pa
 
 Edit the source files and run the build before committing. The generated output includes `index.html`, `404.html`, `builds/**/index.html`, `assets/guide.json`, `assets/defaults.css`, the SVGs, sitemap and robots file. The static pages use the default feat path and list alternatives. The interactive app uses each visitor’s saved choices. Keep character and build IDs, path IDs, slugs and storage keys stable so existing bookmarks and picks survive edits.
 
-Each build has two tags for its role and signature feature. Add old names to `aliases` when renaming builds. Use `group` on tactics to assign them to a topic without changing their search targets. The first build for each character is the published default. Visitors can select another build or preview one temporarily.
+Each build has two tags for its role and signature feature. Add old names to `aliases` when renaming builds. Use `group` on tactics to assign them to a topic without changing their search targets. The first build for each character is the published default unless the character specifies `defaultBuildId`. This promotes a build without changing saved IDs or legacy indices. Ashlyn’s default is Storm Titan, with Alert and Speedy presets for Rui at level 13. Visitors can select another build or preview one temporarily.
 
 Each build has a canonical URL, such as [Critical Gambler](https://3thanwas.github.io/builds/gnome/critical-gambler/). Copy link adds the current level, plan, optional custom picks and section. Older hash links still open through the planner. Cards describe the build, independent of the recipient’s saved state.
 

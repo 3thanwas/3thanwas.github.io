@@ -1,7 +1,7 @@
 {
   "title": "Tao’s new party",
   "subtitle": "Party progression, build comparisons and combat plans",
-  "updated": "23 December 2026",
+  "updated": "24 December 2026",
   "assumptions": [
     "Psi Warrior is Lae’zel’s current subclass. Karlach defaults to Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
     "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
@@ -29,8 +29,8 @@
       {
         "id": "ashlyn",
         "name": "Ashlyn",
-        "build": "Kensei / Wildheart · optional Spores",
-        "role": "Fight with daggers and Flurry. Compare the 12/4/4 Druid path with 12/8 Wildheart."
+        "build": "Storm Titan · Kensei / Wildheart / Rune Knight",
+        "role": "Rui pairs lightning daggers with Action Surge and runes. Compare both Spores routes and Wildheart 8."
       },
       {
         "id": "laezel",
@@ -138,7 +138,7 @@
       },
       {
         "title": "Prepare Ashlyn’s opening",
-        "text": "Enter Rage from level 4. Both Druid routes get Primal Rite at 11 to free a bonus action for Flurry. Kensei & Spores gets Entity at 12 and three-hit Flurry at 18. Kensei First gets them at 18 and 16 respectively.",
+        "text": "Storm Titan spends the opening bonus action on Rage. From level 12, prepare Giant’s Might before a long fight. At 18, save Action Surge for a turn with three-hit Flurry to attempt eight hits. Both Druid alternatives get Primal Rite at 11 for an opening Flurry.",
         "group": "combat"
       },
       {
@@ -233,23 +233,23 @@
       },
       {
         "level": 9,
-        "text": "Astarion can attack and cast a blade cantrip in the same action. Ashlyn reaches Monk 5 / Barbarian 4. Choose between adding Spores now and pushing Monk to 12."
+        "text": "Astarion can attack and cast a blade cantrip in the same action. Ashlyn reaches Monk 5 / Barbarian 4. Storm Titan takes Nimbleness before four Fighter levels."
       },
       {
         "level": 10,
-        "text": "Lae’zel gains Guarded Mind, Rallying Surge, Eldritch Strike or Great Stature, depending on subclass. Pact Karlach gains Eldritch Smite. Sea Shadowheart learns Lightning Bolt."
+        "text": "Storm Titan learns Two-Weapon Fighting. Lae’zel gains Guarded Mind, Rallying Surge, Eldritch Strike or Great Stature, depending on subclass. Pact Karlach gains Eldritch Smite. Sea Shadowheart learns Lightning Bolt."
       },
       {
         "level": 11,
-        "text": "Every Lae’zel build now attacks three times per Attack action. The Spores path gains Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
+        "text": "Every Lae’zel build now attacks three times per Attack action. Storm Titan gains Action Surge. Both Druid routes gain Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
       },
       {
         "level": 12,
-        "text": "Lae’zel takes her fourth Fighter feat, except on Astral Giant where she binds the sword with Warlock 1. Spores Ashlyn gains Symbiotic Entity. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Artificer 3 gain mutations."
+        "text": "Lae’zel takes her fourth Fighter feat, except on Astral Giant where she binds the sword with Warlock 1. Storm Titan gains Giant’s Might and runes. Kensei & Spores gains Symbiotic Entity. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Artificer 3 gain mutations."
       },
       {
         "level": 13,
-        "text": "The main Battle Smith gains Arcane Jolt. Arcane Duelist reaches 20 INT with the default feats. Gale can choose Warding Bond through Magical Secrets. Lae’zel’s 12/8 paths start their second class."
+        "text": "Storm Titan takes Alert or Speedy for DEX 20. The main Battle Smith gains Arcane Jolt. Arcane Duelist reaches 20 INT with the default feats. Gale can choose Warding Bond through Magical Secrets. Lae’zel’s 12/8 paths start their second class."
       },
       {
         "level": 14,
@@ -269,11 +269,11 @@
       },
       {
         "level": 18,
-        "text": "Critical Gambler and Storm Sharpshooter reach Gunslinger 9 for an expected 17+ ranged crit. Spores Ashlyn gains three-hit Flurry, while Wildheart 8 gains Wolverine. Lae’zel gets Projected Ward, Mantle of Majesty, Aura of Protection or Bastion of Law on the 12/8 paths."
+        "text": "Critical Gambler and Storm Sharpshooter reach Gunslinger 9 for an expected 17+ ranged crit. Storm Titan and Kensei & Spores gain three-hit Flurry, while Wildheart 8 gains Wolverine. Lae’zel gets Projected Ward, Mantle of Majesty, Aura of Protection or Bastion of Law on the 12/8 paths."
       },
       {
         "level": 19,
-        "text": "Spores Ashlyn reaches the d10 Martial Arts die. The main Battle Smith reaches Gunslinger 10. Pact Karlach reaches her Warlock 8 feat."
+        "text": "Storm Titan and Kensei & Spores reach the d10 Martial Arts die. The main Battle Smith reaches Gunslinger 10. Pact Karlach reaches her Warlock 8 feat."
       },
       {
         "level": 20,

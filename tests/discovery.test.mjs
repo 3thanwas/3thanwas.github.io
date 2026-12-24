@@ -118,9 +118,10 @@ test('short searches surface session actions without losing ordinary matches or 
 
 test('first feat decision follows edited choices and the shorter cap', () => {
   const { deriveBuild } = createRules(data.featCatalog);
-  const [spores, wildheart, first] = chars
+  const [titan, spores, wildheart, first] = chars
     .find((c) => c.id === 'ashlyn')
     .builds.map((b) => deriveBuild(b.base, b.plans[0], b.plans[0].choices));
+  assert.equal(firstFeatDifference(titan, spores), 5);
   assert.equal(firstFeatDifference(spores, wildheart), 9);
   assert.equal(firstFeatDifference(spores, first), 13);
   const edited = structuredClone(spores);

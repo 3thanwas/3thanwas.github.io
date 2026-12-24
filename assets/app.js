@@ -12,9 +12,9 @@ import { firstFeatDifference, heading, tagsFor, badges, tacticGroups } from './c
 import { indexGuide, queryGuide } from './search.js?v=25';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array, critThresholds } from './rules.js?v=26';
-import { party } from './model.js?v=20';
-import { progression } from './combat.js?v=26';
+import { createRules, array, critThresholds } from './rules.js?v=27';
+import { party } from './model.js?v=21';
+import { progression } from './combat.js?v=27';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {
