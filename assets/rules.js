@@ -202,6 +202,36 @@ export function createRules(featCatalog) {
           ['Ward capacity', w >= 3 ? 2 * w + int : unlock('Wizard 3')],
           ['Projected Ward', w >= 6 ? 'Available' : unlock('Wizard 6')],
         );
+      if (base.id.startsWith('karlach-') && !base.build.includes('Hellspeaker')) {
+        const ranger = ranks.Ranger || 0,
+          wis = mod(scores[4]),
+          dual = b.feats.some((f) => f.level <= level && featCatalog[f.key].group === 'DW');
+        facts.push(
+          ['Attacks / action', f >= 11 ? 3 : Math.max(f, ranger) >= 5 ? 2 : 1],
+          ['Off-hand with Nick', dual ? '1 free + 1 bonus action' : '1 free'],
+        );
+        if (base.id === 'karlach-hollow-queen') {
+          facts.push(
+            ['Wrath AC', ranger >= 11 ? '+2' : ranger >= 3 ? '+1' : unlock('Ranger 3')],
+            ['Spirit Guardians', ranger >= 9 ? 'Concentration' : unlock('Ranger 9')],
+            ['Symbiotic Entity', druid >= 3 ? 4 * druid + ' temp HP' : unlock('Druid 3')],
+            ['Damage vs frightened', ranger >= 11 ? '+' + wis : unlock('Ranger 11')],
+          );
+        } else {
+          facts.push(['Sneak Attack', r ? (r >= 11 ? 8 : Math.ceil(r / 2)) + 'd6' : unlock('Rogue 1')]);
+          if (base.id === 'karlach-valkyrie')
+            facts.push(
+              ['Viking weapon damage', f >= 3 ? '+' + (2 + Math.floor((level - 1) / 4)) : unlock('Fighter 3')],
+              ['Divine Points', r >= 3 ? 1 + wis : unlock('Rogue 3')],
+            );
+          else
+            facts.push(
+              ['Psychic Blades', r >= 3 ? 'Both eligible hands' : unlock('Rogue 3')],
+              ['Psionic dice', r >= 11 ? '8d10' : r >= 9 ? '8d8' : r >= 5 ? '6d8' : r >= 3 ? '4d6' : unlock('Rogue 3')],
+              ['Dreadful Strikes', ranger >= 3 ? '1d4 per target' : unlock('Ranger 3')],
+            );
+        }
+      }
       if (base.id === 'karlach-oath')
         facts.push(
           ['Seals', ill >= 7 ? 5 : ill >= 3 ? 4 : 3],

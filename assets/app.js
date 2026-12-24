@@ -12,9 +12,9 @@ import { firstFeatDifference, heading, tagsFor, badges, tacticGroups } from './c
 import { indexGuide, queryGuide } from './search.js?v=25';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array, critThresholds } from './rules.js?v=24';
+import { createRules, array, critThresholds } from './rules.js?v=26';
 import { party } from './model.js?v=20';
-import { progression } from './combat.js?v=24';
+import { progression } from './combat.js?v=26';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {
@@ -1369,11 +1369,11 @@ export function mount(data) {
   function featTips(b, p) {
     let tips = [];
     if (!p.r.defaultFeatPath) tips.push(b.base.featContext);
-    if (b.id.startsWith('karlach'))
+    if (b.build.includes('Hellspeaker'))
       tips.push(
         'Elven Accuracy requires a racial prerequisite override for Karlach. Crusher assumes a bludgeoning weapon.',
       );
-    if (b.id === 'gale' || (b.id.startsWith('karlach') && b.id !== 'karlach-oath'))
+    if (b.id === 'gale' || (b.build.includes('Hellspeaker') && b.build.includes('Warlock')))
       tips.push(
         'If a feat duplicates Lessons of the First Ones or Eldritch Mind, choose a different eligible invocation.',
       );

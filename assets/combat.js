@@ -488,7 +488,7 @@ export function progression(b) {
       'Use Projected Ward for a nearby ally or keep Counterspell for enemy magic.',
     );
   }
-  if (id.startsWith('karlach')) {
+  if (id.startsWith('karlach') && has('Hellspeaker')) {
     open(
       1,
       'Mark a durable target',
@@ -522,6 +522,38 @@ export function progression(b) {
       'Use Hex on a durable enemy when you have the bonus action to spare.',
       'fallback',
     );
+  }
+  if (['karlach-valkyrie', 'karlach-hollow-queen', 'karlach-psychic-reaper'].includes(id)) {
+    open(1, 'Start with light blades', 'Lead with a Vex shortsword. Equip a Nick dagger or scimitar in the off hand and check for its free hit.');
+    step(5, 'Extra Attack', 'Strike twice with the main hand. Add Nick once per turn. With Dual Wielder, use a spare bonus action for another off-hand hit.', 'swings');
+    step('Rogue 1', 'Find an opening', 'Set Sneak Attack to Ask. Strike with advantage or use a melee ally to threaten the same enemy.', 'precision');
+    if (id === 'karlach-valkyrie') {
+      step('Fighter 2', 'Time Action Surge', 'Use the extra action while the target is exposed. Nick does not refresh with the action.', 'surge');
+      open('Rogue 3', 'Sanctify the axe', 'With Dual Wielder, sanctify a battleaxe before combat and lead with Topple. Use a Light finesse blade if you skipped the feat.');
+      step('Rogue 3', 'Rend or off-hand hit', 'Spend a Divine Point and your bonus action on Rend for accuracy, or save the point and use the extra off-hand hit with Dual Wielder.');
+      guard('Rogue 3', 'Armor of the Faithful', 'Challenge a dangerous incoming attack with a Wisdom save. Keep a Divine Point for the reaction.');
+      step('Fighter 11', 'Three attacks', 'Take three main-hand swings. Nick and a spare bonus action with Dual Wielder can bring the total to five.', 'swings');
+      guard('Rogue 9', 'Choose a reaction', 'Prevent the hit with Armor of the Faithful, reduce it with Uncanny Dodge or answer a melee hit with Divine Retaliation.');
+      step('Rogue 9', 'Single target or line', 'Use Chains to restrain one enemy. Line up Erupting Blades before spending the Sneak Attack charge.', 'divine');
+    }
+    if (id === 'karlach-hollow-queen') {
+      open('Ranger 3', 'Raise the fear aura', 'Move within 3 m of the group. Activate Wrath of the Wild with your bonus action, then attack.');
+      guard('Ranger 3', 'Prowling Retribution', 'Stay within reach of the attacker to react when it hits you or an ally.');
+      step('Ranger 7', 'Heal while Bloodied', 'Land an attack during Wrath to recover 1d10 plus Wisdom once per turn while Bloodied.');
+      open('Ranger 9', 'Carry Spirit Guardians', 'Against a crowd, activate Wrath and cast Spirit Guardians. Begin the weapon sequence next turn. Against a lone enemy, consider attacking immediately.');
+      step('Druid 3', 'Prepare spores', 'Activate Symbiotic Entity before initiative. Check remaining temporary HP before counting on extra necrotic damage.', 'setup');
+      guard('Druid 3', 'Retribution or Halo', 'Keep the reaction for a weapon hit in melee or use Halo of Spores if the enemy stays out of reach.');
+      step('Ranger 11', 'Exploit fear', 'Focus attacks on frightened enemies for Wisdom damage. A failed aura save also denies healing and reactions.', 'fear');
+    }
+    if (id === 'karlach-psychic-reaper') {
+      open('Ranger 3', 'Pick the first target', 'Finish a vulnerable enemy first. Hit a fresh target for another Dreadful Strikes trigger when you can.');
+      step('Ranger 5', 'Cross a gap', 'Use Misty Step for elevation. Walk whenever possible to save the bonus action for a blade.', 'movement');
+      open('Rogue 3', 'Convert both blades', 'Activate Psychic Blades on daggers, shortswords or scimitars. Check immunity before committing. Spread spare hits across fresh targets.');
+      step('Rogue 3', 'Rescue a near miss', 'Set Homing Strikes to Ask. Spend a die if missing would cost your Sneak Attack.');
+      guard('Rogue 5', 'Uncanny Dodge', 'Reduce one heavy hit. Keep the reaction if the next attacker looks more dangerous.');
+      step('Rogue 9', 'Pick a teleport', 'Use Psychic Veil to approach unseen. Cross a gap with a spell slot or psionic die, leaving enough dice for Homing Strikes.', 'movement');
+      step('Rogue 11', 'Secure the 8d6 hit', 'Set Sneak Attack to Ask and prioritize the exposed target. Use a d10 on a near miss if needed.', 'precision');
+    }
   }
   if (id.startsWith('shadowheart')) {
     open(

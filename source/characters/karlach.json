@@ -749,9 +749,9 @@
     "eaattack",
     "wartools"
   ],
-  "pickerHelp": "Start with 11/9 if Karlach usually opens. Compare Devotion if allies often set up the critical. Each build has its own level 4 feat selector below the ability scores.",
+  "pickerHelp": "Start with Pact Smite for forced criticals. Compare Valkyrie for radiant attacks, Hollow Queen for control or Psychic Reaper for mobility.",
   "compare": {
-    "heading": "What should Karlach gain from the split? Select a plan to explore.",
+    "heading": "Which fighting style fits Karlach?",
     "items": [
       {
         "target": "karlach",
@@ -772,6 +772,21 @@
         "target": "karlach-oath",
         "title": "12 / 8 · Paladin aura",
         "text": "Divine Smite at 7 and Aura of Protection at 11. Keep a bonus action free to smite."
+      },
+      {
+        "target": "karlach-valkyrie",
+        "title": "Valkyrie",
+        "text": "Turn a battleaxe into a finesse weapon at level 8. Topple sets up Sneak Attack and a third main-hand strike arrives at 14."
+      },
+      {
+        "target": "karlach-hollow-queen",
+        "title": "Hollow Queen",
+        "text": "Frighten enemies within 3 m, carry Spirit Guardians through the crowd and add necrotic damage to both blades while the spores hold."
+      },
+      {
+        "target": "karlach-psychic-reaper",
+        "title": "Psychic Reaper",
+        "text": "Convert both blades to psychic damage at level 8. Use Homing Strikes to land a crucial hit and reach 8d6 Sneak Attack at level 18."
       }
     ]
   },
@@ -3132,6 +3147,1286 @@
       ],
       "revisedFrom": 10,
       "routeNote": "Get two hits and charm, then take Devotion through Aura of Protection. You pass through a duplicate Extra Attack for a party-wide defensive payoff at 11. Return for the CHA feat before the charm aura."
+    },
+    {
+      "id": "karlach-valkyrie",
+      "name": "Karlach",
+      "variantLabel": "Valkyrie",
+      "build": "Viking Fighter 11 / Blade of Radiance Rogue 9",
+      "role": "Knock a target prone for the melee line, then drive home a radiant Sneak Attack.",
+      "subtitle": "Sanctified battleaxe · Nick scimitar",
+      "summary": "Start with two light blades. Once Karlach can sanctify an axe, she can use Dexterity for her Viking damage and still carry a Nick weapon. Against high AC, spend a Divine Point to swing the axe again.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          10,
+          17,
+          14,
+          8,
+          16,
+          8
+        ],
+        "end": [
+          10,
+          20,
+          14,
+          8,
+          20,
+          8
+        ]
+      },
+      "why": [
+        "Viking adds proficiency damage to a battleaxe, longsword or spear. Sanctifying the main hand grants Finesse and changes its damage to radiant in BEYOND 4.11.16.2. Check the log after changing weapons.",
+        "Topple tests Constitution. If the target falls prone, nearby melee allies can exploit the opening. Let ranged allies shoot first when possible.",
+        "At Fighter 11, three attacks plus Nick and the Dual Wielder bonus attack can reach five swings. Action Surge adds three main-hand swings. Nick still triggers only once per turn."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Take Two-Weapon Fighting and master Nick, Vex and Topple. Start with a shortsword and an off-hand dagger.",
+          "counts": {
+            "Fighter": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Save Action Surge for an exposed target or a second attempt to land Topple.",
+          "counts": {
+            "Fighter": 2
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Fighter 3",
+          "gain": "Choose Viking. A finesse longsword can use Dexterity once you can pair it with a dagger. Ordinary axes still use Strength.",
+          "counts": {
+            "Fighter": 3
+          },
+          "milestone": "Viking mastery"
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Fighter 4",
+          "gain": "Dual Wielder · +1 DEX. DEX 18. Enables a non-Light main hand and a second off-hand attack with Nick. If you have Phalar Aluve, equip it with a Nick dagger now.",
+          "counts": {
+            "Fighter": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Fighter 5",
+          "gain": "Make two main-hand attacks. Check that the first normal attack includes the Nick strike.",
+          "counts": {
+            "Fighter": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Rogue 1",
+          "split": "Fighter 5 / Rogue 1",
+          "gain": "Take Sap and a second new mastery. Choose Athletics and Perception for Expertise if proficient. Use a finesse weapon beside an ally.",
+          "counts": {
+            "Fighter": 5,
+            "Rogue": 1
+          },
+          "milestone": "Sneak Attack"
+        },
+        {
+          "level": 7,
+          "take": "Rogue 2",
+          "split": "Fighter 5 / Rogue 2",
+          "gain": "Use Cunning Action to close distance or escape. It costs the same bonus action as the second off-hand swing.",
+          "counts": {
+            "Fighter": 5,
+            "Rogue": 2
+          }
+        },
+        {
+          "level": 8,
+          "take": "Rogue 3",
+          "split": "Fighter 5 / Rogue 3",
+          "gain": "Choose Blade of Radiance. Sanctify a battleaxe in the main hand and check Dexterity, radiant damage and Sneak Attack eligibility.",
+          "counts": {
+            "Fighter": 5,
+            "Rogue": 3
+          },
+          "milestone": "Sanctified axe"
+        },
+        {
+          "level": 9,
+          "take": "Fighter 6",
+          "split": "Fighter 6 / Rogue 3",
+          "gain": "Savage Attacker · +1 DEX. DEX 19. Roll weapon damage dice twice and keep the better result.",
+          "counts": {
+            "Fighter": 6,
+            "Rogue": 3
+          }
+        },
+        {
+          "level": 10,
+          "take": "Fighter 7",
+          "split": "Fighter 7 / Rogue 3",
+          "gain": "After a melee hit, use Savage Charge to reach the next target without provoking opportunity attacks.",
+          "counts": {
+            "Fighter": 7,
+            "Rogue": 3
+          }
+        },
+        {
+          "level": 11,
+          "take": "Fighter 8",
+          "split": "Fighter 8 / Rogue 3",
+          "gain": "Mage Slayer · +1 DEX. DEX 20. Pressure concentration with melee hits.",
+          "counts": {
+            "Fighter": 8,
+            "Rogue": 3
+          }
+        },
+        {
+          "level": 12,
+          "take": "Fighter 9",
+          "split": "Fighter 9 / Rogue 3",
+          "gain": "Use Indomitable against a dangerous failed save. Tactical Master lets you change the effect when Topple is a poor choice.",
+          "counts": {
+            "Fighter": 9,
+            "Rogue": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Fighter 10",
+          "split": "Fighter 10 / Rogue 3",
+          "gain": "Call of the Northlands grants cold resistance and advantage against Large or bigger foes.",
+          "counts": {
+            "Fighter": 10,
+            "Rogue": 3
+          },
+          "milestone": "Large foes"
+        },
+        {
+          "level": 14,
+          "take": "Fighter 11",
+          "split": "Fighter 11 / Rogue 3",
+          "gain": "Make three main-hand attacks. Spend Action Surge on a target you can keep attacking.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 3
+          },
+          "milestone": "Third attack"
+        },
+        {
+          "level": 15,
+          "take": "Rogue 4",
+          "split": "Fighter 11 / Rogue 4",
+          "gain": "Ability Improvement · +2 WIS. WIS 18. Gain another Divine Point and improve Rend accuracy.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 4
+          }
+        },
+        {
+          "level": 16,
+          "take": "Rogue 5",
+          "split": "Fighter 11 / Rogue 5",
+          "gain": "Take Uncanny Dodge and Cunning Strike. Trip targets Dexterity when the enemy keeps resisting Topple.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 5
+          },
+          "milestone": "Cunning Strike"
+        },
+        {
+          "level": 17,
+          "take": "Rogue 6",
+          "split": "Fighter 11 / Rogue 6",
+          "gain": "Pick two more proficient skills for Expertise. Favor useful exploration checks.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 6
+          }
+        },
+        {
+          "level": 18,
+          "take": "Rogue 7",
+          "split": "Fighter 11 / Rogue 7",
+          "gain": "Evasion protects against Dexterity-save damage. Use Reliable Talent for proficient skills.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 7
+          }
+        },
+        {
+          "level": 19,
+          "take": "Rogue 8",
+          "split": "Fighter 11 / Rogue 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Reach six Divine Points per short rest before refunds.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 8
+          }
+        },
+        {
+          "level": 20,
+          "take": "Rogue 9",
+          "split": "Fighter 11 / Rogue 9",
+          "gain": "Unlock Chains of Judgement, Divine Retaliation and Erupting Blades. Decide whether to spend Sneak Attack on one enemy or a line.",
+          "counts": {
+            "Fighter": 11,
+            "Rogue": 9
+          },
+          "milestone": "Divine retaliation"
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Dual Wielder · +1 DEX",
+          "result": "DEX 18. Enables a non-Light main hand and a second off-hand attack with Nick."
+        },
+        {
+          "level": 9,
+          "choice": "Savage Attacker · +1 DEX",
+          "result": "DEX 19. Roll weapon damage dice twice and keep the better result."
+        },
+        {
+          "level": 11,
+          "choice": "Mage Slayer · +1 DEX",
+          "result": "DEX 20. Pressure concentration with melee hits."
+        },
+        {
+          "level": 15,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 18. Gain another Divine Point and improve Rend accuracy."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Reach six Divine Points per short rest before refunds."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Level 6 · light blades",
+          "text": "Pair Slicing Shortsword with Murderous Cut in the off hand. Gloves of the Growling Underdog help trigger Bleeding when two enemies surround you. Phalar Aluve adds the Viking bonus if available."
+        },
+        {
+          "title": "Level 8 · axe and scimitar",
+          "text": "Sanctify Witchbreaker for enemy casters or a strong AMP battleaxe for damage. Keep Nick on a dagger or scimitar. A second axe trades away Nick."
+        },
+        {
+          "title": "Radiant defense",
+          "text": "Test Luminous Armour for Radiating Orb on ordinary sanctified hits. Otherwise use medium armor that allows the full Dexterity bonus. Keep a spare physical finesse blade for Radiant Retort."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Divine Points",
+          "text": "Budget 1 + Wisdom modifier per short rest. Qualifying kills with the sanctified weapon can refund a point."
+        },
+        {
+          "title": "Rend or protection",
+          "text": "Rend the Blasphemous costs a bonus action and one point for an extra main-hand attack with Wisdom added to hit. Armor of the Faithful uses one point and a reaction to challenge an incoming attack with a Wisdom save."
+        },
+        {
+          "title": "Rogue 9 · choose a target",
+          "text": "Chains costs a point and can restrain on a failed Strength save. Retaliation spends a reaction and a point after a melee hit. Erupting Blades spends two points, an action and the Sneak Attack charge for a radiant line with a Dexterity save for half."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Open with Topple",
+          "text": "Set Sneak Attack to Ask. If an ally already threatens the target, take a reliable hit. Otherwise try Topple and use advantage on the next swing."
+        },
+        {
+          "title": "Spend the bonus action once",
+          "text": "Use the extra off-hand hit to finish a weak enemy. Use Rend against armor, or spend the bonus action on movement to keep the next attack in reach."
+        },
+        {
+          "title": "Protect the reaction",
+          "text": "Use Armor of the Faithful before a dangerous hit or Uncanny Dodge after one. At level 20, save Retaliation for an attacker within reach."
+        }
+      ],
+      "notes": [
+        "Plan for one Nick strike. If an AMP weapon fails to grant it, compare a regular dagger in the off hand and check the attack log before spending the bonus action.",
+        "If you replace Dual Wielder, use two Light weapons. A battleaxe no longer fits this setup."
+      ],
+      "alternatives": [
+        {
+          "title": "Divine abilities sooner",
+          "text": "Fighter 5 → Rogue 9 → Fighter 11 brings Chains and Retaliation to level 14 but delays the third main-hand attack until 20."
+        },
+        {
+          "title": "Viking 9 / Radiance 11",
+          "text": "Trade Large-target advantage and the third swing for 8d6 Sneak Attack in this version. Viking 8 / Radiance 12 adds a sixth feat at the cost of Indomitable and Tactical Master."
+        }
+      ],
+      "sourceIds": [
+        "dual-passives",
+        "dual-status",
+        "dual-actions",
+        "dual-levels",
+        "dual-mastery",
+        "dual-interrupts",
+        "dual-dice",
+        "featselectors",
+        "dual-zone",
+        "dual-targets",
+        "nick"
+      ],
+      "featDefault": "default",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Axe and scimitar",
+          "summary": "Prioritize weapon damage and pressure casters before raising Wisdom.",
+          "choices": [
+            "DW-DEX",
+            "SA-DEX",
+            "MAGE-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            20,
+            14,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "radiance",
+          "label": "Divine resilience",
+          "summary": "Reach 20 DEX at 9 and 20 WIS at 15. Add Constitution for the last fights.",
+          "choices": [
+            "DW-DEX",
+            "ASI-DEX2",
+            "ASI-WIS2",
+            "ASI-WIS2",
+            "ASI-CON2"
+          ],
+          "end": [
+            10,
+            20,
+            16,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "pursuit",
+          "label": "Pursuit",
+          "summary": "Reach the back line sooner and keep the late Wisdom scaling.",
+          "choices": [
+            "DW-DEX",
+            "SPEED-DEX",
+            "SA-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            20,
+            14,
+            8,
+            20,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "DW-DEX",
+        "SA-DEX",
+        "MAGE-DEX",
+        "ASI-WIS2",
+        "ASI-DEX2",
+        "ASI-CON2",
+        "SPEED-DEX",
+        "DD-DEX",
+        "SENT-DEX",
+        "AL-DEX",
+        "SKILL-DEX"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "DW-DEX",
+        "SA-DEX",
+        "MAGE-DEX",
+        "ASI-WIS2",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {
+        "4": "If you have Phalar Aluve, equip it with a Nick dagger now."
+      },
+      "featContext": "The selected feats determine the scores and level readout. Without Dual Wielder, keep both weapons Light and skip the second off-hand attack.",
+      "shortName": "Valkyrie",
+      "pitch": "Turn a battleaxe into a finesse weapon at level 8. Topple sets up Sneak Attack and a third main-hand strike arrives at 14.",
+      "slug": "valkyrie",
+      "tags": [
+        "Melee striker",
+        "Radiant Topple"
+      ],
+      "routeNote": "Fighter 5 → Rogue 3 → Fighter 11 → Rogue 9. Keep Extra Attack on time, unlock the radiant axe at 8 and get the third swing before finishing the divine abilities."
+    },
+    {
+      "id": "karlach-hollow-queen",
+      "name": "Karlach",
+      "variantLabel": "Hollow Queen",
+      "build": "Hollow Warden Ranger 11 / Circle of Spores Druid 9",
+      "role": "Hold a cluster of enemies beside your melee allies and punish anyone who swings at them.",
+      "subtitle": "Fear aura · Spirit Guardians · two blades",
+      "summary": "Wrath of the Wild gives Karlach a defensive role from level 3. Against a crowd, pair it with Spirit Guardians. Against one dangerous enemy, skip the setup turn and attack immediately.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          10,
+          16,
+          14,
+          8,
+          17,
+          8
+        ],
+        "end": [
+          10,
+          18,
+          14,
+          8,
+          20,
+          8
+        ]
+      },
+      "why": [
+        "While transformed, stay close to the attacker. The fear aura reaches 3 m, but Prowling Retribution needs the enemy within melee reach.",
+        "Hungering Might adds Wisdom to Constitution saves. War Caster helps preserve concentration when several enemies attack in succession.",
+        "At 20 Wisdom, four hits against a frightened target can add 20 damage from Ominous Strikes plus 4d6 necrotic with Symbiotic Entity intact. This assumes all four hits land."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Ranger 1",
+          "split": "Ranger 1",
+          "gain": "Master Vex and Nick. Start with a shortsword in the main hand and a dagger or scimitar in the other.",
+          "counts": {
+            "Ranger": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Ranger 2",
+          "split": "Ranger 2",
+          "gain": "Take Two-Weapon Fighting. Prepare Longstrider for the party and keep a healing option ready.",
+          "counts": {
+            "Ranger": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Ranger 3",
+          "split": "Ranger 3",
+          "gain": "Choose Hollow Warden. Move among enemies before spending a Favored Enemy charge on Wrath of the Wild.",
+          "counts": {
+            "Ranger": 3
+          },
+          "milestone": "Fear aura"
+        },
+        {
+          "level": 4,
+          "take": "Ranger 4",
+          "split": "Ranger 4",
+          "gain": "Dual Wielder · +1 DEX. DEX 17. Keep a Nick blade in the off hand for the bonus swing on turns without setup.",
+          "counts": {
+            "Ranger": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Ranger 5",
+          "split": "Ranger 5",
+          "gain": "Attack twice and add the Nick strike. Find Steed joins the prepared spells.",
+          "counts": {
+            "Ranger": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Ranger 6",
+          "split": "Ranger 6",
+          "gain": "Use Roving for 3 m more movement in medium or lighter armor. Stand where an attacker can reach both Karlach and an ally.",
+          "counts": {
+            "Ranger": 6
+          }
+        },
+        {
+          "level": 7,
+          "take": "Ranger 7",
+          "split": "Ranger 7",
+          "gain": "Hungering Might improves Constitution saves. While Bloodied and transformed, deal attack damage to heal once per turn.",
+          "counts": {
+            "Ranger": 7
+          },
+          "milestone": "Hungering Might"
+        },
+        {
+          "level": 8,
+          "take": "Ranger 8",
+          "split": "Ranger 8",
+          "gain": "War Caster · +1 WIS. WIS 18. Gain advantage on concentration saves before learning Spirit Guardians.",
+          "counts": {
+            "Ranger": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Ranger 9",
+          "split": "Ranger 9",
+          "gain": "Gain Spirit Guardians. Cast it on the opening turn against a crowd, then move through threatened space carefully.",
+          "counts": {
+            "Ranger": 9
+          },
+          "milestone": "Spirit Guardians"
+        },
+        {
+          "level": 10,
+          "take": "Druid 1",
+          "split": "Ranger 9 / Druid 1",
+          "gain": "Prepare utility such as Healing Word and Create Water. Coordinate Wet with Shadowheart before spending an action.",
+          "counts": {
+            "Ranger": 9,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Druid 2",
+          "split": "Ranger 9 / Druid 2",
+          "gain": "Gain Wild Shape charges. Save them for the spore form arriving next level.",
+          "counts": {
+            "Ranger": 9,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 12,
+          "take": "Druid 3",
+          "split": "Ranger 9 / Druid 3",
+          "gain": "Choose Circle of Spores. Spend a Wild Shape charge before combat for 12 temporary HP and a necrotic rider.",
+          "counts": {
+            "Ranger": 9,
+            "Druid": 3
+          },
+          "milestone": "Symbiotic Entity"
+        },
+        {
+          "level": 13,
+          "take": "Ranger 10",
+          "split": "Ranger 10 / Druid 3",
+          "gain": "Gain Tireless. Check remaining spore HP before spending an action on another source of temporary HP.",
+          "counts": {
+            "Ranger": 10,
+            "Druid": 3
+          }
+        },
+        {
+          "level": 14,
+          "take": "Ranger 11",
+          "split": "Ranger 11 / Druid 3",
+          "gain": "Rot and Violence raises the transformation to +2 AC. Attack frightened enemies for Wisdom damage. Failed aura saves also deny healing and reactions.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 3
+          },
+          "milestone": "Rot and Violence"
+        },
+        {
+          "level": 15,
+          "take": "Druid 4",
+          "split": "Ranger 11 / Druid 4",
+          "gain": "Savage Attacker · +1 DEX. DEX 18. Improve weapon rolls on every turn the spore shield survives.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 16,
+          "take": "Druid 5",
+          "split": "Ranger 11 / Druid 5",
+          "gain": "Prepare Plant Growth to slow an approach without competing for concentration. Keep a clear lane for allies.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 17,
+          "take": "Druid 6",
+          "split": "Ranger 11 / Druid 6",
+          "gain": "Use Fungal Infestation on a suitable corpse when the extra body is worth spending a reaction.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 6
+          }
+        },
+        {
+          "level": 18,
+          "take": "Druid 7",
+          "split": "Ranger 11 / Druid 7",
+          "gain": "Prepare a woodland summon before a difficult fight. Keep it clear of the party’s approach.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 7
+          }
+        },
+        {
+          "level": 19,
+          "take": "Druid 8",
+          "split": "Ranger 11 / Druid 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Improve fear saves against your aura and add five damage against frightened targets.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 8
+          }
+        },
+        {
+          "level": 20,
+          "take": "Druid 9",
+          "split": "Ranger 11 / Druid 9",
+          "gain": "Reach 36 temporary HP with Symbiotic Entity. Prepare a fifth-level option such as Conjure Elemental before a long encounter.",
+          "counts": {
+            "Ranger": 11,
+            "Druid": 9
+          },
+          "milestone": "36 spore HP"
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Dual Wielder · +1 DEX",
+          "result": "DEX 17. Keep a Nick blade in the off hand for the bonus swing on turns without setup."
+        },
+        {
+          "level": 8,
+          "choice": "War Caster · +1 WIS",
+          "result": "WIS 18. Gain advantage on concentration saves before learning Spirit Guardians."
+        },
+        {
+          "level": 15,
+          "choice": "Savage Attacker · +1 DEX",
+          "result": "DEX 18. Improve weapon rolls on every turn the spore shield survives."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Improve fear saves against your aura and add five damage against frightened targets."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Blades for the front line",
+          "text": "Use Slicing Shortsword for Vex and a Nick scimitar or Murderous Cut. Prefer accuracy and damage on each hit over effects that trigger only once per turn."
+        },
+        {
+          "title": "Armor and gloves",
+          "text": "Use medium armor to keep Roving. Try Luminous Armour with radiant Spirit Guardians or Armour of the Sporekeeper later. Gloves of the Growling Underdog reward standing among enemies."
+        },
+        {
+          "title": "Rings and boots",
+          "text": "Strange Conduit Ring benefits from sustained concentration. Favor movement or prone protection on boots."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Wrath of the Wild",
+          "text": "Spend a bonus action and one Favored Enemy charge to transform for up to ten turns. Save a charge instead of using every free Hunter’s Mark."
+        },
+        {
+          "title": "Spirit Guardians",
+          "text": "Choose radiant or necrotic after inspecting enemies. Hunter’s Mark competes for concentration. Use a higher slot when several targets will stay close."
+        },
+        {
+          "title": "Symbiotic Entity",
+          "text": "Activate before initiative. Each Druid level supplies four temporary HP. While they last, weapon hits gain 1d6 necrotic. A beast transformation ends the form."
+        },
+        {
+          "title": "Reaction priorities",
+          "text": "Compare Prowling Retribution against Halo of Spores. Take the weapon attack in reach when its riders are active. Save the reaction for a more dangerous enemy if needed."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Opening against a crowd",
+          "text": "Activate spores before combat. Move close, use Wrath as a bonus action and cast Spirit Guardians. This spends the action, so save the weapon sequence for next turn."
+        },
+        {
+          "title": "Hold the line",
+          "text": "Attack a frightened enemy twice. Add Nick and use the bonus off-hand hit if Dual Wielder is active. Stay beside an ally to punish attackers."
+        },
+        {
+          "title": "When fear fails",
+          "text": "Against an immune boss, rely on spores and weapon hits. Choose Hunter’s Mark for sustained focus or Guardians if reinforcements arrive."
+        }
+      ],
+      "notes": [
+        "The fear aura checks Wisdom. Inspect immunity before committing to the opening. A failed aura save also blocks reactions and healing from Ranger 11 onward.",
+        "While Bloodied in Wrath, Hungering Might can restore 1d10 + Wisdom modifier once per turn. It heals real HP and does not rebuild the spore shield."
+      ],
+      "alternatives": [
+        {
+          "title": "Earlier spores",
+          "text": "Ranger 5 → Druid 3 brings the necrotic rider to level 8. Spirit Guardians moves to level 12."
+        },
+        {
+          "title": "More magic or faster setup",
+          "text": "Ranger 9 / Druid 11 gains sixth-level Druid spells and 44 spore HP but loses Rot and Violence. Ranger 11 / Druid 7 / Fighter 2 gives Action Surge for an opening attack after casting Guardians."
+        }
+      ],
+      "sourceIds": [
+        "dual-passives",
+        "dual-status",
+        "dual-actions",
+        "dual-levels",
+        "dual-mastery",
+        "dual-interrupts",
+        "dual-dice",
+        "featselectors",
+        "symbiotic",
+        "spelllists",
+        "nick"
+      ],
+      "featDefault": "default",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Hold the line",
+          "summary": "Protect concentration for Spirit Guardians, then improve weapon damage and fear saves.",
+          "choices": [
+            "DW-DEX",
+            "WC-WIS",
+            "SA-DEX",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            18,
+            14,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "fear",
+          "label": "Fear first",
+          "summary": "Open with 18 Wisdom, improve attack accuracy by level 8 and maximize Wisdom at 15.",
+          "choices": [
+            "WC-WIS",
+            "ASI-DEX2",
+            "ASI-WIS2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            10,
+            20,
+            14,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile warden",
+          "summary": "Take Speedy to move the aura across more of the battlefield.",
+          "choices": [
+            "DW-DEX",
+            "WC-WIS",
+            "SPEED-DEX",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            18,
+            14,
+            8,
+            20,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "DW-DEX",
+        "WC-WIS",
+        "SA-DEX",
+        "ASI-WIS2",
+        "ASI-DEX2",
+        "SPEED-DEX",
+        "DD-DEX",
+        "MAGE-DEX",
+        "SENT-DEX",
+        "AL-DEX",
+        "SKILL-DEX",
+        "FEY-WIS",
+        "RES-WIS"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "DW-DEX",
+        "WC-WIS",
+        "SA-DEX",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The selected feats determine the scores and level readout. Without Dual Wielder, keep both weapons Light and skip the second off-hand attack.",
+      "shortName": "Hollow Queen",
+      "pitch": "Frighten enemies within 3 m, carry Spirit Guardians through the crowd and add necrotic damage to both blades while the spores hold.",
+      "slug": "hollow-queen",
+      "tags": [
+        "Frontline control",
+        "Fear & spores"
+      ],
+      "routeNote": "Ranger 9 → Druid 3 → Ranger 11 → Druid 9. Reach Spirit Guardians at 9, add Symbiotic Entity at 12 and unlock Rot and Violence at 14. Later Druid levels strengthen the spore shield."
+    },
+    {
+      "id": "karlach-psychic-reaper",
+      "name": "Karlach",
+      "variantLabel": "Psychic Reaper",
+      "build": "Fey Wanderer Ranger 9 / Soulknife Rogue 11",
+      "role": "Hunt a priority target, rescue a near miss and use spare hits to spread psychic damage.",
+      "subtitle": "Returning blades · teleports · 8d6 Sneak Attack",
+      "summary": "Karlach can keep the magical blades she finds. Soulknife converts eligible weapons in both hands and gives them Thrown and automatic return. Use Vex to set up advantage, then decide whether to focus fire or spread Dreadful Strikes.",
+      "accent": "var(--character-karlach)",
+      "stats": {
+        "start": [
+          10,
+          17,
+          14,
+          8,
+          16,
+          8
+        ],
+        "end": [
+          10,
+          20,
+          14,
+          8,
+          20,
+          8
+        ]
+      },
+      "why": [
+        "Dreadful Strikes adds 1d4 psychic damage once per target each turn. Finish a dangerous enemy first. Spread later hits only when the extra damage changes the fight.",
+        "Homing Strikes adds a psionic die to a missed Psychic Blade attack. Save dice for the turn when missing would cost the whole Sneak Attack.",
+        "In BEYOND 4.11.16.2, Rogue 11 raises Sneak Attack from 5d6 at Rogue 9 to 8d6. Ranger 11 would raise Dreadful Strikes by just one average damage per distinct enemy."
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Ranger 1",
+          "split": "Ranger 1",
+          "gain": "Learn Vex and Nick. Equip a shortsword and a dagger. Mark a durable target when the fight will last.",
+          "counts": {
+            "Ranger": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Ranger 2",
+          "split": "Ranger 2",
+          "gain": "Choose Two-Weapon Fighting and prepare Longstrider. Add Dexterity damage to off-hand hits.",
+          "counts": {
+            "Ranger": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Ranger 3",
+          "split": "Ranger 3",
+          "gain": "Choose Fey Wanderer. Hit two enemies to trigger Dreadful Strikes twice if neither needs immediate focus.",
+          "counts": {
+            "Ranger": 3
+          },
+          "milestone": "Dreadful Strikes"
+        },
+        {
+          "level": 4,
+          "take": "Ranger 4",
+          "split": "Ranger 4",
+          "gain": "Dual Wielder · +1 DEX. DEX 18. Unlock the second off-hand attack with Nick when the bonus action is free.",
+          "counts": {
+            "Ranger": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Ranger 5",
+          "split": "Ranger 5",
+          "gain": "Gain Extra Attack and Misty Step. Teleport only when walking cannot put both blades in reach.",
+          "counts": {
+            "Ranger": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Rogue 1",
+          "split": "Ranger 5 / Rogue 1",
+          "gain": "Pick Expertise in Stealth and another proficient skill. Attack beside a melee ally to qualify for Sneak Attack.",
+          "counts": {
+            "Ranger": 5,
+            "Rogue": 1
+          },
+          "milestone": "Sneak Attack"
+        },
+        {
+          "level": 7,
+          "take": "Rogue 2",
+          "split": "Ranger 5 / Rogue 2",
+          "gain": "Use Cunning Action to cross difficult ground or disengage. Save Misty Step for gaps and elevation.",
+          "counts": {
+            "Ranger": 5,
+            "Rogue": 2
+          }
+        },
+        {
+          "level": 8,
+          "take": "Rogue 3",
+          "split": "Ranger 5 / Rogue 3",
+          "gain": "Choose Soulknife. Activate Psychic Blades with two eligible weapons and set Homing Strikes to Ask.",
+          "counts": {
+            "Ranger": 5,
+            "Rogue": 3
+          },
+          "milestone": "Psychic Blades"
+        },
+        {
+          "level": 9,
+          "take": "Rogue 4",
+          "split": "Ranger 5 / Rogue 4",
+          "gain": "Savage Attacker · +1 DEX. DEX 19. Improve weapon dice. Check separate psychic riders in the log.",
+          "counts": {
+            "Ranger": 5,
+            "Rogue": 4
+          }
+        },
+        {
+          "level": 10,
+          "take": "Rogue 5",
+          "split": "Ranger 5 / Rogue 5",
+          "gain": "Homing Strikes now uses d8s. Add Uncanny Dodge and Cunning Strike. Try Trip before attacking again.",
+          "counts": {
+            "Ranger": 5,
+            "Rogue": 5
+          },
+          "milestone": "Psionic d8"
+        },
+        {
+          "level": 11,
+          "take": "Ranger 6",
+          "split": "Ranger 6 / Rogue 5",
+          "gain": "Roving adds 3 m of movement without heavy armor. Use it to reach a second target after a kill.",
+          "counts": {
+            "Ranger": 6,
+            "Rogue": 5
+          }
+        },
+        {
+          "level": 12,
+          "take": "Ranger 7",
+          "split": "Ranger 7 / Rogue 5",
+          "gain": "Beguiling Twist grants immunity to Charmed and Frightened in this version. Approach enemies that use either effect.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 5
+          },
+          "milestone": "Mind protection"
+        },
+        {
+          "level": 13,
+          "take": "Rogue 6",
+          "split": "Ranger 7 / Rogue 6",
+          "gain": "Choose two more proficient skills for Expertise. Perception is a good fit for high Wisdom.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 6
+          }
+        },
+        {
+          "level": 14,
+          "take": "Rogue 7",
+          "split": "Ranger 7 / Rogue 7",
+          "gain": "Use Evasion to reduce incoming area damage and Reliable Talent for proficient checks.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 7
+          }
+        },
+        {
+          "level": 15,
+          "take": "Rogue 8",
+          "split": "Ranger 7 / Rogue 8",
+          "gain": "Mage Slayer · +1 DEX. DEX 20. Pressure concentration after teleporting next to a caster.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 8
+          }
+        },
+        {
+          "level": 16,
+          "take": "Rogue 9",
+          "split": "Ranger 7 / Rogue 9",
+          "gain": "Use Psychic Veil to approach unseen or Psychic Teleportation to reach a visible ledge. Budget the bonus action before attacking.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 9
+          },
+          "milestone": "Psychic Veil"
+        },
+        {
+          "level": 17,
+          "take": "Rogue 10",
+          "split": "Ranger 7 / Rogue 10",
+          "gain": "Ability Improvement · +2 WIS. WIS 18. Improve Ranger spell saves and social checks.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 10
+          }
+        },
+        {
+          "level": 18,
+          "take": "Rogue 11",
+          "split": "Ranger 7 / Rogue 11",
+          "gain": "Spend a d10 to rescue a near miss. Check for 8d6 on a normal qualifying Sneak Attack before adding other riders.",
+          "counts": {
+            "Ranger": 7,
+            "Rogue": 11
+          },
+          "milestone": "8d6 Sneak Attack"
+        },
+        {
+          "level": 19,
+          "take": "Ranger 8",
+          "split": "Ranger 8 / Rogue 11",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Finish with a +5 Wisdom modifier for Fey Wanderer checks.",
+          "counts": {
+            "Ranger": 8,
+            "Rogue": 11
+          }
+        },
+        {
+          "level": 20,
+          "take": "Ranger 9",
+          "split": "Ranger 9 / Rogue 11",
+          "gain": "Gain Summon Fey and another Expertise choice. Decide whether the summon or a mark will contribute more over the whole encounter.",
+          "counts": {
+            "Ranger": 9,
+            "Rogue": 11
+          },
+          "milestone": "Summon Fey"
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Dual Wielder · +1 DEX",
+          "result": "DEX 18. Unlock the second off-hand attack with Nick when the bonus action is free."
+        },
+        {
+          "level": 9,
+          "choice": "Savage Attacker · +1 DEX",
+          "result": "DEX 19. Improve weapon dice. Check separate psychic riders in the log."
+        },
+        {
+          "level": 15,
+          "choice": "Mage Slayer · +1 DEX",
+          "result": "DEX 20. Pressure concentration after teleporting next to a caster."
+        },
+        {
+          "level": 17,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 18. Improve Ranger spell saves and social checks."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Finish with a +5 Wisdom modifier for Fey Wanderer checks."
+        }
+      ],
+      "gear": [
+        {
+          "title": "Keep both blades eligible",
+          "text": "Start with Slicing Shortsword in the main hand and Murderous Cut off hand. Daggers, shortswords and scimitars qualify for conversion. Confirm that an AMP item retains its mastery after conversion."
+        },
+        {
+          "title": "Psychic support",
+          "text": "Braindrain Gloves can weaken mental saves for the next caster. Check who is wearing them before moving them. If occupied, keep Gloves of the Growling Underdog."
+        },
+        {
+          "title": "Movement and damage",
+          "text": "Use medium armor with a generous Dexterity allowance. Try Strange Conduit Ring during concentration or a crit item when a teammate supplies advantage."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Psychic Blades",
+          "text": "Activate after changing weapons. Check both damage types and test one safe throw for item return. The separate psionic projectile uses its own damage formula."
+        },
+        {
+          "title": "Homing Strikes",
+          "text": "Spend a die after a miss on a valuable attack. The pool grows from four d6s at Rogue 3 to six d8s at 5, eight d8s at 9 and eight d10s at 11."
+        },
+        {
+          "title": "Two ways to cross a gap",
+          "text": "Misty Step spends a spell slot. Psychic Teleportation uses a psionic die. Both compete with the second off-hand attack. Psychic Veil ends after damage or forcing a save."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Set up the first hit",
+          "text": "Approach beside an ally or use advantage. Set Sneak Attack to Ask. Lead with Vex if the target is isolated."
+        },
+        {
+          "title": "Focus or spread",
+          "text": "Secure Sneak Attack on the priority target. If it falls, move to a fresh enemy for another Dreadful Strikes trigger. Keep Nick available after spending a bonus action on movement."
+        },
+        {
+          "title": "Against resistance",
+          "text": "Inspect the target first. Dismiss Psychic Blades against psychic immunity and strike with the original physical weapons. Check for physical resistance too."
+        }
+      ],
+      "notes": [
+        "Test Mental Fatigue after a single hit before counting multiple applications. Extra psychic damage instances may share a trigger.",
+        "A Resonance Stone can expose allies to psychic vulnerability too. Check the position of the whole party before bringing it into a fight."
+      ],
+      "alternatives": [
+        {
+          "title": "Fey Wanderer 11 / Soulknife 9",
+          "text": "Take 1d6 Dreadful Strikes and free Misty Step casts in exchange for a feat, d10 psionic dice and the jump from 5d6 to 8d6 Sneak Attack."
+        },
+        {
+          "title": "Earlier teleportation",
+          "text": "Go from Ranger 5 straight to Rogue 9 for Psychic Veil at level 14. This delays Roving and Beguiling Twist by four levels."
+        }
+      ],
+      "sourceIds": [
+        "dual-passives",
+        "dual-status",
+        "dual-actions",
+        "dual-levels",
+        "dual-mastery",
+        "dual-interrupts",
+        "dual-dice",
+        "featselectors",
+        "projectiles",
+        "fatigue",
+        "nick"
+      ],
+      "featDefault": "default",
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Hunter of casters",
+          "summary": "Protect the big hit, disrupt concentration and finish with 20 Wisdom.",
+          "choices": [
+            "DW-DEX",
+            "SA-DEX",
+            "MAGE-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            20,
+            14,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "accuracy",
+          "label": "Accuracy first",
+          "summary": "Reach 20 Dexterity at 9, then invest in Wisdom and Constitution.",
+          "choices": [
+            "DW-DEX",
+            "ASI-DEX2",
+            "ASI-WIS2",
+            "ASI-WIS2",
+            "ASI-CON2"
+          ],
+          "end": [
+            10,
+            20,
+            16,
+            8,
+            20,
+            8
+          ]
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile striker",
+          "summary": "Use movement to save the bonus action for another blade.",
+          "choices": [
+            "DW-DEX",
+            "SPEED-DEX",
+            "SA-DEX",
+            "ASI-WIS2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            10,
+            20,
+            14,
+            8,
+            20,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "DW-DEX",
+        "SA-DEX",
+        "MAGE-DEX",
+        "ASI-WIS2",
+        "ASI-DEX2",
+        "ASI-CON2",
+        "SPEED-DEX",
+        "DD-DEX",
+        "SENT-DEX",
+        "AL-DEX",
+        "SKILL-DEX"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "DW-DEX",
+        "SA-DEX",
+        "MAGE-DEX",
+        "ASI-WIS2",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {},
+      "featContext": "The selected feats determine the scores and level readout. Without Dual Wielder, keep both weapons Light and skip the second off-hand attack.",
+      "shortName": "Psychic Reaper",
+      "pitch": "Convert both blades to psychic damage at level 8. Use Homing Strikes to land a crucial hit and reach 8d6 Sneak Attack at level 18.",
+      "slug": "psychic-reaper",
+      "tags": [
+        "Melee skirmisher",
+        "Psychic blades"
+      ],
+      "routeNote": "Ranger 5 → Rogue 5 → Ranger 7 → Rogue 11 → Ranger 9. Reach Psychic Blades at 8 and charm and fear immunity at 12. Take the larger Sneak Attack before finishing Ranger spells."
     }
   ],
   "featDefault": "rush",

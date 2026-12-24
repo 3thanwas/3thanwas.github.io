@@ -20,7 +20,7 @@ const at = (id, take) => find(id).base.levels.find((l) => l.take === take)?.leve
 const step = (id, title) => progression(find(id)).find((s) => s.title === title)?.at;
 
 test('every class rank is earned in order and all feats occupy a real class slot', () => {
-  assert.equal(builds.length, 42);
+  assert.equal(builds.length, 45);
   for (const { id, base: b } of builds) {
     const ranks = {},
       slots = [];
@@ -38,7 +38,7 @@ test('every class rank is earned in order and all feats occupy a real class slot
           .join(' / '),
         id,
       );
-      if ([4, 8, 12].includes(Number(num)) || row.take === 'Fighter 6') slots.push(i + 1);
+      if ([4, 8, 12].includes(Number(num)) || row.take === 'Fighter 6' || row.take === 'Rogue 10') slots.push(i + 1);
     }
     assert.deepEqual(
       b.feats.map((f) => f.level),
@@ -295,4 +295,28 @@ test('Quickened replaces Extended for Eldritch Knight and Dreadblade keeps legac
   assert.equal(plan(ast).feats[2].key, 'WC-INT');
   assert.equal(plan(ast, 1).feats[1].key, 'WC-INT');
   assert.deepEqual(plan(ast).stats.end, plan(ast, 1).stats.end);
+});
+
+test('Karlach keeps Pact Smite and three independent dual-wield routes', () => {
+  const k = party(data).find((c) => c.id === 'karlach');
+  assert.deepEqual(k.builds.filter((b) => b.isDefault).map((b) => b.name), ['Pact Smite']);
+  const [v, h, p] = ['karlach-valkyrie', 'karlach-hollow-queen', 'karlach-psychic-reaper'];
+  assert.deepEqual(k.builds.slice(-3).map((b) => b.id), [v, h, p]);
+  for (const id of [v, h, p]) {
+    assert.equal(facts(id, 5)['Attacks / action'], 2);
+    assert.equal(facts(id, 4)['Off-hand with Nick'], '1 free + 1 bonus action');
+    assert.doesNotMatch(JSON.stringify(progression(find(id))), /Seal|Interdict|Smite|Warlock/);
+  }
+  assert.equal(step(v, 'Sanctify the axe'), 8);
+  assert.equal(facts(v, 14)['Attacks / action'], 3);
+  assert.equal(facts(v, 15)['Divine Points'], 5);
+  assert.equal(facts(v, 15, 1)['Divine Points'], 6);
+  assert.equal(step(h, 'Carry Spirit Guardians'), 9);
+  assert.equal(facts(h, 12)['Symbiotic Entity'], '12 temp HP');
+  assert.equal(facts(h, 20)['Symbiotic Entity'], '36 temp HP');
+  assert.equal(facts(h, 20, 1)['Off-hand with Nick'], '1 free');
+  assert.equal(step(p, 'Convert both blades'), 8);
+  assert.equal(facts(p, 17)['Sneak Attack'], '5d6');
+  assert.equal(facts(p, 18)['Sneak Attack'], '8d6');
+  assert.equal(facts(p, 18)['Psionic dice'], '8d10');
 });

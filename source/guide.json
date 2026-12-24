@@ -1,9 +1,9 @@
 {
   "title": "Tao’s new party",
   "subtitle": "Party progression, build comparisons and combat plans",
-  "updated": "20 December 2026",
+  "updated": "23 December 2026",
   "assumptions": [
-    "Psi Warrior is Lae’zel’s current subclass. Karlach keeps Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
+    "Psi Warrior is Lae’zel’s current subclass. Karlach defaults to Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
     "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
     "The recommendations use current BEYOND source data, where many feats grant a +1 ability increase. If your installed level-up screen differs, use its actual options and adjust the arithmetic.",
     "BEYOND officially targets level 12. The plans above 12 depend on compatibility with your version of Unlock Level Curve. No route relies on spells above sixth level.",
@@ -1037,6 +1037,60 @@
       "title": "BEYOND · Quickened Spell",
       "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/main/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt#L6553-L6561",
       "note": "The current Metamagic_Quickened passive uses two sorcery points and a bonus action."
+    },
+    {
+      "id": "dual-passives",
+      "title": "BEYOND 4.11.16.2 · Class passives",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Passive.txt",
+      "note": "Viking, Blade of Radiance, Hollow Warden, Fey Wanderer, Soulknife and Dual Wielder."
+    },
+    {
+      "id": "dual-status",
+      "title": "BEYOND 4.11.16.2 · Weapon and aura effects",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Status_BOOST.txt",
+      "note": "Sanctified axe, psychic weapons, Wrath of the Wild and Nick."
+    },
+    {
+      "id": "dual-actions",
+      "title": "BEYOND 4.11.16.2 · Activating abilities",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Shout.txt",
+      "note": "Weapon conversion and transformation costs."
+    },
+    {
+      "id": "dual-levels",
+      "title": "BEYOND 4.11.16.2 · Class progression",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Progressions/Progressions.lsx",
+      "note": "Class rank unlocks, feat slots and resources."
+    },
+    {
+      "id": "dual-mastery",
+      "title": "BEYOND 4.11.16.2 · Weapon masteries",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Weapon.txt",
+      "note": "Nick in the off hand, Topple, Sap and Vex. Check AMP weapons individually."
+    },
+    {
+      "id": "dual-interrupts",
+      "title": "BEYOND 4.11.16.2 · Reactions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Interrupt.txt",
+      "note": "Defensive reactions, Homing Strikes and Prowling Retribution."
+    },
+    {
+      "id": "dual-dice",
+      "title": "BEYOND 4.11.16.2 · Damage by class level",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Levelmaps/LevelMapValues.lsx",
+      "note": "Sneak Attack, Dreadful Strikes and Soulknife die progression."
+    },
+    {
+      "id": "dual-zone",
+      "title": "BEYOND 4.11.16.2 · Erupting Blades",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Zone.txt",
+      "note": "Divine Point and Sneak Attack costs."
+    },
+    {
+      "id": "dual-targets",
+      "title": "BEYOND 4.11.16.2 · Weapon actions",
+      "url": "https://github.com/Yoonmoonsik/bg3dnd/blob/b1eec2b826203d2adab00ed1a9f7793282b3494f/Public/DnD2024_897914ef-5c96-053c-44af-0be823f895fe/Stats/Generated/Data/Spell_Target.txt",
+      "note": "Rend the Blasphemous, Chains of Judgement and off-hand actions."
     }
   ],
   "revision": "v25",
