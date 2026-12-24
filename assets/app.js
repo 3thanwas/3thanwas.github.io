@@ -6,15 +6,15 @@ import {
   taskFor,
   restoreTasks,
   slots,
-} from './lineup.js?v=23';
+} from './lineup.js?v=24';
 import { editParty, taskList, partyTools, shareOptions, reviewParty } from './party-ui.js?v=25';
 import { firstFeatDifference, heading, tagsFor, badges, tacticGroups } from './catalog.js?v=25';
 import { indexGuide, queryGuide } from './search.js?v=25';
 import { guideThemes } from './themes.js';
 import { esc, ic, btn, sections, engraving } from './art.js';
-import { createRules, array, critThresholds } from './rules.js?v=27';
+import { createRules, array, critThresholds } from './rules.js?v=28';
 import { party } from './model.js?v=21';
-import { progression } from './combat.js?v=27';
+import { progression } from './combat.js?v=28';
 import { readLocation, guidePath, currentPath } from './routes.js';
 
 export function mount(data) {

@@ -22,7 +22,7 @@ Set the party level on **Party overview**. Inside a build, the arrows, level pla
 
 The static guide links each milestone to its full entry. If a reader starts interacting before the planner loads, the page stays in place and offers **Open planner**.
 
-Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The checklist uses `routeRevision` (defaults to v22) from `revisedFrom` onward. Only change this version and boundary when the actual class order changes. The first feat preset is the suggested leveling path. Existing preset IDs stay valid for saved picks and links.
+Each build has a `routeNote` explaining the class order. Add a `milestone` to a level for its short roadmap label. Keep `counts`, `take`, `split`, feat slots and combat unlocks aligned. The progression tests check every route and preset. The checklist uses `routeRevision` (defaults to v22) from `revisedFrom` onward. Only change this version and boundary when the actual class order changes. Use `previousRouteRevision` to preserve existing checkmarks before that boundary if the earlier levels were already versioned. The first feat preset is the suggested leveling path. Existing preset IDs stay valid for saved picks and links.
 
 ## Alternate routes
 
@@ -53,7 +53,7 @@ The ranged critical calculator estimates class reductions before adding gear. Pa
 
 Edit the source files and run the build before committing. The generated output includes `index.html`, `404.html`, `builds/**/index.html`, `assets/guide.json`, `assets/defaults.css`, the SVGs, sitemap and robots file. The static pages use the default feat path and list alternatives. The interactive app uses each visitor’s saved choices. Keep character and build IDs, path IDs, slugs and storage keys stable so existing bookmarks and picks survive edits.
 
-Each build has two tags for its role and signature feature. Add old names to `aliases` when renaming builds. Use `group` on tactics to assign them to a topic without changing their search targets. The first build for each character is the published default unless the character specifies `defaultBuildId`. This promotes a build without changing saved IDs or legacy indices. Ashlyn’s default is Storm Titan, with Alert and Speedy presets for Rui at level 13. Visitors can select another build or preview one temporarily.
+Each build has two tags for its role and signature feature. Add old names to `aliases` when renaming builds. Use `group` on tactics to assign them to a topic without changing their search targets. The first build for each character is the published default unless the character specifies `defaultBuildId`. This promotes a build without changing saved IDs or legacy indices. Ashlyn’s default is Storm Titan. Rui reaches Kensei 4 / Wildheart 3 / Rune Knight 3 at 10, then takes Monk 5 at 11, Barbarian 4 at 12 and Fighter 4 at 13 with Alert or Speedy. Visitors can select another build or preview one temporarily.
 
 Each build has a canonical URL, such as [Critical Gambler](https://3thanwas.github.io/builds/gnome/critical-gambler/). Copy link adds the current level, plan, optional custom picks and section. Older hash links still open through the planner. Cards describe the build, independent of the recipient’s saved state.
 

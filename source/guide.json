@@ -138,7 +138,7 @@
       },
       {
         "title": "Prepare Ashlyn’s opening",
-        "text": "Storm Titan spends the opening bonus action on Rage. From level 12, prepare Giant’s Might before a long fight. At 18, save Action Surge for a turn with three-hit Flurry to attempt eight hits. Both Druid alternatives get Primal Rite at 11 for an opening Flurry.",
+        "text": "Storm Titan spends the opening bonus action on Rage. From level 10, prepare Giant’s Might before a long fight. At 18, save Action Surge for a turn with three-hit Flurry to attempt eight hits. Both Druid alternatives get Primal Rite at 11 for an opening Flurry.",
         "group": "combat"
       },
       {
@@ -213,39 +213,39 @@
       },
       {
         "level": 4,
-        "text": "Astarion starts Wizard with Shield and Booming Blade. Ashlyn can Rage in the garb. Shadowheart takes Careful Spell."
+        "text": "Astarion starts Wizard with Shield and Booming Blade. Storm Titan takes Savage Attacker for DEX 18. Shadowheart takes Careful Spell."
       },
       {
         "level": 5,
-        "text": "The main Battle Smith, Fighter and Hellspeaker paths attack twice. Tempest learns Call Lightning. Decide whether to add a Druid circle next."
+        "text": "The main Battle Smith, Fighter and Hellspeaker paths attack twice. Rui gains Rage and can trigger Shaman’s Garb. Tempest learns Call Lightning. Decide whether to add a Druid circle next."
       },
       {
         "level": 6,
-        "text": "Astarion gains Bladesong. Ashlyn gets Extra Attack and Stunning Strike. Straight Tempest can now push targets with Lightning or Thunder."
+        "text": "Astarion gains Bladesong. Storm Titan gains Reckless Attack. The other Kensei paths get Extra Attack and Stunning Strike. Straight Tempest can now push targets with Lightning or Thunder."
       },
       {
         "level": 7,
-        "text": "Astarion takes Careful. Psi Warrior gains Telekinetic Thrust. Gale and Eldritch Knight can substitute a cantrip. Devotion Karlach gains Divine Smite."
+        "text": "Rui unlocks Wildheart. Astarion takes Careful. Psi Warrior gains Telekinetic Thrust. Gale and Eldritch Knight can substitute a cantrip. Devotion Karlach gains Divine Smite."
       },
       {
         "level": 8,
-        "text": "Ashlyn gains Heart Rages. Astarion learns Haste and Counterspell. The Hunter gnomes with three Artificer levels can fire twice. Sea and Stars unlock their circles."
+        "text": "Storm Titan takes Two-Weapon Fighting. The other Kensei paths gain Heart Rages. Astarion learns Haste and Counterspell. The Hunter gnomes with three Artificer levels can fire twice. Sea and Stars unlock their circles."
       },
       {
         "level": 9,
-        "text": "Astarion can attack and cast a blade cantrip in the same action. Ashlyn reaches Monk 5 / Barbarian 4. Storm Titan takes Nimbleness before four Fighter levels."
+        "text": "Astarion can attack and cast a blade cantrip in the same action. Storm Titan gains Action Surge for one extra dagger swing."
       },
       {
         "level": 10,
-        "text": "Storm Titan learns Two-Weapon Fighting. Lae’zel gains Guarded Mind, Rallying Surge, Eldritch Strike or Great Stature, depending on subclass. Pact Karlach gains Eldritch Smite. Sea Shadowheart learns Lightning Bolt."
+        "text": "Rui reaches Kensei 4 / Wildheart 3 / Rune Knight 3 and gains Giant’s Might. Lae’zel gains Guarded Mind, Rallying Surge, Eldritch Strike or Great Stature, depending on subclass. Pact Karlach gains Eldritch Smite. Sea Shadowheart learns Lightning Bolt."
       },
       {
         "level": 11,
-        "text": "Every Lae’zel build now attacks three times per Attack action. Storm Titan gains Action Surge. Both Druid routes gain Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
+        "text": "Every Lae’zel build now attacks three times per Attack action. Storm Titan gains Extra Attack and Stunning Strike. Surge now adds two attacks. Both Druid routes gain Primal Rite. Arcane Duelist gets Uncanny Dodge. Devotion Karlach gains her save aura. Straight Tempest learns Heal."
       },
       {
         "level": 12,
-        "text": "Lae’zel takes her fourth Fighter feat, except on Astral Giant where she binds the sword with Warlock 1. Storm Titan gains Giant’s Might and runes. Kensei & Spores gains Symbiotic Entity. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Artificer 3 gain mutations."
+        "text": "Lae’zel takes her fourth Fighter feat, except on Astral Giant where she binds the sword with Warlock 1. Storm Titan takes Nimbleness for DEX 19. Kensei & Spores gains Symbiotic Entity. Arcane Duelist gets Greater Invisibility. Devourer gnomes with Artificer 3 gain mutations."
       },
       {
         "level": 13,

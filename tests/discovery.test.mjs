@@ -121,7 +121,7 @@ test('first feat decision follows edited choices and the shorter cap', () => {
   const [titan, spores, wildheart, first] = chars
     .find((c) => c.id === 'ashlyn')
     .builds.map((b) => deriveBuild(b.base, b.plans[0], b.plans[0].choices));
-  assert.equal(firstFeatDifference(titan, spores), 5);
+  assert.equal(firstFeatDifference(titan, spores), 4);
   assert.equal(firstFeatDifference(spores, wildheart), 9);
   assert.equal(firstFeatDifference(spores, first), 13);
   const edited = structuredClone(spores);

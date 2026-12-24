@@ -298,9 +298,9 @@ def session_flow(browser, width):
     p.locator('.member[data-act="char:ashlyn"]').click()
     assert '/builds/ashlyn/storm-titan/' in p.url
     tap('compare')
-    assert p.locator('.divergence button').first.inner_text().endswith('Level 5')
-    tap('diff:5')
-    assert 'Savage Attacker' in p.locator('dialog').inner_text() and 'Fighting Initiate' in p.locator('dialog').inner_text()
+    assert p.locator('.divergence button').first.inner_text().endswith('Level 4')
+    tap('diff:4')
+    assert 'Savage Attacker' in p.locator('dialog').inner_text() and 'Rage' in p.locator('dialog').inner_text()
     p.locator('#alt').select_option('ashlyn-kensei-first')
     assert 'Three-hit Flurry' in p.locator('dialog').text_content()
     close()
@@ -456,6 +456,8 @@ def run(browser):
     for path,level,first,second in [
         ('laezel/witch-hunter',15,'Arcane Interference','Protective Field'),
         ('shadowheart/storm-thief',8,'Throw, then Call Lightning','Wet'),
+        ('ashlyn/storm-titan',10,'Surge adds one main-hand attack','Giant’s Might'),
+        ('ashlyn/storm-titan',11,'Surge now adds two main-hand attacks','Stunning Strike'),
         ('ashlyn/storm-titan',18,'Three-hit Flurry','Giant’s Might'),
         ('ashlyn/kensei-first',16,'Three-hit Flurry','Primal Rite'),
         ('laezel/eldritch-knight',11,'Surge against a held target','Quicken Hold Person')

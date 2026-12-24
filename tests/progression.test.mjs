@@ -82,8 +82,8 @@ test('all Astarion builds start Scion, then earn Bladesong and War Magic', () =>
   assert.equal(facts('astarion', 17)['Sneak Attack'], '5d6');
   assert.equal(facts('astarion-mh-686', 15)['Weapon crit · before gear'], '19+');
 });
-test('all Ashlyn paths level Kensei and Rage together before the split', () => {
-  for (const id of ['ashlyn', 'ashlyn-wildheart8', 'ashlyn-kensei-first', 'ashlyn-rune-knight']) {
+test('Ashlyn’s Spores and Wildheart paths keep Extra Attack at 6', () => {
+  for (const id of ['ashlyn', 'ashlyn-wildheart8', 'ashlyn-kensei-first']) {
     assert.deepEqual(
       find(id)
         .levels.slice(0, 9)
@@ -120,18 +120,37 @@ test('Storm Titan is Rui’s default, keeps saved routes and unlocks both feat p
   assert.equal(titan.isDefault, true);
   assert.equal(spores.legacy, 'character-ashlyn-build-ashlyn-0');
   assert.equal(spores.path, '/builds/ashlyn/kensei-spores/');
-  assert.equal(step(id, 'Time Action Surge'), 11);
-  assert.equal(step(id, 'Prepare Giant’s Might'), 12);
+  assert.deepEqual(titan.levels.slice(0, 13).map(([take]) => take), [
+    'Monk 1', 'Monk 2', 'Monk 3', 'Monk 4',
+    'Barbarian 1', 'Barbarian 2', 'Barbarian 3',
+    'Fighter 1', 'Fighter 2', 'Fighter 3',
+    'Monk 5', 'Barbarian 4', 'Fighter 4',
+  ]);
+  assert.equal(step(id, 'Start Rage and attack'), 5);
+  assert.equal(step(id, 'Choose a Heart Rage'), 7);
+  assert.equal(step(id, 'Time Action Surge'), 9);
+  assert.equal(step(id, 'Prepare Giant’s Might'), 10);
+  assert.equal(step(id, 'Extra Attack'), 11);
+  assert.equal(step(id, 'Stunning Strike'), 11);
+  assert.equal(step(id, 'Surge with Extra Attack'), 11);
   assert.equal(step(id, 'Three-hit Flurry'), 18);
-  assert.equal(facts(id, 11)['Rune charges'], 'Level 12');
-  assert.equal(facts(id, 12)['Rune charges'], 3);
+  assert.equal(facts(id, 8)['Action Surge'], 'Level 9');
+  assert.equal(facts(id, 9)['Rune charges'], 'Level 10');
+  assert.equal(facts(id, 10)['Rune charges'], 3);
+  assert.equal(facts(id, 10)['Attacks / action'], 1);
+  assert.equal(facts(id, 10)['Action Surge'], '+1 dagger attack');
+  assert.equal(facts(id, 11)['Attacks / action'], 2);
+  assert.equal(facts(id, 11)['Action Surge'], '+2 dagger attacks');
+  assert.equal(taskFor(titan, titan.plans[0], 3).value, 'v22~alert');
+  assert.equal(taskFor(titan, titan.plans[0], 4).value, 'v24~alert~SA-DEX');
   assert.equal(facts(id, 19)['Martial Arts'], 'd10');
   for (const label of ['Primal Rite · garb', 'Symbiotic Entity', 'Wolverine'])
     assert.ok(!(label in facts(id, 20)));
   assert.deepEqual(titan.plans.map((p) => p.id), ['alert', 'speedy']);
   for (const [i, key] of ['AL-DEX', 'SPEED-DEX'].entries()) {
     const b = plan(id, i);
-    assert.deepEqual(b.feats.map((f) => f.level), [5, 9, 13, 16, 20]);
+    assert.deepEqual(b.feats.map((f) => f.level), [4, 12, 13, 16, 20]);
+    assert.deepEqual([4, 11, 12, 13].map((n) => b.levels[n - 1].currentStats[1]), [18, 18, 19, 20]);
     assert.equal(b.feats[2].key, key);
     assert.match(b.levels[12].gain, /Second Wind/);
     assert.deepEqual(b.levels[19].counts, { Monk: 12, Barbarian: 4, Fighter: 4 });
@@ -185,7 +204,8 @@ test('old checkmarks apply only before a changed class sequence', () => {
     for (const { level } of b.base.levels) {
       const idx = b.base.feats.filter((f) => f.level <= level).length;
       const legacy = [p.id, ...p.choices.slice(0, idx)].join('~');
-      assert.equal(taskFor(b, p, level).value === legacy, !(level >= b.base.revisedFrom), b.id);
+      const prior = b.base.previousRouteRevision ? b.base.previousRouteRevision + '~' : '';
+      assert.equal(taskFor(b, p, level).value === prior + legacy, !(level >= b.base.revisedFrom), b.id);
     }
   }
 });

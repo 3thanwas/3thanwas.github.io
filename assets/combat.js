@@ -266,13 +266,19 @@ export function progression(b) {
       step(
         'Fighter 2',
         'Time Action Surge',
-        'Take two more dagger attacks to finish a threat. Nick stays at one attack per turn. Save Surge for a free Flurry turn if the target can wait.',
+        'Surge adds one main-hand attack. Use it to finish a threat. Nick stays at one attack per turn.',
         'burst',
       );
       open(
         'Fighter 3',
         'Prepare Giant’s Might',
-        'Activate Giant’s Might before a long fight. Open with Heart Rage and three dagger attacks including Nick. If caught unprepared, prioritize Rage and save the next bonus action for Flurry in a short fight.',
+        'Activate Giant’s Might before a long fight. Open with Heart Rage and attack with both daggers using Nick. If caught unprepared, prioritize Rage and save the next bonus action for Flurry in a short fight.',
+      );
+      step(
+        'Monk 5',
+        'Surge with Extra Attack',
+        'Action Surge now adds two main-hand attacks. Pair it with Flurry when the bonus action is free. Nick still triggers only once per turn.',
+        'burst',
       );
       step(
         'Fighter 3',

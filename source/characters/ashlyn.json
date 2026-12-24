@@ -6,7 +6,7 @@
   "build": "Kensei Monk 12 / Wildheart Barbarian 4 / Spores Druid 4",
   "role": "Keep the dagger-and-Flurry routine, prepare Symbiotic Entity, and use Shaman’s Garb to preserve the opening bonus action.",
   "accent": "var(--character-ashlyn)",
-  "summary": "Start with three Monk levels for Kensei, then add Rage to power the garb. All four paths give you two attacks at 6 and Wildheart at 8. Spores spends the next four levels after Barbarian 4 on freeing your bonus action and adding Necrotic damage to melee hits.",
+  "summary": "Start with three Monk levels for Kensei, then add Rage to power the garb. Both Spores plans and Kensei & Wildheart get Extra Attack at 6 and Wildheart at 8. Spores spends the next four levels after Barbarian 4 on freeing your bonus action and adding Necrotic damage to melee hits.",
   "stats": {
     "start": [
       8,
@@ -377,8 +377,8 @@
   ],
   "notes": [
     "Druid option · Kensei Monk 12 / Wildheart Barbarian 4 / Circle of the Spores Druid 4. This is the humanoid weapon-and-fists version; animal transformation is an optional utility mode.",
-    "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. All four routes meet at Monk 5 / Barbarian 4 at character level 9.",
-    "All four routes start Monk 3 → Barbarian 1 → Monk 5 → Barbarian 4. Each number is the rank to reach. Choose the level 9 feat with the next four levels in mind.",
+    "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. The two Spores paths and Kensei & Wildheart meet at Monk 5 / Barbarian 4 at level 9.",
+    "The Spores and Wildheart paths start Monk 3 → Barbarian 1 → Monk 5 → Barbarian 4. Each number is the rank to reach. Choose the level 9 feat with the next four levels in mind.",
     "At 9 you have five Monk and four Barbarian levels. Add four Druid levels now for Primal Rite at 11, Symbiotic Entity at 12 and Careful at 13. Then take the remaining seven Monk levels.",
     "The default Spores plan reaches DEX 20 at 16, three-hit Flurry at 18 and d10 at 19. Wildheart gets those martial upgrades at 14 and 15.",
     "Symbiotic Entity and Primal Rite share the two Wild Shape charges. One returns on a short rest; all return on a long rest. Primal Rite still spends a Rage charge.",
@@ -393,7 +393,7 @@
   "alternatives": [
     {
       "title": "Still deciding at level 8?",
-      "text": "All four paths have Kensei 5 and Wildheart 3. Take Barbarian 4 next. The listed Spores plan picks Nimbleness, while the 12/8 plan picks Dual Wielder. Both raise DEX to 19."
+      "text": "On either Spores route or Kensei & Wildheart, you have Monk 5 and Wildheart 3 at level 8. Take Barbarian 4 next. The listed Spores plan picks Nimbleness, while the 12/8 plan picks Dual Wielder. Both raise DEX to 19."
     },
     {
       "title": "Want three-hit Flurry before Spores?",
@@ -776,7 +776,7 @@
       ],
       "notes": [
         "Monk 12 and Barbarian 4 are common to all four paths. The four flexible levels here go to Barbarian. You can move them earlier for control, or stay on Monk for faster Flurry and die upgrades.",
-        "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. All four routes meet at Monk 5 / Barbarian 4 at character level 9.",
+        "Already took Barbarian 2, 3 or 4 after Kensei? Keep those ranks. Take Monk to 5 next, then fill in any missing Barbarian levels through 4. The two Spores paths and Kensei & Wildheart meet at Monk 5 / Barbarian 4 at level 9.",
         "Choose between Flurry, an extra off-hand attack, Rage, and other bonus-action options; they are not all available in the same turn.",
         "Her Rage prevents casting and concentration. Party buffs should be supplied by someone else.",
         "The ordinary Rage damage passive and the Heart-specific Rage passives are separate implementations. Do not assume the ordinary Rage passive’s Dexterity support guarantees the flat Rage damage bonus in every Heart mode; the armor’s Lightning rider is independent of that question.",
@@ -1538,7 +1538,7 @@
       "build": "Kensei Monk 12 / Wildheart Barbarian 4 / Rune Knight Fighter 4",
       "role": "Use Heart Rage and twin daggers to pressure one target. Save Action Surge for a kill or a full Flurry turn.",
       "accent": "var(--character-ashlyn)",
-      "summary": "Rui spends levels 10–13 on Fighter. Two-Weapon Fighting adds Dexterity to the off-hand hit, Action Surge adds two dagger attacks, and Giant’s Might rewards a little preparation. At 13, take Alert to act earlier or Speedy to reach the next enemy without spending a bonus action.",
+      "summary": "Take four Monk levels, three Barbarian levels and three Fighter levels. By 10, Rui has Kensei, Wildheart and Rune Knight together. Monk 5 at 11 gives her Extra Attack and Stunning Strike. The next two feats bring Dexterity to 20.",
       "pitch": "Pair Rui’s lightning daggers with Giant’s Might and Action Surge. Choose Alert or Speedy at 13.",
       "tags": [
         "Melee burst",
@@ -1562,7 +1562,7 @@
           10
         ]
       },
-      "routeNote": "Reach Monk 5 and Wildheart 4 by level 9. Four Fighter levels give you Action Surge at 11, Rune Knight at 12 and a feat at 13. Return to Monk for three-hit Flurry at 18 and d10 Martial Arts at 19.",
+      "routeNote": "Get Wildheart at 7, Action Surge at 9 and Giant’s Might at 10. Until Monk 5 at 11, each Attack action gives one main-hand swing. Add Barbarian 4 at 12 and Fighter 4 at 13, then take Monk straight to 12.",
       "why": [
         "Stopping both Barbarian and Fighter at 4 keeps five feats. Monk already supplies Extra Attack, and a second copy would add no attacks.",
         "Nick leaves the bonus action free for Rage or Flurry. With Fighter providing Two-Weapon Fighting, you can spend the first feat on Savage Attacker.",
@@ -1599,103 +1599,105 @@
         },
         {
           "level": 4,
+          "take": "Monk 4",
+          "split": "Monk 4",
+          "gain": "Savage Attacker · +1 DEX. DEX 18. Reroll weapon damage dice. Check separate damage rolls in the combat log.",
+          "counts": {
+            "Monk": 4
+          },
+          "milestone": "First feat"
+        },
+        {
+          "level": 5,
           "take": "Barbarian 1",
-          "split": "Monk 3 / Barbarian 1",
+          "split": "Monk 4 / Barbarian 1",
           "gain": "Take Rage and select Nick for the daggers if offered. Activate Rage before attacking in Shaman’s Garb, then Flurry next turn. Keep Monk’s Wisdom-based AC. Adding Barbarian here does not grant Constitution save proficiency.",
           "counts": {
-            "Monk": 3,
+            "Monk": 4,
             "Barbarian": 1
           },
           "milestone": "Rage"
         },
         {
-          "level": 5,
-          "take": "Monk 4",
-          "split": "Monk 4 / Barbarian 1",
-          "gain": "Savage Attacker · +1 DEX. DEX 18. Reroll weapon damage dice. Check separate damage rolls in the combat log.",
-          "counts": {
-            "Monk": 4,
-            "Barbarian": 1
-          }
-        },
-        {
           "level": 6,
-          "take": "Monk 5",
-          "split": "Monk 5 / Barbarian 1",
-          "gain": "Extra Attack, Stunning Strike and a d8 Martial Arts die. Use two main-hand attacks. With Nick and a free bonus action for Flurry, you can reach five hits.",
-          "counts": {
-            "Monk": 5,
-            "Barbarian": 1
-          },
-          "milestone": "Extra Attack"
-        },
-        {
-          "level": 7,
           "take": "Barbarian 2",
-          "split": "Monk 5 / Barbarian 2",
+          "split": "Monk 4 / Barbarian 2",
           "gain": "Gain Danger Sense and Reckless Attack. Check that your Dexterity attack qualifies before accepting the defensive cost.",
           "counts": {
-            "Monk": 5,
+            "Monk": 4,
             "Barbarian": 2
           }
         },
         {
-          "level": 8,
+          "level": 7,
           "take": "Barbarian 3",
-          "split": "Monk 5 / Barbarian 3",
+          "split": "Monk 4 / Barbarian 3",
           "gain": "Choose Wildheart. Bear helps survive a crowd, Wolf helps nearby attackers, and Tiger sets up Bleeding. Use a Heart Rage and check the garb’s Lightning rider in the log.",
           "counts": {
-            "Monk": 5,
+            "Monk": 4,
             "Barbarian": 3
           },
           "milestone": "Wildheart"
         },
         {
-          "level": 9,
-          "take": "Barbarian 4",
-          "split": "Monk 5 / Barbarian 4",
-          "gain": "Nimbleness · +1 DEX. DEX 19. Gain +1 AC without a shield.",
-          "counts": {
-            "Monk": 5,
-            "Barbarian": 4
-          },
-          "milestone": "Second feat"
-        },
-        {
-          "level": 10,
+          "level": 8,
           "take": "Fighter 1",
-          "split": "Monk 5 / Barbarian 4 / Fighter 1",
+          "split": "Monk 4 / Barbarian 3 / Fighter 1",
           "gain": "Choose Two-Weapon Fighting for Dexterity on off-hand damage. Take Nick if you still need it. Second Wind heals as a bonus action.",
           "counts": {
-            "Monk": 5,
-            "Barbarian": 4,
+            "Monk": 4,
+            "Barbarian": 3,
             "Fighter": 1
           },
           "milestone": "Fighting style"
         },
         {
-          "level": 11,
+          "level": 9,
           "take": "Fighter 2",
-          "split": "Monk 5 / Barbarian 4 / Fighter 2",
-          "gain": "Action Surge grants a second action once per short rest. Take two more main-hand attacks. Nick stays at one per turn.",
+          "split": "Monk 4 / Barbarian 3 / Fighter 2",
+          "gain": "Action Surge grants another action once per short rest. At levels 9–10 that adds one main-hand attack. Nick still triggers only once per turn.",
           "counts": {
-            "Monk": 5,
-            "Barbarian": 4,
+            "Monk": 4,
+            "Barbarian": 3,
             "Fighter": 2
           },
           "milestone": "Action Surge"
         },
         {
-          "level": 12,
+          "level": 10,
           "take": "Fighter 3",
+          "split": "Monk 4 / Barbarian 3 / Fighter 3",
+          "gain": "Choose Rune Knight for Rune Carver and Giant’s Might. Rui now has all three subclasses. Before a tough fight, activate Giant’s Might so the first combat bonus action is free for Heart Rage.",
+          "counts": {
+            "Monk": 4,
+            "Barbarian": 3,
+            "Fighter": 3
+          },
+          "milestone": "Rune Knight"
+        },
+        {
+          "level": 11,
+          "take": "Monk 5",
+          "split": "Monk 5 / Barbarian 3 / Fighter 3",
+          "gain": "Gain Extra Attack, Stunning Strike and d8 Martial Arts. You now get two main-hand attacks per Attack action, including the one from Action Surge. Add one Nick strike and a two-hit Flurry for up to seven strikes.",
+          "counts": {
+            "Monk": 5,
+            "Barbarian": 3,
+            "Fighter": 3
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 12,
+          "take": "Barbarian 4",
           "split": "Monk 5 / Barbarian 4 / Fighter 3",
-          "gain": "Choose Rune Knight. Gain Rune Carver and Giant’s Might. Before a tough fight, activate Giant’s Might so Rage can take the first combat bonus action.",
+          "gain": "Nimbleness · +1 DEX. DEX 19. Gain +1 AC without a shield.",
           "counts": {
             "Monk": 5,
             "Barbarian": 4,
             "Fighter": 3
           },
-          "milestone": "Rune Knight"
+          "milestone": "Second feat"
         },
         {
           "level": 13,
@@ -1706,7 +1708,8 @@
             "Monk": 5,
             "Barbarian": 4,
             "Fighter": 4
-          }
+          },
+          "milestone": "Third feat"
         },
         {
           "level": 14,
@@ -1791,12 +1794,12 @@
       ],
       "feats": [
         {
-          "level": 5,
+          "level": 4,
           "choice": "Savage Attacker · +1 DEX",
           "result": "DEX 18. Reroll weapon damage dice. Check separate damage rolls in the combat log."
         },
         {
-          "level": 9,
+          "level": 12,
           "choice": "Nimbleness · +1 DEX",
           "result": "DEX 19. Gain +1 AC without a shield."
         },
@@ -1854,8 +1857,12 @@
           "text": "Activate Giant’s Might near the start of combat. From level 19, prepare Sharpen the Blade first if time allows. Each needs a separate bonus action."
         },
         {
-          "title": "Open with three or five dagger attacks",
-          "text": "Use Heart Rage, then two main-hand attacks and one Nick attack. If removing a threat now matters, spend Action Surge for two more main-hand attacks. Nick triggers only once per turn."
+          "title": "Levels 9–10 · one swing per action",
+          "text": "Enter Heart Rage and attack with the main hand plus Nick. Action Surge adds one more swing. On a later turn with the bonus action free, add two Flurry strikes for up to five attacks with Surge."
+        },
+        {
+          "title": "From level 11 · two swings per action",
+          "text": "With Monk 5, open with Heart Rage, two main-hand attacks and Nick. Surge adds two more attacks. If Rage is already active, add a two-hit Flurry for up to seven attacks with Surge."
         },
         {
           "title": "Save the full burst for a free bonus action",
@@ -1867,7 +1874,8 @@
         }
       ],
       "notes": [
-        "Already took Fighting Initiate for Two-Weapon Fighting? At level 10, respec that feat to Savage Attacker with +1 DEX and learn the style from Fighter. The two copies do not stack.",
+        "Already took Monk 5? You can keep Extra Attack and reach Monk 5 / Wildheart 3 / Rune Knight 3 by level 11. If you also have Barbarian 4, finish Fighter 3 at 12 and Fighter 4 at 13. Both paths then follow this guide without a respec.",
+        "Already took Fighting Initiate for Two-Weapon Fighting? At level 8, respec that feat to Savage Attacker with +1 DEX and learn the style from Fighter. The two copies do not stack.",
         "For an in-game check, activate Giant’s Might and inspect the damage from a dagger hit and each Flurry strike in the same turn. The attack counts above do not assume extra damage on every hit.",
         "With no Wild Shape charges, Primal Rite cannot pay for Rage. A short rest restores Action Surge and Giant’s Might. Budget Rage charges separately."
       ],
@@ -1968,7 +1976,9 @@
         "13": "Fighter 4 also adds a Second Wind charge and a weapon mastery."
       },
       "featContext": "Both presets reach DEX 20 at level 13 and WIS 20 at level 20. Choose the level 13 feat based on how often Rui needs to cross the battlefield.",
-      "revisedFrom": 1
+      "revisedFrom": 4,
+      "previousRouteRevision": "v22",
+      "routeRevision": "v24"
     }
   ],
   "meta": {
@@ -2124,6 +2134,6 @@
   ],
   "revisedFrom": 1,
   "routeNote": "One Rage level after Kensei lets the garb contribute immediately. Go back for Extra Attack, then finish Wildheart 4. Take Druid next to free the opening bonus action with Primal Rite and add Necrotic damage. Three-hit Flurry waits until 18.",
-  "pickerHelp": "All routes reach Monk 5 / Barbarian 4 by 9. Storm Titan takes Fighter for Action Surge and runes. Pick Spores for early Entity, Kensei First for three-hit Flurry at 16 with Primal Rite, or Wildheart for Flurry at 14.",
+  "pickerHelp": "Storm Titan gets all three subclasses by 10 and Extra Attack at 11. The other routes get Extra Attack at 6. Pick Spores for early Entity, Kensei First for three-hit Flurry at 16 with Primal Rite, or Wildheart for Flurry at 14.",
   "defaultBuildId": "ashlyn-rune-knight"
 }
