@@ -1,6 +1,8 @@
 # 3thanwas.github.io
 
-[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 46 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
+[Tao’s party](https://3thanwas.github.io/) is a Baldur’s Gate 3 field guide for a modded party. The roster and each of the 51 builds are complete HTML pages. JavaScript adds saved choices, level-aware routines, calculators, comparisons, search and palette switching.
+
+Open Gale and select **Ilmater** to compare the five prayer builds. **All builds** also includes his original Valor & Celestial default. The Ilmater routes use the optional `combatSteps` field to associate combat advice with class ranks.
 
 ## Run locally
 

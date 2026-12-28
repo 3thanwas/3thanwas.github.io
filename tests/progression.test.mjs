@@ -20,7 +20,7 @@ const at = (id, take) => find(id).base.levels.find((l) => l.take === take)?.leve
 const step = (id, title) => progression(find(id)).find((s) => s.title === title)?.at;
 
 test('every class rank is earned in order and all feats occupy a real class slot', () => {
-  assert.equal(builds.length, 46);
+  assert.equal(builds.length, 51);
   for (const { id, base: b } of builds) {
     const ranks = {},
       slots = [];
@@ -49,7 +49,7 @@ test('every class rank is earned in order and all feats occupy a real class slot
       assert.ok(b.build.includes(name + ' ' + n), id + ' ' + name + ' ' + n);
     if (b.blade) {
       const source =
-        id === 'gale'
+        id === 'gale' || id.startsWith('gale-')
           ? 'Bard 6'
           : id === 'wyll-mystic'
             ? 'Monk 6'
@@ -68,6 +68,24 @@ test('every class rank is earned in order and all feats occupy a real class slot
         for (const [k, v] of rows) assert.doesNotMatch(String(v), /undefined|NaN/, id + ' ' + k);
     }
   }
+});
+test('Gale’s Ilmater variants keep the two existing companion defaults and unlock at the right levels', () => {
+  assert.deepEqual(builds.filter(b => b.base.collection === 'Ilmater').map(b => b.id), [
+    'gale-crimson-confessor', 'gale-red-constellation', 'gale-astral-martyr',
+    'gale-sanguine-saint', 'gale-plague-saint',
+  ]);
+  for (const id of ['gale', 'wyll']) assert.ok(find(id).isDefault);
+  const confessor = 'gale-crimson-confessor';
+  const crit = 'Decaying Blade · helm, blind, dagger, bleeding';
+  assert.equal(facts(confessor, 5)[crit], undefined);
+  assert.equal(facts(confessor, 9)[crit], '17+ projected');
+  assert.equal(facts(confessor, 10)[crit], '16+ projected');
+  assert.equal(facts('gale-red-constellation', 9)[crit], '16+ projected');
+  assert.equal(facts('gale-astral-martyr', 9)['Starry Form'], 'Available');
+  assert.equal(facts('gale-astral-martyr', 16)['Attacks / action'], 1);
+  assert.equal(facts('gale-astral-martyr', 17)['Attacks / action'], 2);
+  assert.equal(step('gale-sanguine-saint', 'Choose a constellation'), 15);
+  assert.equal(facts('gale-plague-saint', 20)['Symbiotic Entity'], '32 temp HP');
 });
 test('all Astarion builds start Scion, then earn Bladesong and War Magic', () => {
   for (const { id } of builds.filter((b) => b.id.startsWith('astarion'))) {

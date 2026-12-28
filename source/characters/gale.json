@@ -547,5 +547,2409 @@
     "War Magic"
   ],
   "revisedFrom": 8,
-  "routeNote": "Bind the flail at 2 and get the Valor cantrip turn at 7. Take Eldritch Mind and Healing Light immediately afterward. This gives you a second healing resource while pushing Warding Bond back to 13."
+  "routeNote": "Bind the flail at 2 and get the Valor cantrip turn at 7. Take Eldritch Mind and Healing Light immediately afterward. This gives you a second healing resource while pushing Warding Bond back to 13.",
+  "variants": [
+    {
+      "id": "gale-crimson-confessor",
+      "name": "Gale",
+      "accent": "var(--character-gale)",
+      "build": "Valor Bard 12 / Champion Fighter 4 / Celestial Warlock 4",
+      "variantLabel": "Crimson Confessor",
+      "subtitle": "Crimson Confessor",
+      "role": "Charisma duelist and party support",
+      "summary": "Gale takes Martyrdom himself and lets Rui create openings. The strongest choice here for a party face who wants to attack between heals.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          8,
+          10,
+          17
+        ],
+        "end": [
+          8,
+          14,
+          18,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "Pact of the Blade lets Charisma serve both Blindness and the opening weapon hit. Check the follow-up spell modifier in the log.",
+        "At level 9 Gale can prime Unbroken and still attack using Action Surge. Champion arrives at 10."
+      ],
+      "gear": [
+        {
+          "title": "Cult’s Ceremonial Helm + The Whispering Vein",
+          "text": "While Gale bleeds, the rare dagger lowers the crit threshold by one even without Dark Urge. The very rare helm lowers it by two more for Necromancy spells against a blinded enemy. Leave Gloves of the Last Light on Rui so her crits can supply the blind."
+        },
+        {
+          "title": "Runic Shard of Stoic · headwear",
+          "text": "Put Stoic on Gale’s chosen helmet to meet the Ilmater prayer requirement. It replaces other Acolyte shards. Check that the prayers light up before committing more upgrades."
+        },
+        {
+          "title": "Halo of Hope + heavy armour",
+          "text": "The shield starts combat with two turns of radiant Spirit Guardians in heavy armour. Spend the opening action on a prayer and walk close enough to catch enemies. Avoid doubling up on the same aura."
+        },
+        {
+          "title": "Off-hand experiment",
+          "text": "Swap Halo for the Weave Tearing Dagger to test spell damage rerolls. Look for rerolled necrotic dice on each attack. This trade loses the shield aura and 2 AC."
+        },
+        {
+          "title": "Optional shards",
+          "text": "If the dagger accepts Titan, check for a 3d6 base die. Sufferer’s Oath offers 1d6 bludgeoning below half HP. Never depend on that bonus when deciding if reflected damage is safe."
+        },
+        {
+          "title": "One Stigma per ally",
+          "text": "Martyrdom prevents incoming crits and can target Gale. Anchoring prevents forced movement on an ally. Put these long marks on different people before combat. Praying over an existing mark gives three turns of Bless instead of replacing it."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "First cast a prayer in combat. On later turns Unbroken waives the action for one Thread or Preaching within 2 m. The cloak and gloves share this benefit. Thread gives an ally another bonus action for two turns."
+        },
+        {
+          "title": "Cloak of the Sixth Pit · uncommon",
+          "text": "Preaching rerolls an attack roll below 10 once per attack for two turns. Upgrade to rare for healing across marks, then very rare to waive the first prayer’s action cost."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Use the AC 17 copy. When Gale lands the killing blow, Intercession heals him and allies carrying his Stigmata for 1d6. Ring of the Red Window supplies Anchoring."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Decaying Blade → Shared Decay",
+          "text": "The first roll is a melee weapon attack flagged as a Necromancy spell. On a hit, the free follow-up makes a separate melee spell attack this turn. At character level 9 the rolls add 1d8 and 2d8 necrotic respectively. At 11 they rise to 2d8 and 3d8."
+        },
+        {
+          "title": "Blindness",
+          "text": "If Rui cannot supply it, use this non-concentration spell against low Constitution. Avoid spending an action on an enemy already blinded."
+        },
+        {
+          "title": "Healing Word",
+          "text": "Heal a hurt ally carrying a non-Thread Stigma after they spend a bonus action. A refill cannot increase their maximum. Intercession and potions do not count as spell heals."
+        },
+        {
+          "title": "Celestial reserve",
+          "text": "Healing Light helps at zero slots. Use a real spell such as Healing Word when the ally needs a bonus action back."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before combat",
+          "text": "Bind the dagger. Give Gale Martyrdom for Bleeding and Rui Anchoring for refunds. Keep one unmarked ally close."
+        },
+        {
+          "title": "At level 9",
+          "text": "Open with a paid prayer. Surge for a blade turn if Rui has blinded the target. Otherwise use Blindness on a dangerous enemy."
+        },
+        {
+          "title": "Next turn",
+          "text": "Give a free prayer, swing once and substitute Decaying Blade. Check the kill before Shared Decay. Heal Rui after she spends her bonus action."
+        }
+      ],
+      "notes": [
+        "With Champion, Bleeding and a blinded target, the predicted Necromancy threshold is 16+ (43.75% with advantage). The ordinary weapon swing only gets 18+. Check both rolls separately. Healing Gale first can remove the dagger bonus.",
+        "Shared Decay can reflect the damage dealt when the victim survives. A critical follow-up can hurt Gale badly. Skip it against a healthy target or when losing concentration would cost the party more than the hit.",
+        "Stigmata cause Bleeding on application and at the start of combat turns. Healing clears Bleeding until it returns. A downed bearer can consume the mark to rise at half HP with Action Surge. Watch for physical vulnerability while Burden of the Crying God is active above half HP.",
+        "Based on AMP 22.74.1.2, AMP Plus 1.9.2.33 and BEYOND 4.11.16.2. Verify cross-mod triggers in the combat log before spending rare shards."
+      ],
+      "alternatives": [
+        {
+          "title": "When the shield matters",
+          "text": "Keep Halo in a crowd. On a single target, test the off-hand dagger and leave the off-hand auto-attack off to preserve Healing Word."
+        },
+        {
+          "title": "The refund window",
+          "text": "When Rui and Gale can act together, mark Rui with Martyrdom, Anchoring or Preaching. Let her spend a bonus action on Rage. Before she ends her turn, cast Healing Word while she is hurt. Check for a restored bonus action, then use Flurry or Giant’s Might. Thread grants capacity and does not qualify for this refund."
+        },
+        {
+          "title": "If initiative separates them",
+          "text": "Give an unmarked Rui Thread before her turn. Save Healing Word for an injury. Once Gale can cast Mass Healing Word, try it after several marked allies spend bonus actions and check each refund separately."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Choose Defence. Start in Fighter for heavy armour, shields and Constitution saves. Use a finesse weapon until your attack ability is ready.",
+          "counts": {
+            "Fighter": 1
+          },
+          "milestone": "Heavy armour"
+        },
+        {
+          "level": 2,
+          "take": "Warlock 1",
+          "split": "Fighter 1 / Warlock 1",
+          "gain": "Take Pact of the Blade and bind The Whispering Vein to attack with Charisma. Keep Eldritch Blast for distant foes.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1
+          },
+          "milestone": "Pact dagger"
+        },
+        {
+          "level": 3,
+          "take": "Bard 1",
+          "split": "Fighter 1 / Warlock 1 / Bard 1",
+          "gain": "Learn Healing Word. Keep Bardic Inspiration for a key roll when nobody needs a heal.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 1
+          },
+          "milestone": "Healing Word"
+        },
+        {
+          "level": 4,
+          "take": "Bard 2",
+          "split": "Fighter 1 / Warlock 1 / Bard 2",
+          "gain": "Jack of All Trades and Expertise. Pick Persuasion if Gale handles dialogue.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 2
+          }
+        },
+        {
+          "level": 5,
+          "take": "Bard 3",
+          "split": "Fighter 1 / Warlock 1 / Bard 3",
+          "gain": "Choose Valor and learn Blindness. Combat Inspiration shares your bonus action with Healing Word.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 3
+          },
+          "milestone": "Valor"
+        },
+        {
+          "level": 6,
+          "take": "Bard 4",
+          "split": "Fighter 1 / Warlock 1 / Bard 4",
+          "gain": "Blade Cantrip Adept. Choose Decaying Blade and a second blade cantrip. War Magic disables this feat’s separate bonus attack. Learn Decaying Blade. Pair it with a different damage type for necrotic resistance.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 4
+          },
+          "milestone": "Blade cantrips"
+        },
+        {
+          "level": 7,
+          "take": "Bard 5",
+          "split": "Fighter 1 / Warlock 1 / Bard 5",
+          "gain": "Learn Mass Healing Word. Inspiration now refreshes on short rests. Track who spent a bonus action before healing.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 5
+          },
+          "milestone": "Group healing"
+        },
+        {
+          "level": 8,
+          "take": "Bard 6",
+          "split": "Fighter 1 / Warlock 1 / Bard 6",
+          "gain": "War Magic lets one cantrip replace one of two attacks. Pair your main-hand strike with Decaying Blade.",
+          "counts": {
+            "Fighter": 1,
+            "Warlock": 1,
+            "Bard": 6
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 9,
+          "take": "Fighter 2",
+          "split": "Fighter 2 / Warlock 1 / Bard 6",
+          "gain": "Action Surge buys a second action. Pay for your first prayer and still attack, or blind a priority target and follow up immediately.",
+          "counts": {
+            "Fighter": 2,
+            "Warlock": 1,
+            "Bard": 6
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 10,
+          "take": "Fighter 3",
+          "split": "Fighter 3 / Warlock 1 / Bard 6",
+          "gain": "Choose Champion. Improved Critical lowers the threshold by one on both weapon and spell attacks.",
+          "counts": {
+            "Fighter": 3,
+            "Warlock": 1,
+            "Bard": 6
+          },
+          "milestone": "Champion"
+        },
+        {
+          "level": 11,
+          "take": "Fighter 4",
+          "split": "Fighter 4 / Warlock 1 / Bard 6",
+          "gain": "War Caster · +1 CHA. CHA 18. Advantage on concentration saves and an optional spell opportunity reaction. Check that the pact weapon remains bound after changing equipment.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 1,
+            "Bard": 6
+          }
+        },
+        {
+          "level": 12,
+          "take": "Bard 7",
+          "split": "Fighter 4 / Warlock 1 / Bard 7",
+          "gain": "Use Countercharm against fear or charm. Consider Dimension Door to rescue a separated ally.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 1,
+            "Bard": 7
+          }
+        },
+        {
+          "level": 13,
+          "take": "Bard 8",
+          "split": "Fighter 4 / Warlock 1 / Bard 8",
+          "gain": "Ability Improvement · +2 CHA. CHA 20. Direct ability investment; no additional feat passive. Keep the main attack and Blindness on the same casting ability.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 1,
+            "Bard": 8
+          }
+        },
+        {
+          "level": 14,
+          "take": "Warlock 2",
+          "split": "Fighter 4 / Warlock 2 / Bard 8",
+          "gain": "Add a ranged invocation and use Magical Cunning between encounters.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 2,
+            "Bard": 8
+          }
+        },
+        {
+          "level": 15,
+          "take": "Warlock 3",
+          "split": "Fighter 4 / Warlock 3 / Bard 8",
+          "gain": "Choose Celestial for extra healing. Healing Light spends a bonus action but cannot trigger Right Hand.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 3,
+            "Bard": 8
+          },
+          "milestone": "Celestial"
+        },
+        {
+          "level": 16,
+          "take": "Warlock 4",
+          "split": "Fighter 4 / Warlock 4 / Bard 8",
+          "gain": "Alert · +1 CON. CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Keep a pact slot for emergency healing.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 4,
+            "Bard": 8
+          }
+        },
+        {
+          "level": 17,
+          "take": "Bard 9",
+          "split": "Fighter 4 / Warlock 4 / Bard 9",
+          "gain": "Take another pair of Expertise choices. Prepare a control option for enemies immune to blindness.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 4,
+            "Bard": 9
+          }
+        },
+        {
+          "level": 18,
+          "take": "Bard 10",
+          "split": "Fighter 4 / Warlock 4 / Bard 10",
+          "gain": "Use Magical Secrets for Counterspell if available. Save the reaction for enemy casters.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 4,
+            "Bard": 10
+          },
+          "milestone": "Magical Secrets"
+        },
+        {
+          "level": 19,
+          "take": "Bard 11",
+          "split": "Fighter 4 / Warlock 4 / Bard 11",
+          "gain": "Use a sixth-level Bard spell when control is stronger than a second round of attacks.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 4,
+            "Bard": 11
+          }
+        },
+        {
+          "level": 20,
+          "take": "Bard 12",
+          "split": "Fighter 4 / Warlock 4 / Bard 12",
+          "gain": "Tough · +1 CON. CON 18. Add 2 maximum HP per character level. Finish as the party face and check your two crit thresholds in the log.",
+          "counts": {
+            "Fighter": 4,
+            "Warlock": 4,
+            "Bard": 12
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 6,
+          "choice": "Blade Cantrip Adept",
+          "result": "Choose Decaying Blade and a second blade cantrip. War Magic disables this feat’s separate bonus attack."
+        },
+        {
+          "level": 11,
+          "choice": "War Caster · +1 CHA",
+          "result": "CHA 18. Advantage on concentration saves and an optional spell opportunity reaction."
+        },
+        {
+          "level": 13,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 16,
+          "choice": "Alert · +1 CON",
+          "result": "CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets."
+        },
+        {
+          "level": 20,
+          "choice": "Tough · +1 CON",
+          "result": "CON 18. Add 2 maximum HP per character level."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "homebrew-blades"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Duelist",
+          "summary": "Secure the blade cantrip, then protect concentration and raise Charisma.",
+          "choices": [
+            "BLADE-ADEPT",
+            "WC-CHA",
+            "ASI-CHA2",
+            "AL-CON",
+            "TO-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Intercessor",
+          "summary": "Trade War Caster for Healer. Use non-concentration Blindness while bleeding.",
+          "choices": [
+            "BLADE-ADEPT",
+            "HEAL-CHA",
+            "ASI-CHA2",
+            "TO-CON",
+            "AL-CON"
+          ],
+          "end": [
+            8,
+            14,
+            18,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "BLADE-ADEPT",
+        "WC-CHA",
+        "ASI-CHA2",
+        "AL-CON",
+        "TO-CON",
+        "HEAL-CHA",
+        "FEY-CHA",
+        "SPEED-CON",
+        "SKILL-CHA"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "BLADE-ADEPT",
+        "WC-CHA",
+        "ASI-CHA2",
+        "AL-CON",
+        "TO-CON"
+      ],
+      "featLevelExtras": {
+        "6": "Learn Decaying Blade. Pair it with a different damage type for necrotic resistance.",
+        "11": "Check that the pact weapon remains bound after changing equipment.",
+        "13": "Keep the main attack and Blindness on the same casting ability.",
+        "16": "Keep a pact slot for emergency healing.",
+        "20": "Finish as the party face and check your two crit thresholds in the log."
+      },
+      "featContext": "Blade Cantrip Adept guarantees access to Decaying Blade. If you already know it, spend the feat on Charisma or survivability in game.",
+      "shortName": "Crimson Confessor",
+      "pitch": "Bind the dagger, blind the target and decide whether Shared Decay is worth the risk.",
+      "slug": "crimson-confessor",
+      "tags": [
+        "Ilmater",
+        "Pact dagger"
+      ],
+      "routeNote": "Start Fighter for the armour, bind the dagger at 2 and go straight to Valor 6. Complete Champion before returning to Bard 8. Celestial comes later because spell heals already power the gloves.",
+      "collection": "Ilmater",
+      "blade": {
+        "at": 8,
+        "feature": "War Magic",
+        "tip": "Keep your pact dagger in the main hand. Use Decaying Blade for one strike and reserve Shared Decay for a safe finish."
+      },
+      "combatSteps": [
+        [
+          "Fighter 1",
+          "Set your marks",
+          "Use heavy armour and a shield. With the Ilmater set, place long marks before combat and pay for a short prayer on your first turn."
+        ],
+        [
+          "Warlock 1",
+          "Bind the dagger",
+          "Bind The Whispering Vein. Give yourself Martyrdom, then prime Unbroken with a prayer on an unmarked ally."
+        ],
+        [
+          "Bard 1",
+          "Time the refund",
+          "Wait for the marked ally to spend a bonus action. If injured, heal them before they end their turn. Use Thread on a different ally.",
+          "healing"
+        ],
+        [
+          "Bard 3",
+          "Set up the helm",
+          "Let Rui blind on a crit or cast Blindness yourself. Against immunity, save the slot and support a striker.",
+          "control"
+        ],
+        [
+          "Bard 6",
+          "Blade and follow-up",
+          "Attack with the dagger and substitute Decaying Blade for one strike. On a hit check enemy HP before risking the free Shared Decay.",
+          "choice"
+        ],
+        [
+          "Fighter 2",
+          "Spend Surge on setup",
+          "With an enemy already blinded, pay for a prayer and Surge for attacks. Otherwise, set up Blindness and let the party exploit it.",
+          "burst"
+        ],
+        [
+          "Fighter 3",
+          "Check the two rolls",
+          "With Bleeding and a blind, look for a 16+ threshold on the Necromancy rolls. The ordinary swing has a different threshold.",
+          "burst"
+        ]
+      ]
+    },
+    {
+      "id": "gale-red-constellation",
+      "name": "Gale",
+      "accent": "var(--character-gale)",
+      "build": "Champion Fighter 4 / Valor Bard 6 / Stars Druid 10",
+      "variantLabel": "Red Constellation",
+      "subtitle": "Red Constellation",
+      "role": "Dexterity striker with a defensive second act",
+      "summary": "Pick this when Rui can supply blindness and you want the crit package immediately. Dexterity drives the dagger. A teammate can handle save-based control.",
+      "stats": {
+        "start": [
+          8,
+          17,
+          14,
+          8,
+          14,
+          13
+        ],
+        "end": [
+          8,
+          20,
+          14,
+          8,
+          16,
+          13
+        ]
+      },
+      "why": [
+        "Fighter 3 and Valor 6 fit at level 9 because the dagger uses Dexterity. The trade is a weaker Blindness DC and a separate spell roll on Shared Decay.",
+        "The name describes the late build. Starry Form starts at character level 13."
+      ],
+      "gear": [
+        {
+          "title": "Cult’s Ceremonial Helm + The Whispering Vein",
+          "text": "While Gale bleeds, the rare dagger lowers the crit threshold by one even without Dark Urge. The very rare helm lowers it by two more for Necromancy spells against a blinded enemy. Leave Gloves of the Last Light on Rui so her crits can supply the blind."
+        },
+        {
+          "title": "Runic Shard of Stoic · headwear",
+          "text": "Put Stoic on Gale’s chosen helmet to meet the Ilmater prayer requirement. It replaces other Acolyte shards. Check that the prayers light up before committing more upgrades."
+        },
+        {
+          "title": "Halo of Hope + heavy armour",
+          "text": "The shield starts combat with two turns of radiant Spirit Guardians in heavy armour. Spend the opening action on a prayer and walk close enough to catch enemies. Avoid doubling up on the same aura."
+        },
+        {
+          "title": "Shortbow of the Seasoned Ranger",
+          "text": "If Rui can spare it, check the +2 Dexterity bonus with your melee set active. The level planner excludes equipment."
+        },
+        {
+          "title": "One Stigma per ally",
+          "text": "Martyrdom prevents incoming crits and can target Gale. Anchoring prevents forced movement on an ally. Put these long marks on different people before combat. Praying over an existing mark gives three turns of Bless instead of replacing it."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "First cast a prayer in combat. On later turns Unbroken waives the action for one Thread or Preaching within 2 m. The cloak and gloves share this benefit. Thread gives an ally another bonus action for two turns."
+        },
+        {
+          "title": "Cloak of the Sixth Pit · uncommon",
+          "text": "Preaching rerolls an attack roll below 10 once per attack for two turns. Upgrade to rare for healing across marks, then very rare to waive the first prayer’s action cost."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Use the AC 17 copy. When Gale lands the killing blow, Intercession heals him and allies carrying his Stigmata for 1d6. Ring of the Red Window supplies Anchoring."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Decaying Blade → Shared Decay",
+          "text": "The first roll is a melee weapon attack flagged as a Necromancy spell. On a hit, the free follow-up makes a separate melee spell attack this turn. At character level 9 the rolls add 1d8 and 2d8 necrotic respectively. At 11 they rise to 2d8 and 3d8."
+        },
+        {
+          "title": "Healing Word",
+          "text": "Heal a hurt ally carrying a non-Thread Stigma after they spend a bonus action. A refill cannot increase their maximum. Intercession and potions do not count as spell heals."
+        },
+        {
+          "title": "Dragon",
+          "text": "Use this form while concentrating on control. It floors a low concentration die at 10. Bleeding still penalizes other Constitution saves."
+        },
+        {
+          "title": "Chalice Healing",
+          "text": "Cast a levelled healing spell on a wounded ally, then use the free Chalice heal on a second wound. Only the spell can refund a bonus action. The Chalice heal and repeat Aura of Vitality heal lack the spell flag."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Prepare",
+          "text": "Give yourself Martyrdom and use Anchoring on a teammate. Ask Rui to attack first with Gloves of the Last Light."
+        },
+        {
+          "title": "Level 9",
+          "text": "Prime with Preaching on a fresh striker. If the target is blind, Surge for Decaying Blade and a dagger strike. Check Shared Decay before moving away."
+        },
+        {
+          "title": "Level 13 onward",
+          "text": "Enter Dragon before a control fight. Swap the emphasis to Chalice when you need to stabilize multiple wounded allies."
+        }
+      ],
+      "notes": [
+        "With Champion, Bleeding and a blinded target, the predicted Necromancy threshold is 16+ (43.75% with advantage). The ordinary weapon swing only gets 18+. Check both rolls separately. Healing Gale first can remove the dagger bonus.",
+        "Shared Decay can reflect the damage dealt when the victim survives. A critical follow-up can hurt Gale badly. Skip it against a healthy target or when losing concentration would cost the party more than the hit.",
+        "Stigmata cause Bleeding on application and at the start of combat turns. Healing clears Bleeding until it returns. A downed bearer can consume the mark to rise at half HP with Action Surge. Watch for physical vulnerability while Burden of the Crying God is active above half HP.",
+        "Based on AMP 22.74.1.2, AMP Plus 1.9.2.33 and BEYOND 4.11.16.2. Verify cross-mod triggers in the combat log before spending rare shards."
+      ],
+      "alternatives": [
+        {
+          "title": "If nobody can blind",
+          "text": "Use your own Blindness against poor Constitution. Otherwise rely on Preaching and the dagger’s Bleeding bonus. Choose Crimson Confessor if Gale needs to supply the save DC."
+        },
+        {
+          "title": "The refund window",
+          "text": "When Rui and Gale can act together, mark Rui with Martyrdom, Anchoring or Preaching. Let her spend a bonus action on Rage. Before she ends her turn, cast Healing Word while she is hurt. Check for a restored bonus action, then use Flurry or Giant’s Might. Thread grants capacity and does not qualify for this refund."
+        },
+        {
+          "title": "If initiative separates them",
+          "text": "Give an unmarked Rui Thread before her turn. Save Healing Word for an injury. Once Gale can cast Mass Healing Word, try it after several marked allies spend bonus actions and check each refund separately."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Choose Defence. Start in Fighter for heavy armour, shields and Constitution saves. Use a finesse weapon until your attack ability is ready.",
+          "counts": {
+            "Fighter": 1
+          },
+          "milestone": "Heavy armour"
+        },
+        {
+          "level": 2,
+          "take": "Bard 1",
+          "split": "Fighter 1 / Bard 1",
+          "gain": "Learn Healing Word. Keep Bardic Inspiration for a key roll when nobody needs a heal.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 1
+          },
+          "milestone": "Healing Word"
+        },
+        {
+          "level": 3,
+          "take": "Bard 2",
+          "split": "Fighter 1 / Bard 2",
+          "gain": "Jack of All Trades and Expertise. Pick Persuasion if Gale handles dialogue.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 2
+          }
+        },
+        {
+          "level": 4,
+          "take": "Bard 3",
+          "split": "Fighter 1 / Bard 3",
+          "gain": "Choose Valor and learn Blindness. Combat Inspiration shares your bonus action with Healing Word.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 3
+          },
+          "milestone": "Valor"
+        },
+        {
+          "level": 5,
+          "take": "Bard 4",
+          "split": "Fighter 1 / Bard 4",
+          "gain": "Blade Cantrip Adept. Choose Decaying Blade and a second blade cantrip. War Magic disables this feat’s separate bonus attack. Learn Decaying Blade. Ask a teammate with a stronger save DC to apply Blindness.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 4
+          },
+          "milestone": "Blade cantrips"
+        },
+        {
+          "level": 6,
+          "take": "Bard 5",
+          "split": "Fighter 1 / Bard 5",
+          "gain": "Learn Mass Healing Word. Inspiration now refreshes on short rests. Track who spent a bonus action before healing.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 5
+          },
+          "milestone": "Group healing"
+        },
+        {
+          "level": 7,
+          "take": "Bard 6",
+          "split": "Fighter 1 / Bard 6",
+          "gain": "War Magic lets one cantrip replace one of two attacks. Pair your main-hand strike with Decaying Blade.",
+          "counts": {
+            "Fighter": 1,
+            "Bard": 6
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 8,
+          "take": "Fighter 2",
+          "split": "Fighter 2 / Bard 6",
+          "gain": "Action Surge buys a second action. Pay for your first prayer and still attack, or blind a priority target and follow up immediately.",
+          "counts": {
+            "Fighter": 2,
+            "Bard": 6
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 9,
+          "take": "Fighter 3",
+          "split": "Fighter 3 / Bard 6",
+          "gain": "Choose Champion. Improved Critical lowers the threshold by one on both weapon and spell attacks.",
+          "counts": {
+            "Fighter": 3,
+            "Bard": 6
+          },
+          "milestone": "Champion"
+        },
+        {
+          "level": 10,
+          "take": "Fighter 4",
+          "split": "Fighter 4 / Bard 6",
+          "gain": "Alert · +1 DEX. DEX 18. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Finish Fighter before changing to Druid.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6
+          }
+        },
+        {
+          "level": 11,
+          "take": "Druid 1",
+          "split": "Fighter 4 / Bard 6 / Druid 1",
+          "gain": "Choose Guidance and prepare Longstrider. Use Wisdom-based healing when possible.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 12,
+          "take": "Druid 2",
+          "split": "Fighter 4 / Bard 6 / Druid 2",
+          "gain": "Keep Wild Shape charges for the forms arriving next level.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 13,
+          "take": "Druid 3",
+          "split": "Fighter 4 / Bard 6 / Druid 3",
+          "gain": "Take Circle of Stars. Use Chalice to split healing or Dragon to hold concentration under pressure.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 3
+          },
+          "milestone": "Starry Form"
+        },
+        {
+          "level": 14,
+          "take": "Druid 4",
+          "split": "Fighter 4 / Bard 6 / Druid 4",
+          "gain": "Ability Improvement · +2 DEX. DEX 20. Direct ability investment; no additional feat passive. Keep a ranged option for distant targets.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 15,
+          "take": "Druid 5",
+          "split": "Fighter 4 / Bard 6 / Druid 5",
+          "gain": "Prepare Plant Growth and a recovery spell. Avoid surfaces that strand your melee allies.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 16,
+          "take": "Druid 6",
+          "split": "Fighter 4 / Bard 6 / Druid 6",
+          "gain": "Cosmic Omen gives Gale a reaction to change an important roll. Check which omen is active after resting.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 6
+          },
+          "milestone": "Cosmic Omen"
+        },
+        {
+          "level": 17,
+          "take": "Druid 7",
+          "split": "Fighter 4 / Bard 6 / Druid 7",
+          "gain": "Prepare Freedom of Movement for a striker crossing difficult terrain.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 7
+          }
+        },
+        {
+          "level": 18,
+          "take": "Druid 8",
+          "split": "Fighter 4 / Bard 6 / Druid 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 16. Direct ability investment; no additional feat passive. Use improved Dexterity or Wisdom to support your chosen role.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 8
+          }
+        },
+        {
+          "level": 19,
+          "take": "Druid 9",
+          "split": "Fighter 4 / Bard 6 / Druid 9",
+          "gain": "Keep Greater Restoration for emergencies.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 9
+          }
+        },
+        {
+          "level": 20,
+          "take": "Druid 10",
+          "split": "Fighter 4 / Bard 6 / Druid 10",
+          "gain": "Twinkling Constellations lets you change forms in combat. Use Dragon while holding a key spell and Chalice when recovery matters.",
+          "counts": {
+            "Fighter": 4,
+            "Bard": 6,
+            "Druid": 10
+          },
+          "milestone": "Twinkling"
+        }
+      ],
+      "feats": [
+        {
+          "level": 5,
+          "choice": "Blade Cantrip Adept",
+          "result": "Choose Decaying Blade and a second blade cantrip. War Magic disables this feat’s separate bonus attack."
+        },
+        {
+          "level": 10,
+          "choice": "Alert · +1 DEX",
+          "result": "DEX 18. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets."
+        },
+        {
+          "level": 14,
+          "choice": "Ability Improvement · +2 DEX",
+          "result": "DEX 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 18,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 16. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats",
+        "homebrew-blades"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Early initiative",
+          "summary": "Take Alert at 10 and finish Dexterity first.",
+          "choices": [
+            "BLADE-ADEPT",
+            "AL-DEX",
+            "ASI-DEX2",
+            "ASI-WIS2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            16,
+            13
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Mobile medic",
+          "summary": "Use Speedy to stay within prayer range. Improve Wisdom before the final Dexterity increase.",
+          "choices": [
+            "BLADE-ADEPT",
+            "SPEED-DEX",
+            "ASI-WIS2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            8,
+            16,
+            13
+          ]
+        }
+      ],
+      "featOptions": [
+        "BLADE-ADEPT",
+        "AL-DEX",
+        "ASI-DEX2",
+        "ASI-WIS2",
+        "SPEED-DEX",
+        "SKILL-DEX"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "BLADE-ADEPT",
+        "AL-DEX",
+        "ASI-DEX2",
+        "ASI-WIS2"
+      ],
+      "featLevelExtras": {
+        "5": "Learn Decaying Blade. Ask a teammate with a stronger save DC to apply Blindness.",
+        "10": "Finish Fighter before changing to Druid.",
+        "14": "Keep a ranged option for distant targets.",
+        "18": "Use improved Dexterity or Wisdom to support your chosen role."
+      },
+      "featContext": "A finesse dagger lets the build skip Pact of the Blade. Low Charisma makes enemy saves a weak point. Keep utility spells prepared.",
+      "shortName": "Red Constellation",
+      "pitch": "Reach Champion and Valor by level 9, then grow into Dragon form for concentration.",
+      "slug": "red-constellation",
+      "tags": [
+        "Ilmater",
+        "Crit duelist"
+      ],
+      "routeNote": "One Fighter level covers heavy armour. Take six Bard levels together to get War Magic at 7, then Surge and Champion by 9. Finish Fighter 4 for the feat, then commit to Stars for the rest of the run.",
+      "collection": "Ilmater",
+      "blade": {
+        "at": 7,
+        "feature": "War Magic",
+        "tip": "Attack with Dexterity and use Decaying Blade once. Shared Decay rolls separately, so check its displayed accuracy."
+      },
+      "combatSteps": [
+        [
+          "Fighter 1",
+          "Set your marks",
+          "Use heavy armour and a shield. With the Ilmater set, place long marks before combat and pay for a short prayer on your first turn."
+        ],
+        [
+          "Bard 1",
+          "Time the refund",
+          "Wait for the marked ally to spend a bonus action. If injured, heal them before they end their turn. Use Thread on a different ally.",
+          "healing"
+        ],
+        [
+          "Bard 6",
+          "Blade and follow-up",
+          "Attack with the dagger and substitute Decaying Blade for one strike. On a hit check enemy HP before risking the free Shared Decay.",
+          "choice"
+        ],
+        [
+          "Fighter 3",
+          "Exploit Rui’s blind",
+          "Prime Unbroken, then Surge for a dagger strike and Decaying Blade. Look for 16+ on the cantrip while bleeding against a blinded target.",
+          "burst"
+        ],
+        [
+          "Druid 3",
+          "Choose a constellation",
+          "Chalice adds a second heal after a levelled heal. Dragon protects a concentration spell. Activate early so Healing Word has the next bonus action.",
+          "form"
+        ],
+        [
+          "Druid 6",
+          "Read the omen",
+          "Use Cosmic Omen to protect a party save or spoil an enemy roll when the active omen allows.",
+          "reaction"
+        ]
+      ]
+    },
+    {
+      "id": "gale-astral-martyr",
+      "name": "Gale",
+      "accent": "var(--character-gale)",
+      "build": "Stars Druid 10 / Valor Bard 9 / Fighter 1",
+      "variantLabel": "Astral Martyr",
+      "subtitle": "Astral Martyr",
+      "role": "Concentration support and emergency healer",
+      "summary": "The Stars-first route already has both forms and Cosmic Omen at level 9. Keep Gale unmarked and let the front line carry the Stigmata.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          14,
+          8,
+          17,
+          13
+        ],
+        "end": [
+          8,
+          14,
+          16,
+          8,
+          20,
+          14
+        ]
+      },
+      "why": [
+        "Fighter first supplies heavy armour and Constitution save proficiency. Keep both when entering Starry Form.",
+        "Gale can contribute even when the enemy resists necrotic damage. Keep the flail for its heal passive and attack with spells."
+      ],
+      "gear": [
+        {
+          "title": "Runic Shard of Stoic · headwear",
+          "text": "Put Stoic on Gale’s chosen helmet to meet the Ilmater prayer requirement. It replaces other Acolyte shards. Check that the prayers light up before committing more upgrades."
+        },
+        {
+          "title": "Flail of Holy Fervor",
+          "text": "A levelled spell heal can grant its recipient +1d4 to attack rolls for the rest of combat once per turn. Heal the intended striker first. The flail and Halo of Hope are shared with Shadowheart."
+        },
+        {
+          "title": "Halo of Hope + heavy armour",
+          "text": "The shield starts combat with two turns of radiant Spirit Guardians in heavy armour. Spend the opening action on a prayer and walk close enough to catch enemies. Avoid doubling up on the same aura."
+        },
+        {
+          "title": "Malchite Hood",
+          "text": "Use this spare hood for the Stoic shard and a stronger spell DC. Leave the Cult’s Ceremonial Helm available for a necrotic specialist."
+        },
+        {
+          "title": "One Stigma per ally",
+          "text": "Martyrdom prevents incoming crits and can target Gale. Anchoring prevents forced movement on an ally. Put these long marks on different people before combat. Praying over an existing mark gives three turns of Bless instead of replacing it."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "First cast a prayer in combat. On later turns Unbroken waives the action for one Thread or Preaching within 2 m. The cloak and gloves share this benefit. Thread gives an ally another bonus action for two turns."
+        },
+        {
+          "title": "Cloak of the Sixth Pit · uncommon",
+          "text": "Preaching rerolls an attack roll below 10 once per attack for two turns. Upgrade to rare for healing across marks, then very rare to waive the first prayer’s action cost."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Use the AC 17 copy. When Gale lands the killing blow, Intercession heals him and allies carrying his Stigmata for 1d6. Ring of the Red Window supplies Anchoring."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Chalice Healing",
+          "text": "Cast a levelled healing spell on a wounded ally, then use the free Chalice heal on a second wound. Only the spell can refund a bonus action. The Chalice heal and repeat Aura of Vitality heal lack the spell flag."
+        },
+        {
+          "title": "Dragon",
+          "text": "Use this form while concentrating on control. It floors a low concentration die at 10. Bleeding still penalizes other Constitution saves."
+        },
+        {
+          "title": "Healing Word",
+          "text": "Heal a hurt ally carrying a non-Thread Stigma after they spend a bonus action. A refill cannot increase their maximum. Intercession and potions do not count as spell heals."
+        },
+        {
+          "title": "Sleet Storm",
+          "text": "Cover the enemy approach and leave a dry route for Rui. Use Dragon to help maintain concentration."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before combat",
+          "text": "Give Martyrdom to Rui and Anchoring to Lae’zel. Enter the desired constellation before initiative when possible."
+        },
+        {
+          "title": "Level 9",
+          "text": "Pay for Preaching on a ranged attacker. Stay behind Rui and use Cosmic Omen on the most consequential roll."
+        },
+        {
+          "title": "Following turn",
+          "text": "Give a free Thread to an unmarked ally. In Chalice, cast Healing Word on injured Rui after Rage and give the extra heal to a second ally. In Dragon, control the approach."
+        }
+      ],
+      "notes": [
+        "You get Twinkling Constellations at 11. The Bard attack and cantrip combination waits until 17.",
+        "A critical action sometimes matters more than priming a free prayer. Cast control first if it stops a dangerous opening turn.",
+        "Stigmata cause Bleeding on application and at the start of combat turns. Healing clears Bleeding until it returns. A downed bearer can consume the mark to rise at half HP with Action Surge. Watch for physical vulnerability while Burden of the Crying God is active above half HP.",
+        "Based on AMP 22.74.1.2, AMP Plus 1.9.2.33 and BEYOND 4.11.16.2. Verify cross-mod triggers in the combat log before spending rare shards."
+      ],
+      "alternatives": [
+        {
+          "title": "If Shadowheart keeps the flail",
+          "text": "Use the Weave Tearing Dagger as a spell damage option if free. The gloves work with Healing Word without either weapon."
+        },
+        {
+          "title": "The refund window",
+          "text": "When Rui and Gale can act together, mark Rui with Martyrdom, Anchoring or Preaching. Let her spend a bonus action on Rage. Before she ends her turn, cast Healing Word while she is hurt. Check for a restored bonus action, then use Flurry or Giant’s Might. Thread grants capacity and does not qualify for this refund."
+        },
+        {
+          "title": "If initiative separates them",
+          "text": "Give an unmarked Rui Thread before her turn. Save Healing Word for an injury. Once Gale can cast Mass Healing Word, try it after several marked allies spend bonus actions and check each refund separately."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Choose Defence. Start in Fighter for heavy armour, shields and Constitution saves. Use a finesse weapon until your attack ability is ready.",
+          "counts": {
+            "Fighter": 1
+          },
+          "milestone": "Heavy armour"
+        },
+        {
+          "level": 2,
+          "take": "Druid 1",
+          "split": "Fighter 1 / Druid 1",
+          "gain": "Prepare Healing Word, Longstrider and a ranged cantrip. Take Guidance for party checks.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 1
+          },
+          "milestone": "Field medic"
+        },
+        {
+          "level": 3,
+          "take": "Druid 2",
+          "split": "Fighter 1 / Druid 2",
+          "gain": "Save Wild Shape charges for Starry Form.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 4,
+          "take": "Druid 3",
+          "split": "Fighter 1 / Druid 3",
+          "gain": "Take Circle of Stars. Use Chalice to split healing or Dragon to hold concentration under pressure.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 3
+          },
+          "milestone": "Starry Form"
+        },
+        {
+          "level": 5,
+          "take": "Druid 4",
+          "split": "Fighter 1 / Druid 4",
+          "gain": "War Caster · +1 WIS. WIS 18. Advantage on concentration saves and an optional spell opportunity reaction. Choose a ranged Wisdom cantrip for a safe fallback.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 6,
+          "take": "Druid 5",
+          "split": "Fighter 1 / Druid 5",
+          "gain": "Prepare Sleet Storm for lanes or Plant Growth for control without concentration.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 5
+          },
+          "milestone": "Area control"
+        },
+        {
+          "level": 7,
+          "take": "Druid 6",
+          "split": "Fighter 1 / Druid 6",
+          "gain": "Cosmic Omen gives Gale a reaction to change an important roll. Check which omen is active after resting.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 6
+          },
+          "milestone": "Cosmic Omen"
+        },
+        {
+          "level": 8,
+          "take": "Druid 7",
+          "split": "Fighter 1 / Druid 7",
+          "gain": "Prepare Freedom of Movement before difficult terrain.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 7
+          }
+        },
+        {
+          "level": 9,
+          "take": "Druid 8",
+          "split": "Fighter 1 / Druid 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive. Wisdom powers your control spells and Druid heals.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 8
+          }
+        },
+        {
+          "level": 10,
+          "take": "Druid 9",
+          "split": "Fighter 1 / Druid 9",
+          "gain": "Prepare Greater Restoration. Use control first when the team is healthy.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 9
+          }
+        },
+        {
+          "level": 11,
+          "take": "Druid 10",
+          "split": "Fighter 1 / Druid 10",
+          "gain": "Twinkling Constellations lets you change forms in combat. Use Dragon while holding a key spell and Chalice when recovery matters.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10
+          },
+          "milestone": "Twinkling"
+        },
+        {
+          "level": 12,
+          "take": "Bard 1",
+          "split": "Fighter 1 / Druid 10 / Bard 1",
+          "gain": "Use Inspiration before an important roll and learn utility spells.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 1
+          },
+          "milestone": "Inspiration"
+        },
+        {
+          "level": 13,
+          "take": "Bard 2",
+          "split": "Fighter 1 / Druid 10 / Bard 2",
+          "gain": "Jack of All Trades and Expertise. Pick Persuasion if Gale handles dialogue.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 2
+          }
+        },
+        {
+          "level": 14,
+          "take": "Bard 3",
+          "split": "Fighter 1 / Druid 10 / Bard 3",
+          "gain": "Choose Valor. Combat Inspiration lets an ally spend the die defensively.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 3
+          },
+          "milestone": "Valor"
+        },
+        {
+          "level": 15,
+          "take": "Bard 4",
+          "split": "Fighter 1 / Druid 10 / Bard 4",
+          "gain": "Healer · +1 CHA. CHA 14. Additional healing equal to proficiency bonus when restoring HP, plus limited bonus-action healing. The nonspell heal is not a guaranteed flail trigger. Use utility spells when Charisma trails Wisdom.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 4
+          }
+        },
+        {
+          "level": 16,
+          "take": "Bard 5",
+          "split": "Fighter 1 / Druid 10 / Bard 5",
+          "gain": "Learn Mass Healing Word. Inspiration now refreshes on short rests. Track who spent a bonus action before healing.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 5
+          },
+          "milestone": "Group healing"
+        },
+        {
+          "level": 17,
+          "take": "Bard 6",
+          "split": "Fighter 1 / Druid 10 / Bard 6",
+          "gain": "Take War Magic. Use a ranged attack alongside a damage cantrip when healing can wait.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 6
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 18,
+          "take": "Bard 7",
+          "split": "Fighter 1 / Druid 10 / Bard 7",
+          "gain": "Use Countercharm against fear or charm. Consider Dimension Door to rescue a separated ally.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 7
+          }
+        },
+        {
+          "level": 19,
+          "take": "Bard 8",
+          "split": "Fighter 1 / Druid 10 / Bard 8",
+          "gain": "Ability Improvement · +2 CON. CON 16. Direct ability investment; no additional feat passive. Maintain a safe line to the front rank.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 8
+          }
+        },
+        {
+          "level": 20,
+          "take": "Bard 9",
+          "split": "Fighter 1 / Druid 10 / Bard 9",
+          "gain": "Take another pair of Expertise choices. Prepare a control option for enemies immune to blindness.",
+          "counts": {
+            "Fighter": 1,
+            "Druid": 10,
+            "Bard": 9
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 5,
+          "choice": "War Caster · +1 WIS",
+          "result": "WIS 18. Advantage on concentration saves and an optional spell opportunity reaction."
+        },
+        {
+          "level": 9,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 15,
+          "choice": "Healer · +1 CHA",
+          "result": "CHA 14. Additional healing equal to proficiency bonus when restoring HP, plus limited bonus-action healing. The nonspell heal is not a guaranteed flail trigger."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 16. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Dragon keeper",
+          "summary": "Secure concentration and reach Wisdom 20 before Bard.",
+          "choices": [
+            "WC-WIS",
+            "ASI-WIS2",
+            "HEAL-CHA",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            8,
+            20,
+            14
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Chalice keeper",
+          "summary": "Prioritize stronger healing and take Fey Touched for repositioning.",
+          "choices": [
+            "HEAL-WIS",
+            "ASI-WIS2",
+            "FEY-CHA",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            16,
+            8,
+            20,
+            14
+          ]
+        }
+      ],
+      "featOptions": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "HEAL-CHA",
+        "ASI-CON2",
+        "HEAL-WIS",
+        "FEY-CHA",
+        "SKILL-WIS",
+        "SKILL-CHA"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "HEAL-CHA",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "5": "Choose a ranged Wisdom cantrip for a safe fallback.",
+        "9": "Wisdom powers your control spells and Druid heals.",
+        "15": "Use utility spells when Charisma trails Wisdom.",
+        "19": "Maintain a safe line to the front rank."
+      },
+      "featContext": "Use Druid spells for saving throws and Bard spells for utility. Choose the Wisdom version of Healing Word when available.",
+      "shortName": "Astral Martyr",
+      "pitch": "Leave the bloodletting to Rui. Protect a control spell in Dragon or split one heal across two allies with Chalice.",
+      "slug": "astral-martyr",
+      "tags": [
+        "Ilmater",
+        "Starry Form"
+      ],
+      "routeNote": "Fighter 1 covers the heavy set. Take Druid through 10 before adding Bard. This gives up early War Magic for Cosmic Omen and stronger control during the middle of the campaign.",
+      "collection": "Ilmater",
+      "blade": {
+        "at": 17,
+        "feature": "War Magic",
+        "tip": "Mix a Wisdom cantrip and a ranged attack. Keep the bonus action for Healing Word or Combat Inspiration."
+      },
+      "combatSteps": [
+        [
+          "Fighter 1",
+          "Set your marks",
+          "Use heavy armour and a shield. With the Ilmater set, place long marks before combat and pay for a short prayer on your first turn."
+        ],
+        [
+          "Druid 1",
+          "Anchor the front line",
+          "Give Martyrdom to Rui and Anchoring to a second ally. Stay free of Bleeding for concentration. Save Healing Word for a spent bonus action."
+        ],
+        [
+          "Druid 3",
+          "Choose a constellation",
+          "Chalice adds a second heal after a levelled heal. Dragon protects a concentration spell. Activate early so Healing Word has the next bonus action.",
+          "form"
+        ],
+        [
+          "Druid 5",
+          "Cover the approach",
+          "Use Dragon and Sleet Storm if enemies are advancing in a group. Leave an open path to marked allies.",
+          "control"
+        ],
+        [
+          "Druid 6",
+          "Spend the omen",
+          "Check Weal or Woe after resting. Save the reaction for a decisive save or attack.",
+          "reaction"
+        ],
+        [
+          "Bard 5",
+          "Mass Healing Word",
+          "Look for several injured allies with spent bonus actions. Check the log for separate refunds.",
+          "healing"
+        ],
+        [
+          "Bard 6",
+          "Attack between heals",
+          "Use one cantrip and a ranged attack. Keep the bonus action for a spell heal or Inspiration.",
+          "choice"
+        ]
+      ]
+    },
+    {
+      "id": "gale-sanguine-saint",
+      "name": "Gale",
+      "accent": "var(--character-gale)",
+      "build": "Light Cleric 12 / Stars Druid 8",
+      "variantLabel": "Sanguine Saint",
+      "subtitle": "Sanguine Saint",
+      "role": "Frontline healer and area damage",
+      "summary": "Give Rui Martyrdom and turn Gale’s kills into group healing. Choose this when the front line needs protection before it needs more damage.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          8,
+          17,
+          10
+        ],
+        "end": [
+          8,
+          14,
+          20,
+          8,
+          20,
+          10
+        ]
+      },
+      "why": [
+        "Choose Ilmater directly on respec when available. This saves Stoic for a different character.",
+        "Halo of Hope starts the aura while your action goes to a prayer. Warding Flare covers an ally between turns."
+      ],
+      "gear": [
+        {
+          "title": "Flail of Holy Fervor",
+          "text": "A levelled spell heal can grant its recipient +1d4 to attack rolls for the rest of combat once per turn. Heal the intended striker first. The flail and Halo of Hope are shared with Shadowheart."
+        },
+        {
+          "title": "Halo of Hope + heavy armour",
+          "text": "The shield starts combat with two turns of radiant Spirit Guardians in heavy armour. Spend the opening action on a prayer and walk close enough to catch enemies. Avoid doubling up on the same aura."
+        },
+        {
+          "title": "Cloak swap",
+          "text": "Try Cloak of the Jaguar to give healed allies Dragon’s Fangs and Lightning Charges. The gloves retain Unbroken, but you lose Preaching."
+        },
+        {
+          "title": "Ilmater access",
+          "text": "Choose Ilmater as your deity when possible. Otherwise socket Stoic into the equipped headwear."
+        },
+        {
+          "title": "One Stigma per ally",
+          "text": "Martyrdom prevents incoming crits and can target Gale. Anchoring prevents forced movement on an ally. Put these long marks on different people before combat. Praying over an existing mark gives three turns of Bless instead of replacing it."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "First cast a prayer in combat. On later turns Unbroken waives the action for one Thread or Preaching within 2 m. The cloak and gloves share this benefit. Thread gives an ally another bonus action for two turns."
+        },
+        {
+          "title": "Cloak of the Sixth Pit · uncommon",
+          "text": "Preaching rerolls an attack roll below 10 once per attack for two turns. Upgrade to rare for healing across marks, then very rare to waive the first prayer’s action cost."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Use the AC 17 copy. When Gale lands the killing blow, Intercession heals him and allies carrying his Stigmata for 1d6. Ring of the Red Window supplies Anchoring."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Healing Word",
+          "text": "Heal a hurt ally carrying a non-Thread Stigma after they spend a bonus action. A refill cannot increase their maximum. Intercession and potions do not count as spell heals."
+        },
+        {
+          "title": "Radiance of the Dawn",
+          "text": "Position among weakened enemies to score the killing blow and trigger Intercession. Check for radiant retaliation first."
+        },
+        {
+          "title": "Warding Flare",
+          "text": "Use the reaction to prevent a dangerous hit even when Gale is spending his own turn on prayers."
+        },
+        {
+          "title": "Chalice Healing",
+          "text": "Cast a levelled healing spell on a wounded ally, then use the free Chalice heal on a second wound. Only the spell can refund a bonus action. The Chalice heal and repeat Aura of Vitality heal lack the spell flag."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before combat",
+          "text": "Mark Rui with Martyrdom and a second melee ally with Anchoring. Keep Gale unmarked for concentration."
+        },
+        {
+          "title": "At level 9",
+          "text": "Enter with Halo of Hope. Pay for Preaching near a ranged ally, then move the aura onto weakened enemies. Save Warding Flare for a dangerous hit."
+        },
+        {
+          "title": "Next turn",
+          "text": "Give a free Thread to a fresh ally. Use Radiance of the Dawn to finish the group. Heal a wounded marked ally after they spend a bonus action."
+        }
+      ],
+      "notes": [
+        "Intercession and temporary HP help survival. Neither is a substitute for a spell heal when the goal is a refund.",
+        "Druid forms start at character level 15. Your entire level 9 routine works as a single-class Cleric.",
+        "Stigmata cause Bleeding on application and at the start of combat turns. Healing clears Bleeding until it returns. A downed bearer can consume the mark to rise at half HP with Action Surge. Watch for physical vulnerability while Burden of the Crying God is active above half HP.",
+        "Based on AMP 22.74.1.2, AMP Plus 1.9.2.33 and BEYOND 4.11.16.2. Verify cross-mod triggers in the combat log before spending rare shards."
+      ],
+      "alternatives": [
+        {
+          "title": "If the fight starts at range",
+          "text": "Use Fireball or a control spell first. Pay for a prayer once allies close to 2 m."
+        },
+        {
+          "title": "The refund window",
+          "text": "When Rui and Gale can act together, mark Rui with Martyrdom, Anchoring or Preaching. Let her spend a bonus action on Rage. Before she ends her turn, cast Healing Word while she is hurt. Check for a restored bonus action, then use Flurry or Giant’s Might. Thread grants capacity and does not qualify for this refund."
+        },
+        {
+          "title": "If initiative separates them",
+          "text": "Give an unmarked Rui Thread before her turn. Save Healing Word for an injury. Once Gale can cast Mass Healing Word, try it after several marked allies spend bonus actions and check each refund separately."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Cleric 1",
+          "split": "Cleric 1",
+          "gain": "Choose Ilmater and Divine Order · Protector. Equip heavy armour, a shield and the flail. Prepare Healing Word.",
+          "counts": {
+            "Cleric": 1
+          },
+          "milestone": "Protector"
+        },
+        {
+          "level": 2,
+          "take": "Cleric 2",
+          "split": "Cleric 2",
+          "gain": "Channel Divinity comes online. Save a use for your domain feature from next level.",
+          "counts": {
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Cleric 3",
+          "split": "Cleric 3",
+          "gain": "Choose Light. Use Warding Flare to protect a threatened ally.",
+          "counts": {
+            "Cleric": 3
+          },
+          "milestone": "Warding Flare"
+        },
+        {
+          "level": 4,
+          "take": "Cleric 4",
+          "split": "Cleric 4",
+          "gain": "War Caster · +1 WIS. WIS 18. Advantage on concentration saves and an optional spell opportunity reaction. Keep a low-level slot for emergencies.",
+          "counts": {
+            "Cleric": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Cleric 5",
+          "split": "Cleric 5",
+          "gain": "Prepare Mass Healing Word and Spirit Guardians. Spread the party out enough to cover both flanks.",
+          "counts": {
+            "Cleric": 5
+          },
+          "milestone": "Spirit Guardians"
+        },
+        {
+          "level": 6,
+          "take": "Cleric 6",
+          "split": "Cleric 6",
+          "gain": "Improved Warding Flare can also give temporary HP and recovers on short rests.",
+          "counts": {
+            "Cleric": 6
+          },
+          "milestone": "Improved Flare"
+        },
+        {
+          "level": 7,
+          "take": "Cleric 7",
+          "split": "Cleric 7",
+          "gain": "Take Potent Spellcasting if offered. Prepare Death Ward for a teammate who lacks a Stigma.",
+          "counts": {
+            "Cleric": 7
+          }
+        },
+        {
+          "level": 8,
+          "take": "Cleric 8",
+          "split": "Cleric 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive. Prioritize your spell DC.",
+          "counts": {
+            "Cleric": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Cleric 9",
+          "split": "Cleric 9",
+          "gain": "Prepare Greater Restoration and a fifth-level area spell. Keep a lower slot for Healing Word.",
+          "counts": {
+            "Cleric": 9
+          },
+          "milestone": "Fifth-level spells"
+        },
+        {
+          "level": 10,
+          "take": "Cleric 10",
+          "split": "Cleric 10",
+          "gain": "Reserve Divine Intervention for a genuine emergency. Read the confirmation before spending it.",
+          "counts": {
+            "Cleric": 10
+          }
+        },
+        {
+          "level": 11,
+          "take": "Cleric 11",
+          "split": "Cleric 11",
+          "gain": "Prepare Heal for a large single-target recovery. Use a cheaper spell when you only need the refund.",
+          "counts": {
+            "Cleric": 11
+          },
+          "milestone": "Heal"
+        },
+        {
+          "level": 12,
+          "take": "Cleric 12",
+          "split": "Cleric 12",
+          "gain": "Alert · +1 CON. CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Complete the domain route before adding Druid.",
+          "counts": {
+            "Cleric": 12
+          }
+        },
+        {
+          "level": 13,
+          "take": "Druid 1",
+          "split": "Cleric 12 / Druid 1",
+          "gain": "Add Longstrider and a utility cantrip. Both classes use Wisdom.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 14,
+          "take": "Druid 2",
+          "split": "Cleric 12 / Druid 2",
+          "gain": "Save Wild Shape charges for your circle feature.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 15,
+          "take": "Druid 3",
+          "split": "Cleric 12 / Druid 3",
+          "gain": "Take Circle of Stars. Use Chalice to split healing or Dragon to hold concentration under pressure.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 3
+          },
+          "milestone": "Starry Form"
+        },
+        {
+          "level": 16,
+          "take": "Druid 4",
+          "split": "Cleric 12 / Druid 4",
+          "gain": "Tough · +1 CON. CON 18. Add 2 maximum HP per character level. Prepare a utility option to free a Cleric preparation.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 17,
+          "take": "Druid 5",
+          "split": "Cleric 12 / Druid 5",
+          "gain": "Prepare Plant Growth to slow reinforcements without using concentration.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 18,
+          "take": "Druid 6",
+          "split": "Cleric 12 / Druid 6",
+          "gain": "Cosmic Omen gives Gale a reaction to change an important roll. Check which omen is active after resting.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 6
+          },
+          "milestone": "Cosmic Omen"
+        },
+        {
+          "level": 19,
+          "take": "Druid 7",
+          "split": "Cleric 12 / Druid 7",
+          "gain": "Prepare Freedom of Movement for a melee ally.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 7
+          }
+        },
+        {
+          "level": 20,
+          "take": "Druid 8",
+          "split": "Cleric 12 / Druid 8",
+          "gain": "Ability Improvement · +2 CON. CON 20. Direct ability investment; no additional feat passive. Use Chalice for split healing and Dragon to maintain the aura.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 8
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "War Caster · +1 WIS",
+          "result": "WIS 18. Advantage on concentration saves and an optional spell opportunity reaction."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 12,
+          "choice": "Alert · +1 CON",
+          "result": "CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets."
+        },
+        {
+          "level": 16,
+          "choice": "Tough · +1 CON",
+          "result": "CON 18. Add 2 maximum HP per character level."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 20. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Hold the aura",
+          "summary": "Protect concentration first and reach Wisdom 20 at Cleric 8.",
+          "choices": [
+            "WC-WIS",
+            "ASI-WIS2",
+            "AL-CON",
+            "TO-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            20,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Field medic",
+          "summary": "Lead with Healer and take Tough before Alert for a deeper HP pool.",
+          "choices": [
+            "HEAL-WIS",
+            "ASI-WIS2",
+            "TO-CON",
+            "AL-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            20,
+            8,
+            20,
+            10
+          ]
+        }
+      ],
+      "featOptions": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "AL-CON",
+        "TO-CON",
+        "ASI-CON2",
+        "HEAL-WIS",
+        "SPEED-CON",
+        "FEY-WIS",
+        "SKILL-WIS"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "AL-CON",
+        "TO-CON",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "4": "Keep a low-level slot for emergencies.",
+        "8": "Prioritize your spell DC.",
+        "12": "Complete the domain route before adding Druid.",
+        "16": "Prepare a utility option to free a Cleric preparation.",
+        "20": "Use Chalice for split healing and Dragon to maintain the aura."
+      },
+      "featContext": "Keep Wisdom high. Trade Alert for Speedy if moving the aura into place is the limiting factor.",
+      "shortName": "Sanguine Saint",
+      "pitch": "Walk in with radiant guardians, protect Rui and finish wounded groups to heal every marked ally.",
+      "slug": "sanguine-saint",
+      "tags": [
+        "Ilmater",
+        "Radiant support"
+      ],
+      "routeNote": "Stay Light Cleric through 12 for the early domain features, sixth-level spells and three feats. Add Stars for Dragon, Chalice and Cosmic Omen.",
+      "collection": "Ilmater",
+      "combatSteps": [
+        [
+          "Cleric 1",
+          "Give Rui the first move",
+          "Mark Rui with Martyrdom before combat. Open with Thread on another ally or Preaching on a striker. On later turns give one of those prayers for free."
+        ],
+        [
+          "Cleric 3",
+          "Shield a striker",
+          "Spend Warding Flare on a threatening attack. Keep Healing Word for the ally who just spent a bonus action.",
+          "reaction"
+        ],
+        [
+          "Cleric 5",
+          "Recover spent actions",
+          "Wait for wounded allies with different marks to spend their bonus actions, then cast Mass Healing Word. Check the refunds before ending their turns.",
+          "healing"
+        ],
+        [
+          "Cleric 5",
+          "Finish with radiance",
+          "Start with the shield aura. Use Radiance of the Dawn when several enemies are low enough to trigger Intercession.",
+          "control"
+        ],
+        [
+          "Cleric 11",
+          "Choose the right heal",
+          "Use Heal when an ally is close to falling. A small spell is enough to trigger Right Hand on a wounded marked ally.",
+          "healing"
+        ],
+        [
+          "Druid 3",
+          "Choose a constellation",
+          "Chalice adds a second heal after a levelled heal. Dragon protects a concentration spell. Activate early so Healing Word has the next bonus action.",
+          "form"
+        ]
+      ]
+    },
+    {
+      "id": "gale-plague-saint",
+      "name": "Gale",
+      "accent": "var(--character-gale)",
+      "build": "Death Cleric 12 / Spores Druid 8",
+      "variantLabel": "Plague Saint",
+      "subtitle": "Plague Saint",
+      "role": "Necrotic control and attrition",
+      "summary": "Play in naturally dim areas. Gale marks allies for protection, then turns a cluster of enemies into a source of chaos without blanketing the party in Darkness.",
+      "stats": {
+        "start": [
+          8,
+          14,
+          16,
+          8,
+          17,
+          10
+        ],
+        "end": [
+          8,
+          14,
+          20,
+          8,
+          20,
+          10
+        ]
+      },
+      "why": [
+        "Death and Spores share Wisdom. Reaper lets one cast pressure two targets before the party closes.",
+        "The helm checks necrotic damage for Fetid Rot. Blindness is needed for the crit bonus alone."
+      ],
+      "gear": [
+        {
+          "title": "Cult’s Ceremonial Helm · very rare",
+          "text": "Necrotic damage can apply five turns of Fetid Rot. Obscured foes take a necrotic tick and risk Madness on a failed Wisdom save. Bright light can end the effect early."
+        },
+        {
+          "title": "Adamantium Bulwark",
+          "text": "Avoid Halo of Hope when you want to start with necrotic Spirit Guardians. Pair this shield with the flail for spell healing."
+        },
+        {
+          "title": "Flail of Holy Fervor",
+          "text": "A levelled spell heal can grant its recipient +1d4 to attack rolls for the rest of combat once per turn. Heal the intended striker first. The flail and Halo of Hope are shared with Shadowheart."
+        },
+        {
+          "title": "Ilmater access",
+          "text": "Choose Ilmater as your deity when possible. Otherwise socket Stoic into the equipped headwear."
+        },
+        {
+          "title": "One Stigma per ally",
+          "text": "Martyrdom prevents incoming crits and can target Gale. Anchoring prevents forced movement on an ally. Put these long marks on different people before combat. Praying over an existing mark gives three turns of Bless instead of replacing it."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "First cast a prayer in combat. On later turns Unbroken waives the action for one Thread or Preaching within 2 m. The cloak and gloves share this benefit. Thread gives an ally another bonus action for two turns."
+        },
+        {
+          "title": "Cloak of the Sixth Pit · uncommon",
+          "text": "Preaching rerolls an attack roll below 10 once per attack for two turns. Upgrade to rare for healing across marks, then very rare to waive the first prayer’s action cost."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Use the AC 17 copy. When Gale lands the killing blow, Intercession heals him and allies carrying his Stigmata for 1d6. Ring of the Red Window supplies Anchoring."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Healing Word",
+          "text": "Heal a hurt ally carrying a non-Thread Stigma after they spend a bonus action. A refill cannot increase their maximum. Intercession and potions do not count as spell heals."
+        },
+        {
+          "title": "Toll the Dead",
+          "text": "Use Reaper against two already wounded enemies. This saving-throw cantrip can spread rot but cannot critically hit."
+        },
+        {
+          "title": "Spirit Guardians · necrotic",
+          "text": "Catch enemies close to Gale and watch their condition icons. Protect concentration and stay away from strong light."
+        },
+        {
+          "title": "Inflict Wounds",
+          "text": "Use the attack roll on a blinded enemy for the helm bonus. Save the slot against necrotic immunity."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before combat",
+          "text": "Mark Rui with Martyrdom and a second melee ally with Anchoring. Keep Gale unmarked for concentration."
+        },
+        {
+          "title": "At level 9",
+          "text": "If already surrounded, cast necrotic Spirit Guardians first. Otherwise pay for Thread on a fresh ally and move toward a dim choke point."
+        },
+        {
+          "title": "Next turn",
+          "text": "If primed, give a free prayer. Use Reaper on surviving pairs or Inflict Wounds on a blind target. Heal marked allies after they act."
+        }
+      ],
+      "notes": [
+        "Check the log for the rot save and Madness. Keep allies away from a confused target and switch to radiant damage against necrotic immunity.",
+        "Druid forms start at character level 15. Your entire level 9 routine works as a single-class Cleric.",
+        "Stigmata cause Bleeding on application and at the start of combat turns. Healing clears Bleeding until it returns. A downed bearer can consume the mark to rise at half HP with Action Surge. Watch for physical vulnerability while Burden of the Crying God is active above half HP.",
+        "Based on AMP 22.74.1.2, AMP Plus 1.9.2.33 and BEYOND 4.11.16.2. Verify cross-mod triggers in the combat log before spending rare shards."
+      ],
+      "alternatives": [
+        {
+          "title": "In sunlight",
+          "text": "Spend your action on direct damage or control. Save the rot plan for a dim encounter."
+        },
+        {
+          "title": "The refund window",
+          "text": "When Rui and Gale can act together, mark Rui with Martyrdom, Anchoring or Preaching. Let her spend a bonus action on Rage. Before she ends her turn, cast Healing Word while she is hurt. Check for a restored bonus action, then use Flurry or Giant’s Might. Thread grants capacity and does not qualify for this refund."
+        },
+        {
+          "title": "If initiative separates them",
+          "text": "Give an unmarked Rui Thread before her turn. Save Healing Word for an injury. Once Gale can cast Mass Healing Word, try it after several marked allies spend bonus actions and check each refund separately."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Cleric 1",
+          "split": "Cleric 1",
+          "gain": "Choose Ilmater and Divine Order · Protector. Equip heavy armour, a shield and the flail. Prepare Healing Word.",
+          "counts": {
+            "Cleric": 1
+          },
+          "milestone": "Protector"
+        },
+        {
+          "level": 2,
+          "take": "Cleric 2",
+          "split": "Cleric 2",
+          "gain": "Channel Divinity comes online. Save a use for your domain feature from next level.",
+          "counts": {
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 3,
+          "take": "Cleric 3",
+          "split": "Cleric 3",
+          "gain": "Choose Death. Reaper adds a second target to eligible Necromancy cantrips. Learn Toll the Dead.",
+          "counts": {
+            "Cleric": 3
+          },
+          "milestone": "Reaper"
+        },
+        {
+          "level": 4,
+          "take": "Cleric 4",
+          "split": "Cleric 4",
+          "gain": "War Caster · +1 WIS. WIS 18. Advantage on concentration saves and an optional spell opportunity reaction. Keep a low-level slot for emergencies.",
+          "counts": {
+            "Cleric": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Cleric 5",
+          "split": "Cleric 5",
+          "gain": "Prepare Mass Healing Word and Spirit Guardians. Spread the party out enough to cover both flanks.",
+          "counts": {
+            "Cleric": 5
+          },
+          "milestone": "Spirit Guardians"
+        },
+        {
+          "level": 6,
+          "take": "Cleric 6",
+          "split": "Cleric 6",
+          "gain": "Inescapable Destruction helps against necrotic resistance. Keep a different damage type for immunity.",
+          "counts": {
+            "Cleric": 6
+          },
+          "milestone": "Pierce resistance"
+        },
+        {
+          "level": 7,
+          "take": "Cleric 7",
+          "split": "Cleric 7",
+          "gain": "Take Potent Spellcasting if offered. Prepare Death Ward for a teammate who lacks a Stigma.",
+          "counts": {
+            "Cleric": 7
+          }
+        },
+        {
+          "level": 8,
+          "take": "Cleric 8",
+          "split": "Cleric 8",
+          "gain": "Ability Improvement · +2 WIS. WIS 20. Direct ability investment; no additional feat passive. Prioritize your spell DC.",
+          "counts": {
+            "Cleric": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Cleric 9",
+          "split": "Cleric 9",
+          "gain": "Prepare Greater Restoration and a fifth-level area spell. Keep a lower slot for Healing Word.",
+          "counts": {
+            "Cleric": 9
+          },
+          "milestone": "Fifth-level spells"
+        },
+        {
+          "level": 10,
+          "take": "Cleric 10",
+          "split": "Cleric 10",
+          "gain": "Reserve Divine Intervention for a genuine emergency. Read the confirmation before spending it.",
+          "counts": {
+            "Cleric": 10
+          }
+        },
+        {
+          "level": 11,
+          "take": "Cleric 11",
+          "split": "Cleric 11",
+          "gain": "Prepare Heal for a large single-target recovery. Use a cheaper spell when you only need the refund.",
+          "counts": {
+            "Cleric": 11
+          },
+          "milestone": "Heal"
+        },
+        {
+          "level": 12,
+          "take": "Cleric 12",
+          "split": "Cleric 12",
+          "gain": "Alert · +1 CON. CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets. Complete the domain route before adding Druid.",
+          "counts": {
+            "Cleric": 12
+          }
+        },
+        {
+          "level": 13,
+          "take": "Druid 1",
+          "split": "Cleric 12 / Druid 1",
+          "gain": "Add Longstrider and a utility cantrip. Both classes use Wisdom.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 1
+          }
+        },
+        {
+          "level": 14,
+          "take": "Druid 2",
+          "split": "Cleric 12 / Druid 2",
+          "gain": "Save Wild Shape charges for your circle feature.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 2
+          }
+        },
+        {
+          "level": 15,
+          "take": "Druid 3",
+          "split": "Cleric 12 / Druid 3",
+          "gain": "Choose Spores. Activate Symbiotic Entity for 12 temporary HP and stay near the edge of melee.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 3
+          },
+          "milestone": "Symbiosis"
+        },
+        {
+          "level": 16,
+          "take": "Druid 4",
+          "split": "Cleric 12 / Druid 4",
+          "gain": "Tough · +1 CON. CON 18. Add 2 maximum HP per character level. Prepare a utility option to free a Cleric preparation.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 4
+          }
+        },
+        {
+          "level": 17,
+          "take": "Druid 5",
+          "split": "Cleric 12 / Druid 5",
+          "gain": "Prepare Plant Growth to slow reinforcements without using concentration.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 5
+          }
+        },
+        {
+          "level": 18,
+          "take": "Druid 6",
+          "split": "Cleric 12 / Druid 6",
+          "gain": "Fungal Infestation competes with Halo of Spores for your reaction. Use a corpse only when a summon can hold a lane.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 6
+          },
+          "milestone": "Fungal Infestation"
+        },
+        {
+          "level": 19,
+          "take": "Druid 7",
+          "split": "Cleric 12 / Druid 7",
+          "gain": "Prepare Freedom of Movement for a melee ally.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 7
+          }
+        },
+        {
+          "level": 20,
+          "take": "Druid 8",
+          "split": "Cleric 12 / Druid 8",
+          "gain": "Ability Improvement · +2 CON. CON 20. Direct ability investment; no additional feat passive. Symbiotic Entity reaches 32 temporary HP. Reapply it before a demanding fight.",
+          "counts": {
+            "Cleric": 12,
+            "Druid": 8
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "War Caster · +1 WIS",
+          "result": "WIS 18. Advantage on concentration saves and an optional spell opportunity reaction."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 WIS",
+          "result": "WIS 20. Direct ability investment; no additional feat passive."
+        },
+        {
+          "level": 12,
+          "choice": "Alert · +1 CON",
+          "result": "CON 17. Add proficiency bonus to initiative; particularly helpful for acting before party setup targets."
+        },
+        {
+          "level": 16,
+          "choice": "Tough · +1 CON",
+          "result": "CON 18. Add 2 maximum HP per character level."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 20. Direct ability investment; no additional feat passive."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Hold the aura",
+          "summary": "Protect concentration first and reach Wisdom 20 at Cleric 8.",
+          "choices": [
+            "WC-WIS",
+            "ASI-WIS2",
+            "AL-CON",
+            "TO-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            20,
+            8,
+            20,
+            10
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Field medic",
+          "summary": "Lead with Healer and take Tough before Alert for a deeper HP pool.",
+          "choices": [
+            "HEAL-WIS",
+            "ASI-WIS2",
+            "TO-CON",
+            "AL-CON",
+            "ASI-CON2"
+          ],
+          "end": [
+            8,
+            14,
+            20,
+            8,
+            20,
+            10
+          ]
+        }
+      ],
+      "featOptions": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "AL-CON",
+        "TO-CON",
+        "ASI-CON2",
+        "HEAL-WIS",
+        "SPEED-CON",
+        "FEY-WIS",
+        "SKILL-WIS"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "WC-WIS",
+        "ASI-WIS2",
+        "AL-CON",
+        "TO-CON",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "4": "Keep a low-level slot for emergencies.",
+        "8": "Prioritize your spell DC.",
+        "12": "Complete the domain route before adding Druid.",
+        "16": "Prepare a utility option to free a Cleric preparation.",
+        "20": "Symbiotic Entity reaches 32 temporary HP. Reapply it before a demanding fight."
+      },
+      "featContext": "Keep Wisdom high. Trade Alert for Speedy if moving the aura into place is the limiting factor.",
+      "shortName": "Plague Saint",
+      "pitch": "Use necrotic damage to spread Fetid Rot, then pressure survivors with spores and madness.",
+      "slug": "plague-saint",
+      "tags": [
+        "Ilmater",
+        "Necrotic control"
+      ],
+      "routeNote": "Stay Death Cleric through 12 for the early domain features, sixth-level spells and three feats. Add Spores for temporary HP and a choice of reactions.",
+      "collection": "Ilmater",
+      "combatSteps": [
+        [
+          "Cleric 1",
+          "Give Rui the first move",
+          "Mark Rui with Martyrdom before combat. Open with Thread on another ally or Preaching on a striker. On later turns give one of those prayers for free."
+        ],
+        [
+          "Cleric 3",
+          "Spread the rot",
+          "Use Reaper on two nearby enemies with an eligible Necromancy cantrip. Check for Fetid Rot on each.",
+          "choice"
+        ],
+        [
+          "Cleric 5",
+          "Recover spent actions",
+          "Wait for wounded allies with different marks to spend their bonus actions, then cast Mass Healing Word. Check the refunds before ending their turns.",
+          "healing"
+        ],
+        [
+          "Cleric 5",
+          "Walk the dim edge",
+          "Concentrate on necrotic Spirit Guardians. Move close to shaded enemies and use spare actions for Reaper.",
+          "control"
+        ],
+        [
+          "Cleric 11",
+          "Choose the right heal",
+          "Use Heal when an ally is close to falling. A small spell is enough to trigger Right Hand on a wounded marked ally.",
+          "healing"
+        ],
+        [
+          "Druid 3",
+          "Raise the spore buffer",
+          "Use Symbiotic Entity before entering the pack. Leave the bonus action for Healing Word.",
+          "form"
+        ]
+      ]
+    }
+  ]
 }

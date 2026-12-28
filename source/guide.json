@@ -1,7 +1,7 @@
 {
   "title": "Tao’s new party",
   "subtitle": "Party progression, build comparisons and combat plans",
-  "updated": "24 December 2026",
+  "updated": "28 December 2026",
   "assumptions": [
     "Psi Warrior is Lae’zel’s current subclass. Karlach defaults to Hellspeaker and uses spell slots primarily for smites and utility. Her level 4 feat can be changed for each plan. The full casters keep their Careful Spell selections.",
     "Starting abilities include the normal +2/+1 allocation and use 27-point buy. Final abilities include the listed class feats, but no permanent quest bonuses, elixirs, or unidentified equipment.",
@@ -2193,6 +2193,13 @@
       },
       "description": "More evocation options and limited extra evocation damage paid with hit dice. Does not grant Sculpt Spells.",
       "label": "Evocation Adept · +1 CHA"
+    },
+    "BLADE-ADEPT": {
+      "name": "Blade Cantrip Adept",
+      "label": "Blade Cantrip Adept",
+      "group": "BLADE-ADEPT",
+      "delta": {},
+      "description": "Choose Decaying Blade and a second blade cantrip. War Magic disables this feat’s separate bonus attack."
     }
   },
   "roster": [

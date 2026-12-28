@@ -870,7 +870,7 @@ export function mount(data) {
         );
         target?.focus();
       } else if (entry.dialog === 'builds') {
-        dialogView('builds');
+        dialogView('builds', '', entry.collection);
         byToken(entry.pickerFocus)?.focus({ preventScroll: true });
         pop.scrollTop = entry.pickerScroll || 0;
         pop.querySelector('.dialogBody').scrollTop = entry.pickerBody || 0;
@@ -999,6 +999,7 @@ export function mount(data) {
       '<div class="row wrap actions">' +
       (c.builds.length > 1
         ? btn('builds', 'All ' + c.builds.length + ' builds', 'builds') +
+          (c.builds.some((x) => x.base.collection === 'Ilmater') ? btn('builds:Ilmater', 'Ilmater', 'gear') : '') +
           btn('compare', 'Compare', 'compare')
         : btn('tactics', 'Party tactics', 'notes')) +
       '</div></div></div><nav class="sections" aria-label="Build sections">' +
@@ -1902,15 +1903,23 @@ export function mount(data) {
     paths: 'Compare feat paths',
     share: 'Copy link',
   };
-  function buildsList(c, b) {
+  function buildsList(c, b, collection) {
+    const subset = c.builds.filter((x) => x.base.collection === 'Ilmater');
+    const filtered = collection === 'Ilmater' && subset.length > 0;
+    const tabs = subset.length
+      ? '<div class="row subNav" role="group" aria-label="Build collection">' +
+        '<button class="btn" data-act="collection:all" aria-pressed="' + !filtered + '">All builds</button>' +
+        '<button class="btn" data-act="collection:Ilmater" aria-pressed="' + filtered + '">Ilmater · ' + subset.length + '</button></div>'
+      : '';
     return (
+      tabs +
       '<p class="sub">' +
       'Preview a build at level ' +
       N() +
       ' or compare it with ' +
       esc(b.name) +
       '. Each build keeps its own feat picks.</p><div class="buildList">' +
-      c.builds
+      (filtered ? subset : c.builds)
         .map(
           (x) =>
             '<div class="buildOption"><button class="buildTile" data-act="build:' +
@@ -2381,7 +2390,7 @@ export function mount(data) {
     focusEl.focus({ preventScroll: true });
     el.classList.add('chosenFeat');
   }
-  function dialogView(type, focus = '') {
+  function dialogView(type, focus = '', collection = '') {
     const c = C(),
       b = B(),
       wasOpen = pop.open;
@@ -2437,8 +2446,8 @@ export function mount(data) {
       body = tactics();
     }
     if (type === 'builds') {
-      title = 'All ' + c.builds.length + ' builds';
-      body = buildsList(c, b);
+      title = collection === 'Ilmater' ? 'Ilmater builds' : 'All ' + c.builds.length + ' builds';
+      body = buildsList(c, b, collection);
     }
     if (type === 'compare') body = comparison(c, b);
     if (type === 'timeline') {
@@ -2466,6 +2475,7 @@ export function mount(data) {
     }
     if (!wasOpen) lastTrigger = document.activeElement;
     openDialogEntry(type);
+    if (type === 'builds' && !historyBusy) replaceEntry({ collection });
     pop.dataset.type = type;
     pop.innerHTML =
       '<div class="row between dialogHead"><div><div class="eyebrow">' +
@@ -2669,6 +2679,10 @@ export function mount(data) {
     const el = e.target.closest('[data-act]');
     if (!el) return;
     const [k, v] = el.dataset.act.split(':');
+    if (k === 'collection' && pop.open && pop.dataset.type === 'builds') {
+      dialogView('builds', '[data-act="collection:' + v + '"]', v);
+      return;
+    }
     if (
       [
         'lineup',
@@ -2686,7 +2700,7 @@ export function mount(data) {
     ) {
       alternative = null;
       compareLevel = N();
-      dialogView(k);
+      dialogView(k, '', k === 'builds' ? v : '');
       return;
     }
     if ((k === 'compareWith' || k === 'build') && pop.open && pop.dataset.type === 'builds') {

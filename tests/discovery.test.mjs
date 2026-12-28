@@ -64,7 +64,10 @@ test('role, character, level and spell searches keep meaningful groups', () => {
   assert(seven.length >= 9 && seven.every((r) => r.c.id === 'wyll' && r.level === 7));
   const blades = search('Cerebral Blade');
   assert(blades.matchCount > blades.groups.length);
-  assert.equal(search('decaying blade').groups[0][0].b.id, 'wyll-mystic');
+  assert.equal(search('decaying blade', { scope: 'wyll' }).groups[0][0].b.id, 'wyll-mystic');
+  const decay = ids(search('decaying blade'));
+  for (const id of ['wyll-mystic', 'gale-crimson-confessor', 'gale-red-constellation'])
+    assert.ok(decay.includes(id), id);
   const calculators = search('crit calculator').groups.flat();
   assert.equal(calculators.length, 7);
   assert.ok(calculators.every((item) => item.action === 'storm'));

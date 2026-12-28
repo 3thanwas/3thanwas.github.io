@@ -11,6 +11,11 @@ export function progression(b) {
   const open = (a, t, s) => step(a, t, s, 'opener'),
     guard = (a, t, s) => step(a, t, s, 'reaction');
   const has = (s) => build.includes(s);
+  if (b.base?.combatSteps) {
+    for (const [take, title, text, slot = 'opener'] of b.base.combatSteps)
+      step(take, title, text, slot);
+    return rows.sort((a, b) => a.at - b.at);
+  }
   if (id.startsWith('astarion') || id === 'wyll-slayer') {
     const ast = id.startsWith('astarion');
     if (ast)

@@ -70,13 +70,11 @@ export function createRules(featCatalog) {
       if (option.group === 'EA' && base.id.startsWith('karlach'))
         description += ' Requires a racial prerequisite override for Karlach.';
       if (defaultPath) return { ...f, key: choices[i] };
-      const result =
-        abilityNames
+      const change = abilityNames
           .filter((a) => option.delta[a])
           .map((a) => a + ' ' + now[abilityNames.indexOf(a)])
-          .join(' / ') +
-        '. ' +
-        description;
+          .join(' / ');
+      const result = change ? change + '. ' + description : description;
       return { level: f.level, choice: option.label, result, key: choices[i] };
     });
     const unlock = (take) => 'Level ' + base.levels.find((row) => row.take === take)?.level;
@@ -119,6 +117,25 @@ export function createRules(featCatalog) {
         Druid: druid = 0,
       } = ranks;
       let facts = array(original.facts).slice();
+      if (base.collection === 'Ilmater') {
+        const bard = ranks.Bard || 0;
+        facts.push(['Attacks / action', bard >= 6 ? 2 : 1]);
+        if (base.blade)
+          facts.push(['Cantrip substitution', bard >= 6 ? 'One attack' : unlock('Bard 6')]);
+        if (base.build.includes('Champion Fighter')) {
+          const crit = critThresholds(ranks, 0, base.build).spell;
+          const adept = base.feats[groups.indexOf('BLADE-ADEPT')]?.level;
+          facts.push(['Crit before gear', crit + '+']);
+          if (level >= adept)
+            facts.push(['Decaying Blade · helm, blind, dagger, bleeding', crit - 3 + '+ projected']);
+        }
+        if (base.build.includes('Stars Druid'))
+          facts.push(['Starry Form', druid >= 10 ? 'Twinkling' : druid >= 3 ? 'Available' : unlock('Druid 3')]);
+        if (base.build.includes('Spores Druid'))
+          facts.push(['Symbiotic Entity', druid >= 3 ? 4 * druid + ' temp HP' : unlock('Druid 3')]);
+        const mass = base.levels.find((row) => row.take === 'Cleric 5' || row.take === 'Bard 5');
+        facts.push(['Mass Healing Word', level >= mass.level ? 'Available' : 'Level ' + mass.level]);
+      }
       if (base.id === 'astarion' || base.id.startsWith('astarion-mh-')) {
         const dex = mod(scores[1]),
           str = mod(scores[0]),
