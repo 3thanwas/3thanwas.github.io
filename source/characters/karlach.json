@@ -749,7 +749,7 @@
     "eaattack",
     "wartools"
   ],
-  "pickerHelp": "Start with Pact Smite for forced criticals. Compare Valkyrie for radiant attacks, Hollow Queen for control or Psychic Reaper for mobility.",
+  "pickerHelp": "Pact Smite is the default. Compare the dual-wield routes with three Ilmater options for dagger crits, two-target attacks or party protection.",
   "compare": {
     "heading": "Which fighting style fits Karlach?",
     "items": [
@@ -787,6 +787,21 @@
         "target": "karlach-psychic-reaper",
         "title": "Psychic Reaper",
         "text": "Convert both blades to psychic damage at level 8. Use Homing Strikes to land a crucial hit and reach 8d6 Sneak Attack at level 18."
+      },
+      {
+        "target": "karlach-sanguine-saint",
+        "title": "Sanguine Saint",
+        "text": "Blind a boss, mark it with Doom Song and turn Decaying Blade into a critical hit on a projected 13+ at level 18."
+      },
+      {
+        "target": "karlach-blood-confessor",
+        "title": "Blood Confessor",
+        "text": "Use Reaper to target two neighbours with Decaying Blade. At Fighter 11 you can still make two ordinary weapon attacks."
+      },
+      {
+        "target": "karlach-martyr-of-the-holy-avenger",
+        "title": "Martyr of the Holy Avenger",
+        "text": "Stand beside Rui with Holy Avenger drawn. Share spell resistance and saving throws, then turn a timely Healing Word into another bonus action."
       }
     ]
   },
@@ -4427,6 +4442,1437 @@
         "Psychic blades"
       ],
       "routeNote": "Ranger 5 → Rogue 5 → Ranger 7 → Rogue 11 → Ranger 9. Reach Psychic Blades at 8 and charm and fear immunity at 12. Take the larger Sneak Attack before finishing Ranger spells."
+    },
+    {
+      "id": "karlach-sanguine-saint",
+      "name": "Karlach",
+      "accent": "var(--character-karlach)",
+      "build": "Heroic Sorcerer 6 / Champion Fighter 4 / Carver Monster Hunter 6 / Apocalypse Cleric 4",
+      "variantLabel": "Sanguine Saint",
+      "subtitle": "Sanguine Saint",
+      "role": "Critical strikes and frontline prayers",
+      "summary": "What happens when Karlach misses on everything except a crit? Give her a second roll through Blindness and widen the crit range on that same attack. The cloak and boots keep the prayers going while Last Light occupies the glove slot.",
+      "stats": {
+        "start": [
+          8,
+          16,
+          14,
+          10,
+          8,
+          17
+        ],
+        "end": [
+          8,
+          20,
+          14,
+          10,
+          8,
+          20
+        ]
+      },
+      "why": [
+        "At level 11 the suggested line has 16 DEX and 18 CHA. The dagger uses Dexterity normally. Heroic Sorcery lets a proficient weapon use Charisma while Innate Sorcery is active. Check which modifier the blade cantrip uses in the log.",
+        "Use Sorcerer for Blindness. Doom Song has no Wisdom save and your prayers depend on equipment. Keep INT at least 10 for Expert Strike at 17. The armour’s +1 WIS is separate from the displayed scores."
+      ],
+      "gear": [
+        {
+          "title": "The Whispering Vein · rare",
+          "text": "Main hand. The +1 finesse dagger adds 1d6 necrotic damage. Your own Bleeding lowers the crit threshold by one. Crits make you bleed for three turns. Karlach gets no Dark Urge kill bonuses."
+        },
+        {
+          "title": "Cult’s Ceremonial Helm · very rare",
+          "text": "Use the Stoic headwear shard if you lack the Ilmater tag. The helm lowers the crit threshold by two for Necromancy spells against blinded targets. Necrotic damage can spread Fetid Rot in dim light."
+        },
+        {
+          "title": "Gloves of the Last Light · rare",
+          "text": "Gain +1 to melee attacks. A crit blinds for two turns if the target is susceptible. Against an already blinded foe, melee weapon attacks need one less to crit. The triggering roll gets no retroactive bonus."
+        },
+        {
+          "title": "Deserter’s Armour · very rare",
+          "text": "15 base AC and +1 WIS. Cast Bone on yourself for recurring Bleeding, physical resistance and 3 less damage taken at the cost of 3 m movement. A Stigma adds 1d4 radiant to melee weapon attacks."
+        },
+        {
+          "title": "Cloak of the Sixth Pit & Boots of the Trackless Vigil",
+          "text": "Preaching rerolls an ally’s attack below 10. Prophet gives a chance at Inspiration when a condition lands. Cast a prayer in combat to prime Unbroken. On later turns the pair shares one free prayer."
+        },
+        {
+          "title": "Ring of the Red Window & shield",
+          "text": "Anchor an ally who needs to hold position. Leave room for Preaching on a different ally. The ring’s prayer costs an action. A shield keeps the dagger hand free to attack."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Blindness or Astral Flood",
+          "text": "Use the weaker enemy save. Blindness tests CON without concentration. Astral Flood tests DEX for a brief window. Neither needs a weapon hit."
+        },
+        {
+          "title": "Decaying Blade & Shared Decay",
+          "text": "The initial roll is both a Necromancy spell and a melee weapon attack. Shared Decay is a separate spell attack, so exclude the glove reduction. Its nonlethal damage comes back at you."
+        },
+        {
+          "title": "Doom Song",
+          "text": "A bonus action and Channel Divinity lower the threshold by one. Quickened Blindness and Innate Sorcery also need that bonus action. Choose one each turn."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Before the pull",
+          "text": "Apply Bone to yourself and let Burden expire. This gives recurring Bleeding. Prime Unbroken separately in combat."
+        },
+        {
+          "title": "Level 11 with a partner",
+          "text": "Let Shadowheart try Blindness. Use Doom Song, pay for Preaching on an ally and Action Surge for Decaying Blade plus a stab."
+        },
+        {
+          "title": "Level 11 on your own",
+          "text": "Quicken Blindness, then attack. Delay Doom Song until next turn. Use Surge for a prayer if the fight will last."
+        },
+        {
+          "title": "Once established",
+          "text": "Give one free Preaching or Prophet to an unmarked ally each turn. Check that you are still bleeding before using the projected threshold."
+        }
+      ],
+      "notes": [
+        "Level 11 projects 15+ on Decaying Blade with Doom Song, self-Bleeding, Blind and both pieces. Champion brings 14+ at 12 and Hunter brings 13+ at 18. That last roll has a 40% crit chance, or 64% with uncancelled advantage. An ordinary stab then needs 15+.",
+        "Your Bleeding powers the dagger. Enemy Bleeding enables Recompense, healing you and your marked allies for 1d6 per qualifying melee hit. Healing can temporarily remove your dagger bonus. Verify threshold stacking in the combat log."
+      ],
+      "alternatives": [
+        {
+          "title": "Blind immunity",
+          "text": "Use Visions for advantage or Doom Song for crit range. Neither triggers the helm or the gloves’ blind-only reduction."
+        },
+        {
+          "title": "Need another bonus action?",
+          "text": "Swap Last Light for The Stayed Hands to give Thread. Lose automatic Blind on crit and one point of blind-dependent melee crit range."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Sorcerer 1",
+          "split": "Sorcerer 1",
+          "gain": "Take Decaying Blade, Shield and a ranged cantrip. Start Sorcerer for Constitution saves. Use light clothing and Mage Armour until level 3.",
+          "counts": {
+            "Sorcerer": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Sorcerer 2",
+          "split": "Sorcerer 2",
+          "gain": "Take Quickened and Careful Spell. Keep two points for a bonus-action Blindness next level.",
+          "counts": {
+            "Sorcerer": 2
+          },
+          "milestone": "Metamagic"
+        },
+        {
+          "level": 3,
+          "take": "Sorcerer 3",
+          "split": "Sorcerer 3",
+          "gain": "Choose Heroic Sorcery. Equip medium armour and a shield. Learn Blindness here to use Charisma.",
+          "counts": {
+            "Sorcerer": 3
+          },
+          "milestone": "Innate Bladework"
+        },
+        {
+          "level": 4,
+          "take": "Sorcerer 4",
+          "split": "Sorcerer 4",
+          "gain": "Fey Touched · +1 CHA. Bring your Sorcerer save DC up before learning area spells.",
+          "counts": {
+            "Sorcerer": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Sorcerer 5",
+          "split": "Sorcerer 5",
+          "gain": "Learn Astral Flood to test Dexterity instead of Constitution. Keep friends out of the cone.",
+          "counts": {
+            "Sorcerer": 5
+          },
+          "milestone": "Astral Flood"
+        },
+        {
+          "level": 6,
+          "take": "Sorcerer 6",
+          "split": "Sorcerer 6",
+          "gain": "Replace one of your two attacks with Decaying Blade. Follow with a regular dagger attack.",
+          "counts": {
+            "Sorcerer": 6
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 7,
+          "take": "Cleric 1",
+          "split": "Sorcerer 6 / Cleric 1",
+          "gain": "Prepare Healing Word and Bless. Choose Ilmater if available, otherwise socket Stoic.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 1
+          }
+        },
+        {
+          "level": 8,
+          "take": "Cleric 2",
+          "split": "Sorcerer 6 / Cleric 2",
+          "gain": "Gain Channel Divinity. Keep it for the toughest target once Apocalypse comes online.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 9,
+          "take": "Cleric 3",
+          "split": "Sorcerer 6 / Cleric 3",
+          "gain": "Choose Apocalypse. Doom Song lowers the party’s crit threshold against one foe. Visions gives advantage without applying Blind.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3
+          },
+          "milestone": "Doom Song"
+        },
+        {
+          "level": 10,
+          "take": "Fighter 1",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 1",
+          "gain": "Take Dueling for dagger and shield. Second Wind can clear your own Bleeding, so check the timing.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 1
+          }
+        },
+        {
+          "level": 11,
+          "take": "Fighter 2",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 2",
+          "gain": "At level 11, prime a prayer and Surge for attacks. If another ally supplies Blind, spend the bonus action on Doom Song.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 2
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 12,
+          "take": "Fighter 3",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3",
+          "gain": "Choose Champion. With all conditions active, check for a 14+ Decaying Blade crit.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3
+          },
+          "milestone": "Champion"
+        },
+        {
+          "level": 13,
+          "take": "Monster Hunter 1",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 1",
+          "gain": "Take weapon masteries for the weapons you actually carry. Keep the dagger in your main hand.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 14,
+          "take": "Monster Hunter 2",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 2",
+          "gain": "Studied Response can intercept an attack with a strike of your own. Choose a different fighting style from Fighter.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 2
+          },
+          "milestone": "Studied Response"
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 3",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 3",
+          "gain": "Choose Carver. Close Quarters adds damage to a melee hit and hinders the target’s next attack. It competes with Studied Response for your reaction.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 3
+          },
+          "milestone": "Carver"
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 4",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 DEX. Check your next Expert Strike bonus before spending the feat.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 17,
+          "take": "Monster Hunter 5",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 5",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon attack and damage rolls. Check the weapon line separately from Shared Decay.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
+        },
+        {
+          "level": 18,
+          "take": "Monster Hunter 6",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 3 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the weapon crit threshold by one. Confirm the modifier on the melee roll for Decaying Blade.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 3,
+            "Monster Hunter": 6
+          },
+          "milestone": "Improved hunting"
+        },
+        {
+          "level": 19,
+          "take": "Fighter 4",
+          "split": "Sorcerer 6 / Cleric 3 / Fighter 4 / Monster Hunter 6",
+          "gain": "Ability Improvement · +2 CHA. Revisit your dagger and spell modifiers after the Hunter stretch.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 3,
+            "Fighter": 4,
+            "Monster Hunter": 6
+          }
+        },
+        {
+          "level": 20,
+          "take": "Cleric 4",
+          "split": "Sorcerer 6 / Cleric 4 / Fighter 4 / Monster Hunter 6",
+          "gain": "Ability Improvement · +2 DEX. Finish Apocalypse 4. Keep direct control on the Sorcerer spell list.",
+          "counts": {
+            "Sorcerer": 6,
+            "Cleric": 4,
+            "Fighter": 4,
+            "Monster Hunter": 6
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Fey Touched · +1 CHA",
+          "result": "CHA 18. Misty Step and a selected 1st-level spell, each with a free long-rest cast. Great for saving slots. teleport uses a bonus action."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 DEX",
+          "result": "DEX 18. This feat raises the score directly."
+        },
+        {
+          "level": 19,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. This feat raises the score directly."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 DEX",
+          "result": "DEX 20. This feat raises the score directly."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Dagger first",
+          "summary": "Reach 18 CHA at level 4 and keep 16 DEX for every fight. Raise DEX at 16, CHA at 19 and DEX at 20.",
+          "choices": [
+            "FEY-CHA",
+            "ASI-DEX2",
+            "ASI-CHA2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            10,
+            8,
+            20
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Hunter investment",
+          "summary": "Start with 14 INT. Reach 18 CHA at 4 and 20 at 16. Expert Strike adds +2 at 17, then raise DEX twice.",
+          "choices": [
+            "ASI-CHA2",
+            "ASI-CHA2",
+            "ASI-DEX2",
+            "ASI-DEX2"
+          ],
+          "start": [
+            8,
+            14,
+            14,
+            14,
+            9,
+            16
+          ],
+          "end": [
+            8,
+            18,
+            14,
+            14,
+            9,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "FEY-CHA",
+        "ASI-DEX2",
+        "ASI-CHA2",
+        "WC-CHA",
+        "LEAD-CHA",
+        "LUCK-CHA"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "FEY-CHA",
+        "ASI-DEX2",
+        "ASI-CHA2",
+        "ASI-DEX2"
+      ],
+      "featLevelExtras": {
+        "4": "Bring your Sorcerer save DC up before learning area spells.",
+        "16": "Check your next Expert Strike bonus before spending the feat.",
+        "19": "Revisit your dagger and spell modifiers after the Hunter stretch.",
+        "20": "Finish Apocalypse 4. Keep direct control on the Sorcerer spell list."
+      },
+      "featContext": "Only one feat by 11. Fey Touched gives a short teleport to offset Bone. Pick War Caster if you rely on concentration. The Hunter path trades early dagger accuracy and initiative for a late weapon bonus.",
+      "shortName": "Sanguine Saint",
+      "pitch": "Blind a boss, mark it with Doom Song and turn Decaying Blade into a critical hit on a projected 13+ at level 18.",
+      "slug": "sanguine-saint",
+      "tags": [
+        "Ilmater",
+        "Dagger crits"
+      ],
+      "routeNote": "Stay Sorcerer through War Magic. Learn Doom Song, take Action Surge at 11 and Champion at 12, then finish Hunter 6 before returning for the last two feats.",
+      "collection": "Ilmater",
+      "combatSteps": [
+        [
+          "Sorcerer 1",
+          "Use a finesse weapon",
+          "Keep the dagger in your main hand. Take a safe finish with Shared Decay only when the return damage is acceptable."
+        ],
+        [
+          "Sorcerer 3",
+          "Get past high AC",
+          "Use Sorcerer Blindness against low Constitution. Quicken it if you want to attack this turn."
+        ],
+        [
+          "Sorcerer 6",
+          "Follow through",
+          "Use Decaying Blade for one attack and a dagger stab for the other. Check for Blind after a critical.",
+          "choice"
+        ],
+        [
+          "Cleric 1",
+          "Keep prayers moving",
+          "Use Bone on yourself before combat. Prime Preaching in combat, then give an unmarked ally one free short prayer on later turns.",
+          "healing"
+        ],
+        [
+          "Cleric 3",
+          "Mark the boss",
+          "When Shadowheart supplies Blindness, spend your bonus action on Doom Song and attack. Otherwise open with Quickened Blindness."
+        ],
+        [
+          "Fighter 2",
+          "Fit in a prayer",
+          "Use the regular action for Preaching and Surge for the attack sequence.",
+          "burst"
+        ],
+        [
+          "Monster Hunter 3",
+          "Choose a reaction",
+          "Use Close Quarters on a dangerous attacker or save Studied Response for a fresh weapon roll.",
+          "reaction"
+        ]
+      ],
+      "blade": {
+        "at": 6,
+        "feature": "War Magic",
+        "tip": "Use Decaying Blade for one attack. Shared Decay makes a separate spell attack and can hurt Karlach."
+      },
+      "meta": {
+        "level": 2,
+        "via": "Sorcerer 2 · native Metamagic",
+        "second": "Quickened",
+        "usage": "Spend two points to quicken Blindness when an ally cannot set it up. This uses the bonus action that would otherwise go to Doom Song."
+      },
+      "aliases": [
+        "Karlach Sanguine Saint"
+      ]
+    },
+    {
+      "id": "karlach-blood-confessor",
+      "name": "Karlach",
+      "accent": "var(--character-karlach)",
+      "build": "Death Cleric 3 / Eldritch Knight Fighter 11 / Carver Monster Hunter 6",
+      "variantLabel": "Blood Confessor",
+      "subtitle": "Blood Confessor",
+      "role": "Melee pressure against clustered enemies",
+      "summary": "How often can Karlach reach two enemies at once? Against pairs, Reaper gives her another chance to blind a target and spread Fetid Rot. Against one enemy she still has Action Surge and a shield.",
+      "stats": {
+        "start": [
+          8,
+          17,
+          14,
+          16,
+          10,
+          8
+        ],
+        "end": [
+          8,
+          20,
+          14,
+          20,
+          10,
+          8
+        ]
+      },
+      "why": [
+        "Finesse weapons use Dexterity. Intelligence drives Eldritch Knight spells and later adds to weapon rolls. Prepare utility and healing through Cleric.",
+        "The Blade Cantrips mod detects Reaper and adds a second target within 2 m. Test that the extra target preserves War Magic’s follow-ups before relying on four rolls."
+      ],
+      "gear": [
+        {
+          "title": "The Whispering Vein · rare",
+          "text": "Main hand. The +1 finesse dagger adds 1d6 necrotic damage. Your own Bleeding lowers the crit threshold by one. Crits make you bleed for three turns. Karlach gets no Dark Urge kill bonuses."
+        },
+        {
+          "title": "Cult’s Ceremonial Helm · very rare",
+          "text": "Use the Stoic headwear shard if you lack the Ilmater tag. The helm lowers the crit threshold by two for Necromancy spells against blinded targets. Necrotic damage can spread Fetid Rot in dim light."
+        },
+        {
+          "title": "Gloves of the Last Light · rare",
+          "text": "Gain +1 to melee attacks. A crit blinds for two turns if the target is susceptible. Against an already blinded foe, melee weapon attacks need one less to crit. The triggering roll gets no retroactive bonus."
+        },
+        {
+          "title": "Deserter’s Armour · very rare",
+          "text": "15 base AC and +1 WIS. Cast Bone on yourself for recurring Bleeding, physical resistance and 3 less damage taken at the cost of 3 m movement. A Stigma adds 1d4 radiant to melee weapon attacks."
+        },
+        {
+          "title": "Cloak of the Sixth Pit & Boots of the Trackless Vigil",
+          "text": "Preaching rerolls an ally’s attack below 10. Prophet gives a chance at Inspiration when a condition lands. Cast a prayer in combat to prime Unbroken. On later turns the pair shares one free prayer."
+        },
+        {
+          "title": "Alternative armour · Noble Heart",
+          "text": "Use the rare heavy version when few enemies can bleed. Apply Martyrdom to yourself for crit immunity. Intercession heals your marked allies on a kill."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Decaying Blade",
+          "text": "Toggle Reaper and select two nearby enemies. Each needs a weapon attack roll. Check the available targets before committing."
+        },
+        {
+          "title": "Blindness & Shield",
+          "text": "Use the INT version of Blindness when available. Shield protects a reaction-heavy frontliner, but shares the reaction with Carver."
+        },
+        {
+          "title": "Shared Decay",
+          "text": "The follow-up is a spell attack. Use it to finish a weakened target. If the enemy survives, Karlach takes the damage too."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "At level 11",
+          "text": "Start with Bone active. Pay for Preaching, Surge and use the Reaper version of Decaying Blade against a pair. Check that the ordinary attack remains."
+        },
+        {
+          "title": "At level 14",
+          "text": "Choose Decaying Blade and two ordinary strikes. Concentrate on the blinded enemy if one needs to die immediately."
+        },
+        {
+          "title": "On a bleeding enemy",
+          "text": "Focus melee hits to trigger Recompense for Karlach and allies she marked. Healing can briefly remove her dagger bonus."
+        }
+      ],
+      "notes": [
+        "The two-target test requires distinct enemies. Reaper gives no second hit against a lone boss.",
+        "Your own recurring Bleeding fuels the dagger. Have an ally use Lacerate against susceptible enemies to enable the armour. Never count on the same interaction against an undead crowd."
+      ],
+      "alternatives": [
+        {
+          "title": "High AC and no opening hit",
+          "text": "Have Shadowheart try Blindness first. Eldritch Strike requires a successful weapon hit, so save it for the next spell."
+        },
+        {
+          "title": "Bright sunlight",
+          "text": "Ignore the rot setup and use the extra attacks. The helm’s Necromancy crit reduction still checks Blind."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Fighter 1",
+          "split": "Fighter 1",
+          "gain": "Start with Dueling, a finesse weapon and shield. Take Second Wind after attacking if you need the dagger’s Bleeding bonus.",
+          "counts": {
+            "Fighter": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Fighter 2",
+          "split": "Fighter 2",
+          "gain": "Use Action Surge to reposition and attack or to pay for the opening prayer.",
+          "counts": {
+            "Fighter": 2
+          },
+          "milestone": "Action Surge"
+        },
+        {
+          "level": 3,
+          "take": "Fighter 3",
+          "split": "Fighter 3",
+          "gain": "Choose Eldritch Knight. Learn Decaying Blade and Shield.",
+          "counts": {
+            "Fighter": 3
+          },
+          "milestone": "Eldritch Knight"
+        },
+        {
+          "level": 4,
+          "take": "Fighter 4",
+          "split": "Fighter 4",
+          "gain": "Savage Attacker · +1 DEX. Bring the dagger modifier up before Extra Attack.",
+          "counts": {
+            "Fighter": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Fighter 5",
+          "split": "Fighter 5",
+          "gain": "Make two regular attacks. Save the blade cantrip for a high-value single strike until War Magic.",
+          "counts": {
+            "Fighter": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Fighter 6",
+          "split": "Fighter 6",
+          "gain": "Ability Improvement · +2 DEX. Use the extra Fighter feat to improve the next tier of attacks.",
+          "counts": {
+            "Fighter": 6
+          }
+        },
+        {
+          "level": 7,
+          "take": "Fighter 7",
+          "split": "Fighter 7",
+          "gain": "Take Blindness from the Knight list if offered. Replace one attack with Decaying Blade.",
+          "counts": {
+            "Fighter": 7
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 8,
+          "take": "Fighter 8",
+          "split": "Fighter 8",
+          "gain": "Ability Improvement · +2 INT. Complete the last Fighter feat before taking Death Cleric.",
+          "counts": {
+            "Fighter": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Cleric 1",
+          "split": "Fighter 8 / Cleric 1",
+          "gain": "Choose Ilmater when available. Bring Healing Word and a utility spell.",
+          "counts": {
+            "Fighter": 8,
+            "Cleric": 1
+          }
+        },
+        {
+          "level": 10,
+          "take": "Cleric 2",
+          "split": "Fighter 8 / Cleric 2",
+          "gain": "Prepare Channel Divinity. Keep a nearby ally marked with Preaching.",
+          "counts": {
+            "Fighter": 8,
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 11,
+          "take": "Cleric 3",
+          "split": "Fighter 8 / Cleric 3",
+          "gain": "Choose Death. Reaper unlocks the two-target version of Decaying Blade in the installed cantrip mod.",
+          "counts": {
+            "Fighter": 8,
+            "Cleric": 3
+          },
+          "milestone": "Reaper"
+        },
+        {
+          "level": 12,
+          "take": "Fighter 9",
+          "split": "Fighter 9 / Cleric 3",
+          "gain": "Save Indomitable for a failed control save that would cost a turn.",
+          "counts": {
+            "Fighter": 9,
+            "Cleric": 3
+          }
+        },
+        {
+          "level": 13,
+          "take": "Fighter 10",
+          "split": "Fighter 10 / Cleric 3",
+          "gain": "Land a weapon hit before asking the same enemy to save against a spell.",
+          "counts": {
+            "Fighter": 10,
+            "Cleric": 3
+          },
+          "milestone": "Eldritch Strike"
+        },
+        {
+          "level": 14,
+          "take": "Fighter 11",
+          "split": "Fighter 11 / Cleric 3",
+          "gain": "Make three attacks. Replace one with the two-target cantrip when a pair is in reach.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3
+          },
+          "milestone": "Third attack"
+        },
+        {
+          "level": 15,
+          "take": "Monster Hunter 1",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 1",
+          "gain": "Take weapon masteries for the weapons you actually carry. Keep the dagger in your main hand.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 1
+          }
+        },
+        {
+          "level": 16,
+          "take": "Monster Hunter 2",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 2",
+          "gain": "Studied Response can intercept an attack with a strike of your own. Choose a different fighting style from Fighter.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 2
+          },
+          "milestone": "Studied Response"
+        },
+        {
+          "level": 17,
+          "take": "Monster Hunter 3",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 3",
+          "gain": "Choose Carver. Close Quarters adds damage to a melee hit and hinders the target’s next attack. It competes with Studied Response for your reaction.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 3
+          },
+          "milestone": "Carver"
+        },
+        {
+          "level": 18,
+          "take": "Monster Hunter 4",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 4",
+          "gain": "Ability Improvement · +2 INT. Check your next Expert Strike bonus before spending the feat.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 4
+          }
+        },
+        {
+          "level": 19,
+          "take": "Monster Hunter 5",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 5",
+          "gain": "Expert Strike adds your Intelligence modifier to weapon attack and damage rolls. Check the weapon line separately from Shared Decay.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 5
+          },
+          "milestone": "Expert Strike"
+        },
+        {
+          "level": 20,
+          "take": "Monster Hunter 6",
+          "split": "Fighter 11 / Cleric 3 / Monster Hunter 6",
+          "gain": "Improved Monster Hunting lowers the weapon crit threshold by one. Confirm the modifier on the melee roll for Decaying Blade.",
+          "counts": {
+            "Fighter": 11,
+            "Cleric": 3,
+            "Monster Hunter": 6
+          },
+          "milestone": "Improved hunting"
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Savage Attacker · +1 DEX",
+          "result": "DEX 18. Roll weapon damage dice twice and use the better roll. Check which separate modded riders are eligible."
+        },
+        {
+          "level": 6,
+          "choice": "Ability Improvement · +2 DEX",
+          "result": "DEX 20. This feat raises the score directly."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 18. This feat raises the score directly."
+        },
+        {
+          "level": 18,
+          "choice": "Ability Improvement · +2 INT",
+          "result": "INT 20. This feat raises the score directly."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Front line",
+          "summary": "Reach 20 DEX and 18 INT by level 11. Max Intelligence at 18 for Expert Strike at 19.",
+          "choices": [
+            "SA-DEX",
+            "ASI-DEX2",
+            "ASI-INT2",
+            "ASI-INT2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            20,
+            10,
+            8
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "First move",
+          "summary": "Take Alert, then reach 20 INT by 11. Finish Dexterity at 18.",
+          "choices": [
+            "AL-DEX",
+            "ASI-INT2",
+            "ASI-INT2",
+            "ASI-DEX2"
+          ],
+          "end": [
+            8,
+            20,
+            14,
+            20,
+            10,
+            8
+          ]
+        }
+      ],
+      "featOptions": [
+        "SA-DEX",
+        "ASI-DEX2",
+        "ASI-INT2",
+        "AL-DEX",
+        "SPEED-DEX",
+        "PIERCE-DEX",
+        "LUCK-DEX"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "SA-DEX",
+        "ASI-DEX2",
+        "ASI-INT2",
+        "ASI-INT2"
+      ],
+      "featLevelExtras": {
+        "4": "Bring the dagger modifier up before Extra Attack.",
+        "6": "Use the extra Fighter feat to improve the next tier of attacks.",
+        "8": "Complete the last Fighter feat before taking Death Cleric.",
+        "18": "Check your next Expert Strike bonus before spending the feat."
+      },
+      "featContext": "Choose the early Intelligence path if Karlach casts Blindness herself often. Choose Speedy if Bone keeps you from reaching a pair.",
+      "shortName": "Blood Confessor",
+      "pitch": "Use Reaper to target two neighbours with Decaying Blade. At Fighter 11 you can still make two ordinary weapon attacks.",
+      "slug": "blood-confessor",
+      "tags": [
+        "Ilmater",
+        "Twin Decaying Blade"
+      ],
+      "routeNote": "Fighter 8 supplies War Magic and three feats. Death 3 completes the level 11 respec. Return to Fighter for the third attack before adding Carver reactions and Expert Strike.",
+      "collection": "Ilmater",
+      "combatSteps": [
+        [
+          "Fighter 1",
+          "Hold a gap",
+          "Use a shield and keep two enemies close. Equip the Stoic shard if the Ilmater tag is missing."
+        ],
+        [
+          "Fighter 2",
+          "Buy the first prayer",
+          "Use an action for Preaching, then Surge to attack. Later turns allow one free Preaching or Prophet.",
+          "burst"
+        ],
+        [
+          "Fighter 3",
+          "Choose a finisher",
+          "Use Decaying Blade and take Shared Decay only if the return damage is safe.",
+          "choice"
+        ],
+        [
+          "Fighter 5",
+          "Use both attacks",
+          "Make two weapon strikes. If the first crit blinds, follow into that same target."
+        ],
+        [
+          "Fighter 7",
+          "Mix blade and steel",
+          "Replace a single attack with Decaying Blade. Use a normal attack to follow up."
+        ],
+        [
+          "Cleric 3",
+          "Find the pair",
+          "Enable Reaper. Select two enemies within 2 m for Decaying Blade, then take the remaining normal attack."
+        ],
+        [
+          "Fighter 10",
+          "Prepare the save",
+          "When the opponent is easy to hit, land a weapon strike before casting Blindness.",
+          "control"
+        ],
+        [
+          "Fighter 11",
+          "Check for four rolls",
+          "Target two enemies with the cantrip and look for two ordinary follow-ups. If the mod consumes another attack, budget only what remains."
+        ],
+        [
+          "Monster Hunter 3",
+          "Save the reaction",
+          "Choose between Shield, Close Quarters and a fresh attack from Studied Response.",
+          "reaction"
+        ]
+      ],
+      "blade": {
+        "at": 7,
+        "feature": "War Magic",
+        "tip": "Reaper arrives at 11. Check for both target circles and the remaining normal attacks before ending your turn."
+      },
+      "aliases": [
+        "Karlach Blood Confessor"
+      ]
+    },
+    {
+      "id": "karlach-martyr-of-the-holy-avenger",
+      "name": "Karlach",
+      "accent": "var(--character-karlach)",
+      "build": "Devotion Paladin 8 / Apocalypse Cleric 4 / Heroic Sorcerer 8",
+      "variantLabel": "Martyr of the Holy Avenger",
+      "subtitle": "Martyr of the Holy Avenger",
+      "role": "Party protection and bonus actions",
+      "summary": "Who could spend a second bonus action this turn? Give Thread to one ally and put a different Stigma on another. Use spell healing after that second ally spends a bonus action to restore it.",
+      "stats": {
+        "start": [
+          16,
+          8,
+          14,
+          8,
+          10,
+          17
+        ],
+        "end": [
+          20,
+          8,
+          16,
+          8,
+          10,
+          20
+        ]
+      },
+      "why": [
+        "Holy Avenger protects nearby allies from spell damage. Aura of Protection adds Karlach’s Charisma modifier to saves. Keep allies within 3 m without lining everyone up for a cone.",
+        "The rare Noble Heart heals marked allies after kills, even when the enemy cannot bleed. The sword adds radiant damage against fiends and undead."
+      ],
+      "gear": [
+        {
+          "title": "Holy Avenger · legendary",
+          "text": "Attune as a Paladin and keep the sword drawn. Its 3 m aura grants resistance to spell damage. Add 1d10 radiant on hits against fiends and undead. Carry a shield."
+        },
+        {
+          "title": "Armour of the Noble Heart · rare",
+          "text": "Take the 17 AC version. Martyrdom grants crit immunity to one recipient. Intercession heals you and allies you marked for 1d6 on a kill."
+        },
+        {
+          "title": "The Stayed Hands · rare",
+          "text": "Thread grants an extra bonus action. Right Hand restores one spent bonus action when you heal an ally with a different Stigma using a spell. Potions and Intercession do not qualify."
+        },
+        {
+          "title": "Cloak, boots and ring",
+          "text": "Use the Sixth Pit cloak for Preaching, Trackless Vigil boots for Prophet and Red Window for Anchoring. Unbroken gives one free short prayer per turn after an in-combat prayer."
+        },
+        {
+          "title": "Headwear · flexible",
+          "text": "Socket Stoic if you lack the Ilmater tag. The Cult’s helm can stay with another character."
+        }
+      ],
+      "spells": [
+        {
+          "title": "Healing Word",
+          "text": "After a marked ally spends a bonus action, heal their missing HP while they can still act. Check the refund before handing off initiative."
+        },
+        {
+          "title": "Bless and Anchoring",
+          "text": "Anchor a vulnerable ally before combat. A second prayer on an already marked ally grants a temporary Bless instead of another Stigma."
+        },
+        {
+          "title": "Doom Song",
+          "text": "Use this on a durable target early. The whole party can exploit the lower crit threshold. Use Visions on a short fight where advantage matters more."
+        }
+      ],
+      "rotation": [
+        {
+          "title": "Prepare the line",
+          "text": "Give Martyrdom to Rui or yourself and Anchoring to a different ally. Let the temporary Burden wear off before engaging."
+        },
+        {
+          "title": "First turn at 11",
+          "text": "Stand between two allies, mark the boss with Doom Song and pay for Thread on an unmarked ally. If a kill is urgent, attack and delay the prayer."
+        },
+        {
+          "title": "Second turn",
+          "text": "Give a free Preaching to another attacker. Swing twice and spend your bonus action on a spell heal or smite, depending on who can act next."
+        }
+      ],
+      "notes": [
+        "Thread and a refund are two different ways to provide a bonus action. Plan for two recipients. A second Stigma on the same ally does not stack.",
+        "Recurring Bleeding puts pressure on concentration. Give Martyrdom to an ally if Karlach must maintain a spell."
+      ],
+      "alternatives": [
+        {
+          "title": "No other frontliner nearby",
+          "text": "Follow the ally enemies are targeting. The sword aura protects allies who stay close enough."
+        },
+        {
+          "title": "Enemies punish radiant damage",
+          "text": "Switch to a safe weapon and skip radiant smites. Expect to lose the sword aura while it is stowed."
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "take": "Paladin 1",
+          "split": "Paladin 1",
+          "gain": "Start Paladin for heavy armour. Use a shield with a one-handed longsword.",
+          "counts": {
+            "Paladin": 1
+          }
+        },
+        {
+          "level": 2,
+          "take": "Paladin 2",
+          "split": "Paladin 2",
+          "gain": "Choose Dueling. Reserve your bonus action for Divine Smite only when a kill is likely.",
+          "counts": {
+            "Paladin": 2
+          },
+          "milestone": "Divine Smite"
+        },
+        {
+          "level": 3,
+          "take": "Paladin 3",
+          "split": "Paladin 3",
+          "gain": "Choose Devotion and use Sacred Weapon to improve accuracy in hard fights.",
+          "counts": {
+            "Paladin": 3
+          },
+          "milestone": "Devotion"
+        },
+        {
+          "level": 4,
+          "take": "Paladin 4",
+          "split": "Paladin 4",
+          "gain": "Inspiring Leader · +1 CHA. Choose whether to emphasize saves or early sword hits.",
+          "counts": {
+            "Paladin": 4
+          }
+        },
+        {
+          "level": 5,
+          "take": "Paladin 5",
+          "split": "Paladin 5",
+          "gain": "Make two attacks and keep a hurt ally within healing range.",
+          "counts": {
+            "Paladin": 5
+          },
+          "milestone": "Extra Attack"
+        },
+        {
+          "level": 6,
+          "take": "Paladin 6",
+          "split": "Paladin 6",
+          "gain": "Stand within 3 m of your most exposed allies to share your save bonus.",
+          "counts": {
+            "Paladin": 6
+          },
+          "milestone": "Aura of Protection"
+        },
+        {
+          "level": 7,
+          "take": "Paladin 7",
+          "split": "Paladin 7",
+          "gain": "Aura of Devotion protects nearby allies against charm.",
+          "counts": {
+            "Paladin": 7
+          }
+        },
+        {
+          "level": 8,
+          "take": "Paladin 8",
+          "split": "Paladin 8",
+          "gain": "Ability Improvement · +2 CHA. Check your aura bonus before starting Cleric.",
+          "counts": {
+            "Paladin": 8
+          }
+        },
+        {
+          "level": 9,
+          "take": "Cleric 1",
+          "split": "Paladin 8 / Cleric 1",
+          "gain": "Choose Ilmater if available. Prepare Healing Word for the glove refund.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 1
+          },
+          "milestone": "Healing Word"
+        },
+        {
+          "level": 10,
+          "take": "Cleric 2",
+          "split": "Paladin 8 / Cleric 2",
+          "gain": "Gain Channel Divinity. Keep a use available going into difficult encounters.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 2
+          }
+        },
+        {
+          "level": 11,
+          "take": "Cleric 3",
+          "split": "Paladin 8 / Cleric 3",
+          "gain": "Take Apocalypse for Doom Song. It costs the same bonus action you need for Healing Word or Divine Smite.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 3
+          },
+          "milestone": "Doom Song"
+        },
+        {
+          "level": 12,
+          "take": "Cleric 4",
+          "split": "Paladin 8 / Cleric 4",
+          "gain": "Ability Improvement · +2 STR. Finish Cleric and prepare utility spells that do not rely on Wisdom saves.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4
+          }
+        },
+        {
+          "level": 13,
+          "take": "Sorcerer 1",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 1",
+          "gain": "Learn Shield and a blade cantrip. Your two normal attacks still beat a lone cantrip in many fights.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 1
+          }
+        },
+        {
+          "level": 14,
+          "take": "Sorcerer 2",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 2",
+          "gain": "Choose Careful and Quickened Spell. Quickening a spell uses the same bonus action as a refund heal.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 2
+          },
+          "milestone": "Metamagic"
+        },
+        {
+          "level": 15,
+          "take": "Sorcerer 3",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 3",
+          "gain": "Choose Heroic Sorcery. Learn CHA-based Blindness and use Innate Bladework during Innate Sorcery.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 3
+          }
+        },
+        {
+          "level": 16,
+          "take": "Sorcerer 4",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 4",
+          "gain": "Ability Improvement · +2 STR. Consolidate sword accuracy and the aura.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 4
+          }
+        },
+        {
+          "level": 17,
+          "take": "Sorcerer 5",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 5",
+          "gain": "Add Counterspell. Decide whether it or Shield deserves your reaction.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 5
+          },
+          "milestone": "Counterspell"
+        },
+        {
+          "level": 18,
+          "take": "Sorcerer 6",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 6",
+          "gain": "Replace one of your two attacks with a cantrip. The two sources of Extra Attack do not add a third strike.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 6
+          },
+          "milestone": "War Magic"
+        },
+        {
+          "level": 19,
+          "take": "Sorcerer 7",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 7",
+          "gain": "Choose a fourth-level control or mobility spell. Save enough resources to protect the next round.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 7
+          }
+        },
+        {
+          "level": 20,
+          "take": "Sorcerer 8",
+          "split": "Paladin 8 / Cleric 4 / Sorcerer 8",
+          "gain": "Ability Improvement · +2 CON. Finish with the last feat and eight base sorcery points.",
+          "counts": {
+            "Paladin": 8,
+            "Cleric": 4,
+            "Sorcerer": 8
+          }
+        }
+      ],
+      "feats": [
+        {
+          "level": 4,
+          "choice": "Inspiring Leader · +1 CHA",
+          "result": "CHA 18. With WIS or CHA 13+, grant party temporary HP after rests. Temporary HP does not stack. coordinate with Symbiotic Entity."
+        },
+        {
+          "level": 8,
+          "choice": "Ability Improvement · +2 CHA",
+          "result": "CHA 20. This feat raises the score directly."
+        },
+        {
+          "level": 12,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 18. This feat raises the score directly."
+        },
+        {
+          "level": 16,
+          "choice": "Ability Improvement · +2 STR",
+          "result": "STR 20. This feat raises the score directly."
+        },
+        {
+          "level": 20,
+          "choice": "Ability Improvement · +2 CON",
+          "result": "CON 16. This feat raises the score directly."
+        }
+      ],
+      "sourceIds": [
+        "classes",
+        "subclasses",
+        "feats"
+      ],
+      "featPlans": [
+        {
+          "id": "default",
+          "label": "Protect the party",
+          "summary": "Reach 20 CHA by Paladin 8 for +5 saves. Build Strength at 12 and 16, then increase CON.",
+          "choices": [
+            "LEAD-CHA",
+            "ASI-CHA2",
+            "ASI-STR2",
+            "ASI-STR2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            8,
+            16,
+            8,
+            10,
+            20
+          ]
+        },
+        {
+          "id": "alternate",
+          "label": "Sword first",
+          "summary": "Take 18 STR at 4, 18 CHA at 8 and 20 STR at 12. Max the save aura at 16.",
+          "choices": [
+            "ASI-STR2",
+            "FEY-CHA",
+            "ASI-STR2",
+            "ASI-CHA2",
+            "ASI-CON2"
+          ],
+          "end": [
+            20,
+            8,
+            16,
+            8,
+            10,
+            20
+          ]
+        }
+      ],
+      "featOptions": [
+        "LEAD-CHA",
+        "ASI-CHA2",
+        "ASI-STR2",
+        "ASI-CON2",
+        "FEY-CHA",
+        "WC-CHA",
+        "LUCK-CHA",
+        "HEAL-CHA"
+      ],
+      "featMetaRequired": false,
+      "featBaseline": [
+        "LEAD-CHA",
+        "ASI-CHA2",
+        "ASI-STR2",
+        "ASI-STR2",
+        "ASI-CON2"
+      ],
+      "featLevelExtras": {
+        "4": "Choose whether to emphasize saves or early sword hits.",
+        "8": "Check your aura bonus before starting Cleric.",
+        "12": "Finish Cleric and prepare utility spells that do not rely on Wisdom saves.",
+        "16": "Consolidate sword accuracy and the aura.",
+        "20": "Finish with the last feat and eight base sorcery points."
+      },
+      "featContext": "Low Dexterity is affordable in plate. Choose the Strength route if missing sword swings costs more turns than failed saves.",
+      "shortName": "Martyr of the Holy Avenger",
+      "pitch": "Stand beside Rui with Holy Avenger drawn. Share spell resistance and saving throws, then turn a timely Healing Word into another bonus action.",
+      "slug": "martyr-of-the-holy-avenger",
+      "tags": [
+        "Ilmater",
+        "Aura support"
+      ],
+      "routeNote": "Get Extra Attack, both Devotion auras and two feats before the Cleric dip. Reach Doom Song at 11, take a third feat at 12 and finish with eight Sorcerer levels for Metamagic, control and War Magic.",
+      "collection": "Ilmater",
+      "combatSteps": [
+        [
+          "Paladin 1",
+          "Stand beside a striker",
+          "Equip heavy armour and a shield. Once attuned, keep Holy Avenger drawn near the party."
+        ],
+        [
+          "Paladin 5",
+          "Finish the weakened enemy",
+          "Use two swings to secure a kill. Noble Heart heals Karlach and her marked allies."
+        ],
+        [
+          "Paladin 6",
+          "Share both auras",
+          "Keep the most vulnerable ally within 3 m. Check their save bonus and spell resistance.",
+          "control"
+        ],
+        [
+          "Cleric 1",
+          "Restore a spent action",
+          "Prime Thread in combat. Use Healing Word on a hurt ally carrying a different Stigma after they spend their bonus action.",
+          "healing"
+        ],
+        [
+          "Cleric 3",
+          "Choose the bonus action",
+          "Open with Doom Song against a boss. Use a paid short prayer, then free Thread, Prophet or Preaching on later turns. Delay the smite if someone needs a refund."
+        ],
+        [
+          "Sorcerer 5",
+          "Watch the caster",
+          "Hold your reaction for Counterspell when enemy magic threatens multiple allies.",
+          "reaction"
+        ],
+        [
+          "Sorcerer 6",
+          "Replace one attack",
+          "Cast a blade cantrip in one attack slot and follow with a normal strike.",
+          "choice"
+        ]
+      ],
+      "blade": {
+        "at": 18,
+        "feature": "War Magic",
+        "tip": "Paladin gives two attacks at 5. Heroic Sorcery adds cantrip substitution at 18."
+      },
+      "meta": {
+        "level": 14,
+        "via": "Sorcerer 2 · native Metamagic",
+        "second": "Quickened",
+        "usage": "Quicken only when the party can spare a turn without Healing Word or Divine Smite."
+      },
+      "aliases": [
+        "Karlach Martyr of the Holy Avenger"
+      ]
     }
   ],
   "featDefault": "rush",

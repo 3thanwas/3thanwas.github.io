@@ -20,7 +20,7 @@ const at = (id, take) => find(id).base.levels.find((l) => l.take === take)?.leve
 const step = (id, title) => progression(find(id)).find((s) => s.title === title)?.at;
 
 test('every class rank is earned in order and all feats occupy a real class slot', () => {
-  assert.equal(builds.length, 51);
+  assert.equal(builds.length, 54);
   for (const { id, base: b } of builds) {
     const ranks = {},
       slots = [];
@@ -49,15 +49,17 @@ test('every class rank is earned in order and all feats occupy a real class slot
       assert.ok(b.build.includes(name + ' ' + n), id + ' ' + name + ' ' + n);
     if (b.blade) {
       const source =
-        id === 'gale' || id.startsWith('gale-')
-          ? 'Bard 6'
-          : id === 'wyll-mystic'
-            ? 'Monk 6'
-            : id === 'laezel-ek'
-              ? 'Fighter 7'
-              : id.startsWith('gnome')
-                ? 'Gunslinger 6'
-                : 'Wizard 6';
+        id === 'karlach-sanguine-saint' || id === 'karlach-martyr-of-the-holy-avenger'
+          ? 'Sorcerer 6'
+          : id === 'karlach-blood-confessor' || id === 'laezel-ek'
+            ? 'Fighter 7'
+            : id === 'gale' || id.startsWith('gale-')
+              ? 'Bard 6'
+              : id === 'wyll-mystic'
+                ? 'Monk 6'
+                : id.startsWith('gnome')
+                  ? 'Gunslinger 6'
+                  : 'Wizard 6';
       assert.equal(b.blade.at, at(id, source), id);
     }
     for (const p of b.featPlans) {
@@ -70,7 +72,7 @@ test('every class rank is earned in order and all feats occupy a real class slot
   }
 });
 test('Gale’s Ilmater variants keep the two existing companion defaults and unlock at the right levels', () => {
-  assert.deepEqual(builds.filter(b => b.base.collection === 'Ilmater').map(b => b.id), [
+  assert.deepEqual(builds.filter(b => b.id.startsWith('gale-') && b.base.collection === 'Ilmater').map(b => b.id), [
     'gale-crimson-confessor', 'gale-red-constellation', 'gale-astral-martyr',
     'gale-sanguine-saint', 'gale-plague-saint',
   ]);
@@ -364,7 +366,7 @@ test('Karlach keeps Pact Smite and three independent dual-wield routes', () => {
   const k = party(data).find((c) => c.id === 'karlach');
   assert.deepEqual(k.builds.filter((b) => b.isDefault).map((b) => b.name), ['Pact Smite']);
   const [v, h, p] = ['karlach-valkyrie', 'karlach-hollow-queen', 'karlach-psychic-reaper'];
-  assert.deepEqual(k.builds.slice(-3).map((b) => b.id), [v, h, p]);
+  assert.deepEqual(k.builds.slice(4, 7).map((b) => b.id), [v, h, p]);
   for (const id of [v, h, p]) {
     assert.equal(facts(id, 5)['Attacks / action'], 2);
     assert.equal(facts(id, 4)['Off-hand with Nick'], '1 free + 1 bonus action');
@@ -382,4 +384,32 @@ test('Karlach keeps Pact Smite and three independent dual-wield routes', () => {
   assert.equal(facts(p, 17)['Sneak Attack'], '5d6');
   assert.equal(facts(p, 18)['Sneak Attack'], '8d6');
   assert.equal(facts(p, 18)['Psionic dice'], '8d10');
+});
+
+test('Karlach’s Ilmater routes use their actual classes and 27-point starts', () => {
+  const s = 'karlach-sanguine-saint', b = 'karlach-blood-confessor', m = 'karlach-martyr-of-the-holy-avenger';
+  const routes = builds.filter(x => x.id.startsWith('karlach-') && x.base.collection === 'Ilmater');
+  assert.deepEqual(routes.map(x => x.id), [s, b, m]);
+  for (const route of routes) {
+    for (const p of route.plans) {
+      const start = p.start || route.base.stats.start;
+      const cost = [0, 1, 2, 3, 4, 5, 7, 9];
+      assert.ok(start.some((_, i) => start.some((_, j) => i !== j &&
+        start.reduce((sum, n, k) => sum + cost[n - 8 - (k === i ? 2 : k === j ? 1 : 0)], 0) === 27)));
+    }
+    for (const [take] of route.base.combatSteps) assert.ok(at(route.id, take));
+    assert.equal(facts(route.id, 11)['Attacks / action'], 2);
+    assert.equal(facts(route.id, 11)['Off-hand with Nick'], undefined);
+  }
+  assert.deepEqual(plan(s).levels[10].currentStats, [8, 16, 14, 10, 8, 18]);
+  assert.equal(facts(s, 8)['Add Doom Song'], undefined);
+  assert.equal(facts(s, 11)['Add Doom Song'], '15+ projected');
+  assert.equal(facts(s, 12)['Add Doom Song'], '14+ projected');
+  assert.equal(facts(s, 18)['Add Doom Song'], '13+ projected');
+  assert.equal(facts(s, 17, 1)['Expert Strike'], '+2 hit & damage');
+  assert.equal(facts(b, 11)['Reaper · Decaying Blade'], 'Two targets');
+  assert.equal(facts(b, 14)['Attacks / action'], 3);
+  assert.equal(facts(m, 11)['Save aura'], '+5 · 3 m');
+  assert.equal(facts(m, 18)['Attacks / action'], 2);
+  assert.equal(facts(m, 18)['Cantrip substitution'], 'One attack');
 });

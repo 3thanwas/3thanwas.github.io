@@ -117,7 +117,39 @@ export function createRules(featCatalog) {
         Druid: druid = 0,
       } = ranks;
       let facts = array(original.facts).slice();
-      if (base.collection === 'Ilmater') {
+      if (base.collection === 'Ilmater' && base.id.startsWith('karlach-')) {
+        const saint = base.id === 'karlach-sanguine-saint',
+          martyr = base.id === 'karlach-martyr-of-the-holy-avenger',
+          sorc = ranks.Sorcerer || 0,
+          doom = c >= 3 && (saint || martyr);
+        facts.push(
+          ['Attacks / action', f >= 11 ? 3 : f >= 5 || pal >= 5 || sorc >= 6 ? 2 : 1],
+          ['Cantrip substitution', level >= base.blade.at ? 'One attack' : 'Level ' + base.blade.at],
+        );
+        if (saint || martyr)
+          facts.push(['Doom Song', doom ? 'Available' : unlock('Cleric 3')]);
+        if (martyr) {
+          facts.push(
+            ['Save aura', pal >= 6 ? '+' + cha + ' · 3 m' : unlock('Paladin 6')],
+            ['Healing Word', c >= 1 ? 'Available' : unlock('Cleric 1')],
+          );
+        } else {
+          const crit = critThresholds(ranks, 0, base.build).weapon;
+          // Assume the dagger wielder bleeds and the enemy is already blinded.
+          // Doom Song is optional, so show its projected improvement separately.
+          const blade = crit - 1 - 1 - 2;
+          facts.push(
+            ['Weapon crit · before gear', crit + '+'],
+            ['Expert Strike', h >= 5 ? '+' + int + ' hit & damage' : unlock('Monster Hunter 5')],
+          );
+          if (saint || f >= 3) {
+            facts.push(['Decaying Blade · dagger, gloves, helm, Bleeding & Blind', blade + '+ projected']);
+            if (doom) facts.push(['Add Doom Song', blade - 1 + '+ projected']);
+          }
+          if (!saint)
+            facts.push(['Reaper · Decaying Blade', c >= 3 ? 'Two targets' : unlock('Cleric 3')]);
+        }
+      } else if (base.collection === 'Ilmater') {
         const bard = ranks.Bard || 0;
         facts.push(['Attacks / action', bard >= 6 ? 2 : 1]);
         if (base.blade)
@@ -226,7 +258,7 @@ export function createRules(featCatalog) {
           ['Ward capacity', w >= 3 ? 2 * w + int : unlock('Wizard 3')],
           ['Projected Ward', w >= 6 ? 'Available' : unlock('Wizard 6')],
         );
-      if (base.id.startsWith('karlach-') && !base.build.includes('Hellspeaker')) {
+      if (['karlach-valkyrie', 'karlach-hollow-queen', 'karlach-psychic-reaper'].includes(base.id)) {
         const ranger = ranks.Ranger || 0,
           wis = mod(scores[4]),
           dual = b.feats.some((f) => f.level <= level && featCatalog[f.key].group === 'DW');

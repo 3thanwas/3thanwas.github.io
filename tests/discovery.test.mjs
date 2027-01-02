@@ -14,7 +14,7 @@ const search = (q, options = {}) =>
   queryGuide(rows, q, { chars, chosen: (c) => c.builds[0], level: 1, ...options });
 const ids = (result) => result.groups.flat().map((r) => r.b.id);
 
-test('each named build has two tags and one unambiguous result', () => {
+test('each named build has two tags and a unique result for its character', () => {
   for (const c of chars) {
     assert.deepEqual(
       c.builds.filter((b) => b.isDefault),
@@ -23,9 +23,12 @@ test('each named build has two tags and one unambiguous result', () => {
     for (const b of c.builds) {
       assert.equal(b.tags.length, 2);
       assert(b.tags.every((tag) => tag.trim()));
-      assert.deepEqual(ids(search(b.name)), [b.id]);
+      assert.deepEqual(ids(search(b.name, { scope: c.id })), [b.id]);
+      if (b.name !== 'Sanguine Saint') assert.deepEqual(ids(search(b.name)), [b.id]);
     }
   }
+  assert.deepEqual(ids(search('Sanguine Saint')).sort(), ['gale-sanguine-saint', 'karlach-sanguine-saint']);
+  assert.deepEqual(ids(search('Karlach Sanguine Saint')), ['karlach-sanguine-saint']);
   const [original, alternate] = chars[0].builds;
   assert.match(badges(original), /Default/);
   assert.doesNotMatch(badges(original), /Selected/);
